@@ -1,0 +1,907 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-29T22:45:00Z",
+ "readMinutes": 12,
+ "top": [
+  {
+   "h": "Beijing says the 'national team' will steady stocks, and China's chip shares post a record one-day jump",
+   "d": "After Friday's State Council meeting, Beijing called for state-backed funds to play a bigger role in stabilising the market, and the CSI Semiconductor index rose a record 17.6%. The Hang Seng rose 2.11% to 22,694.77 and the Hang Seng Tech index 6.45%, though November is still down. Iron ore did not join the rally."
+  },
+  {
+   "h": "A big week for Australian rates: GDP on Wednesday, then the RBA on Tuesday 8 December",
+   "d": "Economists expect September-quarter GDP of 0.4% on Wednesday 2 December, with data-centre investment helping and imports and housing dragging. CommBank says the RBA's 8 December meeting is not live after November's 6-3 hike vote; Westpac economists also lean to a hold, with February the risk."
+  },
+  {
+   "h": "Wall Street surges in a half-day session, and the ASX 200 ends its best week since August",
+   "d": "The S&P 500 rose 1.60% and the Nasdaq 2.31% on Friday, with all three US indexes up more than 5% for the week. The ASX 200 closed at 8,833.6, up 2.80% for the week. US jobs on Friday 4 December (consensus about 90,000) is the next test before the Fed meets on 9 December."
+  }
+ ],
+ "sections": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Westpac's economists and the GDP test on Wednesday: a data-centre boom on one side, housing and rates on the other",
+     "d": "The ABS releases September-quarter GDP on Wednesday 2 December, and economists quoted in an AAP preview expect growth of 0.4% for the quarter and about 2% over the year. Westpac economist Pat Bustamante describes a business investment boom tied to data centres, renewables and AI infrastructure, but expects the drag from weaker housing and higher interest rates to show more through 2027. I could not open Westpac's own preview, so this rests on the AAP report.",
+     "why": "GDP lands six days before the RBA's 8 December decision, so it shapes how hard the board feels it must lean against inflation, and so Westpac's lending growth and arrears outlook.",
+     "sources": [
+      {
+       "title": "AAP via The Examiner: Economic growth tipped in data but dark shadows remain",
+       "url": "https://www.examiner.com.au/story/9400012/economic-growth-tipped-in-data-but-dark-shadows-remain/"
+      },
+      {
+       "title": "AAP News: Economic growth tipped in data but dark shadows remain",
+       "url": "https://aapnews.aap.com.au/news/economic-growth-tipped-in-data-but-dark-shadows-remain"
+      }
+     ],
+     "when": "Preview published before Wed 2 Dec release",
+     "more": [
+      {
+       "h": "What the market expects",
+       "p": "GDP (gross domestic product) is the total value of goods and services the economy produces. The ABS publishes it quarterly in the national accounts. For the September quarter, the AAP preview says economists expect 0.4% growth on the previous quarter and about 2% over the year. Last quarter's figure was also 0.4%, according to last week's digest, so the forecast is steady rather than a jump.\n\nThe same preview lists the mood around the number: rising unemployment, an inflation spike and recession worries, with global volatility and the war in Iran clouding the outlook. Economists also tip monthly retail spending to fall 0.2%. A reminder: growth of 0.4% in a quarter is respectable, but the preview's tone is that the number may already look dated."
+      },
+      {
+       "h": "Two bank economists, two views of investment",
+       "p": "The preview quotes NAB's Jessie Cameron saying data-centre spending will be lumpy and import-heavy, so its net contribution to GDP is smaller once you subtract imports. National accounts count imported equipment as spending, then take it away again through net exports, which is why the capex jump we covered on Friday (12.2%, driven by data centres) does not translate one-for-one into GDP. Cameron also expects a sizeable drag from net exports, and warns that the figures may look dated given a slowdown in the final quarter.\n\nWestpac's Pat Bustamante, per the same report, sees a business investment boom linked to data centres, renewables and AI infrastructure. He expects the drag from weaker housing and higher interest rates to become more visible through 2027. For a bank this matters because the boom is concentrated in a few large borrowers, while the drag lands on households, who are Westpac's mortgage customers."
+      },
+      {
+       "h": "Why a Westpac graduate should care",
+       "p": "Westpac's earnings depend on three things the GDP release speaks to: how fast borrowers want to borrow (loan growth), how well they repay (arrears and the credit impairment charge), and how much the RBA has to lift rates (which feeds the net interest margin, the gap between what the bank earns on loans and pays on funding). A strong print makes a further RBA hike in February more plausible, which would raise repayments; a weak print makes it less so but signals stress.\n\nWhat to watch on Wednesday: the headline quarterly and annual rates against 0.4% and about 2%, and the split between investment and household consumption. If growth is all investment and households are flat, that is the pattern the preview describes, and it is the one that tends to show up later as arrears."
+      }
+     ]
+    },
+    {
+     "h": "Background: what 'fully franked' means for Westpac's 77c dividend, paid on 21 December",
+     "d": "Westpac's final dividend of 77 cents a share is fully franked, record date 6 November, payable 21 December, and the AGM is on 16 December, per its financial calendar. There is no new development; this explains what the franking means, because the dividend is a large part of why Australians hold bank shares.",
+     "why": "Franking credits make a bank dividend worth more to many Australian shareholders than the cash alone, which is a core reason bank shares are widely held.",
+     "sources": [
+      {
+       "title": "Westpac: financial calendar",
+       "url": "https://www.westpac.com.au/about-westpac/investor-centre/financial-information/financial-calendar/"
+      },
+      {
+       "title": "Westpac: FY26 result media release, 2 November 2026",
+       "url": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/2-november/"
+      }
+     ],
+     "when": "Dividend paid Mon 21 Dec; AGM Wed 16 Dec",
+     "more": [
+      {
+       "h": "The dates and the headline numbers",
+       "p": "Westpac reported FY26 on 2 November. The statutory net profit was $6.8bn, down 1% on FY25, and $7.0bn excluding notable items, flat on the year, per the search summary of its release. The final dividend is 77 cents a share, fully franked. The ex-dividend date was 5 November (buy on or after it and you do not get this dividend), the record date was 6 November, and payment is on 21 December. The AGM, where shareholders vote on the remuneration report and directors, is on 16 December. Earlier briefs covered the result in detail; I am only restating the calendar."
+      },
+      {
+       "h": "How franking works",
+       "p": "Australia has dividend imputation. A company pays tax at 30% on its profit (the rate for large companies). When it then pays a dividend from profit that has already been taxed, it attaches a franking credit equal to the tax already paid, so shareholders are not taxed twice.\n\nThe arithmetic for a fully franked dividend at 30%: the credit is the cash dividend multiplied by 30 and divided by 70. For 77 cents that is about 33 cents (77 x 30 / 70 = 33). The 'grossed-up' dividend, which is what you declare as income, is therefore about 110 cents. A shareholder on a 30% marginal rate has tax of about 33 cents on that, which the credit exactly covers, so they keep the 77 cents. One on a lower rate gets the extra credit refunded or offset; one on a higher rate pays the difference. This is general explanation and my own arithmetic, not a figure from Westpac."
+      },
+      {
+       "h": "Why it matters for a banker",
+       "p": "Franked dividends are a reason retail investors and super funds, especially SMSFs and pension-phase funds with low tax rates, hold the big four. Banks therefore feel pressure to keep dividends steady even when profit is flat, as Westpac's was, and that interacts with capital: every dollar paid out is a dollar not retained against the arrears that bank chiefs say will rise. When a client in the wealth side of Westpac asks why they hold a bank share, the 'grossed-up yield' is usually the answer. Check Westpac's own dividend page for the exact payment details before relying on any date here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "name": "Big four banks",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Bank shares in November: CBA up about 3%, NAB down about 11%, and none rated a 'buy' for December, says Motley Fool",
+     "d": "A Motley Fool Australia piece of 26 November put CBA at about $170.40, up roughly 3% in November, and NAB at $36.34, down about 11% for the month, with no big-four bank rated a buy for December. On Friday, the ABC live blog noted financials up 0.5%, with only NAB and ANZ in positive territory among the big four at that point. Last Friday's brief covered broker 'sell' ratings; the new part here is the November dispersion between banks.",
+     "why": "The spread between CBA and NAB shows investors are now picking banks on credit quality and valuation, not buying the sector as one block.",
+     "sources": [
+      {
+       "title": "Motley Fool Australia: Are CBA and other big four ASX bank shares a buy, hold, or sell for December?",
+       "url": "https://www.fool.com.au/2026/11/26/are-cba-and-other-big-four-asx-bank-shares-a-buy-hold-or-sell-for-december/"
+      },
+      {
+       "title": "ABC News: ASX markets live blog, 27 November 2026",
+       "url": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390"
+      }
+     ],
+     "when": "Fool piece 26 Nov; ABC blog 27 Nov",
+     "more": [
+      {
+       "h": "What the numbers say",
+       "p": "The Motley Fool piece, dated 26 November, says CBA trades at about $170.40, up roughly 3% over November, while NAB is at $36.34, down about 11% for the month. It adds that none of the four is rated a buy for December, that experts rate CBA and Westpac a sell, and that NAB is the only one with projected upside over 12 months, based on analyst price targets. It also notes the chance of an RBA hike in December is low, with most economists and markets expecting a hold at 4.85%. This is a broker-consensus summary by a retail-investor publisher, not advice, and I could not check live prices.\n\nOn Friday the ABC live blog reported financials up 0.5% and heading for a weekly rise of 1.1%, with NAB and ANZ the only big-four banks in positive territory at the time. For the week the ASX 200 rose 2.8% (see the global section), so banks lagged the market's rebound, which was led by miners and tech."
+      },
+      {
+       "h": "Why one bank falls 11% and another rises",
+       "p": "The briefs this month give the mechanism. NAB's bad debts nearly doubled in FY26 and its shares fell on the result (23 November brief), and NAB's chief executive has said stress is building in business lending, especially smaller firms (24 November). CBA, by contrast, reported an 8% rise in first-quarter cash profit to $2.8bn, even as home loan arrears climbed (also 24 November). Investors punish visible credit deterioration and reward earnings momentum. CBA also trades at a premium valuation, which is why brokers still say 'sell' even when profit is strong: the price already assumes a lot.\n\nA price target is an analyst's estimate of where a share will trade in 12 months. If the target is below the current price, the rating is usually 'sell' or 'underweight'. Brokers using this logic can be negative on a bank that is nonetheless a good business."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Westpac sits between the two. Its FY26 profit was flat, it has a 77c dividend, and brokers quoted by the Fool rate it a sell. For a graduate this is a useful lesson: when you hear 'sell' for a bank you work for, it is almost always about price relative to earnings, not about whether the bank is sound. What to watch next: whether the December RBA decision (8 December) and Wednesday's GDP shift the bank-versus-miner leadership in the ASX, and bank trading updates in early 2027. I have no verified Friday close for Westpac, so none is quoted."
+      }
+     ]
+    },
+    {
+     "h": "Bathla and private credit: why this collapse is, so far, a non-bank story, and what banks should still watch",
+     "d": "Property developer Bathla went into voluntary administration on 25 August owing creditors at least $3.4bn, and its debt ran through more than 500 special purpose vehicles and over 40 private credit lenders. Reporting I found points to non-bank lenders as the main creditors; I found nothing saying Westpac or the other majors are exposed. The collapse matters to banks as a test of regulators' attention to private credit, which competes with them.",
+     "why": "If private credit is where lending risk is building, the next stress may not appear in bank results first, but banks, super funds and advisers still feel it through competition, reputation and fund losses.",
+     "sources": [
+      {
+       "title": "ABC News: ASIC launches formal investigation into collapsed Bathla Group",
+       "url": "https://www.abc.net.au/news/2026-11-10/asic-launches-investigation-into-bathla-group/107365198"
+      },
+      {
+       "title": "Michael West Media: Watchdog warns private credit amid Bathla scrutiny",
+       "url": "https://michaelwest.com.au/watchdog-warns-private-credit-amid-bathla-scrutiny/"
+      },
+      {
+       "title": "The Adviser: ASIC puts private credit on notice after Bathla collapse",
+       "url": "https://www.theadviser.com.au/compliance/48905-asic-puts-private-credit-on-notice-after-bathla-collapse"
+      }
+     ],
+     "when": "ASIC update to Parliament 27 Nov; investigation announced 10 Nov",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "According to the ABC and other reports, Bathla Group entered voluntary administration on 25 August owing creditors at least $3.4bn. Its borrowing was spread across more than 500 special purpose vehicles (SPVs, separate companies set up for a single project, so lenders to one project do not have claims on the others) and more than 40 private credit lenders. ASIC announced a formal investigation on 10 November without saying what conduct it is examining.\n\nOn 27 November, ASIC Chair Sarah Court updated Parliament's joint committee on corporations and financial services. Per the ABC blog and a search summary of her remarks, ASIC is working with the administrators, Teneo, to trace where $3.4bn went, and she described private credit as opaque to regulators and investors. ASIC said it was too early to say how much retail investors have lost. I could not open ASIC's statement itself."
+      },
+      {
+       "h": "Banks versus private credit",
+       "p": "Private credit means loans made by non-bank funds, using money from investors rather than deposits. After APRA tightened rules for banks, developers increasingly borrowed outside the banks, according to one non-authoritative explainer in the results; treat that as an argument, not a fact. We covered a related number on 20 November: non-banks have nearly doubled their share of smaller business loans.\n\nThe key difference is protection. Bank deposits are covered by the government's deposit guarantee up to a cap and banks hold regulated capital against losses; private credit funds do not. If a fund promised steady income and lent to a risky developer, the loss falls on investors. Other examples in the reports: 360 Capital Mortgage REIT booked a $5.8m provision on its Bathla loans, and Centuria disclosed $4.5m of direct exposure through its Bass Credit platform, which it described as not material."
+      },
+      {
+       "h": "What to watch",
+       "p": "First, whether ASIC moves from warnings to enforcement; a law-firm commentary in the results frames it that way, but I only saw the headline. Second, any bank or APRA statement on indirect exposure, for example banks lending to private credit funds themselves (the 'back-leverage' that regulators worry about); I found none. Third, super funds' disclosure of private credit holdings, since the performance test and member outcomes link to this (see the wealth section). The honest answer today is that the big four are not reported as exposed, and that this is an early story."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "name": "Regulation",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "The RBA's 8 December decision: a hold is the base case, but the vote was 6-3 and February is 'live'",
+     "d": "The RBA lifted the cash rate to 4.85% on 3 November, its fifth rise of 2026, with six board members voting to hike and three to hold. CommBank economist Belinda Allen says December will not be a live meeting after two back-to-back rises, and Westpac economists have also leaned to a hold. The decision comes at 2:30pm Sydney time on Tuesday 8 December, a day before the Fed.",
+     "why": "The RBA decides the rate on about every Westpac variable loan, so the path of the cash rate drives repayments, arrears and margins.",
+     "sources": [
+      {
+       "title": "CommBank newsroom: RBA pause increasingly likely after November's split vote",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+      },
+      {
+       "title": "EBC: RBA raises cash rate to 4.85% as split vote weighs on AUD/USD",
+       "url": "https://www.ebc.com/forex/rba-rate-hike-november-2026-aud-usd"
+      }
+     ],
+     "when": "Decision Tue 8 Dec, 2:30pm Sydney",
+     "more": [
+      {
+       "h": "How we got here",
+       "p": "The cash rate is the interest rate on overnight loans between banks, the RBA's main tool. It has been raised five times in 2026 to 4.85% (the last on 3 November), which the big four passed on to variable mortgage rates from 13 November (see earlier briefs). The November vote was 6-3: six members of the Monetary Policy Board for an increase, three for no change, according to CommBank's analysis. A split vote tells you the board is near a turning point, and the minutes of the December meeting, published two weeks later, will show how the argument went."
+      },
+      {
+       "h": "The case for a hold, and the case against",
+       "p": "CommBank's Belinda Allen is quoted saying December will not be a live meeting after two back-to-back increases. The reasons given include the delayed effect of the earlier rises, a larger-than-expected rise in unemployment and a downturn in the housing market. Monetary policy works with a lag of a year or more, so a board that has just raised twice may prefer to wait and see.\n\nThe argument against is inflation. October CPI was 4.9% headline and 3.8% trimmed mean (26 November brief), above the RBA's 2-3% target band. CommBank says the RBA would hold unless inflation surprised materially to the upside, or the economy proved not to be slowing, and that another increase next year cannot be ruled out. Westpac's economists, per our earlier brief, called a December hold the base case and February the risk."
+      },
+      {
+       "h": "The data between now and then",
+       "p": "Three releases test the hold. GDP on Wednesday 2 December (0.4% expected, per the AAP preview in the Westpac section). The US jobs report on Friday 4 December, which feeds Fed pricing and so the Australian dollar. And any hawkish surprise from the Fed on 9 December, which falls the day after the RBA, so the RBA cannot react to it. For a Westpac customer the practical point is that the market is saying 'pause, not pivot': a hold would keep variable rates at their current level, but nobody is forecasting cuts soon. The date to put in the diary is 2:30pm Sydney time on Tuesday 8 December."
+      }
+     ]
+    },
+    {
+     "h": "ASIC tells Parliament it is tracing Bathla's $3.4bn and calls private credit opaque; digital asset submissions also closed on Friday",
+     "d": "On Friday 27 November ASIC's chair gave the parliamentary joint committee an update on the Bathla collapse, saying it is working with administrators Teneo to trace the money. The same day, submissions closed on ASIC's proposed digital asset regime, which would start on 8 April 2027, and Treasury's consultation on fraud and financial abuse also closed, according to law-firm updates.",
+     "why": "ASIC's choices on private credit and digital assets set the rules for products that Westpac's wealth and business teams compete against or distribute.",
+     "sources": [
+      {
+       "title": "ASIC: Parliamentary Joint Committee opening statement, 27 November 2026",
+       "url": "https://www.asic.gov.au/about-asic/news-centre/speeches/parliamentary-joint-committee-on-corporations-and-financial-services-opening-statement-27-november-2026"
+      },
+      {
+       "title": "Allens: Financial services update, November 2026",
+       "url": "https://www.allens.com.au/insights-news/insights/2026/11/financial-services-update-november/"
+      },
+      {
+       "title": "ABC News: ASX markets live blog, 27 November 2026",
+       "url": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390"
+      }
+     ],
+     "when": "27 Nov 2026",
+     "more": [
+      {
+       "h": "The regulators in one paragraph",
+       "p": "Australia has several financial regulators with distinct jobs. APRA (the Australian Prudential Regulation Authority) supervises the safety of banks, insurers and super funds. ASIC (the Australian Securities and Investments Commission) polices how firms sell products and treat investors, and it enforces company law. Treasury writes policy and legislation, and the ACCC covers competition and consumer law. The Parliamentary Joint Committee on Corporations and Financial Services is where ASIC reports to MPs and senators, usually twice a year."
+      },
+      {
+       "h": "What ASIC said on Friday",
+       "p": "A summary of the ASIC statement and the ABC blog say ASIC is working with Teneo, the Bathla administrators, to trace where $3.4bn went, and that its investigation (opened formally on 10 November) looks at a range of concerns identified through the administrators and its own inquiries. Sarah Court described private credit as opaque to regulators and investors. ASIC did not say what conduct it is examining and said it was too early to quantify retail losses. A search summary also described other items in the opening statement, including action over a Macquarie savings promotion; I could not verify those details from ASIC's page, so I am not relying on them.\n\nThe lesson for a graduate is how regulators work: an investigation is slow, and public statements describe process more than findings."
+      },
+      {
+       "h": "Digital assets and fraud rules",
+       "p": "Allens' November update, as summarised in search, says submissions on ASIC's proposed digital asset regime closed on 27 November and that the framework commences on 8 April 2027, and that Treasury's consultation on tackling fraud and financial abuse closed the same day. These are consultation stages, not decisions. For Westpac it matters because banks are the main channel through which scam losses flow, and digital asset rules decide whether banks can offer or must police crypto-related services.\n\nWhat to watch: ASIC's final digital asset rules before April, and whether the fraud consultation leads to new bank obligations. Check ASIC and Treasury's own pages for the exact scope; I only saw secondary summaries."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wealth",
+   "name": "Wealth & super",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Super funds are heading for a fourth straight year of gains: Chant West puts the median growth fund up about 4.6% so far in 2026",
+     "d": "Chant West estimates the median growth fund is up about 4.6% for the calendar year to date, with about six weeks left, after October's median return of -0.2%. Year-to-date medians range from 3.4% for conservative funds to 5.1% for high-growth funds. The figures predate last week's AI-led sell-off recovery and are estimates, not the final year-end numbers.",
+     "why": "Super is the biggest pool of retail investment money Westpac's wealth teams compete for, and these returns are the benchmark clients compare their funds against.",
+     "sources": [
+      {
+       "title": "Super Review: Super funds target fourth year of gains",
+       "url": "https://www.superreview.com.au/super-funds-target-fourth-year-of-gains/"
+      },
+      {
+       "title": "Investor Daily: What is Chant West forecasting for annual super returns?",
+       "url": "https://www.investordaily.com.au/what-is-chant-west-forecasting-for-annual-super-returns/"
+      }
+     ],
+     "when": "Chant West update dated about 19-20 Nov 2026",
+     "more": [
+      {
+       "h": "What the figures are",
+       "p": "Chant West is a research house that tracks the median return of Australian super funds in different risk categories. A 'growth' fund typically holds 61% to 80% in growth assets such as shares and property (that is Chant West's definition, as I understand it, not a figure from these articles). According to the search summary of its late-November update, the median growth fund was up about 4.6% for the year to date with about six weeks of 2026 to go, and October's median return was a fall of 0.2%. Conservative funds were up 3.4% and high-growth funds 5.1%. The page describes super heading for a fourth straight year of gains.\n\nI could not open the full report, and one snippet mentioned a 1.1% November gain that may come from an older update, so I treat the 4.6% as the latest estimate, not a settled figure."
+      },
+      {
+       "h": "Why the order of funds is what you'd expect",
+       "p": "The ranking from conservative to high growth tells you the market story of 2026: the more shares a fund holds, the better it has done, even after this month's sell-off. That is the normal relationship between risk and return, and the reason members in a high-growth option feel more of any sharp fall. The week just ended showed it: the ASX 200 gained 2.8% (best week since August) after weeks of falls, so any year-end figure will depend heavily on December.\n\nFunds also hold unlisted assets such as infrastructure and, increasingly, private credit. Those are valued less often, which smooths returns. Last week's brief on the performance test change and the new 'emerging assets' allowance is the regulatory side of that."
+      },
+      {
+       "h": "What it means for Westpac wealth",
+       "p": "Westpac's wealth businesses do not run industry super funds in the way AustralianSuper does, but advisers and platforms have to explain these numbers to clients. A graduate in wealth should be able to say what 4.6% means: it is a median across funds, before taxes on some members, and it can differ from a client's own return because of fees and the specific option chosen. Two cautions: a year-to-date return is not a forecast, and Chant West medians are not a guarantee about any particular fund.\n\nNext date to watch is the year-end: the December return decides whether 2026 finishes near this estimate."
+      }
+     ]
+    },
+    {
+     "h": "The Fair Super for Young Workers Bill: Senate committee reports, with Labor and Liberal members reportedly against",
+     "d": "A Greens private senator's bill would extend compulsory super to workers under 18 regardless of hours. The Senate Economics Legislation Committee tabled its report on 26 November, and a Greens-sourced account says Labor and Liberal committee members recommended it not pass. Business groups including AGI and ACCI opposed it, and one sector article warns of higher costs for early learning centres.",
+     "why": "A change to who gets super changes employer payroll costs and creates new, very small accounts, which is a lot of members for funds and banks that handle payroll.",
+     "sources": [
+      {
+       "title": "Parliament of Australia: Superannuation Legislation Amendment (Fair Super for Young Workers) Bill 2026",
+       "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1502"
+      },
+      {
+       "title": "The Sector: Super bill could raise ECEC costs for under-18 workers",
+       "url": "https://thesector.com.au/article/super-bill-under-18-workers-early-learning-costs"
+      },
+      {
+       "title": "OpenAustralia: Senate debates, 26 November 2026",
+       "url": "https://www.openaustralia.org.au/senate/?id=2026-11-26.167.2&m=100928"
+      }
+     ],
+     "when": "Committee report tabled 26 Nov 2026",
+     "more": [
+      {
+       "h": "What the bill would do",
+       "p": "The Superannuation Guarantee is the compulsory employer contribution to a worker's super. At present, workers under 18 are only covered if they work more than 30 hours a week (that is the current rule as I understand it; the articles describe the change, not the rule). The bill, sponsored by Greens Senator Barbara Pocock, would remove the hours test for under-18s. It was introduced on 12 August 2026 and referred to the Senate Economics Legislation Committee, which reported on 26 November.\n\nA private senator's bill is one not introduced by the government. These rarely pass without Labor or Coalition support, which is why the committee's majority view matters."
+      },
+      {
+       "h": "Who is for and against",
+       "p": "A Greens-sourced report says Labor and Liberal members of the committee recommended that the bill not be passed. Business groups were also negative: the Australian Industry Group opposed it in its submission, and the Australian Chamber of Commerce and Industry said it would not support it in its current form. A sector article from early learning argues the cost to centres with many under-18 workers would rise. The argument in favour, as the Greens put it, is that young workers are being short-changed on retirement savings; one headline in the results describes teens being 'pickpocketed'.\n\nThe tension is a standard one in policy: a benefit to a small group of workers against a payroll cost to small employers. The 'Labor rejects super for under 18s for 3rd time' headline in the results suggests this is not the first attempt, but I only saw the headline."
+      },
+      {
+       "h": "Why a bank or adviser cares",
+       "p": "For Westpac's business bank, the practical effect is on SME clients' payroll costs and on the Payday Super system now in place (see the 26 November brief). For wealth, tiny accounts for teenagers are low in balance, but they are the start of a client relationship, and compound growth over four or five decades turns small contributions into large ones. A simple illustration, with my own invented round numbers and no forecast: a contribution that earns a steady return for 45 years more than doubles several times. What to watch: whether the Senate votes on the committee report, and whether the government announces its own position. I did not find a vote date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business banking",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Black Friday weekend: a record $7.2bn forecast, but online baskets are shrinking",
+     "d": "The Australian Retail Council and Roy Morgan forecast a record $7.2bn spend over the Black Friday to Cyber Monday weekend (27-30 November), with shoppers planning to spend an average of $920, up $116 or 14.4% on 2025. Finder's forecast is much lower at $5.1bn, and CommBank iQ says Australians are spending more online but less each time.",
+     "why": "Retailers who are already stretched by high rates and fuel costs lean on this weekend for cash flow, and many of them are business-banking customers.",
+     "sources": [
+      {
+       "title": "Roy Morgan: ARC and Roy Morgan Black Friday-Cyber Monday spending forecasts 2026",
+       "url": "https://www.roymorgan.com/findings/10368-arc-roy-morgan-black-friday-cyber-monday-spending-forecasts-2026"
+      },
+      {
+       "title": "CommBank newsroom: Black Friday test looms as online spending jumps but baskets shrink",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/black-friday-sales-spending.html"
+      },
+      {
+       "title": "Finder: 2026 Shopping Report press release",
+       "url": "https://www.finder.com.au/news/black-friday-spending-press-release-2026"
+      }
+     ],
+     "when": "Forecasts; weekend runs 27-30 Nov",
+     "more": [
+      {
+       "h": "The forecasts and why they differ",
+       "p": "The Australian Retail Council (ARC) and Roy Morgan forecast Australians will spend a record $7.2bn over the long weekend. The survey ran from 15 to 19 October and found shoppers planned to spend an average of $920 over the sales period, up $116 or 14.4% on 2025. Finder, a comparison site, estimates $5.1bn; I could not see its method.\n\nWhen forecasts differ by a third, check the definition: whether the period is one weekend or the whole of November, and whether it counts only retail goods or also travel and services. A survey also measures what people say they will do, not what they do. CommBank's iQ team, which sees actual card spending, says Australians are spending more online but less per shopping trip, which is what you would expect when households are watching the budget."
+      },
+      {
+       "h": "Why it matters to business banking",
+       "p": "For a retailer the sales weekend is a cash-flow event. Stock is bought months before (often on credit), discounts squeeze margins, and then the cash arrives in a few days. A business that has a poor weekend may struggle to pay suppliers or lenders. That is why the NAB survey (business conditions weakest since August 2020, covered 26 November) and the retail failures we reported (David Jones administrators, TVSN) are relevant to a bank: the weakness shows first in small and mid-sized retailers.\n\nCard payments also matter. The card surcharge ban reshapes what merchants can pass on to customers (covered 23 and 25 November), so the cost of taking payments on a busy weekend now comes out of the retailer's margin."
+      },
+      {
+       "h": "What to watch",
+       "p": "The actual results: CommBank iQ and Westpac's DataX team typically publish card-spending data after the weekend; I have not seen 2026 results yet. Also the December RBA decision, since a hold would remove one more cost increase for borrowers going into the Christmas trading period. If actual spending lands well below the $7.2bn forecast, treat it as evidence for the weak-consumer story in Wednesday's GDP preview."
+      }
+     ]
+    },
+    {
+     "h": "Scammers are cloning online stores with AI: the bank industry's Black Friday warning, and what it means for small retailers",
+     "d": "On 10 November, The New Daily reported that the banking industry told shoppers to watch for fake online stores built with AI that mimic real sites, logos and product photos, with Australian Banking Association chief executive Simon Birmingham quoted. The ABA's earlier-year release put buying and selling scam losses at almost $40m over a year; I found no comparable 2026 total, so that number is not current.",
+     "why": "A fake clone of a genuine small retailer steals both the customer's money and the retailer's reputation, and the banks are the ones asked to detect it.",
+     "sources": [
+      {
+       "title": "The New Daily: Banks warn of AI-built fake stores as Black Friday sales commence",
+       "url": "https://www.thenewdaily.com.au/themoneyedition/personal-finance/2026/11/10/banks-warn-of-ai-built-fake-stores-as-black-friday-sales-commence"
+      },
+      {
+       "title": "ABC News: ASX markets live blog, 27 November 2026 (headline: ACCC Black Friday AI warning)",
+       "url": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390"
+      }
+     ],
+     "when": "Warning 10 Nov; ABC blog 27 Nov",
+     "more": [
+      {
+       "h": "What was reported",
+       "p": "The New Daily reported on 10 November that the banking industry urged shoppers to keep their guard up this Black Friday, because criminals are using AI to build fake online stores that mirror real websites, with Simon Birmingham of the ABA quoted saying they copy logos and product photos. The ABA also flagged fake websites, social media marketplace scams and fake parcel delivery notices. Cyber Monday falls on 30 November.\n\nThe ABC's business live blog on 27 November carried a headline about an ACCC Black Friday AI warning. I could only see the headline, so I cannot say what the ACCC warned about. I will not guess at it."
+      },
+      {
+       "h": "How an AI-built fake store works",
+       "p": "Generative AI lowers the cost of building a convincing shopfront: copying text and images, writing product descriptions and even producing fake reviews can be done in minutes. The scammer then buys social-media ads for 'clearance' prices, takes the payment and delivers nothing. A real small business can be hit twice: customers who were scammed blame the brand if the fake copies its name, and card payments to the genuine store may be disputed.\n\nThe ABA's earlier-year release put losses from buying and selling scams at almost $40m over a year (an old figure, not 2026). Treat it as scale, not as this year's total."
+      },
+      {
+       "h": "What banks and business customers do",
+       "p": "Banks respond with payment checks, warnings in the app and, for suspicious payees, holds on transfers. Banks are under growing pressure to detect and stop scam payments, which is why industry warnings like this matter to them (general background; I did not check the current legal framework). A business customer's practical protections are straightforward: register the business name and domain, tell customers what channels you use, and monitor for clones of your site and social accounts. For Westpac business bankers, that conversation is now part of the relationship, alongside lending. Check the ABA and ACCC pages directly for the current guidance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "name": "Australia–China",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "Beijing's State Council leans on the 'national team' to steady stocks: a first in its wording, and a record one-day jump for chip shares",
+     "d": "After a State Council meeting chaired by Premier Li Qiang on Friday 27 November, Beijing called for state-backed funds, the 'national team', to play a bigger role in stabilising the market, and to steer insurance and social security money into equities. Xinhua said it was the first time the phrase appeared in such a release. Chinese chip shares jumped, with the CSI Semiconductor Industry Index up a record 17.6%.",
+     "why": "When Beijing signals it will support equities, it changes the risk for Chinese and Hong Kong stocks and for the AUD, which trades as a proxy for China's economy.",
+     "sources": [
+      {
+       "title": "MLQ: China's chip stocks post record 17.6% one-day gain on state support pledge",
+       "url": "https://mlq.ai/news/chinas-chip-stocks-post-record-176-one-day-gain-on-state-support-pledge/"
+      },
+      {
+       "title": "Longbridge: State Council's major move to 'stabilize the market'",
+       "url": "https://longbridge.com/en/news/307019549"
+      },
+      {
+       "title": "Archynewsy: China Cabinet stresses market support in rare midday statement",
+       "url": "https://www.archynewsy.com/china-cabinet-stresses-market-support-in-rare-midday-statement/"
+      }
+     ],
+     "when": "Fri 27 Nov 2026",
+     "more": [
+      {
+       "h": "What the State Council said",
+       "p": "The State Council is China's cabinet. According to the reports I found (secondary outlets, not Xinhua directly), Premier Li Qiang chaired the meeting, which called for a greater role for state-backed investors known as the 'national team' in steadying the stock market. Coverage also says officials pledged to steer insurance and social security funds into equities, to encourage dividends and buybacks, and to crack down on financial fraud. One report says Xinhua noted this was the first time the 'national team' wording appeared in such a State Council release. A rare midday statement is also reported.\n\nThe 'national team' is shorthand for large state-owned funds and institutions that buy shares to calm falling markets. In plain terms: the government said it would act as a buyer of last resort."
+      },
+      {
+       "h": "The market reaction",
+       "p": "The reaction was large. Reports say the CSI Semiconductor Industry Index rose 17.6% to 6,685.06, a record one-day gain; Shanghai-listed Hua Hong Semiconductor closed 20.0% higher at 212.40 yuan and SMIC 15.38% higher at 134.42 yuan; and the Shanghai Composite rose roughly 3.7% to 4%, depending on the source. In Hong Kong the Hang Seng Tech Index jumped more than 6% (see the Hong Kong section).\n\nSources differ in some numbers, so I give ranges where they conflict. A single day's jump after a policy signal says that investors had been positioned for the opposite; it says little about whether earnings will follow."
+      },
+      {
+       "h": "What it means for Australia, and what to watch",
+       "p": "For Australia the link is indirect but real. China's equity market affects household wealth and sentiment, and sentiment affects steel demand, iron ore and the Australian dollar. Iron ore is the part that was not helped: Friday's iron ore prices fell (see below). The caution is that state support is not the same as an economic recovery; October industrial profits were strong (also below) but retail sales rose only 0.4% in October (26 November brief).\n\nWhat to watch: the November official manufacturing PMI, due Monday 30 November at 9:30am Beijing time (forecast 49.4 against 49.3 in October, per a Reuters poll cited by the search results), and whether details of the support measures follow. A promise of buying is easy to announce and hard to size."
+      }
+     ]
+    },
+    {
+     "h": "China's industrial profits jump 20.1% in October, but electronics did most of the work",
+     "d": "The National Bureau of Statistics said profits at large industrial firms rose 20.1% from a year earlier in October, the fastest monthly pace since May, and 16.0% in the first ten months to 6,737.36bn yuan. Electronics makers' profits roughly doubled (up 100.9%) over those ten months, supplying about three fifths of the total gain; furniture makers' profits fell 52.4%.",
+     "why": "It shows China's growth is lopsided: strong in AI hardware, weak in consumer goods, which is the mix that matters for Australian demand for iron ore and other commodities.",
+     "sources": [
+      {
+       "title": "CNBC: China's factories are growing profits again, but the AI boom is picking the winners",
+       "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
+      },
+      {
+       "title": "Quartz: China's industrial profits grew at fastest pace in five months in October",
+       "url": "https://qz.com/china-industrial-profits-october-ai-hardware-commodities-112726"
+      }
+     ],
+     "when": "Released Fri 27 Nov 2026",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "The NBS release on 27 November covers large industrial enterprises (those above a size threshold). October profits rose 20.1% year on year, 5.7 percentage points faster than September's 14.4%. For January to October, profits were 6,737.36bn yuan, up 16.0%. Computer, communications and other electronic equipment makers earned 1,125bn yuan, up 100.9%, which by the Bureau's count supplied 9.7 percentage points of the 16% rise. High-tech manufacturing profits rose 50.9%. Commodity producers also did well as renewable and AI demand lifted copper and aluminium prices, according to one report. Furniture manufacturing profit fell 52.4% and auto-makers' profits fell 22.8% in the first nine months, per other reports.\n\nSome headline wording differs by outlet (one says 'fastest since May', another 'since September'); the NBS figures above are consistent across reports."
+      },
+      {
+       "h": "How to read a profit figure",
+       "p": "Profit is a different measure from output. Profits can jump because prices rose, costs fell, or a few firms did very well; the dominance of one industry here (electronics, three fifths of the gain) tells you the average is not what a typical factory sees. Compare it with last week's October activity data, which missed across the board: retail sales rose just 0.4% and investment was still falling (26 November brief). Both can be true when the profit growth is concentrated in AI hardware and metals, while households spend carefully.\n\nIt also fits the Friday policy move: Beijing's support for equities was strongest for chip stocks, the same sector with the strongest profits."
+      },
+      {
+       "h": "What it means for Australia, and next",
+       "p": "For Australian exporters, what matters is steel, construction and property, not electronics. The profit data say little about iron ore demand. The more direct signal on Monday is the PMI, whose consensus is 49.4 (contraction). Together they imply a China that is split in two. The next industrial profit release, for January to November, is scheduled for 27 December per the Bureau's calendar as reported, so there is nothing more on this series for four weeks."
+      }
+     ]
+    },
+    {
+     "h": "Iron ore slips toward US$88 as steel mills cut output: Beijing's rally has not reached the steel chain",
+     "d": "On Friday the Singapore iron ore contract was down about 1.5% at roughly US$87.95 and Dalian's most-traded contract down about 1.1% at 654 yuan a tonne, heading for a third weekly loss, Reuters-based reports said. Mysteel data show hot metal output fell for a seventh straight week to an eight-month low of 2.27 million tonnes a day. Earlier briefs gave slightly higher figures for the Thursday close.",
+     "why": "Iron ore is Australia's largest export earner, and every US$10 move changes the budget, the AUD and the profit of the miners that make up much of the ASX.",
+     "sources": [
+      {
+       "title": "Business Recorder: Iron ore drifts lower on weak China demand",
+       "url": "https://www.brecorder.com/news/40451219/iron-ore-drifts-lower-on-weak-china-demand?v=Hnitq8e6Mn351PxJ3JTesAR1"
+      },
+      {
+       "title": "Kitco: Dalian iron ore price slides on weakening China demand, falling steel margins",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-11-23/dalian-iron-ore-price-slides-weakening-china-demand-falling-steel"
+      },
+      {
+       "title": "Whbl (Reuters): China's factory slump likely extends to November",
+       "url": "https://whbl.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+      }
+     ],
+     "when": "Friday 27 Nov (early trade)",
+     "more": [
+      {
+       "h": "What the prices said",
+       "p": "Per the Reuters-based Business Recorder report, Dalian's most-traded contract was down about 1.1% at 654 yuan a tonne in early Friday trade, and the January Singapore contract down 1.5% at about US$87.95, with prices on track for a third straight weekly loss. A Reuters report cited on 23 November said Singapore touched a near four-year low of US$86.90 on 17 November, with analysts expecting prices to bottom after steep falls. One less established source (Discovery Alert) had Dalian closing higher at 663 yuan the same day; I discarded it because it conflicts with Reuters. Contract months and times of day also explain why this brief's figures differ from the ABC's US$89.35 on Friday morning: different contracts, different moments."
+      },
+      {
+       "h": "Why steel mills matter",
+       "p": "Iron ore is the main raw material for steel; hot metal is the molten iron from blast furnaces, which is then turned into steel. Mysteel said average daily hot metal output fell for a seventh straight week, down about 1% to an eight-month low of 2.27 million tonnes as of 26 November. Falling output means mills need less ore. Kitco's 23 November wire adds that thin steel margins (mills earn little per tonne) are dimming demand prospects, which makes mills cut production further.\n\nSo, a stock rally in Shanghai and Hong Kong does not by itself raise the price of ore. The chain runs through property and infrastructure, where official support is yet to show. Reuters' preview of Monday's PMI expects manufacturing to remain in contraction (49.4 forecast against 49.3), citing weak domestic demand and elevated production costs."
+      },
+      {
+       "h": "For Westpac and the AUD",
+       "p": "A lower iron ore price weakens Australia's terms of trade (export prices relative to import prices), which tends to pull the Australian dollar down and company profits for miners. For Westpac's business bank, WA mining services and resource-linked SMEs are exposed. Watch: Monday's PMI; the trade talks between Fortescue and China's central buyer (my earlier brief said they were tense; I found no new report); and whether Singapore holds above the 17 November low of US$86.90."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Hang Seng jumps 2.11% to 22,694.77 and the tech index 6.45% as Beijing signals support, but November still ends down",
+     "d": "The Hang Seng Index closed Friday up 467.89 points, or 2.11%, at 22,694.77, having been up as much as 555 points, and the Hang Seng Tech Index rose 6.45%. SMIC jumped 16.39% to HK$53.4 and Hua Hong 20.69% to HK$78.15 after the State Council meeting. For the week the index gained about 1.27%, but it is still down about 2.57% for November.",
+     "why": "Hong Kong is where Chinese policy shifts are priced first by global investors, so the reaction is an early read on how far the market believes Beijing will act.",
+     "sources": [
+      {
+       "title": "The Standard (HK): Hang Seng Index jumps over 450 points, SMIC up 16pc",
+       "url": "https://www.thestandard.com.hk/finance/article/349844/Hang-Seng-Index-jumps-over-450-points-SMIC-up-16pc"
+      },
+      {
+       "title": "Futu: Hong Kong stocks close (Nov 27)",
+       "url": "https://news.futunn.com/post/1005830372/hong-kong-stocks-close-nov-27-hang-seng-index-rises"
+      },
+      {
+       "title": "Longbridge: full-day trading, 27 Nov (Chinese)",
+       "url": "https://longbridge.com/zh-CN/news/307003793"
+      }
+     ],
+     "when": "Fri 27 Nov 2026",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "Thursday's close was 22,226.88 (ending a seven-day losing streak, per last Friday's brief). On Friday the Hang Seng rose 467.89 points to 22,694.77, up 2.11%; Chinese-language reports say it had been up as much as 555 points. The Hang Seng Tech Index rose 6.45% and the China Enterprises (H-share) index about 2.01%. Turnover was reported at HK$257.1bn. SMIC rose 16.39% to HK$53.4, Hua Hong Semiconductor 20.69% to HK$78.15, SenseTime 9.05% and Lenovo 8.99%.\n\nFor the week, Zhitong Finance (via a search summary) says the Hang Seng gained about 1.27% and the tech index about 3.61%. Longbridge notes November overall is still down, with the Hang Seng off 2.57% and the tech index 3.11%. One outlier source gave a different close (22,685); the main reading is 22,694.77."
+      },
+      {
+       "h": "Why the afternoon surge",
+       "p": "Chinese reports attribute the afternoon jump to the State Council meeting (see the China section). The index was only modestly higher before; after the announcement of greater 'national team' support, it ran. That pattern, a flat morning and a policy-driven afternoon, is the typical way policy news shows up in Hong Kong.\n\nChip stocks led because they were the most sold in the AI-driven sell-off of recent weeks (the Hang Seng had hit its lowest close since April 2025 on Wednesday 25 November, per our 26 November brief). Short covering, where traders who bet on falls buy back to close positions, adds to a rebound's speed. Whether it lasts depends on follow-through."
+      },
+      {
+       "h": "For a possible Hong Kong career, and the week ahead",
+       "p": "A 6% daily move in a tech index is large; knowing the difference between a policy-driven and an earnings-driven move is a core skill for equity roles. Risks: Friday was a single session, November is still negative and the Fed meets on 9 December. Dates to watch: Monday's China PMI (9:30am Beijing), Wednesday's Australian GDP, US jobs on Friday. I picked an ASX question for the weekly prediction, not a Hong Kong one, because the ASX already has a verified Friday reference level."
+      }
+     ]
+    },
+    {
+     "h": "Hong Kong's AI listings pop: Zhipu and MiniMax up over 17%, Biren over 25%, as policy support reaches newly listed tech",
+     "d": "Sina Finance's close report said the AI model developers Zhipu and MiniMax both rose more than 17% in Hong Kong on Friday, and another Chinese report listed chip designer Biren Technology up more than 25%. These are young listings in a market that has had a record year for new share sales, according to our earlier briefs.",
+     "why": "Hong Kong's role as a listing venue for Chinese tech is the biggest driver of its investment banking and trading revenue, and so of Citi, HSBC and other banks' Asian careers.",
+     "sources": [
+      {
+       "title": "Sina Finance: HK close report 27 Nov, Hang Seng +2.11%, Hang Seng Tech +6.45% (Chinese)",
+       "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaefwe7906295.shtml"
+      },
+      {
+       "title": "21st Century Business Herald: Hang Seng Tech jumps over 6%, PCB stocks lead (Chinese)",
+       "url": "https://m.21jingji.com/article/20261127/herald/e5c19916dfec7ad50e94e1180760df49.html"
+      }
+     ],
+     "when": "Fri 27 Nov 2026",
+     "more": [
+      {
+       "h": "What the report says",
+       "p": "The Sina Finance headline on Friday's close names the index moves (Hang Seng +2.11%, Tech +6.45%) and says that tech and internet stocks rose broadly, with chip shares staying strong and Zhipu and MiniMax both up more than 17%. A search summary of other Chinese reports adds that Biren Technology rose more than 25%, and optical communications and PCB (printed circuit board) shares were among the biggest gainers. I read the headlines and snippets, not the full articles.\n\nZhipu and MiniMax are Chinese developers of large language models, the technology behind AI chatbots. Biren is a Chinese designer of AI chips. I only know from the reports that these are listed in Hong Kong; I have not checked when they listed."
+      },
+      {
+       "h": "Why Hong Kong is the listing venue",
+       "p": "Chinese tech firms that face limits on US listings, or that want access to international investors, have turned to Hong Kong. Our earlier briefs covered the result: a record IPO year of about HK$410bn and 'A+H' listings, where a company already listed in mainland China also lists in Hong Kong (26 and 27 November briefs). The same briefs said a debut that was subscribed 5,200 times in the retail tranche still fell, so a strong first day is not guaranteed.\n\nFor investment banks, listings produce fees for underwriting (selling the shares) and later trading and research business. For wealth teams, they create private-bank clients."
+      },
+      {
+       "h": "Caution and what to watch",
+       "p": "Newly listed shares are volatile: gains of 17% to 25% in a day are as likely to reverse as to continue, especially when they are driven by a policy signal, not earnings. A reader considering Hong Kong roles should note how much of the market's turnover now comes from a handful of policy-sensitive sectors. What to watch next: whether Monday's PMI and any follow-up on the State Council measures sustain the rally, and December's IPO pipeline. I did not find specific December listing dates, so I am not giving any."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Citi's China call before Friday's rally: growth slowing toward 4% in 2027 but the Hang Seng at 30,500 by mid-2027",
+     "d": "Citi's research, as reported by Caixin on 9 October, warns China's growth could slip closer to 4% in 2027, while a report in The Standard (Hong Kong) says Citi sees the Hang Seng Index at 30,500 in the first half of 2027. Friday's close of 22,694.77 is well below that target, and Citi's own view is that stimulus will be targeted, not massive. I have only seen secondary summaries of these notes.",
+     "why": "It is a good example of how a bank's research view can be bearish on the economy and bullish on stocks at once, which a graduate should be able to explain.",
+     "sources": [
+      {
+       "title": "Caixin Global: Citi warns China growth could slip closer to 4% in 2027",
+       "url": "https://www.caixinglobal.com/2026-10-09/citi-warns-china-growth-could-slip-closer-to-4-in-2027-102491399.html"
+      },
+      {
+       "title": "The Standard (HK): Citi sees US midterm shift lifting offshore Chinese stocks, HSI to 30,500 in H1",
+       "url": "https://www.thestandard.com.hk/finance/article/347669/Citi-sees-US-midterm-shift-lifting-offshore-Chinese-stocks-clean-energy-HSI-to-30500-in-H1"
+      }
+     ],
+     "when": "Notes dated Oct-Nov 2026 (exact dates not confirmed)",
+     "more": [
+      {
+       "h": "What Citi is reported to have said",
+       "p": "Caixin reported on 9 October that Citi warned growth could slip closer to 4% in 2027. A summary elsewhere gives Citi forecasts of 4.6% for 2026 and 4.1% for 2027, citing slower exports, weak consumer confidence and the property slump, and expecting fiscal stimulus of about 2 trillion yuan and monetary easing in 2027; I could not verify these from Citi's own reports. Separately, The Standard reports that Citi expects the Hang Seng Index to reach 30,500, the CSI 300 5,700 and the MSCI China Index 97 by the end of the first half of 2027, helped by a shift after US midterm elections. Another summary adds that Citi names China Construction Bank as its top pick among Chinese banks and expects their loan growth to slow in 2027."
+      },
+      {
+       "h": "Bearish economy, bullish stocks: not a contradiction",
+       "p": "Share prices reflect expected profits and how investors value them, not GDP itself. After a long fall, valuations (price relative to earnings) can be low, so even a slow economy with some policy support can justify a higher index. A 30,500 target from Friday's 22,694.77 implies a gain of about 34% (my arithmetic) by mid-2027, a big call that depends on stimulus, earnings recovery and global risk appetite. Analysts' targets are often too optimistic or pessimistic; judge them by the reasoning, not the number.\n\nFriday's State Council meeting is the kind of policy support the bullish case needs, but Citi's own reported view is that policymakers are unlikely to roll out massive stimulus. That gap between 'support to steady markets' and 'stimulus to lift growth' is the thing to watch."
+      },
+      {
+       "h": "For a Citi, HSBC or Westpac reader",
+       "p": "Citi's Asia franchise (wealth, markets, and the planned wholly owned Shanghai securities firm covered on 26 November) earns more when Asian markets are active, so research calls like this are partly a statement about where Citi expects deal and trading volumes. What to watch: Monday's PMI; further State Council details; and, for Australia, how a China slowdown near 4% feeds into iron ore. Anyone planning Hong Kong applications should read the original notes through Citi's research portal, which I cannot access."
+      }
+     ]
+    },
+    {
+     "h": "Background: Citi exits substantial-holder status in NEXTDC and Vicinity, and what those notices show",
+     "d": "Notices show that Citigroup Global Markets Australia and affiliated Citi entities ceased to be substantial holders in NEXTDC (as of 23 November, after an earlier exit effective 16 November) and in Vicinity Centres (as of 20 November). A substantial-holder notice is a filing required when an investor holds 5% or more of a listed company. This is routine and I am not reading a view into it.",
+     "why": "It teaches how to read ASX filings, and it shows that a big bank's stock positions often reflect trading and hedging for clients, not an opinion on the company.",
+     "sources": [
+      {
+       "title": "Kalkine: Citigroup no longer a substantial holder in NEXTDC as of 23 November 2026",
+       "url": "https://kalkinemedia.com/au/news/announcements/citigroup-no-longer-a-substantial-holder-in-nextdc-ltd-as-of-november-23-2026"
+      },
+      {
+       "title": "Kalkine: Citigroup Global Markets Australia ends substantial holding in Vicinity Centres as of 20 November 2026",
+       "url": "https://kalkinemedia.com/au/news/announcements/citigroup-global-markets-australia-ends-substantial-holding-in-vicinity-centres-as-of-20-november-2026"
+      }
+     ],
+     "when": "Notices dated 24-26 Nov 2026",
+     "more": [
+      {
+       "h": "What the filings say",
+       "p": "Under the Corporations Act, a person with a relevant interest in 5% or more of a listed company's voting shares is a substantial holder and must notify the company and the ASX, and again when their holding changes by 1% or when they cease to be substantial. These are 'Form 604' and 'Form 605' notices (the change and the ceasing). Per Kalkine's reproductions, Citi's Australian markets entity and affiliates ceased to be substantial holders in NEXTDC as of 23 November (a notice dated 26 November), with a similar exit reported effective 16 November, and in Vicinity Centres as of 20 November (notice dated 24 November). I did not see the filings' share counts."
+      },
+      {
+       "h": "Why a bank holds 5% of a company",
+       "p": "An investment bank's securities arm trades for clients, lends shares, hedges derivatives and makes markets, so its holding can swing above and below 5% for reasons unrelated to its view of the company. The notice often records the bank's position at an instant, including securities it holds as collateral or as part of a swap. Entering or leaving substantial status is therefore not a buy or sell recommendation. Compare it with a super fund's or a founder's stake, which usually does reflect a view.\n\nNEXTDC is a data-centre operator, a stock that has been in the news with the data-centre investment boom (see the capex story on 27 November and the GDP preview). Vicinity Centres is a shopping centre owner."
+      },
+      {
+       "h": "What it means for a graduate",
+       "p": "Reading ASX announcements is a basic skill in Westpac's markets, wealth and business teams, because they show who is accumulating or selling and when. The caution: do not infer a bank's opinion from its trading book, and always check the notice for the reason and price. For Citi in Australia, the main business story this month was the 100th anniversary and a Hostplus custody extension (25 November brief); these filings are background noise next to that."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "Global",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Wall Street surges in a half-day Black Friday: S&P 500 up 1.6%, Nasdaq up 2.3%, and all three indexes up more than 5% on the week",
+     "d": "In a session that ended at 1pm New York time on Friday, the Dow closed at 50,774.94 (up about 1.18%), the S&P 500 at 7,297.49 (up 1.60%) and the Nasdaq at 24,129.50 (up 2.31%), with all 11 S&P sectors higher and chipmakers and AI shares leading. Reports say each index gained more than 5% for the holiday-shortened week, yet the S&P 500 and Nasdaq were still heading for their worst November since 2008.",
+     "why": "This rally happened after the ASX had closed on Friday, so it sets up a firmer start for Australian shares on Monday and gives context for the week's data.",
+     "sources": [
+      {
+       "title": "The Boston Report: Stocks surge on Black Friday, week up 5%",
+       "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+      },
+      {
+       "title": "JBizNews: U.S. stocks close sharply higher in shortened Black Friday session",
+       "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+      },
+      {
+       "title": "TradingView/Seeking Alpha: U.S. equities close on top on Black Friday",
+       "url": "https://www.tradingview.com/news/seekingalpha:e521c5511094b:0-u-s-equities-close-on-top-on-black-friday/"
+      }
+     ],
+     "when": "Fri 27 Nov (US time)",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "US markets reopened after Thanksgiving for a short session ending at 1pm Eastern. Most sources report the Dow Jones Industrial Average at 50,774.94, up 591.99 points or 1.18%; the S&P 500 at 7,297.49, up 1.60% (one source: 7,298.18 and 1.61%); and the Nasdaq Composite at 24,129.50, up 2.31%. One outlier reported the Dow at 0.66%, which conflicts with the points gain, so I use the 1.18%. All 11 S&P sectors closed higher, with chipmakers and AI-linked shares leading, and one report says the market added about $1 trillion in value on the day.\n\nWeekly gains are reported at more than 5% for each index, the sort of move that follows a sharp fall. The S&P 500 and Nasdaq were still on track for their worst November since 2008, according to one source."
+      },
+      {
+       "h": "Why the context matters",
+       "p": "The week before, the S&P 500 had entered a correction (a fall of 10% or more from a high) on an AI-led sell-off, with Nvidia down 14% in a day (23 November brief). The Wednesday session saw the Dow erase a 1,100-point plunge (26 November). So the Friday rally is a bounce within a volatile period, not proof that the sell-off is over. A half-day session also has lower trading volume, which can exaggerate moves.\n\nTiming is the lesson for Australian readers: the ASX closes at 4pm Sydney, before New York opens. Friday's US gain therefore shows up in Australian prices on Monday, not in Friday's 8,833.6 close."
+      },
+      {
+       "h": "What to watch",
+       "p": "Monday brings a full US session. The main events are the US jobs report on Friday 4 December (next story) and the Fed on 9 December. The AI trade, whose swings have driven the market this month, may matter more than macro news. If a rebound is genuine you would expect the gains to broaden beyond chips; check whether banks and defensive sectors join in. I do not have a verified level for US Treasury yields beyond the 4.93% 10-year seen last week, so I am not extending it."
+      }
+     ]
+    },
+    {
+     "h": "US jobs report on Friday 4 December: consensus near 90,000 jobs and 4.1% unemployment, with the Fed's December hike all but priced",
+     "d": "Previews put consensus for November payrolls near 90,000, down from 165,000 in October, with unemployment steady at 4.1% and hourly pay up 0.3%. Commerzbank forecasts 100,000 and expects two quarter-point Fed hikes. The Fed meets 8-9 December, and a hike is priced at about 98% (CME FedWatch via a report on 25 November).",
+     "why": "This is the last big US labour reading before the Fed meets, and it sets the global rate backdrop that the RBA and Westpac's funding costs live in.",
+     "sources": [
+      {
+       "title": "Market Intel Labs: November jobs report week ahead into December Fed decision",
+       "url": "https://marketintellabs.com/research/jobs-report-week-ahead-dec-4-2026"
+      },
+      {
+       "title": "FinScans: Commerzbank forecasts two 25bp Fed hikes as November payrolls seen at 100,000",
+       "url": "https://finscans.com/news/2026/11/27/commerzbank-forecasts-two-25-bp-fed-hikes-as-november"
+      },
+      {
+       "title": "CNBC: Warsh wants Fed officials to talk less. Instead, they're talking more",
+       "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html"
+      }
+     ],
+     "when": "Report Fri 4 Dec, 8:30am New York",
+     "more": [
+      {
+       "h": "What is expected",
+       "p": "Several previews cited in my search put consensus for November nonfarm payrolls (the monthly count of jobs added outside farming) near 90,000, against 165,000 in October. One expects unemployment to stay at 4.1% and hourly earnings to rise 0.3% after 0.4% in October. Commerzbank is above the consensus at 100,000, with unemployment just above 4%, according to FinScans, and forecasts two 25 basis point hikes from the Fed (a basis point is one hundredth of a percentage point). The sources are previews of mixed quality, so treat the figures as indicative.\n\nThe report is released at 8:30am New York time on Friday, which is after the ASX has closed for the week, so it cannot affect Friday's ASX close."
+      },
+      {
+       "h": "What would move the Fed",
+       "p": "One preview says a gain under 50,000 with a higher unemployment rate would support a pause, while payrolls well above 90,000 with pay up 0.4% or more would push the odds of a January hike above even. The Fed meets 8-9 December and announces on Wednesday 9 December; a hike was priced around 98% on 25 November, and FedWatch was reported as implying 100% for at least a quarter-point by mid-November. Governor Waller has said a half-point move should be considered if inflation stays hot, and Chair Warsh wants less 'forward guidance' (statements about the future path), though officials have been speaking more, per CNBC. One explainer says the blackout period before the meeting began on Saturday 28 November, which would make the data the main source of news; I did not confirm that with the Fed."
+      },
+      {
+       "h": "Why an Australian bank cares",
+       "p": "US rates set the global price of money. A hot US report lifts US yields and the US dollar, pressuring the Australian dollar, and it raises the funding cost for banks that borrow offshore, which includes Westpac (its US$750m Tier 2 issue was in our 25 November brief). A weak report would do the opposite. The RBA decides on Tuesday 8 December, a day before the Fed, so it will not know the Fed's decision. Bloomberg Economics, per one preview, still expects a hike in December and sees a pause needed in 2027. Citi also expects a December hike, followed by cuts in 2027 (see the Citi section). The date to remember is Friday 4 December."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "primer": [
+  {
+   "term": "Franking credit",
+   "text": "A tax credit attached to a dividend, equal to the company tax already paid on the profit (30% for large companies). A fully franked 77c dividend carries about 33c of credit, so the grossed-up dividend is about 110c. Shareholders use the credit to cut their own tax bill, which is a big reason Australians hold bank shares."
+  },
+  {
+   "term": "National team (China)",
+   "text": "The informal name for large state-backed funds and institutions that buy shares to calm falling markets. Friday's State Council meeting used the term in an official release for the first time, per Xinhua as reported, and said it should play a greater role."
+  },
+  {
+   "term": "Substantial holder notice",
+   "text": "A filing on the ASX required when an investor holds 5% or more of a listed company, and again when the holding changes materially or ends. A bank's name on one often reflects trading and hedging for clients, not a view on the company."
+  },
+  {
+   "term": "Private credit",
+   "text": "Loans made by non-bank funds using investors' money instead of deposits. Not covered by the deposit guarantee or by bank capital rules, so losses fall on investors. The Bathla collapse (at least $3.4bn owed, over 40 lenders) has put it under ASIC's spotlight."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-11-30-q1",
+   "type": "mc",
+   "q": "The ABS said private capex jumped 12.2% in the September quarter on data-centre equipment. Why does that not lift GDP one-for-one?",
+   "options": [
+    "Capex is not counted in GDP",
+    "Much of the equipment is imported, so net exports subtract from GDP",
+    "Data centres are exempt from the national accounts",
+    "The ABS only counts spending by households"
+   ],
+   "answer": 1,
+   "explain": "Imported equipment is counted as investment but is then subtracted through imports in net exports, which is why NAB's economist says data-centre spending's net GDP contribution will be smaller.",
+   "from": "Friday · Regulation",
+   "topic": "regulation"
+  },
+  {
+   "id": "2026-11-30-q2",
+   "type": "mc",
+   "q": "The super-fund advice bill tabled on 26 November would let funds give which kind of advice?",
+   "options": [
+    "Holistic financial planning including estate and tax",
+    "Limited personal advice with costs shared across members",
+    "Advice about assets held outside super",
+    "Advice only through external planners"
+   ],
+   "answer": 1,
+   "explain": "Intrafund advice is limited personal advice paid for collectively by members; the bill does not cover advice on assets outside super, holistic planning, or estate and tax.",
+   "from": "Friday · Wealth & super",
+   "topic": "wealth"
+  },
+  {
+   "id": "2026-11-30-q3",
+   "type": "mc",
+   "q": "The PBOC set the USD/CNY midpoint at 6.7096 on 26 November against 6.6655 expected. What does a fix weaker (higher) than expected signal?",
+   "options": [
+    "Beijing is pushing the yuan stronger",
+    "Beijing is not chasing a stronger yuan",
+    "The yuan is fixed to the US dollar",
+    "China cut interest rates"
+   ],
+   "answer": 1,
+   "explain": "A higher USD/CNY number means a weaker yuan. A fix well above forecasts suggests Beijing is leaning against yuan strength.",
+   "from": "Friday · Australia–China",
+   "topic": "china"
+  },
+  {
+   "id": "2026-11-30-q4",
+   "type": "mc",
+   "q": "What is an 'A+H listing'?",
+   "options": [
+    "A company listed in Hong Kong that also lists in Australia",
+    "A mainland-listed company that also lists its shares in Hong Kong",
+    "A bond issued in both yuan and dollars",
+    "A two-tier share class in Hong Kong only"
+   ],
+   "answer": 1,
+   "explain": "A+H means a company already listed on a mainland A-share market also lists in Hong Kong (H shares); these listings have driven much of Hong Kong's record IPO year.",
+   "from": "Thursday · Hong Kong",
+   "topic": "hk"
+  },
+  {
+   "id": "2026-11-30-q5",
+   "type": "written",
+   "q": "In about 100 words: Wednesday brings GDP, Tuesday 8 December brings the RBA, and Friday brings US jobs. Explain how a Westpac mortgage customer and a Westpac business customer could each be affected by those three events, and which one you think matters most.",
+   "topic": "westpac"
+  }
+ ],
+ "chinese": {
+  "segments": [
+   {
+    "t": "香港"
+   },
+   {
+    "t": "科技",
+    "py": "kējì"
+   },
+   {
+    "t": "指数",
+    "py": "zhǐshù"
+   },
+   {
+    "t": "今天"
+   },
+   {
+    "t": "大涨",
+    "py": "dàzhǎng"
+   },
+   {
+    "t": "，"
+   },
+   {
+    "t": "芯片",
+    "py": "xīnpiàn"
+   },
+   {
+    "t": "股"
+   },
+   {
+    "t": "涨"
+   },
+   {
+    "t": "得"
+   },
+   {
+    "t": "最"
+   },
+   {
+    "t": "多"
+   },
+   {
+    "t": "。"
+   }
+  ],
+  "english": "The Hong Kong tech index rose sharply today, and chip stocks rose the most.",
+  "original": {
+   "title": "新浪财经: 港股收评：恒指涨2.11% 恒生科技指数大涨6.45% 科网股普涨 芯片股持续走强",
+   "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaefwe7906295.shtml"
+  },
+  "words": [
+   {
+    "hz": "科技",
+    "py": "kējì",
+    "en": "technology"
+   },
+   {
+    "hz": "指数",
+    "py": "zhǐshù",
+    "en": "index (stock index)"
+   },
+   {
+    "hz": "大涨",
+    "py": "dàzhǎng",
+    "en": "to surge, rise sharply"
+   },
+   {
+    "hz": "芯片",
+    "py": "xīnpiàn",
+    "en": "chip (semiconductor)"
+   }
+  ]
+ },
+ "markets": {
+  "summary": "The ASX 200 closed Friday at 8,833.6, up 0.80% on the day and 2.80% on the week from 8,592.6 a week earlier (Sharetrader, Swingfolio); WiseTech jumped about 15% and information technology led. Wall Street's half-day session rose, with the Dow at 50,774.94, the S&P 500 at 7,297.49 (+1.60%) and the Nasdaq at 24,129.50 (+2.31%). The Hang Seng rose 2.11% to 22,694.77 on Beijing's market-support signal, and the Hang Seng Tech index rose 6.45%. Singapore iron ore was reported around US$87.95 in early Friday trade (Business Recorder/Reuters).",
+  "forWestpac": "I have no verified Friday close for Westpac, so none is quoted; the ABC blog said financials were up 0.5% on Friday with only NAB and ANZ positive among the big four at that point, and financials were on course for about a 1.1% weekly gain, trailing the ASX 200's 2.8%. The week ahead: GDP on Wednesday (0.4% expected), RBA decision 2:30pm Tuesday 8 December, US jobs Friday 4 December, then the Fed on 9 December. Fixed Westpac dates: AGM 16 December, dividend of 77c fully franked paid 21 December.",
+  "extras": [
+   {
+    "name": "ASX 200",
+    "sub": "27 Nov close; week +2.80% from 8,592.6 on 20 Nov (Sharetrader, Swingfolio, JournalArta)",
+    "value": "8,833.6",
+    "change": "+0.80%"
+   },
+   {
+    "name": "RBA cash rate",
+    "sub": "After the 3 November rise (6-3 vote). Next decision 8 December; no verified market-implied probability or Australian 10-year yield, so none shown.",
+    "value": "4.85%"
+   },
+   {
+    "name": "Hang Seng",
+    "sub": "27 Nov close (The Standard, Futu, Sina); week about +1.27%, November about -2.57%",
+    "value": "22,694.77",
+    "change": "+2.11%"
+   },
+   {
+    "name": "Hang Seng Tech",
+    "sub": "27 Nov close per Sina Finance and 21st Century Business Herald",
+    "value": "up",
+    "change": "+6.45%"
+   },
+   {
+    "name": "S&P 500",
+    "sub": "27 Nov half-day close; Nasdaq +2.31% to 24,129.50, Dow 50,774.94 (+1.18%)",
+    "value": "7,297.49",
+    "change": "+1.60%"
+   },
+   {
+    "name": "Iron ore (Singapore)",
+    "sub": "US$ a tonne, January contract, early Friday trade (Business Recorder/Reuters); Dalian about 654 yuan",
+    "value": "US$87.95",
+    "change": "-1.5%"
+   },
+   {
+    "name": "Fed December hike odds",
+    "sub": "CME FedWatch, reported 25 Nov; Fed decision 9 Dec",
+    "value": "98.1%"
+   },
+   {
+    "name": "US November payrolls",
+    "sub": "Consensus for Fri 4 Dec release (previews); October was 165,000",
+    "value": "about 90,000"
+   },
+   {
+    "name": "China industrial profits (Oct)",
+    "sub": "NBS, 27 Nov; Jan-Oct profits +16.0%",
+    "value": "+20.1%"
+   }
+  ]
+ },
+ "fullMinutes": 48
+}
