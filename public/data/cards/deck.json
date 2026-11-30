@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "cards": [
   {
    "id": "l2-1-0",
@@ -6816,6 +6816,38 @@
    "py": "xīnpiàn",
    "en": "chip (semiconductor)",
    "pos": "N.",
+   "deck": "Finance words"
+  },
+  {
+   "id": "fin-2026-12-01-1",
+   "hz": "公布",
+   "py": "gōngbù",
+   "en": "to announce, publish",
+   "pos": "V.",
+   "deck": "Finance words"
+  },
+  {
+   "id": "fin-2026-12-01-2",
+   "hz": "数据",
+   "py": "shùjù",
+   "en": "data",
+   "pos": "N.",
+   "deck": "Finance words"
+  },
+  {
+   "id": "fin-2026-12-01-3",
+   "hz": "制造业",
+   "py": "zhìzàoyè",
+   "en": "manufacturing",
+   "pos": "N.",
+   "deck": "Finance words"
+  },
+  {
+   "id": "fin-2026-12-01-4",
+   "hz": "回升",
+   "py": "huíshēng",
+   "en": "to pick up, recover",
+   "pos": "V.",
    "deck": "Finance words"
   }
  ]

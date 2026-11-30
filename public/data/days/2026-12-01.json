@@ -1,0 +1,948 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T22:45:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 48,
+  "top": [
+    {
+      "h": "The New York Fed drops ANZ from its FX counterparty list, leaving CBA the only Australian bank on it",
+      "d": "Reports say the removal took effect on 25 November, with 21 banks left on the list, and that the Fed gave no reason. It is the first removal since Credit Suisse in September 2023, and ANZ's FX trading revenue was about $688m in FY26, roughly 3% of its income, per the reports."
+    },
+    {
+      "h": "The ASX 200 rises 1.08% to 8,929 and Wall Street's tech stocks rally, with GDP, US ISM data and a Fed hike all this week",
+      "d": "The ASX 200 closed Monday 95.4 points higher at 8,929 per Market Index, after Friday's 8,833.6. The Nasdaq rose 1.45% and the S&P 500 0.65% in the figures I saw. Australian GDP is Wednesday 2 December, US jobs Friday 4 December, the RBA Tuesday 8 December and the Fed 9 December."
+    },
+    {
+      "h": "China's official manufacturing PMI edges up to 49.4, with production back above 50 but demand still weak",
+      "d": "The NBS said the November reading rose 0.1 point from 49.3, still below the 50 line. Production rose to 50.5 while new orders were flat at 49.4, and price indices fell sharply, which matters for Australian iron ore demand."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Home values are falling at the fastest pace in 40 years in the capital cities: what Cotality's latest data mean for Westpac's mortgage book",
+          "d": "Cotality's November housing chart pack, as summarised on its page, has national dwelling values down 3.9% over the three months and 2.8% over the year to October 2026, with capital-city values down 4.8% on the year while regional values rose 3.4%. It describes capital-city values falling 8.1% in seven months, which it calls the fastest comparable fall in at least 40 years. I could not open the full pack or find the November index, so this rests on the summary page and one data-site headline.",
+          "why": "Falling home values shrink the cushion behind every mortgage, which is the main driver of Westpac's loan losses if unemployment later rises.",
+          "sources": [
+            {
+              "title": "Cotality: Monthly housing chart pack, November",
+              "url": "https://www.cotality.com/au/insights/articles/monthly-housing-chart-pack-november"
+            },
+            {
+              "title": "Trading Economics: Australian Home Prices Fall 1.2% in October",
+              "url": "https://tradingeconomics.com/australia/corelogic-dwelling-prices-mom/news/597255"
+            }
+          ],
+          "when": "Data to October 2026; chart pack dated 11 Nov",
+          "more": [
+            {
+              "h": "What the numbers say",
+              "p": "Cotality (the company formerly known in Australia as CoreLogic) publishes a monthly home value index, which tracks the typical value of all dwellings rather than the average price of whatever happened to sell. The November chart pack's summary says national values fell 3.9% over the quarter and 2.8% over the year to October 2026. A separate Trading Economics headline puts October alone at a 1.2% fall, and the same summary says values are 6.7% below the March 2026 record high.\n\nThe split is the interesting part. Capital-city values were down 4.8% over the year while regional values were up 3.4%. Cotality's chart of the month describes capital-city values dropping 8.1% in seven months, which it calls the fastest comparable decline in at least 40 years. Because the biggest banks lend mostly in the capitals, the capital-city number is the one that matters for them."
+            },
+            {
+              "h": "Why prices fall when the RBA hikes",
+              "p": "Many Australian mortgages are variable rate, so a rise in the RBA cash rate flows quickly into repayments. The cash rate is now 4.85% after the November rise, which was a 6-3 vote, according to the minutes covered in our Monday brief. Higher repayments reduce how much a household can borrow, and borrowing capacity is the main thing that sets what buyers can pay. Lower borrowing capacity pushes prices down, even before anyone is forced to sell.\n\nThis is the mechanism the RBA is leaning on. It wants demand to cool so that inflation falls, and housing is one of the quickest places the effect shows up. The cost is that the same policy that cools inflation also reduces household wealth."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "A mortgage is secured against the property, so the bank's protection is the gap between the loan and the home's value, usually described as the loan-to-value ratio (LVR). When values fall, that gap narrows for recent buyers who borrowed with small deposits. Losses on a mortgage only crystallise if the borrower cannot pay and the home is sold for less than the debt, so a price fall alone is not a loss. It becomes one if unemployment rises and arrears follow.\n\nThat is why Westpac's economists, and the GDP release on Wednesday, matter alongside this data: they show whether households still have jobs and income. Falling values also tend to slow new lending, which is the bank's main source of growth. I did not find a Westpac statement on this data, so treat the bank-specific points as general mechanism, not a Westpac disclosure."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Cotality publishes its index monthly, so the November reading is the next test of whether the 1.2% October fall is slowing; I could not find it yet. The verified dates this week are the September-quarter GDP release on Wednesday 2 December and the RBA decision on Tuesday 8 December. A hold on the 8th would help borrowers, while a hike would add to the pressure that Cotality's figures already show."
+            }
+          ]
+        },
+        {
+          "h": "Westpac's AGM on 16 December: how the meeting works, the 9 December question deadline, and a reported shareholder resolution",
+          "d": "Westpac's annual general meeting is at 10:00am Sydney time on Wednesday 16 December at the Western Sydney Convention Centre in Penrith. Questions for the meeting are due by 5:00pm on Wednesday 9 December, and proxies by 10:00am on Monday 14 December. One Kalkine item says shareholders have requisitioned resolutions, including a report on human rights and ethical sourcing among technology suppliers, but I could not confirm that in Westpac's notice.",
+          "why": "The AGM is the one day a year when the chair and CEO answer shareholders in public, so it is a good read on what the bank wants to be asked about.",
+          "sources": [
+            {
+              "title": "Westpac: 2026 Annual General Meeting",
+              "url": "https://www.westpac.com.au/about-westpac/investor-centre/events-and-presentations/latest-agm"
+            },
+            {
+              "title": "Westpac: Notice of Annual General Meeting 2026 (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            },
+            {
+              "title": "Kalkine: Westpac receives shareholder requisitioned resolutions for 2026 AGM",
+              "url": "https://kalkine.com.au/news/announcements/westpac-receives-shareholder-requisitioned-resolutions-for-2026-agm-on-16-december"
+            }
+          ],
+          "when": "Meeting Wed 16 Dec; questions due Wed 9 Dec",
+          "mention": "Ask which topics shareholders are most likely to raise at this year's AGM, given the bank's recent profit and the housing downturn.",
+          "more": [
+            {
+              "h": "The logistics",
+              "p": "Westpac's meeting details, as I could see them in search results, are: 10:00am Sydney time on Wednesday 16 December 2026 at the Western Sydney Convention Centre, 81 Mulgoa Road, Penrith. Shareholders who want the board to answer a written question must submit it by 5:00pm Sydney time on Wednesday 9 December. Proxy appointments, which let someone vote on your behalf, must arrive by 10:00am Sydney time on Monday 14 December. A listing of the notice also says shareholders must be registered by 7:00pm on Monday 14 December to vote.\n\nThe same week, Westpac's 77 cent fully franked final dividend is paid on 21 December, which our earlier briefs explained. The two are separate: the dividend is already decided, while the AGM is where shareholders vote on the remuneration report and on directors."
+            },
+            {
+              "h": "What gets voted on",
+              "p": "Most items at a listed company's AGM are ordinary resolutions: adopting the remuneration report, re-electing directors and sometimes approving share grants to the CEO. The remuneration vote is advisory, but under Australia's 'two strikes' rule, if 25% or more of votes are cast against the report at two consecutive AGMs, shareholders then vote on whether to spill the board. That makes the percentage against a headline number the press watches.\n\nResolutions can also be requisitioned, meaning a group of shareholders meeting the legal threshold can force an item onto the agenda. A search result on last year's meeting says Westpac received a notice under section 249N of the Corporations Act and published the resolutions on 10 October 2025, covering climate and governance topics."
+            },
+            {
+              "h": "The reported 2026 resolution",
+              "p": "A Kalkine item says Westpac received requisitioned resolutions for the 2026 meeting, including one asking the board to commission a report on ethical sourcing and human rights practices among its technology suppliers. This is a single secondary source, and a separate search of the notice's opening items did not show any requisitioned resolutions, so I am treating it as unconfirmed until you can check the full notice of meeting on Westpac's AGM page.\n\nThe shape of the item is familiar. Boards usually recommend that shareholders vote against requisitioned resolutions they did not propose, and these rarely pass, but the size of the vote shows how much support a theme has."
+            },
+            {
+              "h": "Who will be on stage and what to watch",
+              "p": "An NZX company page lists Anthony Miller as chief executive and Steven Gregg as chairman. Westpac's FY26 statutory net profit, per its 2 November release as shown in search results, was $6.8bn, down 1% on FY25. Expect questions on home values, the RBA's rate path, job cuts and technology spending. For a graduate starting in 2027, the written Q&A and the chair's address are worth reading, because they set out in plain language how the bank describes its priorities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "The New York Fed drops ANZ from its list of FX counterparties, leaving CBA as the only Australian bank on it",
+          "d": "Several outlets report that the New York Fed removed ANZ Group from its list of foreign exchange counterparties, effective 25 November, leaving 21 banks and Commonwealth Bank as the only Australian lender. The Fed gave no reason, and reports say it is the first removal since Credit Suisse in September 2023. Reports put ANZ's FX trading revenue at $688m in FY26, about 3% of its income.",
+          "why": "It is a reputational signal for a major bank in the market where Australian banks earn a lot of trading income, and the missing explanation will keep it in the news.",
+          "sources": [
+            {
+              "title": "Yahoo Finance (Bloomberg): ANZ removed from NY Fed list of FX counterparties in rare move",
+              "url": "https://ca.finance.yahoo.com/news/anz-removed-ny-fed-list-231542196.html"
+            },
+            {
+              "title": "Finimize: New York Fed dropped ANZ from its FX counterparty list",
+              "url": "https://finimize.com/content/new-york-fed-dropped-anz-from-its-fx-counterparty-list"
+            },
+            {
+              "title": "New York Fed: Foreign exchange counterparties",
+              "url": "https://newyorkfed.org/markets/counterparties/foreign-exchange-counterparties"
+            }
+          ],
+          "when": "Effective 25 Nov; reported 26 Nov",
+          "mention": "Ask how Westpac's markets and institutional teams think about counterparty relationships with central banks.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The New York Fed keeps a list of banks it deals with when it trades foreign exchange (FX). According to several reports I found, it removed ANZ Group from that list effective 25 November, leaving 21 counterparties. Commonwealth Bank is the only Australian bank still on it, alongside names such as Citigroup and Barclays. The reports say the Fed gave no reason, and that neither the Fed nor ANZ has explained it publicly in the information available. They also describe it as the first removal since Credit Suisse was taken off in September 2023.\n\nI could not open the Fed's own list to check the change history. The reporting is consistent across several outlets, but the sources differ slightly on whether the announcement was on 25 or 26 November."
+            },
+            {
+              "h": "What a counterparty list is",
+              "p": "A central bank sometimes needs to buy or sell currencies, for example to manage reserves or carry out operations for a government. It does that through a set of approved dealers called counterparties. Being on the list is a mark of standing: it means the central bank is willing to trade with you. The New York Fed's own operating policy says it is not obliged to deal with any counterparty and may stop at any time for any reason, which is why no explanation is required.\n\nBeing off the list does not stop a bank trading FX with clients or with other banks. It removes one customer, a very large one, and removes the signalling that comes with it."
+            },
+            {
+              "h": "The numbers and the debate",
+              "p": "Reports put ANZ's FX trading revenue at $688m in fiscal 2026, around 3% of its total income, and some analysts quoted say the earnings effect is likely to be limited while the reputational risk is larger. That is a reasonable first read but it is still analysts' speculation, since nobody has said why the Fed acted.\n\nThe open question is whether the move relates to an operational, conduct or risk-control matter. ANZ has had markets-related regulatory issues in recent years, but I did not find a source linking this decision to any of them, so I am not drawing that link."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Westpac's institutional bank also runs a markets business, and clients and counterparties compare the big four on how they are treated by regulators and central banks. The practical lesson is how much a trading franchise depends on trust: a status like this can be lost without notice. Watch for any ANZ statement, and for whether Westpac or NAB are asked about their own status on such lists. A graduate in the institutional bank would hear about this one."
+            }
+          ]
+        },
+        {
+          "h": "Background: CBA and NAB were called before a parliamentary committee after twin scandals, and why conduct matters for every bank",
+          "d": "Reports dated 13 November said Commonwealth Bank CEO Matt Comyn and NAB CEO Andrew Irvine were due before the House economics committee after ASIC sued CBA over alleged undisclosed business fees and NAB agreed to repay underpaid staff. One report says the committee chair told Comyn they had very deep differences over the secret-fees matter. I did not find a report of what the hearing produced, so this is labelled background.",
+          "why": "Parliament, the regulators and the press now treat conduct failures as a bank-wide issue, which sets the tone for how Westpac will be questioned when it faces the same committee.",
+          "sources": [
+            {
+              "title": "The New Daily: CBA, NAB bosses to be grilled after twin scandals",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/finance/2026/11/13/cba-nab-bosses-to-be-grilled-after-twin-scandals"
+            },
+            {
+              "title": "Fair Work Ombudsman: NAB signs Enforceable Undertaking after underpaying workers $127 million",
+              "url": "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/november-2026/20261112-nab-eu-media-release?browser=external"
+            },
+            {
+              "title": "ASIC: ASIC sues Commonwealth Bank over overcharged business fees (26-279MR)",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-279mr-asic-sues-commonwealth-bank-alleging-tens-of-thousands-of-business-customers-overcharged-fees"
+            }
+          ],
+          "when": "Reports dated 13 Nov; background",
+          "more": [
+            {
+              "h": "Two separate matters, one hearing",
+              "p": "Both matters were covered in earlier briefs, so here is only the short version. ASIC says about 42,000 CBA business customers were charged about $8.5m in undisclosed 'contra leg' fees on CommBiz payments between November 2020 and 31 May 2025. CBA says it found the problem itself, told ASIC, stopped charging in June 2025 and has waived the fees since February 2026.\n\nNAB's matter is an enforceable undertaking with the Fair Work Ombudsman. The ombudsman's release puts the core underpayment at $127m, with $34m of interest and $8m of superannuation, for 65,999 workers. One AAP-based report rounds the total at $169m. Fair Work says NAB failed to find and fix non-compliance properly when it brought in a new enterprise agreement in 2024, and had not captured time-and-attendance data or accrued leave correctly."
+            },
+            {
+              "h": "Why parliament calls bank bosses in",
+              "p": "The House of Representatives Standing Committee on Economics holds regular reviews of the major banks, and chief executives are expected to appear. The reports say the hearing followed the two scandals, and that the chair had 'very deep differences' with Comyn over the handling of the fees. NAB published its CEO's opening statement to the committee, but I did not read what it said.\n\nWhat I can say is that hearings like this turn a regulator's allegation into a public exchange, where a bank has to say what it knew, when it knew and what it has done."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Westpac, like the other majors, has had conduct matters of its own in recent years, so graduates will hear conduct discussed as part of the culture. The pattern across CBA and NAB is that both problems were found by the banks, reported, and then still became public. A bank cannot assume that finding and fixing something quietly is the end of it.\n\nFor your own work, the practical points are small ones: record-keeping that can be audited, fees that are disclosed in plain terms, and pay systems that match the agreement. I did not find reporting on what happened at the hearing itself, so check the committee's page for the transcript."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Background: ASIC says it is making inquiries into the failed Firmus float, with broker messaging and conflicts in focus",
+          "d": "ASIC chair Sarah Court told a Senate estimates hearing in late October that the regulator was making inquiries, not yet a formal investigation, into the failure of the Firmus IPO. Reports say the joint lead managers were Bank of America, JPMorgan, Morgan Stanley and Morgans, and that ASIC is looking at whether demand claims had a reasonable basis and how conflicts were managed. Headlines put the deal at about $4.4bn, but one outlet calls it a $5bn float, so I treat the size as approximate.",
+          "why": "A failed equity raise is a live test of how banks and brokers describe demand to investors, which is a core compliance area for a capital-markets team.",
+          "sources": [
+            {
+              "title": "Canberra Times (AAP): Corporate watchdog to probe failed Firmus float",
+              "url": "https://www.canberratimes.com.au/story/9382381/corporate-watchdog-to-probe-failed-44b-firmus-float/"
+            },
+            {
+              "title": "iTnews: ASIC talking to bankers over failed Firmus IPO",
+              "url": "https://www.itnews.com.au/news/asic-talking-to-bankers-over-failed-firmus-ipo-630014"
+            },
+            {
+              "title": "The New Daily: ASIC to probe failed Firmus mega float",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/trending/2026/10/29/asic-to-probe-failed-44-billion-firmus-mega-float"
+            }
+          ],
+          "when": "Senate estimates late Oct; background",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Firmus was a proposed initial public offering (IPO) at $11 a share that was shelved. Reports say Morgans told clients by email that demand was oversubscribed before its target price was downgraded and the deal was pulled. The joint lead managers, who run the sale, were Bank of America, JPMorgan, Morgan Stanley and Morgans. The banks other than Morgans declined to comment, and Morgans did not respond, per the reports.\n\nAt Senate estimates, ASIC's chair Sarah Court said the regulator was making inquiries into what she called a very significant failure, but had not opened a formal investigation. Reports also say ASIC is checking how Morgans managed potential conflicts of interest, given that it reportedly held a significant stake in Firmus."
+            },
+            {
+              "h": "How a bookbuild works",
+              "p": "In a bookbuild, the lead managers collect indications of how many shares investors would buy at various prices and use that 'book' to set the price and size of the deal. Telling the market the book is covered, or oversubscribed, helps attract more buyers. That is why Court's stated expectations matter: she said lead managers should have a reasonable basis for any claim about demand, keep records of the bookbuild, and manage conflicts.\n\nA conflict of interest arises when the adviser selling the deal also has its own money riding on it. The fix is disclosure and controls, not necessarily prohibition."
+            },
+            {
+              "h": "What it means for banks and for you",
+              "p": "Equity capital markets (ECM) is a major profit line for investment banks, and it relies on investor trust that what bankers say about demand is true. The Firmus case sits next to Citi's hiring of a new ECM head, covered earlier this month, as a reminder that the business is competitive and under scrutiny at once.\n\nFor Westpac the relevance is regulatory direction: ASIC has been clear that how a deal is messaged is part of its remit. Check ASIC's site for updates on whether the inquiry becomes a formal investigation. I did not find any later reports."
+            }
+          ]
+        },
+        {
+          "h": "Background: Macquarie admits a contravention over its Welcome Rate savings account, with a $14m penalty proposed",
+          "d": "A report in The Adviser says that on the day before ASIC sued CBA, Macquarie admitted contravening the law over its Welcome Rate savings account, and ASIC and Macquarie jointly proposed a $14m penalty, subject to court approval. I did not find the details of the conduct, so I cannot say what exactly was misleading. ASIC separately reported a record $350m in civil penalties for the second half of 2025.",
+          "why": "It shows that ASIC's enforcement against banks covers everyday retail products like savings accounts, not only large institutional matters.",
+          "sources": [
+            {
+              "title": "The Adviser: ASIC sues CBA over alleged $8.5m in hidden business fees",
+              "url": "https://www.theadviser.com.au/lender/49211-asic-sues-cba-over-alleged-8-5m-in-hidden-business-fees"
+            },
+            {
+              "title": "ASIC: Record $350 million in civil penalties in second half of 2025 (26-032MR)",
+              "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-032mr-asic-secures-record-350-million-in-civil-penalties-and-583-million-back-to-australians-in-second-half-of-2025/"
+            }
+          ],
+          "when": "Reported around 11–12 Nov; background",
+          "more": [
+            {
+              "h": "What I could verify",
+              "p": "The only detail I saw comes from The Adviser's report on the CBA case: it says that a day earlier, Macquarie admitted a contravention relating to its Welcome Rate savings account, and that Macquarie and ASIC jointly proposed a $14m penalty. A penalty agreed between the parties still needs a court to approve it, which is why the report says it is subject to approval.\n\nI did not open ASIC's own release for the Macquarie matter, and I did not see what the contravention was. The name suggests an introductory interest rate on a savings account, but that is my inference from the name, not something I read."
+            },
+            {
+              "h": "Why introductory rates attract regulators",
+              "p": "Many banks advertise a high 'bonus' or introductory rate on savings accounts for a few months, after which the rate drops. The law does not stop that, but it requires that the conditions be clear and not misleading. Regulators have focused on whether customers understand how long the rate lasts and what they must do to keep it. This is a general pattern in consumer-credit and deposit enforcement and not something established about this case.\n\nThe lesson for a bank graduate is that a marketing line is a legal statement. If it says one thing and the product does another, the bank can end up with a penalty."
+            },
+            {
+              "h": "How big is ASIC's enforcement push",
+              "p": "ASIC's own release, in its title as seen in a search result, says it secured record civil penalties of $350m, and $583m back to Australians, in the second half of 2025. I did not open the release, so I cannot say which cases drove the figure. With the CBA, Macquarie and Firmus matters all in the last month, the direction of travel is clear: ASIC is bringing cases across retail and wholesale markets at once.\n\nFor Westpac the practical consequence is the compliance load, not a specific case. Product teams, marketing and risk functions all review wording and disclosures before launch. That is a normal part of working in a bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Background: Payday Super is five months old, and what the 3-day and 7-day rules mean for funds and employers",
+          "d": "Since 1 July 2026 employers must pay super with each payday instead of quarterly, and the ATO says funds have 3 business days to allocate or return contributions, while employers generally have 7 business days after payday to get the money to the fund. An ATO summary from February noted funds expected more contact and complaints when bounced contributions came back. This is a background explainer, not a new announcement.",
+          "why": "Payday Super changes cash flow for every employer and the processing workload of every super fund, which is why it matters for business bankers and wealth teams.",
+          "sources": [
+            {
+              "title": "ATO: How Payday Super works",
+              "url": "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super"
+            },
+            {
+              "title": "Fair Work Ombudsman: Payday Super, new rules starting 1 July 2026",
+              "url": "https://www.fairwork.gov.au/newsroom/news/payday-super-new-rules-starting-1-july-2026"
+            },
+            {
+              "title": "ATO: Superannuation administration group key messages, 18 February 2026",
+              "url": "https://www.ato.gov.au/about-ato/consultation/in-detail/stakeholder-relationship-groups-key-messages/superannuation-administration-group/superannuation-administration-group-key-messages-18-february-2026"
+            }
+          ],
+          "when": "In force since 1 July 2026",
+          "more": [
+            {
+              "h": "The rule change",
+              "p": "Before July, employers paid the super guarantee, the compulsory employer contribution to a worker's super, once a quarter. From 1 July 2026, Payday Super requires employers to pay super for each payday. The ATO's guidance says payments must generally reach the fund within 7 business days after payday, and the Fair Work Ombudsman describes the change as paying the super guarantee for each payday instead of quarterly.\n\nThe point is timing. A worker who earns weekly now has their super arrive within days of the wage, not up to several months later, which cuts the time that unpaid super can sit in an employer's account and raises the odds that missing payments are spotted quickly."
+            },
+            {
+              "h": "What it means for funds",
+              "p": "Funds receive many more, smaller payments. The ATO says that from 1 July 2026, funds have 3 business days to allocate or return contributions. Allocation means matching a payment to the right member account; return means sending it back if it cannot be matched.\n\nAn ATO key-messages note from 18 February 2026, as summarised in search results, said funds were expecting higher contact volumes and more complaints when contributions that previously would have been manually fixed started bouncing back. I did not read the full note, so treat that as the ATO's early warning to funds, not a measured outcome."
+            },
+            {
+              "h": "What it means for banks and business customers",
+              "p": "For a small business owner, Payday Super is a cash-flow change: super leaves the account every payday, not in a lump each quarter. Banks that run business accounts and payroll integrations are where owners ask questions, and business bankers hear about it first. Banks that own wealth platforms and super funds also carry the processing load.\n\nThe practical learning point is that regulation changes timing of money, and timing is what banks sell: payments, overdrafts and short-term lending. I did not find new data on how the transition has gone, so this item is background."
+            }
+          ]
+        },
+        {
+          "h": "Retirement reporting and super forecasts: APRA finalises new reporting standards and ASIC proposes five more years of forecast relief",
+          "d": "Law-firm summaries say APRA finalised revised reporting standards for the Retirement Reporting Framework on 19 November, with forms and taxonomy to go into its test environment in the first quarter of 2027. On the same day ASIC proposed extending existing relief for providers of super forecasts for a further five years and sought feedback. These come from Lexology summaries, not the regulators' own releases, which I could not open.",
+          "why": "Funds are being asked to report and project retirement outcomes more precisely, which feeds the advice and member-communication work that wealth teams will do.",
+          "sources": [
+            {
+              "title": "Lexology: Super Alert, 20 November 2026",
+              "url": "https://www.lexology.com/library/detail.aspx?g=eaa61081-b577-4f06-8e06-93f48bd5eb27"
+            },
+            {
+              "title": "Lexology: Super Alert, 13 November 2026",
+              "url": "https://www.lexology.com/library/detail.aspx?g=7ae22463-1c9b-428b-bb9e-6c813461c0e0"
+            }
+          ],
+          "when": "19 Nov (APRA and ASIC); summaries dated 20 Nov",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "According to a Lexology newsletter dated 20 November, APRA on 19 November finalised revised reporting standards for the Retirement Reporting Framework and intends to release the reporting forms and taxonomy into the APRA Connect external test environment in the first quarter of 2027. The same newsletter says that on 19 November ASIC proposed extending its existing relief for providers of superannuation forecasts for a further five years and invited feedback.\n\nAn earlier edition, dated 13 November, mentions an ASIC warning about lead generators, which are services that sell customer leads to licensees, and a note that regulators had changed accountability reporting. I could not confirm the details at the regulators' own pages."
+            },
+            {
+              "h": "Background: the retirement phase",
+              "p": "Superannuation has two phases: building the balance, and then drawing it down in retirement. The government has pushed funds to help members with the second phase through a retirement income covenant, a requirement on trustees to have a strategy for members' retirement income. Reporting standards give APRA data on how funds are doing that: how many members are in retirement products, how much they draw and what products they hold.\n\nA reporting 'taxonomy' is the agreed list of data fields and definitions. Funds test their systems against it before the data is formally required, which is what a test environment is for."
+            },
+            {
+              "h": "Forecasts and relief",
+              "p": "Super forecasts are estimates of what a member's balance or retirement income could be, shown on statements and online calculators. Because they are projections, the law requires assumptions to be stated. ASIC already has relief in place for providers of forecasts, and I did not see its terms. A proposal to extend it for five years would keep the current approach in place while ASIC takes feedback.\n\nFor a wealth graduate, this is the kind of detail that decides how a client conversation is documented. I did not find the closing date for feedback, so check ASIC's consultation page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Tax debt is the early-warning sign for small business: ATO defaults are up, and NAB's CEO says stress is building",
+          "d": "Equifax's Q2 2026 report says active ATO tax defaults were up 18% on the prior year and new defaults up 42%, and CreditorWatch found businesses with ATO debts over $100,000 had a 21.9% average insolvency rate against 0.7% nationally. Broker Daily reports NAB CEO Andrew Irvine saying on 16 November that stress is building in business lending, especially among smaller firms, though he does not yet see insolvencies rising. A Vinetur report says an RBA bulletin on 26 November flagged deeper stress for smaller hospitality operators; I could not open the bulletin.",
+          "why": "Business bankers see stress in tax debt and cash flow months before it shows up as bad loans, so these are the numbers to learn.",
+          "sources": [
+            {
+              "title": "Broker Daily: NAB CEO says stress is building in business lending book",
+              "url": "https://www.brokerdaily.au/lender/22251-nab-ceo-says-stress-building-in-business-lending-book"
+            },
+            {
+              "title": "Vinetur: RBA says small hospitality operators face deeper financial stress",
+              "url": "https://www.vinetur.com/en/20261127112092/rba-says-small-hospitality-operators-face-deeper-financial-stress.html"
+            },
+            {
+              "title": "Equifax: Business Quarterly Report Q2 2026 (PDF)",
+              "url": "https://equifax.com.au/sites/default/files/lpassets/pdf/Business-Quarterly-Report-Q2-2026.pdf"
+            },
+            {
+              "title": "CreditorWatch: ATO tax debt and insolvency risk",
+              "url": "https://creditorwatch.com.au/blog/ato-tax-debt-insolvency-risk"
+            }
+          ],
+          "when": "NAB 16 Nov; RBA bulletin 26 Nov (as reported)",
+          "more": [
+            {
+              "h": "What the data say",
+              "p": "Equifax's Business Quarterly Report for Q2 2026, as summarised in search results, says active ATO tax defaults were up 18% on the prior year and new defaults up 42%, with services and production businesses showing the biggest increases. CreditorWatch's June 2026 index, per a search summary, found businesses with ATO tax debts over $100,000 had an average insolvency rate of 21.9% over 12 months, compared with a national average of 0.7%. The same source says insolvencies fell 3.9% in FY26, but hospitality and construction remained high-risk sectors.\n\nThose two points look like a contradiction: fewer failures overall, but more tax stress. They are consistent if stress is building in a subset of businesses that have not yet failed."
+            },
+            {
+              "h": "What banks say",
+              "p": "Broker Daily reports that on 16 November NAB CEO Andrew Irvine said stress is building in the bank's business lending book, particularly among smaller companies, and that he did not yet see insolvencies rising. It adds that CBA reported business lending up 13.6% over the year to September. Growth and stress at the same time are common late in an interest-rate cycle, since borrowers who borrowed when rates were low face higher repayments.\n\nVinetur reports that an RBA bulletin dated 26 November said conditions for small and medium enterprises weakened over the past year, that smaller hospitality operators face more stress, and that more small businesses are borrowing to pay tax liabilities after the ATO resumed enforcement action on unpaid taxes. I have only that report, not the bulletin."
+            },
+            {
+              "h": "Why tax debt matters to a lender",
+              "p": "Tax debt to the ATO is not a bank loan, but it competes with the bank for the business's cash. A firm that is paying the ATO late is usually short of cash flow, and when the ATO enforces, it can take priority over other creditors in a failure. That makes a growing pile of ATO debt a leading indicator: the bank sees the strain in overdraft use and late repayments only afterwards.\n\nFor an SME banker, the practical skill is reading a client's cash-flow statement and asking about tax. Questions like 'are your BAS and super payments up to date?' are routine for good reason."
+            },
+            {
+              "h": "What to watch",
+              "p": "The data to follow are the next ATO and Equifax updates, and bank commentary at the AGM season; Westpac's AGM is on 16 December. The RBA's decision on 8 December also matters, because higher rates raise borrowing costs for small firms. I did not find a Westpac-specific business arrears figure for today, so I am not quoting one."
+            }
+          ]
+        },
+        {
+          "h": "Insolvencies are rising and non-bank lenders now hold about 27% of smaller-business lending, per reports",
+          "d": "Broker Daily, citing AFSA data, says business-related personal insolvencies were 1,093 in the June quarter, up from 928 a year earlier, and 4,046 for the full financial year, up 14.4%. The Conversation says non-bank lenders nearly doubled their share of smaller-business lending since 2019, to around 27% in 2025. Broker Daily also reports non-bank lender Banjo Loans had its strongest quarter since it began reporting in 2023.",
+          "why": "Banks are losing share of small-business lending to non-banks while credit stress rises, so the competition is partly for the riskiest customers.",
+          "sources": [
+            {
+              "title": "Broker Daily: Business-related insolvency surge fuels personal fallout",
+              "url": "https://www.brokerdaily.au/borrower/21951-business-related-insolvency-surge-fuels-personal-fallout"
+            },
+            {
+              "title": "The Conversation: Small businesses in Australia have a hard time getting finance",
+              "url": "https://theconversation.com/small-businesses-in-australia-have-a-hard-time-getting-finance-other-countries-offer-a-different-solution-287971"
+            },
+            {
+              "title": "Broker Daily: Businesses are struggling, but demand for finance keeps rising",
+              "url": "https://www.brokerdaily.au/economy/22187-businesses-are-struggling-but-demand-for-finance-keeps-rising"
+            }
+          ],
+          "when": "Reports from Oct–Nov 2026",
+          "more": [
+            {
+              "h": "The insolvency numbers",
+              "p": "AFSA, the Australian Financial Security Authority, records personal insolvencies, which include business owners who go bankrupt personally. Broker Daily's report, based on AFSA data, gives 1,093 business-related personal insolvencies in the June quarter against 928 a year earlier, and 4,046 for the full financial year, up 14.4%.\n\nThis is a different measure from company insolvencies, which are recorded by ASIC. I did not see that number, so these figures describe only part of the picture, and they cover the sole traders and partnerships that make up much of small business."
+            },
+            {
+              "h": "Non-banks gaining share",
+              "p": "The Conversation says non-bank lenders nearly doubled their share of smaller-business lending since 2019, to around 27% in 2025. Broker Daily separately reports that Banjo Loans, a non-bank lender, recorded its strongest quarter since it began reporting in 2023, even as business sentiment fell. Non-banks tend to lend faster, accept less standard security such as invoices or equipment, and charge more.\n\nThis competition is the other side of the stress story. Banks cannot easily match a non-bank's speed, and are more careful when the cycle turns."
+            },
+            {
+              "h": "Demand for finance and the bank response",
+              "p": "A Broker Daily headline says businesses are struggling but demand for finance keeps rising, which fits the picture of firms borrowing to cover costs, including tax. Higher demand is a sales opportunity and a risk at once: a loan to a firm already under strain needs closer assessment.\n\nFor Westpac's business bankers the tools are the ones taught in credit courses: cash-flow cover, security, and early contact with customers who are slipping. The skill that distinguishes good bankers is spotting the pattern early, and knowing which questions to ask. I did not find a Westpac statement on this today, so the link is general."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "China's official manufacturing PMI edges up to 49.4 in November: production is back above 50, but demand is still weak",
+          "d": "The National Bureau of Statistics said on 30 November that the manufacturing PMI rose 0.1 point to 49.4%, still under the 50 line that separates expansion from contraction. Production rose 0.7 points to 50.5, new orders were unchanged at 49.4, and input and output price indices fell sharply. Non-manufacturing PMI was 49.7 per CGTN, and BofA's Helen Qiao said domestic demand is still weak.",
+          "why": "China's factory demand sets the price of iron ore and coal, which are what Australia sells it, so a weak domestic side hits Australia's exports.",
+          "sources": [
+            {
+              "title": "CGTN: China's manufacturing PMI edges up to 49.4 in November",
+              "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+            },
+            {
+              "title": "Xinhua: 11月份我国制造业PMI为49.4%",
+              "url": "https://www.news.cn/fortune/20261130/745c7a14765346f592d0c79b8e5fdbbe/c.html"
+            },
+            {
+              "title": "Sina Finance: 国家统计局：11月份制造业PMI为49.4%",
+              "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkannmn8076781.shtml"
+            },
+            {
+              "title": "Global Times: China's manufacturing PMI edges up in November",
+              "url": "https://www.globaltimes.cn/page/202611/1375316.shtml"
+            }
+          ],
+          "when": "Released Mon 30 Nov",
+          "mention": "Ask how Westpac's economists read China's PMI for Australian exporters.",
+          "more": [
+            {
+              "h": "What a PMI is",
+              "p": "A purchasing managers' index (PMI) is a monthly survey of factory managers asking whether things like output, new orders and prices are higher or lower than the month before. The result is turned into an index where 50 means no change, above 50 means expansion and below 50 means contraction. China's National Bureau of Statistics (NBS) publishes its official PMI on the last day of the month, so it is one of the first readings of the economy each month.\n\nFor November 2026, the NBS reported 49.4%, up 0.1 point from October's 49.3. One report calls it the second contraction month in a row, so the factory sector is still contracting slightly, just less than before."
+            },
+            {
+              "h": "The details",
+              "p": "Chinese-language reports of the NBS release give the sub-indices. The production index rose 0.7 points to 50.5%, back above 50, while new orders were flat at 49.4%. Input prices and factory-gate prices fell sharply, to 49.5% and 46.3%, down 7.3 and 5.4 points. By size, large companies were at 49.6%, down 0.6, while medium and small firms were at 49.8% and 47.8%. High-tech manufacturing and equipment manufacturing were at 50.9% and 50.3%, and CGTN says high-tech manufacturing has been above 50 for 22 months in a row.\n\nThe pattern is production recovering, demand weak, and prices falling. One professor quoted in the Chinese reports described exactly that: production repair, weak demand, falling prices. CGTN reported non-manufacturing PMI steady at 49.7."
+            },
+            {
+              "h": "Different views and the Australian link",
+              "p": "Economists were not impressed. BofA's Helen Qiao is reported as saying the lacklustre reading shows domestic demand is still weak. Reports differ on the forecast: one said the reading matched a 49.4 estimate, others put it at 49.5.\n\nAustralia's link is through steel. China's steel mills buy iron ore from Australia, and when factory demand is soft they cut output, which is what the previous brief described when it noted iron ore near US$88. Falling factory-gate prices also mean China is exporting disinflation, which can help keep global prices down. I did not find a verified iron ore price for today, so I am not quoting one."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next markers are China's own policy follow-through after the State Council's 'national team' signal last week, and Australia's GDP on Wednesday 2 December. A stronger Chinese factory sector would help the Australian dollar and miners; a weaker one would not. The data also feed the Hong Kong and mainland stock stories in today's brief."
+            }
+          ]
+        },
+        {
+          "h": "Day two of China's chip rally: semiconductors add about 4% after a record 17%, and what happened to the last 'national team' rally",
+          "d": "Reports say the mainland semiconductor sub-index added about 4% on Monday after its record 17% jump on Friday, while the Hang Seng rose about 0.5% and the Hang Seng Tech index was roughly flat. A Business Recorder headline describes China stocks pausing after the Beijing pledge drove a rally it puts at $700bn. A 2024 precedent suggests follow-through depends on detail.",
+          "why": "A state-backed rally can reverse when the details don't arrive, which matters for anyone reading Chinese equities as a signal about policy.",
+          "sources": [
+            {
+              "title": "The Standard: Hong Kong shares open higher as Beijing calls for state-backed support",
+              "url": "https://www.thestandard.com.hk/finance/article/349983/Hong-Kong-shares-open-higher-as-Beijing-calls-for-state-backed-support"
+            },
+            {
+              "title": "Business Recorder: China stocks pause after Beijing pledge drives $700 billion rally",
+              "url": "https://www.brecorder.com/news/40451284/china-stocks-pause-after-beijing-pledge-drives-700-billion-rally"
+            },
+            {
+              "title": "CNBC: Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+              "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+            },
+            {
+              "title": "Business Recorder (2024): China stocks slip as investors wait on fiscal spending",
+              "url": "https://brecorder.com/news/amp/40327197"
+            },
+            {
+              "title": "Business Standard (2024): Chinese stocks suffer biggest drop since 2020 on stimulus skepticism",
+              "url": "https://www.business-standard.com/amp/world-news/chinese-stocks-suffer-biggest-drop-since-2020-on-stimulus-skepticism-124100901410_1.html"
+            }
+          ],
+          "when": "Mon 30 Nov; precedent from Oct 2024",
+          "more": [
+            {
+              "h": "What happened on Monday",
+              "p": "On Friday, Chinese chip stocks recorded their biggest ever one-day gains, per CNBC's headline, after a State Council meeting urged state-backed 'national team' investors to play a bigger role in stabilising the market. The Standard reports that on Monday a mainland sub-index tracking semiconductors added 4% after its 17% jump, and that SMIC and Hua Hong Semiconductor were up 1.9% and 2.4% in early Hong Kong trading after rising 16.4% and 20.7% on Friday.\n\nA Business Recorder summary says the Hang Seng added 0.5% on Monday while the tech index was largely flat. The exact closes are not in the snippets I saw, so those percentages are approximate."
+            },
+            {
+              "h": "The 2024 precedent",
+              "p": "Chinese stocks rallied hard after a September 2024 stimulus package. Business Recorder reported on 15 October 2024 that the CSI 300 index had risen 23% from 23 September, but the rally became bumpy because promises lacked detail on timing and size. Business Standard reported the CSI 300 later fell 7.1% after a holiday break, in what it called the biggest drop since 2020.\n\nThe lesson is not that rallies always fail. It is that markets respond first to a signal and then to the numbers behind it. Without a fund size or a start date, investors may take profits."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "A rising Chinese market helps sentiment toward Australian miners, but the link runs through physical demand for steel and the Chinese economy, not through share prices. The weak PMI above is the direct indicator of that demand. Equity rallies driven by state support can lift prices without lifting orders.\n\nThe risk flagged in the reports is the one mentioned for Hong Kong: uncertainty about US trade restrictions, AI valuations, and whether China's recovery is sustainable. I did not see a Beijing announcement of a specific fund size, so the next detail to look for is a number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Hang Seng opens up 0.5% at 22,808 on Monday as chipmakers extend the rally; HKEX's listing-rules consultation closes",
+          "d": "The Hang Seng opened 113 points, or 0.5%, higher at 22,808 on Monday after Friday's 2.11% jump to 22,694.77, according to The Standard. A later report said the index added 0.5% while the Hang Seng Tech index was roughly flat. HKEX's consultation on corporate transaction rules for listed issuers is reported to close on 30 November. I did not find a verified closing level.",
+          "why": "Hong Kong is where mainland policy signals meet global money, so follow-through after the national-team signal tells you how seriously investors take it.",
+          "sources": [
+            {
+              "title": "The Standard: Hong Kong shares open higher as Beijing calls for state-backed support",
+              "url": "https://www.thestandard.com.hk/finance/article/349983/Hong-Kong-shares-open-higher-as-Beijing-calls-for-state-backed-support"
+            },
+            {
+              "title": "BusinessToday Malaysia: Hong Kong stocks rally as Beijing's support pledge lifts Hang Seng 2.11%",
+              "url": "https://www.businesstoday.com.my/2026/11/28/hong-kong-stocks-rally-as-beijings-support-pledge-tech-rebound-lift-hang-seng-2-11/"
+            },
+            {
+              "title": "HKEX: News release 6 Nov 2026 (Q3 results)",
+              "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2026/261106news/261106news_e.pdf"
+            }
+          ],
+          "when": "Mon 30 Nov (open); close not verified",
+          "more": [
+            {
+              "h": "The session",
+              "p": "The Standard reports that the Hang Seng Index opened 113 points, or 0.5%, higher at 22,808 on Monday 30 November, tying the move to the State Council's call for state-backed investors to play a greater role in stabilising the market. Friday's close was 22,694.77, up 2.11%. In early trade SMIC and Hua Hong were up 1.9% and 2.4% after Friday's surges of 16.4% and 20.7%.\n\nBusiness Recorder, as summarised in search results, said the index was up 0.5% later in the day while the Hang Seng Tech Index was largely flat. I could not find a final close, so use 22,808 as the opening level only."
+            },
+            {
+              "h": "Why Hong Kong reacts first",
+              "p": "Hong Kong trades the same Chinese companies that list on the mainland, but it is open to global investors without the mainland's capital controls. When Beijing signals support, Hong Kong often moves first and fastest, which is why it is a good place to see foreign investors' reaction. The Hang Seng index is also heavy in technology and financial names.\n\nWithin the index, the chip stocks that surged on Friday had a smaller day on Monday. That is a normal pattern after a large one-day move, and does not say whether the rally will last."
+            },
+            {
+              "h": "Exchange news",
+              "p": "Two exchange stories sit behind the price action. HKEX's third-quarter results, released 6 November, showed revenue and other income of HK$24.6 billion, up 12% from a year earlier. HKEX is also consulting on rules for corporate transactions by listed issuers, with a closing date of 30 November in one report, and the SCMP reported on 27 November that HKEX sees no turnover upside in ending the mid-day break, though changes to opening and closing times are being discussed.\n\nFor a graduate who may later apply in Hong Kong, the point is that trading volume is the exchange's earnings engine, and rules about hours and deal approvals shape how much business flows through it."
+            },
+            {
+              "h": "Risks",
+              "p": "The reports note US trade restrictions, AI valuations and the sustainability of China's recovery as risks. The weak November PMI above is the third of those in numbers. Also this week: the US jobs report on Friday 4 December and the Fed on 9 December can move Hong Kong, since the Hong Kong dollar is pegged to the US dollar and local rates follow US rates."
+            }
+          ]
+        },
+        {
+          "h": "Hong Kong's IPO year: forecasts range from HK$320bn to HK$430bn, and Alibaba's chip unit T-Head has filed",
+          "d": "Hong Kong's 2026 IPO forecasts differ. EY's first-half report had 84 IPOs raising HK$209.8bn; PwC expected HK$380bn for the year; a China.org.cn item says EY now expects more than HK$430bn, which I could not reconcile with EY's earlier HK$320bn outlook. Alibaba disclosed on 10 November that its chip unit T-Head had filed for a Hong Kong IPO; size and timing are not set.",
+          "why": "Hong Kong's IPO boom drives fees for the banks that underwrite listings and is the reason roles there are in demand.",
+          "sources": [
+            {
+              "title": "China.org.cn: Hong Kong IPO proceeds set to hit 5-year high in 2026 (EY)",
+              "url": "http://www.china.org.cn/2026-11/26/content_118789927.shtml"
+            },
+            {
+              "title": "The Standard: EY sees 84 Hong Kong IPOs in first half of 2026",
+              "url": "https://www.thestandard.com.hk/finance/article/335518/EY-sees-84-Hong-Kong-IPOs-in-first-half-of-2026-raising-2098-billion"
+            },
+            {
+              "title": "PwC Hong Kong: IPO fundraising expected to reach HK$380 billion in 2026",
+              "url": "https://www.pwchk.com/en/press-room/press-releases/pr-020726.html"
+            },
+            {
+              "title": "DealStreetAsia: Alibaba's AI chip unit T-Head confidentially files for Hong Kong IPO",
+              "url": "https://dealstreetasia.com/stories/alibabas-ai-chip-unit-t-head-files-for-ipo-in-hong-kong-500656"
+            }
+          ],
+          "when": "Reports 10–27 Nov",
+          "more": [
+            {
+              "h": "Why the forecasts disagree",
+              "p": "Forecasts of the year's total differ because they are made at different dates and count differently. EY's first-half report, as shown in The Standard, had 84 Hong Kong IPOs raising HK$209.8bn in the first six months, up 100% in deal number and 92% in proceeds. EY's original outlook from November 2025 was about HK$320bn, and PwC's mid-year release expected HK$380bn. A China.org.cn item dated 26 November says EY expects proceeds above HK$430bn, which would be a five-year high, with more than 140 IPOs; as of 20 November HKEX was processing about 610 listing applications.\n\nYesterday's brief used a HK$410bn figure for the year. That does not match any of these, so treat the full-year number as uncertain until HKEX or EY publish final data."
+            },
+            {
+              "h": "A slowing end to the year",
+              "p": "One report in the same search said Hong Kong saw a string of lacklustre IPOs in mid-November, and JPMorgan is reported to expect a rebound in 2027 despite volatility. The SFC chief urged finance professionals to report red flags during the IPO process after a string of fraud cases, per the search summary. That is a regulator signalling that quality control matters when volumes are high.\n\nA strong chip-stock mood may help new listings in the same sector, though that is my inference, not something the reports say."
+            },
+            {
+              "h": "T-Head",
+              "p": "Alibaba said on 10 November that the HKEX had cleared the spin-off and that T-Head had filed its application on 11 September, so the filing sat unannounced for about two months. It will remain a subsidiary of Alibaba after listing. Size, structure and Alibaba's stake are undecided, and the listing still needs approval from the HKEX listing committee and a filing with the CSRC, the mainland securities regulator. One report, citing sources, said it could raise US$2bn to US$3bn next year, unconfirmed by Alibaba.\n\nAnalysts quoted by the SCMP say a listing would give a market price for a chip business that was previously hidden inside Alibaba Cloud. For a student of banking, a spin-off IPO is a typical mandate for investment banks: valuation, regulatory filings, and marketing to investors."
+            },
+            {
+              "h": "What it means for careers",
+              "p": "Hong Kong's roles in equity capital markets, advisory and compliance rise and fall with this pipeline. The detail that matters for a future applicant is how the pipeline is regulated: HKEX approvals, SFC oversight and, for mainland companies, the CSRC. Watching which deals are filed, and which are delayed, is a good habit for understanding the market before an interview."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Citi stays on the New York Fed's 21-bank FX list as ANZ is dropped: what the list signals for a global markets franchise",
+          "d": "Reports on the New York Fed's removal of ANZ say the updated list has 21 banks and includes Citigroup and Barclays, with Commonwealth Bank the only Australian lender left. The Fed gave no reason for the ANZ decision. For Citi, which runs a large FX business, remaining on the list is a routine sign of standing, not news in itself.",
+          "why": "Standing on this list is part of what sets a global markets bank apart, and Citi remains on the list ANZ has just left.",
+          "sources": [
+            {
+              "title": "Yahoo Finance (Bloomberg): ANZ removed from NY Fed list of FX counterparties in rare move",
+              "url": "https://ca.finance.yahoo.com/news/anz-removed-ny-fed-list-231542196.html"
+            },
+            {
+              "title": "Grafa: NY Fed removes ANZ from 21-bank FX list",
+              "url": "https://grafa.com/en/news/australia/ny-fed-removes-anz-from-21-bank-fx-list"
+            },
+            {
+              "title": "New York Fed: Policy on counterparties for market operations",
+              "url": "https://www.newyorkfed.org/markets/counterparties/policy-on-counterparties-for-market-operations"
+            }
+          ],
+          "when": "Effective 25 Nov; reported 26 Nov",
+          "more": [
+            {
+              "h": "What the reports say about Citi",
+              "p": "Citi is mentioned only as a bank that remains on the list. Reports say the New York Fed's updated roster has 21 global counterparties, including Citigroup and Barclays, with Commonwealth Bank the only Australian bank on it. ANZ was removed effective 25 November and the reports say no reason was given. I did not find any Citi statement or any report that Citi is affected, and I am not suggesting it is.\n\nThe detail of the ANZ story is in the Big four banks section. This item covers what the list means for a bank like Citi."
+            },
+            {
+              "h": "Why a global markets bank cares about this list",
+              "p": "The New York Fed's counterparty list is one of several lists central banks and governments use to decide whom to trade with. A bank on the list can be asked to quote prices for the central bank's FX transactions, which is both a source of business and a mark of credibility. The Fed's own policy states it is not obliged to deal with any counterparty and may stop at any time for any reason.\n\nFor global banks the list is just one of many approvals, along with other central banks, exchanges and clearing houses. The reputational point is that clients see who is approved."
+            },
+            {
+              "h": "Citi's position in Australia and Asia",
+              "p": "Citi sold its Australian consumer banking business to NAB, and what remains in Australia is institutional work: markets, trade and treasury services for companies and governments, and the ECM and advisory side. An earlier brief covered Citi's new ECM head, Barrenjoey co-founder Mark Bellofiore, joining from 2027. The common thread is that Citi's identity here is as a global-markets and corporate bank.\n\nFor your career, the contrast with Westpac is useful: Westpac is a full-service domestic bank with an institutional arm, while Citi is a network bank that moves money and risk across borders. Both employ FX and markets teams, but the clients differ."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi's Asia strategy is built on wealth from Hong Kong, after exits from consumer banking in 13 markets",
+          "d": "Citi announced in 2021 that it would exit consumer banking in 13 markets, including mainland China, and in October 2023 agreed to sell its onshore consumer wealth portfolio in China to HSBC Bank China while keeping its institutional business there. Citi's wealth head Andy Sieg has said the bank would grow wealth management in the Greater Bay Area and Asia from a Hong Kong base. These are older reports used as background, not news.",
+          "why": "If you later apply for Hong Kong roles, Citi's setup there, a wealth and institutional hub rather than a mass-market retail bank, shows how foreign banks position in Asia.",
+          "sources": [
+            {
+              "title": "Citi: Agreement to sell onshore consumer wealth portfolio in China (2023)",
+              "url": "https://www.citigroup.com/global/news/press-release/2023/citi-announces-agreement-to-sell-onshore-consumer-wealth-portfolio-in-china"
+            },
+            {
+              "title": "Malay Mail/AFP: Citigroup exits 13 global consumer banking markets including China (2021)",
+              "url": "https://www.malaymail.com/news/money---international/2021/04/15/citigroup-exits-13-global-consumer-banking-markets-including-china/1966795"
+            },
+            {
+              "title": "Yahoo Finance: Citi plans to grow Asia wealth business from Hong Kong base",
+              "url": "https://finance.yahoo.com/news/citi-c-plans-grow-asia-144300127.html"
+            },
+            {
+              "title": "Global Private Banker: Citigroup to leverage Hong Kong's finance hub status",
+              "url": "https://globalprivatebanker.net/citigroup-to-leverage-hong-kongs-finance-hub-status-to-grow-wealth-business-in-asia-greater-bay-area/"
+            }
+          ],
+          "when": "Background (2021–2023 reports)",
+          "more": [
+            {
+              "h": "The retreat from consumer banking",
+              "p": "According to AFP's 2021 report, Citigroup said it would exit consumer banking in 13 markets, including mainland China, and focus on wealth management. In October 2023, Citi announced an agreement to sell its onshore consumer wealth portfolio in China to HSBC Bank China, while keeping its institutional business in the country.\n\nThe Australian consumer sale to NAB sits in the same pattern, though I only saw a short reference to it in a search result and did not read the details. The pattern is a bank shedding mass-market retail where it lacks scale and keeping the businesses that serve companies and wealthy individuals."
+            },
+            {
+              "h": "Wealth from Hong Kong",
+              "p": "Reports from Yahoo Finance and Global Private Banker say Citi's global wealth head Andy Sieg named Hong Kong and Singapore as key wealth centres and said Citi would grow in the Greater Bay Area, the region around Hong Kong, Shenzhen and Guangzhou. These reports are not recent, so I am using them as a description of strategy and not as current data.\n\nA wealth hub serves clients who need an international base: mainland Chinese families investing offshore, regional business owners and expatriates. Hong Kong suits that role because of its legal system and free flow of capital."
+            },
+            {
+              "h": "Why a Westpac-bound graduate should know this",
+              "p": "Westpac also has a business and wealth division, and the client conversations are similar: succession, investing, borrowing against assets. Looking at how Citi has chosen to serve wealth clients from Hong Kong, and cut the rest, is a lesson in focus.\n\nIf you later apply for Hong Kong roles, expect the banks there to be organised by client segment, with private banking, institutional and wealth teams, not by branch network. I did not find new Citi Asia news this week, which is why this item is labelled as background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Wall Street rises on Monday, led by tech: the S&P 500 up 0.65% to 7,344.73, with Nvidia and the Huang hearing in focus",
+          "d": "CNBC's figures as reported have the Nasdaq up 1.45% at 24,479.21, the S&P 500 up 0.65% at 7,344.73 and the Dow up 48.79 points at 50,823.73, though early snapshots showed smaller gains. The Nasdaq still posted back-to-back monthly losses, and Nvidia chief Jensen Huang is due before Congress this week, with lawmakers asking whether chips were diverted to China. Reports differ on Nvidia's move, from about 1% higher to giving back most of Friday's gains.",
+          "why": "A tech-led rally into a Fed hike tests whether AI earnings can keep carrying US stocks, and what moves the Nasdaq moves Hong Kong and the ASX.",
+          "sources": [
+            {
+              "title": "CNBC: Stock market news for Nov. 30, 2026",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Eurasia Business News: Stock Market Today, November 30, 2026",
+              "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/"
+            },
+            {
+              "title": "investingLive: Americas FX news wrap 30 Nov",
+              "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+            }
+          ],
+          "when": "Mon 30 Nov (US time)",
+          "more": [
+            {
+              "h": "The close",
+              "p": "According to figures attributed to CNBC in my search results, the Nasdaq Composite closed up 1.45% at 24,479.21, the S&P 500 up 0.65% at 7,344.73 and the Dow Jones Industrial Average up 48.79 points, or 0.1%, at 50,823.73. Earlier snapshots in the same results showed smaller gains, with the Nasdaq about 0.8% higher, so the final numbers are better than the reports I first saw. I could not open the CNBC page to check, so treat the exact figures as reported, not confirmed.\n\nA headline in the investingLive wrap says AI stocks lifted the Nasdaq as the dollar and yields rose. Rising yields are a headwind for stocks, so the combination shows how much tech was carrying the index."
+            },
+            {
+              "h": "Nvidia and Washington",
+              "p": "The sources disagree on Nvidia. CNBC's account has the shares about 1% higher, while another report says Nvidia gave up most of Friday's gains, and one says it fell in premarket trading after closing Friday at $150.49. They are consistent on the background: Jensen Huang is due to testify before Congress this week, and lawmakers from both parties are asking how President Trump helped reinstate Huang and whether Nvidia's customers diverted chips to China. One report ties the scrutiny to claims that banned Blackwell chips turned up in Shanghai; I treat that as a claim in a single report.\n\nOne weekly note said Nvidia rallied almost 20% last week, its biggest weekly jump since 2023, after Huang's return as CEO. A separate weekly preview claimed a 31.5% one-day jump, which conflicts with other reports and which I discount."
+            },
+            {
+              "h": "Why this matters beyond the US",
+              "p": "Nvidia's chips connect the stories in today's brief. Chinese chip stocks surged on Friday partly on policy support for domestic chipmakers, and US scrutiny of chip exports to China is a risk to that story. Asian markets follow the Nasdaq closely, which is why the Hang Seng Tech index is sensitive to US AI sentiment.\n\nThe Nasdaq has posted back-to-back monthly losses even after Monday's gain, according to the reports, so the November story is a volatile month that ended on an up day."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next verified events are Huang's testimony, which reports say is this week, and the US jobs report on Friday 4 December. Brent near US$96 and gold near US$3,638 appear in one report, which I have not cross-checked, so I don't rely on them. The Fed's decision is on Wednesday 9 December, covered in the next item."
+            }
+          ]
+        },
+        {
+          "h": "The week the Fed decides: November ISM today, jobs on Friday, and a December hike priced at roughly 92–98%",
+          "d": "The Fed meets on 8–9 December, and sources put the odds of a quarter-point hike at about 92% to 98%, with Chair Kevin Warsh's Fed having raised rates in September for the first time since 2023. November ISM manufacturing is due Tuesday 1 December with a consensus near 55.0 in one preview, though sources conflict on the prior reading. Regional surveys softened: the Dallas Fed index fell to 6.8 from 13.4 against a 10.2 forecast.",
+          "why": "The Fed's path sets the US dollar and global bond yields, which feed straight into the Australian dollar and the RBA's thinking on 8 December.",
+          "sources": [
+            {
+              "title": "Kalkine: How the Warsh Fed's rate-hiking cycle is shaping market bets into December",
+              "url": "https://kalkine.com/news/general-news/how-the-warsh-feds-rate-hiking-cycle-is-shaping-market-bets-into-december"
+            },
+            {
+              "title": "Kalkine: What to watch next week: ISM data, payrolls, Huang testimony and the Fed countdown",
+              "url": "https://kalkine.com/news/general-news/what-to-watch-next-week-ism-data-payrolls-huang-testimony-and-the-fed-countdown"
+            },
+            {
+              "title": "CommBank newsroom: RBA pause increasingly likely after November's split vote",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+            },
+            {
+              "title": "Regards of Wall Street: December 2026 Fed meeting, date, time and hike odds",
+              "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+            }
+          ],
+          "when": "Fed 9 Dec; ISM Tue 1 Dec",
+          "more": [
+            {
+              "h": "Where the Fed stands",
+              "p": "Search results describe a Fed led by Chair Kevin Warsh that raised rates in September for the first time since 2023. The FOMC meets on 8 and 9 December, with the decision on 9 December. Futures-based pricing reported across sources runs from about 92% to about 98% for a quarter-point hike, and one source says Governor Waller floated a half-point option, while another says he would still support a hike and warned that a move too small could hurt credibility. That difference is a reminder to check the original speech before leaning on a summary.\n\nA rate hike by the Fed raises borrowing costs across the world, because US rates anchor global bond markets. The Fed is the main reason the RBA cannot ignore overseas conditions."
+            },
+            {
+              "h": "The data this week",
+              "p": "The Institute for Supply Management (ISM) manufacturing survey for November is due on Tuesday 1 December. A preview lists a consensus near 55.0, but sources conflict on whether the October reading was 55.5, so I would wait for the actual release. Like China's PMI, ISM above 50 means expansion.\n\nRegional surveys have been softer: the Dallas Fed index fell to 6.8 from 13.4, below the 10.2 forecast, while the Richmond Fed index rebounded to 3 in November, per the summary. The US jobs report on Friday 4 December has a consensus of about 90,000, per the earlier brief."
+            },
+            {
+              "h": "What it means for Westpac and the RBA",
+              "p": "The RBA decides on Tuesday 8 December, a day before the Fed. CommBank's economists expect a hold at 4.85%, and say February could still be live if inflation stays strong, according to the AAP piece. A hot US jobs number on Friday would raise global yields and could push the Australian dollar lower, which raises import costs and complicates the RBA's job.\n\nFor Westpac, global rates affect the bank's wholesale funding costs, which are what it pays to borrow from investors. Banks set lending rates partly off those costs, so a higher-for-longer world is an issue for margins as well as for customers."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "PMI (purchasing managers' index)",
+      "text": "A monthly survey of factory or service managers asking if output, orders and prices rose or fell versus the previous month. A reading of 50 means no change, above 50 means expansion and below 50 means contraction. China's official manufacturing PMI for November was 49.4, up 0.1 point from October."
+    },
+    {
+      "term": "FX counterparty",
+      "text": "A bank a central bank is willing to trade foreign exchange with. The New York Fed keeps a list, says it is not obliged to deal with anyone on it and can stop at any time, and has just removed ANZ, leaving 21 banks."
+    },
+    {
+      "term": "Bookbuild",
+      "text": "The process in which the banks running a share sale collect investor orders at different prices and use that 'book' to set price and size. ASIC's chair has said lead managers should have a reasonable basis for any claims about demand and should keep records of the bookbuild."
+    },
+    {
+      "term": "Requisitioned resolution",
+      "text": "An item that shareholders meeting a legal threshold can force onto a company's AGM agenda. A Kalkine report says Westpac received requisitioned resolutions for its 16 December meeting, which I could not confirm in Westpac's notice."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-01-q1",
+      "type": "mc",
+      "q": "At its November meeting the RBA board voted to raise the cash rate to 4.85%. What was the vote?",
+      "options": [
+        "9-0 in favour",
+        "6-3 in favour, with three preferring to hold",
+        "5-4 in favour",
+        "The decision was unanimous to hold"
+      ],
+      "answer": 1,
+      "explain": "Minutes showed six members voted for a 25 basis point rise to 4.85% and three preferred to leave rates unchanged, which is why February is described as a live meeting even though a hold is expected on 8 December.",
+      "from": "Monday · Regulation",
+      "topic": "regulation"
+    },
+    {
+      "id": "2026-12-01-q2",
+      "type": "mc",
+      "q": "China's official manufacturing PMI for November was 49.4. What does a reading below 50 indicate?",
+      "options": [
+        "Factory activity is expanding strongly",
+        "Prices are falling by 0.6% a year",
+        "More surveyed managers report weaker conditions than stronger ones, so activity is contracting slightly",
+        "The survey was not completed"
+      ],
+      "answer": 2,
+      "explain": "A PMI of 50 is the no-change line. Below 50 means a contraction on balance, and 49.4 is a small one, an improvement on October's 49.3.",
+      "from": "Today · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-01-q3",
+      "type": "mc",
+      "q": "Which statement matches the reports on the New York Fed's removal of ANZ from its FX counterparty list?",
+      "options": [
+        "The Fed said ANZ had failed a stress test",
+        "CBA is the only Australian bank left on the 21-bank list, and the Fed gave no reason",
+        "All four major Australian banks were removed",
+        "ANZ was removed in 2023 alongside Credit Suisse"
+      ],
+      "answer": 1,
+      "explain": "Reports say ANZ was removed effective 25 November, leaving 21 banks, with Commonwealth Bank the only Australian lender; the Fed gave no reason, and it is the first removal since Credit Suisse in September 2023.",
+      "from": "Today · Big four banks",
+      "topic": "banks"
+    },
+    {
+      "id": "2026-12-01-q4",
+      "type": "mc",
+      "q": "What is the 'national team' in Chinese stock markets?",
+      "options": [
+        "State-backed funds and institutions that buy shares to calm falling markets",
+        "The Chinese national football squad's sponsors",
+        "A group of foreign banks licensed to trade A-shares",
+        "The three largest brokers on the Hang Seng"
+      ],
+      "answer": 0,
+      "explain": "The 'national team' is the informal name for state-backed funds that buy shares in a downturn. Friday's State Council meeting urged them to play a bigger role, and chip stocks jumped.",
+      "from": "Monday · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-01-q5",
+      "type": "written",
+      "q": "In about 100 words: Cotality's data say capital-city home values have fallen 8.1% in seven months, while the RBA cash rate is 4.85%. Explain how this could affect a Westpac mortgage customer and Westpac itself, and say what Wednesday's GDP release could change.",
+      "topic": "westpac"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "中国"
+      },
+      {
+        "t": "公布",
+        "py": "gōngbù"
+      },
+      {
+        "t": "了"
+      },
+      {
+        "t": "十一月"
+      },
+      {
+        "t": "的"
+      },
+      {
+        "t": "数据",
+        "py": "shùjù"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "制造业",
+        "py": "zhìzàoyè"
+      },
+      {
+        "t": "指数"
+      },
+      {
+        "t": "回升",
+        "py": "huíshēng"
+      },
+      {
+        "t": "到"
+      },
+      {
+        "t": "49.4"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "China announced the November data: the manufacturing index has recovered to 49.4.",
+    "original": {
+      "title": "新浪财经: 国家统计局：11月份制造业PMI为49.4% 制造业景气水平略有回升",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkannmn8076781.shtml"
+    },
+    "words": [
+      {
+        "hz": "公布",
+        "py": "gōngbù",
+        "en": "to announce, publish"
+      },
+      {
+        "hz": "数据",
+        "py": "shùjù",
+        "en": "data"
+      },
+      {
+        "hz": "制造业",
+        "py": "zhìzàoyè",
+        "en": "manufacturing"
+      },
+      {
+        "hz": "回升",
+        "py": "huíshēng",
+        "en": "to pick up, recover"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "The ASX 200 closed Monday 95.4 points higher at 8,929, up about 1.08% from Friday's 8,833.6 (Market Index evening wrap, as summarised in search results; the two figures reconcile). On Wall Street, figures attributed to CNBC have the Nasdaq up 1.45% to 24,479.21, the S&P 500 up 0.65% to 7,344.73 and the Dow up 48.79 points to 50,823.73, though earlier snapshots showed smaller gains. The Hang Seng opened 113 points higher at 22,808 (The Standard); I found no verified Hong Kong close. China's official manufacturing PMI was 49.4 (NBS, 30 Nov).",
+    "forWestpac": "I have no verified Monday close for Westpac, so none is quoted; a search result showed a quote near A$36.11 but its page was stale. A search summary said every bank was higher at midday, which I could not confirm for the close. Dates that are verified: GDP Wednesday 2 December, US jobs Friday 4 December, RBA 2:30pm Tuesday 8 December, Fed decision 9 December, Westpac AGM 16 December and dividend payment 21 December. Cotality's October data show national home values down 2.8% on the year.",
+    "extras": [
+      {
+        "name": "ASX 200",
+        "sub": "30 Nov close; Friday 27 Nov was 8,833.6 (Market Index via search summary)",
+        "value": "8,929",
+        "change": "+1.08%"
+      },
+      {
+        "name": "RBA cash rate",
+        "sub": "After the November rise (6-3 vote). Next decision 8 Dec; CommBank expects a hold, and the RBA's November forecasts assume about 35 basis points of rises by mid-2027. No verified Australian 10-year yield, so none shown.",
+        "value": "4.85%"
+      },
+      {
+        "name": "China manufacturing PMI (Nov)",
+        "sub": "NBS official, released 30 Nov; October was 49.3; production index 50.5",
+        "value": "49.4",
+        "change": "+0.1 pt"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "30 Nov close as attributed to CNBC in search results; Nasdaq +1.45% to 24,479.21",
+        "value": "7,344.73",
+        "change": "+0.65%"
+      },
+      {
+        "name": "Hang Seng (open)",
+        "sub": "30 Nov opening level (The Standard); Friday close 22,694.77; no verified close",
+        "value": "22,808",
+        "change": "+0.5%"
+      },
+      {
+        "name": "Fed December hike odds",
+        "sub": "Reported range across sources, about 92% to 98%; decision 9 Dec",
+        "value": "92–98%"
+      }
+    ]
+  }
+}
