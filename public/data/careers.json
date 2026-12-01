@@ -1,18 +1,18 @@
 {
- "checked": "2026-11-24T00:00:00Z",
+ "checked": "2026-12-01T00:00:00Z",
  "soon": [
   {
-   "name": "Citi Wealth (Citigold) Summer Analyst, Hong Kong 2027",
-   "sub": "Search results show a 30 Nov 2026 close, but the Citi page could not be opened to confirm. Listing targets penultimate-year students (graduating Dec 2027 to Jun 2028), so check eligibility",
-   "closes": "2026-11-30",
+   "name": "Standard Chartered Hong Kong 2027 graduate programmes (Wealth & Retail, Transaction Services, Treasury)",
+   "sub": "Search results of the official postings show a 31 Dec 2026 close and July 2027 start. Pages could not be opened to confirm. Final-year students graduating by July 2027 are targeted, so check eligibility and work rights",
+   "closes": "2026-12-31",
    "confirmed": false,
-   "url": "https://jobs.citi.com/job/hong-kong/wealth-citigold-summer-analyst-hong-kong-2027/287/99664839024"
+   "url": "https://jobs.standardchartered.com/job/Wealth-&-Retail-Banking-Graduate-Hong-Kong-2027/63827-en_GB/"
   }
  ],
  "watch": [
   {
    "name": "Westpac graduate program",
-   "sub": "You start early 2027",
+   "sub": "You start early 2027. 2027 applications closed; 2028 round likely opens around July 2027 (inference from the usual pattern)",
    "status": "Joined"
   },
   {
@@ -32,23 +32,28 @@
   },
   {
    "name": "Citi Hong Kong analyst programs",
-   "sub": "IB, capital markets and private bank summer analyst closed 30 Oct. Markets full-time analyst 2027 posting seen, no deadline found",
+   "sub": "Citigold summer analyst closed 30 Nov and IB, capital markets and private bank closed 30 Oct; no extension found. Markets Sales and Trading summer analyst 2027 listing seen, no deadline found (rolling review). Penultimate-year targeting",
    "status": "Open"
   },
   {
    "name": "HSBC Hong Kong graduate programmes",
-   "sub": "2027 intake, July 2027 start, work-rights required. Closed 31 Oct",
+   "sub": "2027 intake, July 2027 start. Posted close 31 Oct 2026; rolling basis, so check whether any roles remain",
    "status": "Closed"
   },
   {
    "name": "Standard Chartered Hong Kong",
-   "sub": "Graduate roles mainly follow a summer internship; no 2027 dates found",
-   "status": "Not announced"
+   "sub": "2027 graduate programmes open, close 31 Dec 2026 (see Closing soon)",
+   "status": "Open"
   },
   {
    "name": "BOCHK management trainee",
    "sub": "No 2027 listing found",
    "status": "Not announced"
+  },
+  {
+   "name": "BNP Paribas APAC graduate programme, Hong Kong",
+   "sub": "2027 Wealth Management and Investment Services, July 2027 start, two years. Closing date not found",
+   "status": "Open"
   }
  ],
  "events": []
