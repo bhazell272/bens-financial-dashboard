@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T22:45:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 44,
+  "top": [
+    {
+      "h": "Bullock calls October inflation 'uncomfortably high' and warns house prices are falling faster than the RBA expected, a week before the 8 December decision",
+      "d": "In a speech on Tuesday the RBA governor said inflation looks baked in for about nine months and that unemployment may need to rise, while markets are reported to price a hold next Tuesday."
+    },
+    {
+      "h": "GDP today at 11:30am Sydney: previews expect 0.4% to 0.6% growth for the September quarter, with Westpac reported higher",
+      "d": "The figure is released after this brief was published, so there is no result here; the preview shows why it matters for the RBA's 8 December meeting and February."
+    },
+    {
+      "h": "China's property developers surge as Hong Kong tech falls: Sunac closes up more than 15% and the Hang Seng ends a three-day rally at 22,800.89",
+      "d": "Bloomberg said there was no clear catalyst, with traders pointing to hopes of support, a rotation out of tech and narrowing sales declines."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Westpac's economists sit above the pack on today's GDP: the forecasts range from 0.4% to 0.8% for the September quarter",
+          "d": "Australia's September-quarter GDP is released at 11:30am Sydney time today, after this brief was published. Previews cluster around 0.4% to 0.6% growth for the quarter and 2.0% to 2.3% for the year, with CBA at 0.6% and 2.3%. One preview summary has Westpac higher at 0.8% for the quarter and 2.5% for the year, though Westpac's own November note still shows its earlier 0.5% and 2.3% call, so I could not confirm which is its final number.",
+          "why": "Westpac is both a forecaster and a lender, and today's number shapes how hard the RBA leans on 8 December, which sets the mortgage rate its customers pay.",
+          "sources": [
+            {
+              "title": "Westpac IQ: Business Indicators, September Quarter 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/australian-business-indicators-survey-Q3-2026"
+            },
+            {
+              "title": "Westpac IQ: Westpac Nowcast Q3 2026, first estimate",
+              "url": "https://www.westpaciq.com.au/economics/2026/09/westpac-nowcast-bulletin-september-2026"
+            },
+            {
+              "title": "ABC News live blog, 2 December: GDP update awaited",
+              "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+            },
+            {
+              "title": "Savings.com.au: Economy tipped to grow amid economic headwinds",
+              "url": "https://www.savings.com.au/news/gdp-to-show-economy-is-growing-so-why-does-it-feel-like-a-recession"
+            }
+          ],
+          "when": "Release today, Wed 2 Dec, 11:30am Sydney",
+          "mention": "Ask which GDP number the bank's economists are most worried about getting wrong, and how they build a nowcast.",
+          "more": [
+            {
+              "h": "What GDP is and why this release matters",
+              "p": "Gross domestic product (GDP) is the value of everything the economy produces in a period. The Australian Bureau of Statistics publishes it quarterly in the national accounts, and the September-quarter figure lands today at 11:30am Sydney time. This brief was published before that release, so there is no result here, only what economists expected.\n\nIt matters more than usual because the RBA meets on Tuesday 8 December, and the cash rate is 4.85% after the November rise. A strong growth figure gives the board a reason to keep pressure on; a weak one strengthens the case that rates are already biting."
+            },
+            {
+              "h": "The forecasts, and where Westpac sits",
+              "p": "The previews I found put growth for the quarter at roughly 0.4% to 0.6%, with annual growth around 2.0% to 2.3%. Commonwealth Bank's economists expect 0.6% for the quarter and 2.3% for the year, per coverage of its preview.\n\nWestpac is reported to be higher. One preview summary says Westpac now expects 0.8% for the quarter and 2.5% for the year, helped by a 1.5% rise in domestic demand (spending by households, businesses and governments inside Australia, before trade). Its own November business-indicators note, however, describes the data as consistent with its Q3 preview 'with slight upside' to a 0.5% and 2.3% call, and its nowcast bulletins put the quarter near 0.6% in September and 0.5% in October. A nowcast is a model estimate of a figure before it is published, built from the partial data that arrives earlier. I could not reconcile these, so treat the 0.8% as unverified and the 0.5% to 0.8% span as the honest range for Westpac."
+            },
+            {
+              "h": "What is driving the numbers",
+              "p": "The common theme in the previews is business investment, especially spending linked to AI and data centres, which is lifting the headline while households stay cautious. Westpac's September RBA note, as summarised in search results, points to an investment pipeline in data centres and the renewable power that feeds them.\n\nThere is a catch. A lot of that equipment is imported, and imports subtract from GDP in the accounts. Westpac's Q2 preview made this point about EVs, data-centre equipment and aircraft. So a big investment number does not translate one-for-one into growth, which is part of why forecasts differ so widely. NAB's Jessie Cameron, per one preview, called the data potentially backward-looking given a slowdown late in the year."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Today's headline growth rate, the annual rate, and the split between domestic demand and net exports are the numbers to compare against the ranges above. Then the RBA decision at 2:30pm on Tuesday 8 December, after Governor Bullock's Tuesday speech called inflation uncomfortably high (see Regulation). A result above 0.6% would make the 'stay restrictive' message easier; one near 0.4% would feed the argument that the housing downturn and rate rises are already slowing things."
+            }
+          ]
+        },
+        {
+          "h": "Westpac shares rise 0.9% as all four big banks gain on Tuesday: a rally set against falling house prices and a flat FY26 profit",
+          "d": "The ASX 200 closed 69.2 points higher at 8,998.2 on Tuesday, with all 11 sectors up. Per the ABC's market blog, NAB gained 1%, Westpac 0.9%, CBA 0.7% and ANZ 0.6%, and another report says CBA is at its highest since 12 August. Westpac's FY26 result on 2 November showed statutory profit of $6.8bn, down 1%, and $7.0bn excluding notable items, flat on the year.",
+          "why": "Bank shares are rising while housing, their main asset, is falling, so the market is betting that rate rises protect margins by more than falling prices hurt credit quality.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 1 December",
+              "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
+            },
+            {
+              "title": "Market Index: ASX 200 live today, Tuesday 1 December",
+              "url": "https://marketindex.com.au/news/asx-200-live-today-tuesday-1st-december"
+            },
+            {
+              "title": "Westpac: FY26 results media release, 2 November",
+              "url": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/2-november/"
+            },
+            {
+              "title": "Canberra Times: Banks' profit falls in uncertain economic environment",
+              "url": "https://www.canberratimes.com.au/story/9383968/banks-profit-falls-in-uncertain-economic-environment/"
+            }
+          ],
+          "when": "Tue 1 Dec close",
+          "more": [
+            {
+              "h": "What happened on Tuesday",
+              "p": "The ASX 200 added 69.2 points to close at 8,998.2, which fits Monday's 8,929 close in the previous brief. All 11 sectors finished higher. Among the big four, the ABC blog (as summarised in search results) had NAB up 1%, Westpac up 0.9%, Commonwealth Bank up 0.7% and ANZ up 0.6%. Market Index's live page adds that every bank in the sector is up over the past week and CBA is at its highest since 12 August. I have no verified Westpac closing price, so none is quoted."
+            },
+            {
+              "h": "Why banks can rise when house prices fall",
+              "p": "A bank earns its money mainly from net interest margin, the gap between what it charges on loans and pays on deposits. Higher interest rates have tended to help margins, as long as borrowers keep paying. The risk on the other side is credit losses, which rise if unemployment climbs and families cannot meet repayments on homes worth less than they paid.\n\nSo the market is weighing two forces. The RBA's rate rises (the cash rate is 4.85%) support earnings, while record-pace housing falls, discussed in Monday's brief, threaten the loan book later. Tuesday's bank gains suggest investors think the first force is winning for now, helped by the idea that a hold is likely on 8 December."
+            },
+            {
+              "h": "Westpac's own numbers",
+              "p": "Westpac's FY26 result, announced on 2 November, reported statutory net profit of $6.8bn, down 1% on FY25, and $7.0bn excluding notable items, flat on the year. Net interest income rose about 1% to $19.7bn, and CEO Anthony Miller called the result solid, per the Canberra Times. 'Notable items' are one-off gains or costs that the bank strips out to show underlying performance, and graduates will hear the term constantly.\n\nTwo dates are fixed for shareholders: the annual general meeting at 10am Sydney time on Wednesday 16 December, and the 77c fully franked dividend paid on 21 December, both covered in earlier briefs."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "A one-day move says little. The bullish case is margin support and resilient arrears so far; the bearish case is that bank valuations have run ahead of an economy where the RBA governor is warning about both inflation and a housing downturn. Today's GDP and the 8 December decision are the next tests, and Westpac's AGM follows on the 16th."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Banks reportedly move to end foreclosures without owner contact: what the Banking Code change would cover, and who held back",
+          "d": "Capital Brief reports that the big four banks, after being questioned at a House of Representatives economics committee inquiry, have signalled they will change the Banking Code of Practice so that distressed borrowers cannot lose a home without being personally told. Its headline says all four agreed, but its own text says ANZ, Westpac and NAB were open while CBA's Matt Comyn held back, so I treat the 'all four' framing as unconfirmed. What is new since Monday's brief on the committee hearings is a concrete industry response.",
+          "why": "Westpac is one of the banks said to be open to the change, and a code obligation would alter how its collections teams handle the hardest mortgage cases as arrears rise.",
+          "sources": [
+            {
+              "title": "Capital Brief: Major banks agree to end foreclosure without owner contact",
+              "url": "https://www.capitalbrief.com/article/major-banks-agree-to-end-foreclosure-without-owner-contact-0e72274c-f6bf-4f5f-b206-84f9f4b01e98/",
+              "paywalled": true
+            }
+          ],
+          "when": "Reported this week; hearing earlier in November",
+          "more": [
+            {
+              "h": "What was asked and what was reported",
+              "p": "At the House of Representatives Standing Committee on Economics inquiry into the major banks, Ed Husic asked all four bank CEOs whether they would support requiring court papers to be served in person on distressed mortgage borrowers. The concern was that a bank could take legal steps toward foreclosure (taking and selling the property when the loan is not repaid) without the owner knowing a case was running.\n\nCapital Brief's report, which I could only see via search results and is the sole source, says ANZ, Westpac and NAB were open to changing the Australian Banking Association's Banking Code of Practice, while Commonwealth Bank's Matt Comyn was the only one to hold back. The headline says all four banks agreed, which does not match that body text. Until another outlet or the ABA confirms, treat the detail as single-source."
+            },
+            {
+              "h": "What the Banking Code is",
+              "p": "The Banking Code of Practice is a voluntary industry code written by the Australian Banking Association. Banks that sign up promise to meet its standards on things like dealing with customers in financial difficulty. It is monitored by an independent Banking Code Compliance Committee, and ASIC consulted in 2023 on changes proposed after an independent review of the code.\n\nThe report says the proposed update would cover about 90% of Australian mortgages and would be contractually enforceable, meaning a customer could rely on it as part of their loan contract. It would not reach the roughly 5% of loans held by customer-owned banks or the roughly 5% held by non-bank lenders, which have separate codes."
+            },
+            {
+              "h": "Why it matters now",
+              "p": "Foreclosure is normally a last resort and, according to an ABA factsheet, can take 18 months to two years. But with five RBA rises in 2026, house prices falling and arrears likely to climb, more borrowers will reach that stage than in recent years. The reputational risk for a bank is a case where an owner learns about a sale after the fact.\n\nFor a Westpac graduate, this is a concrete example of how conduct expectations are set: a parliamentary hearing, a pointed question, then an industry code change, usually before any law is passed. Monday's brief covered the committee calling CBA and NAB executives; the new element is the response on this specific practice."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether the ABA publishes the actual code wording and a start date, whether CBA confirms its position, and whether the committee's report makes this a formal recommendation. I did not find a date for any of these."
+            }
+          ]
+        },
+        {
+          "h": "Five rate rises in, household spending grew only 0.1% in October: how the big four are passing on the 4.85% cash rate",
+          "d": "NAB's economists said October household spending rose 0.1%, stronger than they had forecast but weaker than the wider market expected, according to ABC's markets blog on Monday. After the RBA's fifth rise of 2026 took the cash rate to 4.85%, CBA, NAB, Westpac and ANZ all said they would pass the 0.25 percentage point increase on to variable home loan rates, with ANZ's effective 13 November.",
+          "why": "Spending is the other side of the bank earnings story: if households stop spending to meet repayments, retail, business lending and eventually credit quality all weaken.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 30 November: household spending slows",
+              "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+            },
+            {
+              "title": "Savings.com.au: Cash rate hits 4.85%: CBA, NAB, Westpac and ANZ responses",
+              "url": "https://www.savings.com.au/news/rba-hikes-again-here-s-how-the-big-four-responded"
+            }
+          ],
+          "when": "Spending data Mon 30 Nov; pass-through early to mid November",
+          "more": [
+            {
+              "h": "The pass-through",
+              "p": "Each time the RBA raises the cash rate, banks decide whether to lift their own variable mortgage rates by the same amount. 'Pass-through' is that decision. After the November rise to 4.85%, Savings.com.au's roundup says all four of CBA, NAB, Westpac and ANZ said they would pass on the full 0.25 percentage point to variable home loans, with ANZ's change taking effect on 13 November. I did not see the exact effective dates for the other three.\n\nFor a borrower, a quarter-point rise on a large loan adds a noticeable amount a month. Across five rises in 2026 the cumulative effect is large, which is the channel through which the RBA expects higher rates to slow spending."
+            },
+            {
+              "h": "What the spending data show",
+              "p": "The October household spending figure, which the ABC's blog attributes to NAB's economists, was a 0.1% rise, described as stronger than NAB forecast but below the broader market's expectation. So it is mixed rather than clear weakness. The headline on that blog, 'household spending slows as budgets feel pain of five rate rises', gives the journalist's framing, not a measured conclusion.\n\nA single month is noisy, because it moves with shopping events, prices and weather. Economists look at the trend over several months, and at whether spending is falling in real terms after inflation. With headline inflation at 4.9% in October, a 0.1% rise in spending in dollars would be a fall in the volume of goods bought."
+            },
+            {
+              "h": "Why banks care",
+              "p": "Banks make money when households borrow and repay. Falling spending first hits retailers and small businesses, which borrow from the same banks, and later shows up in arrears (late payments). A bank can watch this early through its customers' card and account data, which is part of why bank economists' commentary is read closely.\n\nThe tension is that higher rates both support margins and strain borrowers. Westpac and its peers therefore watch two numbers together: the cash rate and the unemployment rate. Rising unemployment is what turns stress into losses."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Today's GDP release, the RBA decision on Tuesday 8 December, and December-quarter retail and spending data in the new year. Bullock's Tuesday remark that unemployment may need to rise to bring inflation down (see Regulation) is the risk that matters most for bank loan books."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Bullock calls October inflation 'uncomfortably high' and flags a bigger housing fall than the RBA expected, a week before the 8 December decision",
+          "d": "In a speech on Tuesday, RBA Governor Michele Bullock said October's inflation was uncomfortably high and that reasonably high inflation looks baked in for roughly the next nine months, according to coverage of the speech. She also said some businesses seem willing to accept inflation above the 2-3% target, that unemployment may need to rise, and that house price falls have been larger than the RBA expected. Markets are reported to fully price a hold on 8 December. What is new since Monday's brief is the housing-risk warning and the unemployment comment.",
+          "why": "The governor is telling markets that a hold next week is not a pivot, and that the downside risk she is watching is the housing market.",
+          "sources": [
+            {
+              "title": "ABC News: RBA governor warns inflation remains too high and flags risks from housing downturn",
+              "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+            },
+            {
+              "title": "RBA: Statement on Monetary Policy, November 2026, economic conditions",
+              "url": "https://www.rba.gov.au/publications/smp/2026/nov/economic-conditions.html"
+            }
+          ],
+          "when": "Tue 1 Dec",
+          "mention": "Ask how the economics team reads the governor's 'baked in for nine months' comment against the February meeting.",
+          "more": [
+            {
+              "h": "What she said",
+              "p": "I could not open the speech text or the full ABC article, so this rests on the ABC headline and search summaries of Tuesday's coverage. Those agree on the core: Bullock described October's inflation figures as uncomfortably high, said price pressures were not easing as fast as the RBA wants, and said reasonably high inflation appeared baked in for roughly the next nine months. She also said some businesses seem willing to accept inflation above the 2-3% target, which can make it harder to bring down, and that policy is restrictive without signalling any easing.\n\nTwo remarks stand out. She said unemployment may need to rise further to bring inflation back to target while adding that the RBA does not want people to lose their jobs unnecessarily. And she flagged that falling house prices had been larger than the RBA expected, which she described as a risk."
+            },
+            {
+              "h": "The numbers behind it",
+              "p": "October's monthly CPI, reported in last Thursday's brief, showed headline inflation at 4.9% and the trimmed mean at 3.8%. The trimmed mean throws out the biggest price rises and falls to show the underlying trend, and it is the measure the RBA watches most closely. Some outlets in my searches gave a different headline figure, so I rely on the 4.9% and 3.8% already verified from the ABS release.\n\nThe cash rate is 4.85% after the November rise, which was a 6-3 vote. The RBA's November Statement on Monetary Policy, its quarterly forecast document, says GDP growth has slowed this year to a little below its potential rate while inflation stays persistently high. That is the awkward mix: growth is soft, prices are not."
+            },
+            {
+              "h": "Why the housing comment matters",
+              "p": "Rate rises work partly through housing. Higher repayments reduce what buyers can borrow, prices fall, and households feel poorer and spend less. That is intended, up to a point. If prices fall faster than the RBA planned, the squeeze on households and the risk to banks' mortgage books is larger than modelled.\n\nIt also links to Westpac directly. Capital-city values are down 4.8% on the year to October by Cotality's measure, and CBA's economists now forecast a peak-to-trough national fall of about 14%, per CBA's newsroom. A governor who flags housing risk is signalling that she sees a limit to how far rates can go."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "The hawkish reading is that 'baked in for nine months' keeps a hike on the table for February. The dovish reading is that the unemployment and housing comments show the RBA wants an excuse to stop. Today's GDP release is the next input, then the decision at 2:30pm on Tuesday 8 December. The December-quarter CPI, due in the new year (I have not verified the date), is the data point most likely to decide February."
+            }
+          ]
+        },
+        {
+          "h": "GDP preview: what is expected today, and why a strong print would make 8 December harder for the RBA",
+          "d": "Previews put September-quarter growth at about 0.4% to 0.6% and annual growth at about 2.0% to 2.3%, driven by AI-linked business investment while households stay cautious. The ABS release is at 11:30am Sydney time today, after this brief was published, so this is a preview only. The RBA decides on Tuesday 8 December at 2:30pm.",
+          "why": "GDP is the RBA's best read on whether five rate rises have slowed the economy enough, so a surprise either way changes the odds for February more than for next week.",
+          "sources": [
+            {
+              "title": "Savings.com.au: Economy tipped to grow amid economic headwinds",
+              "url": "https://www.savings.com.au/news/gdp-to-show-economy-is-growing-so-why-does-it-feel-like-a-recession"
+            },
+            {
+              "title": "ABC News live blog, 2 December: GDP update awaited",
+              "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+            },
+            {
+              "title": "News24: Australian economy set to grow on AI boom as economists warn recession risks loom",
+              "url": "https://www.news24.com.au/latest/australian-economy-set-to-grow-on-ai-boom-as-economists-warn-recession-risks-loom/news-story/93006f6d4eff546bf23e98202e81fdd8?nk=6f99b30a280442d0145291f6a5510606-1796151879"
+            },
+            {
+              "title": "RBA: Statement on Monetary Policy, November 2026",
+              "url": "https://www.rba.gov.au/publications/smp/2026/nov/economic-conditions.html"
+            }
+          ],
+          "when": "Release today, Wed 2 Dec, 11:30am Sydney",
+          "more": [
+            {
+              "h": "What the release is",
+              "p": "The national accounts for the September quarter are published by the Australian Bureau of Statistics. Headline GDP growth is shown as a quarterly change and as a change over the year. Underneath sit the pieces economists really read: household consumption, business investment, government spending and net exports (exports minus imports). This brief went out before the release, so no result appears here."
+            },
+            {
+              "h": "What economists expect",
+              "p": "Preview coverage I found has quarterly growth between 0.4% and 0.6% and annual growth between 2.0% and 2.3%, with the CBA economists at 0.6% and 2.3%. Household spending is seen as resilient in the quarter, around 0.8% in one preview, while the main story is business investment tied to AI, data centres and the electricity networks that serve them. Westpac's economists are reported to be higher than the pack (see Westpac).\n\nThe previews also warn the figure is old. NAB's Jessie Cameron, per one summary, said it could be outdated given a slowdown in the final quarter of the year, and CBA's Belinda Allen said consumers were cautious ahead of Black Friday and public demand is slowing."
+            },
+            {
+              "h": "How it connects to the RBA",
+              "p": "The RBA's November forecasts, published in the Statement on Monetary Policy, have growth running a little below potential while inflation is persistently high. A strong GDP number would challenge the idea that rates have done enough. A weak one would support the 6-3 minority who preferred to hold in November.\n\nBut next week looks settled: Bullock's speech on Tuesday called inflation uncomfortably high yet markets are reported to price a hold on 8 December. GDP therefore matters more for February, when the December-quarter CPI will be known (date not verified)."
+            },
+            {
+              "h": "Reading the number like an economist",
+              "p": "Three habits help. First, compare the result with the forecast range, not with last quarter, because markets move on surprises. Second, look at domestic demand rather than GDP alone, since imported investment goods can pull GDP down even when spending is strong. Third, remember revisions: the ABS often revises earlier quarters, which can change the story in the same release."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "ASIC warns that AI bots are phoning Australians about superannuation and financial advice",
+          "d": "ASIC issued a media release on 1 December warning Australians about AI-driven calls on superannuation and financial advice, saying they raise the risk of harm. A separate article describes 'free super health check' calls from bots that collect personal details for advice firms, and says lead generators can keep 80 to 100 per cent of a customer's first-year advice fees, according to APRA. I could not open the ASIC release itself, so details are from search summaries.",
+          "why": "Super is the biggest asset most graduates will own after a home, and the people most at risk are those who are talked into switching funds or products by an automated caller.",
+          "sources": [
+            {
+              "title": "ASIC newsroom (release 26-297MR, 1 December)",
+              "url": "https://www.asic.gov.au/newsroom/search"
+            },
+            {
+              "title": "Your Life Choices: Got a call about your super? Experts warn of a costly hidden catch",
+              "url": "https://www.yourlifechoices.com.au/finance/got-a-call-about-your-super-experts-warn-of-a-costly-hidden-catch/"
+            },
+            {
+              "title": "ASIC: 26-029MR review of advice licensees that use lead generation services",
+              "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-029mr-asic-commences-new-review-of-advice-licensees-that-use-lead-generation-services/"
+            }
+          ],
+          "when": "ASIC release 1 Dec",
+          "more": [
+            {
+              "h": "What ASIC said and what I could verify",
+              "p": "A search of ASIC's newsroom showed release 26-297MR, dated 1 December 2026, titled as a warning to Australians about AI bots calling to talk about superannuation and financial advice. The release text was not available to me, so the only verified points are its date, its subject and the summary that such calls raise the risk of harm.\n\nA trade-press article on the same topic describes the calls as 'free super health check' offers made by bots that collect personal details and pass them to advice firms."
+            },
+            {
+              "h": "How the model works",
+              "p": "A lead generator is a business that finds potential customers and sells their details to financial advice firms. The article says that in this model the generator can keep 80 to 100 per cent of the customer's first-year advice fees, citing APRA. That payment gives it a reason to push people toward paid advice, or toward moving their super, whether or not it suits them.\n\nASIC has been looking at this for months. In February 2026 it warned that lead generators who mislead consumers, use high-pressure tactics or provide financial services without a licence risk breaking the law, and it began a review of advice licensees that use lead-generation services. An earlier brief covered super switching and why it can be risky: switching can mean losing insurance cover, paying exit costs or moving into a more expensive product."
+            },
+            {
+              "h": "The AI angle",
+              "p": "What is new is the automation. A human call centre is expensive, so a bot can contact far more people for almost nothing. One ASIC official was reported as saying that if an AI tool recommends specific products using a person's circumstances, that is personal advice and needs a licence. ASIC has also been telling the public not to share unnecessary personal or financial information with AI tools.\n\nFor a bank, there is a direct link to scams and impersonation, which Black Friday warnings from the bank industry highlighted earlier this week."
+            },
+            {
+              "h": "What to do and what to watch",
+              "p": "The safe habit is simple: never agree to a super product or advice on an unsolicited call, hang up and contact your fund using the number on its website or statement. For the industry, watch for ASIC action against licensees that buy leads, and for the Treasury response to the Shield and First Guardian collapses, which touches advice and lead generation. I did not find dates for either."
+            }
+          ]
+        },
+        {
+          "h": "APRA's draft SPS 530 would force super trustees to set member-level limits on risky investment options: submissions close 3 February",
+          "d": "APRA released a discussion paper and draft prudential standard SPS 530 Investment Governance on 30 September, with an 18-week consultation that closes on 3 February 2027. Law firm Allens says the draft would require trustees to set member-level investment limits for managed defined investment options and to show they have the skills and systems for what they invest in. APRA is reported to expect to finalise it in the first half of 2027, with the new framework starting 1 January 2028.",
+          "why": "It would change how super funds, including those inside the big banks' wealth arms, accept and monitor member money in complex products after recent collapses.",
+          "sources": [
+            {
+              "title": "APRA: Strengthening superannuation investment governance (consultation)",
+              "url": "https://www.apra.gov.au/consultations/strengthening-superannuation-investment-governance"
+            },
+            {
+              "title": "Allens: APRA's draft SPS 530 proposes far-reaching investment governance changes for super trustees",
+              "url": "https://www.allens.com.au/insights-news/insights/2026/11/apras-draft-sps-530-proposes-far-reaching-investment-governance-changes-for-super-trustees/"
+            }
+          ],
+          "when": "Draft 30 Sep; Allens analysis November",
+          "more": [
+            {
+              "h": "Background: what a prudential standard does",
+              "p": "APRA, the Australian Prudential Regulation Authority, supervises banks, insurers and super funds. A prudential standard is a binding rule on how those institutions manage risk. 'SPS' stands for superannuation prudential standard, and SPS 530 is the one about investment governance: how a trustee decides what to invest in, monitors it, and protects members. Trustees are the legal owners of a fund who must act in members' best financial interests.\n\nA new draft of SPS 530 is out for comment. The consultation opened on 30 September and runs 18 weeks to 3 February 2027, so this is a proposal, not a rule."
+            },
+            {
+              "h": "What the draft proposes",
+              "p": "According to Allens' analysis, two points stand out. First, trustees would have to determine and implement appropriate member-level investment limits for each managed defined investment option (MDIO). In plain terms, a trustee would need a view on how much of any one member's balance can sit in a given complex option, rather than allowing unlimited switching into it.\n\nSecond, trustees would need to ensure that their capabilities, resources and governance, including people with the right skills and the systems and technology, are commensurate with their activities. That means a fund cannot offer a product it lacks the expertise to oversee."
+            },
+            {
+              "h": "Why this is on the agenda",
+              "p": "I did not see APRA link the draft directly to a specific collapse, so I will not claim that. What is clear from the Allens work on the Treasury response is that the Shield and First Guardian collapses prompted a wider policy response touching super funds, advice providers, managed investment schemes, lead generators and the Compensation Scheme of Last Resort. The investment-governance draft fits that wave of tightening. Allens notes the Treasury response still lacks detail, with fuller papers and draft legislation to come."
+            },
+            {
+              "h": "What it means and what to watch",
+              "p": "For a graduate in wealth, the point is that the standards you will work under are tightening around product complexity and trustee oversight. Large funds will say they already do this; smaller ones may need to invest.\n\nKey dates: 3 February 2027 for submissions, first half of 2027 for the final standard and guidance, and 1 January 2028 for commencement, all as reported by Allens. Monday's brief covered APRA's retirement-reporting standards; this is a different part of the rulebook."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Spending is flat-ish and rates are high: what a 0.1% rise in October household spending says about demand for Australian small businesses",
+          "d": "NAB economists said October household spending rose 0.1%, per the ABC's Monday markets blog, with the blog's headline saying budgets feel the pain of five rate rises. Previews of today's GDP also describe consumers as cautious ahead of Black Friday, according to CBA's Belinda Allen. I could not find a verified Black Friday weekend sales result in time for this brief.",
+          "why": "For a small business, a lender's view of risk starts with whether customers keep spending, so soft demand tightens the credit a business bank is willing to give.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 30 November: household spending slows",
+              "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+            },
+            {
+              "title": "Savings.com.au: Economy tipped to grow amid economic headwinds",
+              "url": "https://www.savings.com.au/news/gdp-to-show-economy-is-growing-so-why-does-it-feel-like-a-recession"
+            }
+          ],
+          "when": "Data reported Mon 30 Nov",
+          "more": [
+            {
+              "h": "The data point",
+              "p": "The ABC's Monday blog reported that household spending grew 0.1% in October, attributing the figure to NAB's economists, who said it was stronger than they had forecast but below the wider market's expectation. The blog's headline linked the slowdown to five rate rises. I only saw the headline and a summary, so I cannot quote the underlying index or say how it compares with the ABS monthly household spending measure.\n\nSeparately, previews of today's GDP quote CBA's Belinda Allen saying consumers were cautious ahead of Black Friday sales and that public demand is slowing."
+            },
+            {
+              "h": "Why this matters to business banking",
+              "p": "Small and medium businesses (SMEs) are most of Australia's employers, and many are sole traders or family firms that borrow against property or equipment. A business bank lends against its customer's cash flow, which comes from households spending. If spending slows while borrowing costs rise, cash flow shrinks at the same time as interest costs grow, which is the classic squeeze.\n\nThat is why last week's briefs covered tax debt, insolvencies and non-bank lenders taking a bigger share of small-business lending. They are early-warning signs of the same thing. The banks usually see stress there before it reaches the mortgage book."
+            },
+            {
+              "h": "What a business banker looks at",
+              "p": "Beyond the headline spending number, a business banker watches several indicators together: the NAB business survey, which earlier briefs said showed conditions at a six-year low; payment times between businesses; insolvency numbers from the corporate regulator; and the cash rate's effect on variable-rate business loans. A business that coped at a lower rate may not cope at 4.85%, so the banker's job is often to restructure early rather than wait for default."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Today's GDP shows the investment side of the economy but not the high street, so look at household consumption inside it. Next, the RBA's decision on 8 December and the retail trade figures covering Black Friday month, whose release date I have not verified. I did not find a verified result for Black Friday weekend sales, so none is reported here."
+            }
+          ]
+        },
+        {
+          "h": "Background: how a cash rate rise reaches a small-business loan, and why business banking is where the cycle shows first",
+          "d": "A quiet day for new business-banking facts, so here is the mechanism behind this week's story. Business loans are priced off a benchmark funding rate plus a margin the bank sets for risk, so a higher cash rate raises repayments for variable-rate borrowers quickly, while fixed-rate loans reset when they roll over. The cash rate is 4.85% after five rises this year, and the RBA meets next on 8 December.",
+          "why": "Business banking is a core part of Westpac's graduate program, and understanding pricing and risk is the first thing a junior banker is expected to explain to a customer.",
+          "sources": [
+            {
+              "title": "Savings.com.au: Cash rate hits 4.85%: CBA, NAB, Westpac and ANZ responses",
+              "url": "https://www.savings.com.au/news/rba-hikes-again-here-s-how-the-big-four-responded"
+            },
+            {
+              "title": "RBA: Statement on Monetary Policy, November 2026",
+              "url": "https://www.rba.gov.au/publications/smp/2026/nov/economic-conditions.html"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "How business loans are priced",
+              "p": "A bank funds its lending from deposits, wholesale borrowing and its own capital, and prices a loan as its funding cost plus a margin for risk and for its own costs and profit. The margin is higher for riskier borrowers. When the RBA lifts the cash rate, funding costs rise, and a bank decides how much to pass on. Banks said they would pass the November rise on to variable home loans, and business lending generally follows the same logic, though each bank's treatment of business products differs and I did not verify it for this brief."
+            },
+            {
+              "h": "Fixed versus variable",
+              "p": "A variable-rate loan changes when the lender changes its rate, so the borrower feels a cash rate rise within weeks. A fixed-rate loan holds the rate for an agreed term, then resets, so the pain arrives in a lump when the fixed period ends. Businesses that fixed when rates were low can face a large jump at refinance. This is why 'maturity walls', where lots of loans reset in the same period, interest bankers and regulators."
+            },
+            {
+              "h": "What a banker asks",
+              "p": "The standard test is whether the business's earnings can cover its interest, often called an interest coverage ratio: earnings before interest and tax divided by interest paid. Higher rates reduce that ratio. A banker also checks security, such as property or equipment, and the owner's personal exposure, since many small-business loans are guaranteed by the owner's home.\n\nThat last point is why the housing downturn matters for business banking: falling house prices reduce the security behind many small-business loans."
+            },
+            {
+              "h": "Why it is an early warning",
+              "p": "Businesses run on thin cash buffers compared with households, so stress shows in business accounts first: late tax payments, slower payments to suppliers, requests to restructure. Bank economists therefore treat business data as a lead indicator for the household credit cycle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "China's property developers surge on Tuesday: Sunac closes up more than 15% after jumping 37% intraday, with no clear trigger",
+          "d": "Mainland developers rallied hard in Hong Kong on Tuesday while the tech sector fell. Sunac China closed up more than 15% after rising as much as 37%, Vanke gained more than 12%, Longfor more than 7% and Country Garden more than 5%, per Chinese market reports. Bloomberg said there was no clear catalyst, with traders pointing to hopes of fresh support, a rotation out of tech and recent data showing sales declines narrowing.",
+          "why": "China's property slump is the biggest swing factor for iron ore, the Australian dollar and Australian bank sentiment, so any sign it is stabilising is worth tracking even if one rally proves nothing.",
+          "sources": [
+            {
+              "title": "Bloomberg: Chinese property stocks soar as traders eye fresh stimulus",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+              "paywalled": true
+            },
+            {
+              "title": "21st Century Business Herald (21jingji): HSI pulls back, property stocks surge",
+              "url": "https://www.21jingji.com/article/20261201/herald/92246746fcb86b9289150ba9f9fcc817.html"
+            },
+            {
+              "title": "Sohu: Hong Kong close, Vanke up more than 12%",
+              "url": "https://www.sohu.com/a/1108897739_121157270"
+            }
+          ],
+          "when": "Tue 1 Dec",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "On Tuesday, Hong Kong-listed mainland property developers rose sharply in a session where the Hang Seng Index fell 0.44% and the Hang Seng Tech Index fell 2.31%. According to Sohu's close report, Sunac China ended up more than 15% after reaching as much as 37% earlier in the day, Vanke rose more than 12%, Longfor more than 7% and Country Garden more than 5%. Bloomberg reported a gauge of Chinese developers up as much as 5.3% and described the move as a sudden mid-morning burst.\n\nIntraday percentages differ between sources because they captured different moments, so treat the closing figures as the better guide."
+            },
+            {
+              "h": "Why it happened, and what is unclear",
+              "p": "Bloomberg said there was no clear catalyst. Traders cited hopes for fresh government support, a rotation of money out of technology stocks, and the low valuations of developers. One local report pointed to new data: China Index Academy figures cited by the 21st Century Business Herald show the sales of the top 100 developers in the first 11 months totalled 2,773.07 billion yuan, with the year-on-year decline narrowing by 0.4 percentage points from the first 10 months. The same coverage cites an average new-home price of 17,338 yuan per square metre across 100 cities in November, and progress on some debt restructurings.\n\nNone of that is a policy announcement. The Bloomberg report also noted the State Council's call, covered in earlier briefs, for state-backed investors, the 'national team', to play a bigger role in steadying stocks. A rally in the most beaten-down names often reflects traders closing bets against them, not a change in the economy."
+            },
+            {
+              "h": "The Australian link",
+              "p": "China's property sector uses huge volumes of steel, and steel mills buy Australian iron ore. That is why a weak property market keeps iron ore near US$88 a tonne, as the earlier brief reported from Singapore trading, and why stabilisation would help Australian exporters, the Australian dollar and the government's tax receipts.\n\nIt also matters for banks. Westpac and its peers have limited direct exposure to Chinese developers, but Australian bank earnings are tied to how the economy is doing, and commodity income is part of that."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether this is followed by actual policy, such as mortgage-rate cuts, purchase-restriction easing or support for unfinished-housing delivery, and whether the rally holds past one session. Monday's brief covered the October official PMI and the national-team rally; the new development here is the property sector's turn in the spotlight."
+            }
+          ]
+        },
+        {
+          "h": "Background: how China's property slump reaches the Australian dollar, iron ore and your bank's share price",
+          "d": "With no new AUD/CNY or trade data that I could verify today, here is the channel. China buys most of Australia's iron ore, much of it for steel used in construction. The Australian dollar tends to move with iron ore and Chinese growth hopes, and CBA's FX team was reported on Monday to expect the Aussie to track higher this week but face resistance just below 67 US cents.",
+          "why": "A graduate who can explain this chain, from a Shenzhen developer to the AUD to a bank's earnings, sounds like a market professional rather than a news reader.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 30 November: CBA FX view on the Australian dollar",
+              "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+            },
+            {
+              "title": "Bloomberg: Chinese property stocks soar as traders eye fresh stimulus",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+              "paywalled": true
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "The chain of cause and effect",
+              "p": "Start with housing construction in China. Developers buy steel; steel mills buy iron ore; Australia is a major supplier. When property building slows, mills cut output, as the earlier brief on iron ore noted, and the ore price falls. Because iron ore is among Australia's biggest exports, a lower price cuts export income, which weakens demand for Australian dollars. So the AUD often moves with Chinese growth sentiment, even though iron ore is priced in US dollars."
+            },
+            {
+              "h": "AUD/CNY and AUD/USD",
+              "p": "Currencies are quoted in pairs. AUD/USD is how many US dollars one Australian dollar buys, and CBA's FX team was reported to see resistance just below 67 US cents, 'resistance' meaning a level where traders expect selling to pick up. AUD/CNY is how many yuan one Australian dollar buys. I could not verify a current AUD/CNY rate, so none is quoted.\n\nOne important point for someone living in Shanghai: the yuan is managed. China's central bank sets a daily midpoint (the 'fixing') and lets the yuan trade in a band around it, so AUD/CNY is partly driven by AUD/USD and partly by what Beijing wants the yuan to do against the dollar."
+            },
+            {
+              "h": "Why a bank cares",
+              "p": "A weaker AUD raises import prices, which feeds inflation, which keeps the RBA tighter; falling iron ore weakens company profits and government revenue. A stronger AUD does the opposite. Bank analysts also track Chinese stimulus announcements because they can move the whole Australian market, as the national-team news did last Friday."
+            },
+            {
+              "h": "What to watch next",
+              "p": "China's next official data and any property-policy statement, iron ore prices in Singapore and Dalian, and the Australian dollar's reaction to today's GDP. For language practice, the key terms are 房地产 (property) and 股票 (shares), which appear in today's Chinese headline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Hang Seng ends a three-day rally: down 0.44% to 22,800.89 as the tech index drops 2.31%, with Monday's close now verified at 22,902.43",
+          "d": "The Hang Seng Index closed Tuesday at 22,800.89, down 101.54 points or 0.44%, ending a three-day winning run, with the Hang Seng Tech Index down 2.31% to 3,587.07 and the China Enterprises index down 0.42%. Meituan fell more than 4% and Xiaomi and JD.com more than 3%, while property developers surged. Turnover was HK$204bn and southbound investors net bought HK$13bn. What is new: Monday's close was 22,902.43, a figure the previous brief could not verify.",
+          "why": "The same chip and AI rally that lifted Hong Kong tech last week reversed, which shows how crowded the trade was for anyone thinking about a Hong Kong career in equities.",
+          "sources": [
+            {
+              "title": "The Standard: Hang Seng closes down 101 points, Laopu Gold drops 6 percent",
+              "url": "https://www.thestandard.com.hk/finance/article/350126/Hang-Seng-closes-down-101-points-Laopu-Gold-drops-6-percent"
+            },
+            {
+              "title": "Futu: Hong Kong stocks, the Hang Seng closed down 101 points at 22,800",
+              "url": "https://news.futunn.com/en/post/1006081810/hong-kong-stocks-the-hang-seng-index-closed-down-101"
+            },
+            {
+              "title": "Sina Hong Kong: 港股收評 恒指跌0.44% 科指跌2.31%",
+              "url": "https://portal.sina.com.hk/finance/sina/2026/12/01/2002883/%E6%B8%AF%E8%82%A1%E6%94%B6%E8%A9%95%EF%BC%9A%E6%81%92%E6%8C%87%E8%B7%8C0-44-%E7%A7%91%E6%8C%87%E8%B7%8C2-31-%E7%A7%91%E7%B6%B2%E8%82%A1%E6%99%AE%E8%B7%8C-%E7%A8%80%E5%9C%9F%E6%A6%82%E5%BF%B5%E5%8D%88/"
+            }
+          ],
+          "when": "Tue 1 Dec close",
+          "mention": "Ask what drives the gap between the Hang Seng and the Hang Seng Tech index, and why tech is far more volatile.",
+          "more": [
+            {
+              "h": "The day in numbers",
+              "p": "Per The Standard and Futu, the Hang Seng Index fell 101.54 points, or 0.44%, to 22,800.89 on Tuesday, against Monday's close of 22,902.43. It opened about 261 points lower, fell as much as 305 points, dipped briefly below 22,600 and then recovered much of the loss. One outlier source gave a different close of 22,775.86, so I use the figure that most sources agree on.\n\nSina Hong Kong's close report has the Hang Seng Tech Index down 2.31% at 3,587.07 and the China Enterprises Index down 0.42% (the latter also in a summary of other sources). Turnover was HK$204bn."
+            },
+            {
+              "h": "Winners and losers",
+              "p": "Technology led the fall. Meituan lost more than 4%, and Xiaomi and JD.com more than 3%, while chip names such as SMIC fell about 4%. Optical-communication stocks were among the weakest, according to the Chinese-language report. Rising against the tide were mainland property developers, covered in the China section, and some drug stocks and rare-earth-related names.\n\nThis is a reversal of the pattern from last Friday, when Beijing's market-support signal helped the tech index jump 6.45% and chip shares lead the way. A big one-day rise followed by a partial fall is common after a policy-driven rally."
+            },
+            {
+              "h": "What it means",
+              "p": "For Hong Kong finance careers, the lesson is that the market is dominated by a handful of tech and platform companies, so the headline index and the tech index can diverge sharply. Daily moves of two percent in a sub-index are normal, which is why equity capital markets and sales-and-trading teams spend so much effort on risk limits.\n\nThe previous brief had Monday only as an opening level (22,808); Monday's close was higher, which means the three-day rally ended from a higher base than first reported. An analyst quoted by Longbridge said the index may stay range-bound in the short term."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether the tech sell-off continues or buyers return, whether property stocks hold their gains, and how southbound money behaves. Mainland data and any property-policy announcements are the likely drivers this week, along with the US jobs report on Friday 4 December and the Fed's 9 December decision."
+            }
+          ]
+        },
+        {
+          "h": "Background: southbound Stock Connect, and why HK$13bn of net buying from mainland investors matters",
+          "d": "On Tuesday, southbound investors, meaning mainland Chinese buying Hong Kong shares through the Stock Connect link, net bought HK$13bn according to a Chinese market report, even as the tech index fell more than 2%. Southbound flows have become a major source of demand in Hong Kong, so reading them is part of reading the market.",
+          "why": "If you ever work in Hong Kong equities, you will be asked whether southbound flows support a move, and this is how to answer.",
+          "sources": [
+            {
+              "title": "Sohu: Hong Kong close, 恒生指数收跌0.44%",
+              "url": "https://www.sohu.com/a/1108897371_121157270"
+            },
+            {
+              "title": "Sina Hong Kong: 港股收評 恒指跌0.44% 科指跌2.31%",
+              "url": "https://portal.sina.com.hk/finance/sina/2026/12/01/2002883/%E6%B8%AF%E8%82%A1%E6%94%B6%E8%A9%95%EF%BC%9A%E6%81%92%E6%8C%87%E8%B7%8C0-44-%E7%A7%91%E6%8C%87%E8%B7%8C2-31-%E7%A7%91%E7%B6%B2%E8%82%A1%E6%99%AE%E8%B7%8C-%E7%A8%80%E5%9C%9F%E6%A6%82%E5%BF%B5%E5%8D%88/"
+            }
+          ],
+          "when": "Background; flow figure for Tue 1 Dec",
+          "more": [
+            {
+              "h": "What Stock Connect is",
+              "p": "Mainland China's stock markets in Shanghai and Shenzhen are closed to most foreign investors, and the yuan is not freely convertible. Stock Connect is a set of links between those exchanges and Hong Kong's that lets approved investors in each place trade eligible shares on the other. 'Northbound' means international investors buying mainland shares through Hong Kong. 'Southbound' means mainland investors buying Hong Kong-listed shares."
+            },
+            {
+              "h": "Why the flow matters",
+              "p": "Because many large Chinese companies list in both Shanghai or Shenzhen and Hong Kong (the 'A+H' structure covered in an earlier brief), mainland investors have a real choice of where to buy. Southbound buying often rises when Hong Kong shares trade at a discount to their mainland twins and when onshore returns look weak. A large net purchase on a day the market falls is read as 'dip buying' by domestic investors, a sign of support, though it does not guarantee the next day's direction.\n\nOn Tuesday a Chinese-language close report put southbound net buying at HK$13bn alongside HK$204bn of total turnover, so roughly one dollar in sixteen of that day's trading was net southbound buying. That is my arithmetic from two reported figures, not a statistic from the sources."
+            },
+            {
+              "h": "How to read it, and its limits",
+              "p": "Analysts watch cumulative flows over weeks, not single days, and look at which stocks attract the money. Southbound investors have favoured big internet and financial stocks, so strong inflows can coincide with tech weakness when mainland investors are buying a dip. The flow is also subject to quotas and eligibility rules, which can change.\n\nFor your Chinese study, the term is 南向资金 (nánxiàng zījīn), 'southbound funds', and you will see it in nearly every Hong Kong close report."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether southbound buying stays strong if tech keeps falling, and whether it rotates to the property developers that rallied on Tuesday. I did not find a verified cumulative southbound figure for the year, so none is quoted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Wall Street's 2027 S&P 500 targets run from 7,800 to 8,900, and Citi has reportedly yet to publish its own",
+          "d": "As strategists publish 2027 outlooks, one tally has year-end S&P 500 targets from Bank of America's 7,800 to as high as 8,900, with an average of 8,638 across eight strategists, per Investing.com. A tracker lists Citi's 2027 target as not yet published, with a release expected in November or December. The S&P 500 closed Tuesday at 7,404.20, so the targets imply gains of roughly 5% to 20% from here.",
+          "why": "Citi's strategists are a major voice in global markets, and a graduate who knows how these targets are built and how often they miss will sound credible in a markets conversation.",
+          "sources": [
+            {
+              "title": "Investing.com: No bear in sight, major Wall St banks set 2027 S&P 500 targets",
+              "url": "https://au.investing.com/news/stock-market-news/no-bear-in-sight-major-wall-st-banks-set-2027-sp-500-targets-4786518"
+            },
+            {
+              "title": "CEOEconomy: Wall Street's 2027 S&P 500 targets run from 7,800 to 8,900",
+              "url": "https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs"
+            },
+            {
+              "title": "United States Markets closing report, 1 December 2026",
+              "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+            }
+          ],
+          "when": "Targets published late November to 1 Dec",
+          "more": [
+            {
+              "h": "What the targets say",
+              "p": "The tallies I found put 2027 year-end S&P 500 targets from 7,800 (Bank of America, whose head of US equity strategy is Savita Subramanian) to 8,900, with Goldman Sachs reported at 8,700 and Investing.com's average of eight strategists at 8,638. Yardeni Research is higher still at 8,500 to 9,000 in one summary.\n\nCiti's own 2027 target does not appear in the sources I could see. One tracker lists it as unpublished and expected in November or December. An earlier article gave Citi's 2026 target as 7,700 initially, and another source said Citi had raised it to 8,100, so I would not treat either as a 2027 view."
+            },
+            {
+              "h": "How to read a strategist's target",
+              "p": "A year-end target is the strategist's best estimate of where an index ends the year, built from a forecast of earnings per share multiplied by the price-to-earnings multiple investors will pay. Targets from large banks tend to cluster because strategists watch each other and because few want to be far from consensus. They have a patchy record: November's fall (the S&P 500 lost about 3.1% in the month, per a report of the close) shows how fast sentiment can change.\n\nThe S&P 500 closed Tuesday at 7,404.20, up 0.81%, per an AP-based report. From there the range of targets implies gains of about 5% to 20%."
+            },
+            {
+              "h": "Why Citi matters to you",
+              "p": "Citi is a global markets house with a strong institutional presence in Australia and Asia, and earlier briefs covered its wealth business and its turnaround. Strategy research is part of the franchise that attracts hedge funds and institutional clients. Knowing how to question a target, rather than just quote it, is a skill interviewers in markets roles look for.\n\nNone of this is a Citi announcement. I found no new Citi corporate news for Australia or Asia in the past week, which is why this item is market context."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Citi's publication of its 2027 target, if it arrives, and this week's US data: jobs on Friday 4 December and the Fed decision on 9 December. A Fed hike that is fully priced, per Reuters-LSEG data, would be a smaller surprise than a hold."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi's note on crowded short positions in the Hang Seng, and why a rally can force sellers to buy back",
+          "d": "An Investing.com article reports that Citi's tracking of positioning found bearish bets most concentrated in South Korea's KOSPI, the Hang Seng and the US Russell 2000, and warned that the Hang Seng and KOSPI show some of the most stretched short positions it tracks. The article's date is not shown in my results, so this is background on how such a squeeze works, not confirmed news about this week.",
+          "why": "It helps explain the speed of last Friday's Hang Seng jump, and shows what Citi's strategists produce for clients.",
+          "sources": [
+            {
+              "title": "Investing.com: Citi says these are the 3 most shorted indices right now",
+              "url": "https://www.investing.com/news/stock-market-news/citi-says-these-are-the-3-most-shorted-indices-right-now-5058925"
+            }
+          ],
+          "when": "Background; article date unconfirmed",
+          "more": [
+            {
+              "h": "What the note said, and the caveat",
+              "p": "The search summary of the Investing.com piece says Citi's positioning work finds bearish bets most concentrated in KOSPI, the Hang Seng and the Russell 2000, and that the Hang Seng and KOSPI show some of the most extended short positioning of any indices Citi tracks, which raises the risk of a squeeze. The page date was not visible, so I cannot say whether it predates last week's rally. It is labelled background for that reason."
+            },
+            {
+              "h": "What a short squeeze is",
+              "p": "To short a share or an index, an investor borrows it, sells it and hopes to buy it back cheaper. If the price rises instead, the investor loses, and may have to buy back to limit the loss. That buying pushes the price up further and forces more shorts to close, which is a short squeeze.\n\nWhen many investors hold the same bearish bet (a crowded trade), a catalyst can start a fast rally. Beijing's market-support signal on Friday 27 November, covered in Monday's brief, is the kind of catalyst: the Hang Seng rose 2.11% and the tech index 6.45% that day."
+            },
+            {
+              "h": "Why it matters beyond the headline",
+              "p": "Positioning is a different lens from valuation. A cheap market can stay cheap if everyone sells, and a rally can be mostly mechanical if it comes from closing bets. The reversal on Tuesday, when tech fell more than 2% after earlier gains, is consistent with a rally that ran quickly, though I cannot say positioning caused it."
+            },
+            {
+              "h": "What to watch next",
+              "p": "How Hong Kong tech behaves through this week, and whether Citi updates its view. For readers in Hong Kong finance, learning to find positioning data from exchanges and broker research is a useful skill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "US stocks rise on Tuesday as chip and AI shares lead: S&P 500 up 0.81% to 7,404.20 after the worst November since 2008",
+          "d": "The S&P 500 closed up 0.81% at 7,404.20, the Nasdaq Composite up 1.31% at 24,800.05 and the Dow up 0.22% at 50,935.33, per an AP-based closing report, with chip and AI names leading. Reuters-LSEG data show traders fully pricing a 25 basis point Fed hike for 9 December. The S&P 500 lost 3.11% in November, per the same report. Different outlets give slightly different closing levels for the S&P 500.",
+          "why": "The Fed decision on 9 December and Friday's jobs report set the tone for global markets, including the ASX and Hong Kong, in the week the RBA also meets.",
+          "sources": [
+            {
+              "title": "United States Markets closing report, 1 December 2026",
+              "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+            },
+            {
+              "title": "247 Wall St: S&P 500 closes at 7,402 as tech leads December's opening rally",
+              "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+            },
+            {
+              "title": "Yahoo Finance: S&P 500 looks to put worst November since 2008 behind it as Nvidia surges",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-141549545.html"
+            }
+          ],
+          "when": "Tue 1 Dec close",
+          "more": [
+            {
+              "h": "The day",
+              "p": "On Tuesday, the S&P 500 finished at 7,404.20, up 59.47 points or 0.81%, according to an AP-based closing summary; other outlets cite 7,402 to 7,408, probably from different times. The Nasdaq Composite rose 1.31% to 24,800.05 and the Dow rose 0.22% to 50,935.33. Chip and AI stocks led, and one example given was Vertiv, up 7.52% to US$201.85.\n\nMonday's brief had the S&P 500 at 7,344.73, so Tuesday's move was that 59.47-point gain. The report also says oil jumped."
+            },
+            {
+              "h": "A weak month, then a bounce",
+              "p": "The same report says November was weak: the S&P 500 fell 3.11% in the month, the Nasdaq Composite 3.77% and the Dow 1.83%. A Yahoo Finance headline described it as the worst November since 2008. That sits beside the strong gains of the last week of November, covered in earlier briefs; those gains followed the sell-off earlier in the month.\n\nA few days of rising prices can leave a monthly decline intact, which is why monthly and weekly figures can tell opposite stories."
+            },
+            {
+              "h": "The Fed question",
+              "p": "Reuters, citing LSEG data, has traders fully pricing a 25 basis point hike at the Fed's 9 December decision, a basis point being one hundredth of a percentage point. When a move is fully priced, the market reaction depends on the Fed's message about what comes next, not on the move itself. I did not verify the current Fed funds rate range, so it is not stated here."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Friday's US jobs report: the Bloomberg survey expects about 90,000 jobs and a 4.1% unemployment rate. A strong number would raise the odds of more hikes in 2027; a weak one would raise the stakes on the Fed's wording. Then the Fed decision on 9 December, a week after Australia's GDP and a day after the RBA."
+            }
+          ]
+        },
+        {
+          "h": "US manufacturing stays strong at 55.4 in November but price pressure eases: ISM prices paid falls to 70.2 from 75.2",
+          "d": "The Institute for Supply Management's manufacturing index was 55.4 in November, against 55.5 in October and a forecast of 55.0, with new orders at 56.9. Its prices-paid index fell to 70.2 from 75.2, the lowest since January and below forecasts of 71 to 72, though it has now been above 70 for ten straight months. ISM's Spence said steel, aluminium, tariffs and petroleum-based products tied to the Middle East conflict still drive prices.",
+          "why": "Strong activity with easing but still high input prices is the combination that keeps the Fed hiking while hoping inflation cools, which feeds directly into the AUD and ASX.",
+          "sources": [
+            {
+              "title": "Stock Analysis: US manufacturing index edges down from 55.5 to 55.4 in November",
+              "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+            },
+            {
+              "title": "investingLive: US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
+              "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+            },
+            {
+              "title": "SquawkNews: U.S. manufacturing prices paid index falls to 70.2 in November",
+              "url": "https://squawknews.com/news/1001191-u-s-manufacturing-prices-paid-index-falls-to-70-2-in-november"
+            }
+          ],
+          "when": "Released Tue 1 Dec",
+          "more": [
+            {
+              "h": "What the ISM index is",
+              "p": "The ISM Manufacturing PMI is a monthly survey of US purchasing managers. A reading above 50 means the sector is expanding, below 50 means contracting. The headline was 55.4 in November versus 55.5 in October, and above the 55.0 economists expected, with new orders at 56.9. October's reading was 55.5 and September's 54.5, per earlier ISM reporting. That compares with China's official manufacturing PMI of 49.4, covered in Monday's brief, and the contrast shows how differently the two economies are running."
+            },
+            {
+              "h": "Prices paid",
+              "p": "The prices-paid sub-index asks firms whether they paid more or less for inputs than the month before. The November reading was 70.2, down from 75.2 in October, the lowest since January and the biggest one-month fall since June. The share of firms paying more fell to 44.3% from 53.1%, per one report. Forecasts were 71.0 or 72.0 depending on the source.\n\nSome reports credit lower energy and industrial metals prices for the decline. ISM's Spence was quoted as saying the index is still driven by steel and aluminium prices, tariffs, and petroleum-based products linked to the Middle East conflict. A reading above 70 for ten straight months means input inflation has been broad and persistent."
+            },
+            {
+              "h": "Why it matters for the Fed and Australia",
+              "p": "Strong demand plus high input costs is the pattern that keeps central banks cautious. For the Fed, fully priced for a 25 basis point hike on 9 December, a smaller prices-paid number is a modest relief but not a reason to pause. For Australia, global input costs feed through to imported goods prices, one of the pressures behind the RBA's 'uncomfortably high' inflation message.\n\nThe contrast with Australia's own economy is useful: the US is running hot in manufacturing while Australia's growth is slowing toward potential."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Friday's jobs report (consensus about 90,000 jobs), the Fed on 9 December, and the next ISM manufacturing release, scheduled for 4 January 2027 per YCharts. Services data and more detail on tariffs are the other pieces that decide whether prices paid keeps falling."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Domestic demand",
+      "text": "Spending inside Australia by households, businesses and governments, before exports and imports. Economists watch it alongside GDP because imported equipment, such as data-centre hardware, can pull GDP down even when domestic spending is strong."
+    },
+    {
+      "term": "Lead generator",
+      "text": "A business that finds potential customers and sells their details to advice firms or lenders. Some are paid most of a customer's first-year advice fees, which is why ASIC watches them closely."
+    },
+    {
+      "term": "Southbound Stock Connect",
+      "text": "The link that lets mainland Chinese investors buy shares listed in Hong Kong. Large net southbound buying on a falling day is often read as domestic investors buying the dip."
+    },
+    {
+      "term": "Prices paid (ISM)",
+      "text": "The part of the US manufacturing survey that asks firms whether input prices rose or fell versus last month. Above 50 means more firms report rises than falls; November's 70.2 is high but down from 75.2."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-02-q1",
+      "type": "mc",
+      "q": "Cotality's data show capital-city home values falling 8.1% in seven months. How does Cotality describe that fall?",
+      "options": [
+        "The fastest comparable fall in at least 40 years",
+        "The first fall since 2022",
+        "About average for a rate-rise cycle",
+        "Smaller than the rise in regional values"
+      ],
+      "answer": 0,
+      "explain": "Cotality's chart of the month calls it the fastest comparable decline in at least 40 years, while regional values were up 3.4% on the year, so the pain is concentrated where the big banks lend most.",
+      "from": "Tuesday · Westpac",
+      "topic": "westpac"
+    },
+    {
+      "id": "2026-12-02-q2",
+      "type": "mc",
+      "q": "In Chinese market commentary, what is the 'national team'?",
+      "options": [
+        "State-backed investors that Beijing calls on to steady the stock market",
+        "A group of exporters set up to promote Chinese goods",
+        "The central bank's policy committee",
+        "A foreign investment fund listed in Hong Kong"
+      ],
+      "answer": 0,
+      "explain": "The State Council urged state-backed investors, known in markets as the national team, to play a bigger role in stabilising stocks, which helped drive Friday's rally in Hong Kong and chip shares.",
+      "from": "Monday · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-02-q3",
+      "type": "mc",
+      "q": "After the New York Fed dropped ANZ from its FX counterparty list, which Australian bank remained on it?",
+      "options": [
+        "Commonwealth Bank",
+        "Westpac",
+        "NAB",
+        "Macquarie"
+      ],
+      "answer": 0,
+      "explain": "Reports said CBA was the only Australian bank left on the list, which signals that the Fed's markets desk judges it a reliable counterparty for foreign-exchange trading.",
+      "from": "Tuesday · Big four banks",
+      "topic": "banks"
+    },
+    {
+      "id": "2026-12-02-q4",
+      "type": "mc",
+      "q": "In her Tuesday speech, what did RBA Governor Bullock say about falling house prices?",
+      "options": [
+        "They have been larger than the RBA expected, and she flagged this as a risk",
+        "They have been smaller than expected, so housing is no longer a concern",
+        "They have no effect on inflation or spending",
+        "They justify an immediate rate cut"
+      ],
+      "answer": 0,
+      "explain": "Coverage of the speech said the falls were larger than the RBA anticipated and flagged as a risk, alongside inflation described as uncomfortably high and no signal of easing.",
+      "from": "Wednesday · Regulation",
+      "topic": "regulation"
+    },
+    {
+      "id": "2026-12-02-q5",
+      "type": "written",
+      "q": "In about 100 words: September-quarter GDP is released today and previews expect 0.4% to 0.6% growth. October inflation was 4.9% (trimmed mean 3.8%), the cash rate is 4.85% and capital-city house prices are falling. Explain how a result above or below expectations would change the RBA's thinking for 8 December and for February, and what it would mean for Westpac.",
+      "topic": "regulation"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "香港"
+      },
+      {
+        "t": "股市"
+      },
+      {
+        "t": "今天"
+      },
+      {
+        "t": "下跌"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "但是",
+        "py": "dànshì"
+      },
+      {
+        "t": "房地产",
+        "py": "fángdìchǎn"
+      },
+      {
+        "t": "公司",
+        "py": "gōngsī"
+      },
+      {
+        "t": "的"
+      },
+      {
+        "t": "股票",
+        "py": "gǔpiào"
+      },
+      {
+        "t": "大涨"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "Hong Kong's stock market fell today, but the shares of property companies rose sharply.",
+    "original": {
+      "title": "21经济网: 港股恒指连涨后回调，内房股逆势爆发融创一度飙涨37%引关注",
+      "url": "https://www.21jingji.com/article/20261201/herald/92246746fcb86b9289150ba9f9fcc817.html"
+    },
+    "words": [
+      {
+        "hz": "但是",
+        "py": "dànshì",
+        "en": "but, however"
+      },
+      {
+        "hz": "房地产",
+        "py": "fángdìchǎn",
+        "en": "real estate, property"
+      },
+      {
+        "hz": "公司",
+        "py": "gōngsī",
+        "en": "company"
+      },
+      {
+        "hz": "股票",
+        "py": "gǔpiào",
+        "en": "share, stock"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "The ASX 200 closed Tuesday 69.2 points higher at 8,998.2, with all 11 sectors up (ABC markets blog, via search summary); that fits Monday's 8,929. The Hang Seng fell 0.44% to 22,800.89 and the Hang Seng Tech Index fell 2.31% to 3,587.07 (The Standard, Futu, Sina Hong Kong), while Sunac closed up more than 15% and Vanke more than 12% in a property rally. On Wall Street an AP-based closing report has the S&P 500 up 0.81% to 7,404.20, the Nasdaq Composite up 1.31% to 24,800.05 and the Dow up 0.22% to 50,935.33; other outlets give slightly different S&P levels. ISM manufacturing was 55.4 for November and its prices-paid index fell to 70.2 from 75.2.",
+    "forWestpac": "Westpac rose 0.9% on Tuesday, with NAB up 1%, CBA up 0.7% and ANZ up 0.6% (ABC blog, via search summary); I have no verified Westpac closing price, so none is quoted. Verified dates: GDP today (Wed 2 Dec, 11:30am Sydney, after this brief was published, so no result is given), US jobs Friday 4 December, RBA 2:30pm Tuesday 8 December, Fed 9 December, Westpac AGM 10am Wednesday 16 December and dividend payment 21 December. Westpac's FY26 statutory profit was $6.8bn, down 1%, and $7.0bn excluding notable items.",
+    "extras": [
+      {
+        "name": "ASX 200",
+        "sub": "1 Dec close; Monday 30 Nov was 8,929 (ABC blog via search summary)",
+        "value": "8,998.2",
+        "change": "+0.78%"
+      },
+      {
+        "name": "RBA cash rate",
+        "sub": "After the November rise (6-3 vote). Next decision 8 Dec; a hold is reported as fully priced after Bullock's Tuesday speech. No verified Australian 10-year yield, so none shown.",
+        "value": "4.85%"
+      },
+      {
+        "name": "Australia October CPI (annual)",
+        "sub": "ABS, released 25 Nov; headline 4.9%, trimmed mean 3.8%, as verified in the 26 Nov brief",
+        "value": "4.9%"
+      },
+      {
+        "name": "Hang Seng",
+        "sub": "1 Dec close (The Standard, Futu); Monday close 22,902.43; ended a three-day rally",
+        "value": "22,800.89",
+        "change": "-0.44%"
+      },
+      {
+        "name": "Hang Seng Tech",
+        "sub": "1 Dec close per Sina Hong Kong",
+        "value": "3,587.07",
+        "change": "-2.31%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "1 Dec close, AP-based report; Nasdaq 24,800.05 (+1.31%), Dow 50,935.33 (+0.22%); S&P fell 3.11% in November",
+        "value": "7,404.20",
+        "change": "+0.81%"
+      },
+      {
+        "name": "ISM manufacturing PMI (Nov)",
+        "sub": "Released 1 Dec; forecast 55.0, October 55.5; prices paid 70.2 (October 75.2)",
+        "value": "55.4",
+        "change": "-0.1 pt"
+      },
+      {
+        "name": "Fed December hike odds",
+        "sub": "Traders fully price a 25bp hike for 9 Dec (Reuters/LSEG, as reported); US jobs Fri 4 Dec, survey about 90,000 and 4.1%",
+        "value": "fully priced"
+      }
+    ]
+  }
+}
