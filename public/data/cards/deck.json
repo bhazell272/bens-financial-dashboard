@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "cards": [
     {
       "id": "l2-1-0",
@@ -6880,6 +6880,38 @@
       "py": "gǔpiào",
       "en": "share, stock",
       "pos": "N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-03-1",
+      "hz": "继续",
+      "py": "jìxù",
+      "en": "to continue",
+      "pos": "V.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-03-2",
+      "hz": "回落",
+      "py": "huíluò",
+      "en": "to fall back, drop after a rise",
+      "pos": "V.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-03-3",
+      "hz": "汽车",
+      "py": "qìchē",
+      "en": "car, automobile",
+      "pos": "N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-03-4",
+      "hz": "看好",
+      "py": "kànhǎo",
+      "en": "to be optimistic about",
+      "pos": "V.",
       "deck": "Finance words"
     }
   ]

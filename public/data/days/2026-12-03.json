@@ -1,0 +1,1044 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T22:45:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 52,
+  "top": [
+    {
+      "h": "Australia's economy grew 0.3% in the September quarter 2026 and 1.9% over the year, below the 0.5% and 2.1% expected, as data centres carried growth and per-person output was flat",
+      "d": "The ABS figures, released Wednesday 2 December, slow annual growth from 2.0% in the June quarter. Westpac's economists had forecast 0.8% and 2.5%, the highest of the big banks, while about a quarter of a percentage point of the 0.3% came from data centre construction, according to Westpac economists quoted by Capital Brief."
+    },
+    {
+      "h": "Markets price about a 97–98% chance the RBA holds at 4.85% on Tuesday 8 December, with the first cut seen in mid-2027 and the Fed expected to hike the next day",
+      "d": "After the GDP miss, a hold is nearly fully priced, though economists differ on whether the next move is down (ANZ, from June 2027) or up (one economist quoted by FXStreet). The US jobs report on Friday 4 December is the next test for the Fed's 9 December decision, priced at about 91.5% for a quarter-point hike."
+    },
+    {
+      "h": "APRA finalises lower bank credit risk capital settings from 1 April 2027 and lifts the Trans-Tasman funding limits on the big four",
+      "d": "APRA says the changes should bring moderately lower capital requirements across banks in aggregate, finishing the first workstream of its banking policy roadmap. The Hang Seng fell 0.6% to 22,663.35 on the same day as car makers slumped."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Westpac forecast 0.8% for September-quarter GDP and the economy delivered 0.3%: what the miss says about forecasting, and where Westpac's own nowcast stood",
+          "d": "The ABS reported on Wednesday that GDP grew 0.3% in the September quarter and 1.9% over the year, against market expectations of about 0.5% and 2.1%. Westpac had lifted its forecast to 0.8% for the quarter and 2.5% for the year in its 2 December Morning Report, the highest of the big banks, so its miss was the widest.",
+          "why": "Westpac is both a forecaster and a lender: its economists' misses are public, and the same weak growth shapes how its customers' incomes and loan repayments hold up.",
+          "sources": [
+            {
+              "title": "Westpac IQ: Morning Report, 2 December 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/Morning-report-2-Dec-2026"
+            },
+            {
+              "title": "ABC News live blog, 2 December: ASX shrugs off weak GDP figures as oil bubbles up",
+              "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+            },
+            {
+              "title": "FXStreet: 0.3%, Australia Q3 GDP misses estimates",
+              "url": "https://www.fxstreet.com/news/03-australia-q3-gdp-misses-estimates-202612020031"
+            },
+            {
+              "title": "Westpac IQ: Westpac Nowcast Q3 2026, first estimate",
+              "url": "https://www.westpaciq.com.au/economics/2026/09/westpac-nowcast-bulletin-september-2026"
+            }
+          ],
+          "when": "Wed 2 Dec result; Westpac note 2 Dec",
+          "mention": "Ask a Westpac economist how a forecast moves from 0.5% to 0.8% in a few weeks, and what they learn when the actual number comes in at 0.3%.",
+          "more": [
+            {
+              "h": "The result, and the forecast it replaced",
+              "p": "Australia's GDP grew 0.3% in the September quarter 2026 and 1.9% over the year to September, according to ABC and Capital Brief coverage of the ABS release. Market consensus was about 0.5% for the quarter and 2.1% for the year, and annual growth slowed from 2.0% in the June quarter. FXStreet's summary says the June quarter was revised to 0.5%.\n\nWestpac's 2 December Morning Report said it had raised its September-quarter forecast to 0.8% for the quarter and 2.5% for the year after the previous day's partial data (the building blocks of GDP released earlier, such as capital expenditure, inventories and net trade). An ABC live blog the same day described Westpac as something of an outlier among the big banks: CBA stuck with its original 0.6%, and NAB also revised up. That makes the gap between Westpac's call and the outcome 0.5 percentage points on the quarter and 0.6 on the year."
+            },
+            {
+              "h": "What a nowcast is and why it can miss",
+              "p": "Westpac also publishes a nowcast, which is a model estimate of a number before it is released, built from the partial data that arrive during the quarter. Its first estimate for the September quarter, published in September, put growth near 0.6% for the quarter with a 70% confidence interval of roughly 0.29% to 0.91%, and 2.3% for the year. The actual 0.3% sits right at the bottom edge of that range, and the final forecast of 0.8% sat near the top edge.\n\nThis is a good lesson in how forecasts are made. Between September and December the news that arrived, especially strong business investment data, pushed Westpac's forecast up. But GDP is measured in the national accounts with imports subtracted, and a large share of the equipment behind that investment is imported. Partial data tell you about spending; only the full accounts tell you how much of it stayed in the Australian economy."
+            },
+            {
+              "h": "What it means for Westpac and its customers",
+              "p": "A forecasting miss does not hurt Westpac's balance sheet. What matters is the economy it describes: growth of 0.3% with GDP per person flat (ABC) means the average Australian is no better off than three months ago, while the RBA's cash rate sits at 4.85% and October inflation was 4.9%. Mortgage customers are paying higher rates out of incomes that are not growing in real terms, which is the setting in which arrears (loans behind on repayments) tend to rise slowly.\n\nIt also changes the rate story. Westpac's higher forecast pointed toward an RBA that might lean harder against inflation. The weaker figure pushed market pricing toward a hold on 8 December, which is covered in Regulation."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Westpac's 3 December Morning Report is where its economists will explain the result, so it is worth reading for how a bank's research team talks about its own miss. Beyond that, the next checkpoints are the RBA decision on Tuesday 8 December at 2:30pm Sydney time, and US jobs data on Friday 4 December, which feeds expectations for the Fed meeting the following week. The test of a good forecaster is not never missing; it is whether the explanation of the miss is specific, and whether the next forecast learns from it."
+            }
+          ]
+        },
+        {
+          "h": "Westpac economists credit data centres with 0.25 percentage points of the quarter's 0.3% growth, and warn the boom is uneven",
+          "d": "Capital Brief reported that Westpac economists attribute about 0.25 percentage points of the September quarter's 0.30% growth directly to data centre construction. Westpac chief economist Luci Ellis said the boom supports a decent chunk of growth but is uneven from quarter to quarter and its duration is unclear.",
+          "why": "Data centres are now the single biggest swing factor in Australian growth, and Westpac's own research on the boom shapes how the bank thinks about lending, property and power.",
+          "sources": [
+            {
+              "title": "Capital Brief: 'Blowing smoke': Economy sputters even as data centres drive growth",
+              "url": "https://www.capitalbrief.com/article/blowing-smoke-economy-sputters-even-as-data-centres-drive-growth-a4f8ca70-fc48-4de1-a970-6dfe8b9baafb/"
+            },
+            {
+              "title": "Westpac IQ: Powering the AI Economy, Australia's $155bn data centre boom",
+              "url": "https://www.westpaciq.com.au/economics/2026/05/australian-AI-data-bulletin-2026"
+            },
+            {
+              "title": "Westpac IQ: Morning Report, 3 December 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/Morning-report-3-Dec-2026"
+            }
+          ],
+          "when": "Wed 2 Dec",
+          "mention": "Mention Westpac IQ's estimate that the net GDP effect of the data centre pipeline is about half the headline, because so much equipment is imported.",
+          "more": [
+            {
+              "h": "Why a building boom matters to the headline",
+              "p": "A data centre is a large building full of servers that store and process data for cloud and AI services. Building them counts as business investment, which is part of GDP. According to Capital Brief's report on the GDP release, Westpac's economists estimate that data centre construction explains 0.25 percentage points of the 0.30% growth in the quarter, meaning that without it the economy would have barely grown at all.\n\nThat is a striking dependence on one type of project. Westpac IQ's May bulletin put the pipeline of Australian data centre investment at more than $155bn, equal to about 5.6% of one year's GDP."
+            },
+            {
+              "h": "Why the boost is smaller than it looks",
+              "p": "The catch is imports. In the national accounts, imports are subtracted from GDP, because GDP counts what is produced inside Australia. Much of what goes into a data centre, such as servers and chips, is made overseas. Capital Brief reported that the RBA estimates more than two-thirds of data centre investment flows offshore, and another estimate put the imported share as high as 80%. Westpac's May work reached a similar conclusion: after allowing for imports, the net domestic effect is about half of the headline investment.\n\nThe ABS figures show this in action. A single-source summary of the release says imports of goods and services grew 3.6% in the quarter, led by data processing equipment. ABC reported that private investment rose 6.6% on data centres and energy infrastructure, but that imported equipment tempered what that did to GDP growth."
+            },
+            {
+              "h": "Different views",
+              "p": "Not everyone reads the boom as a sign of strength. Capital Brief's headline quoted a view that the economy is 'blowing smoke', meaning that the headline hides weak underlying demand. Deloitte Access Economics, as quoted there, also noted that completed data centres employ relatively few people, so the payoff for jobs and wages is smaller than for a mining boom or a housing boom.\n\nWestpac's Luci Ellis took a middle position, according to the same report: the boom underpins a decent chunk of growth, but rollouts are very uneven from quarter to quarter, and it is unclear how long the boom lasts or what happens once facilities are built. For a bank, uneven investment means uneven demand for construction finance and for the power and renewable projects that supply the sites."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch whether the next national accounts, for the December quarter, show the same dependence, and whether the household side recovers. For your own market literacy, this is a useful habit: when a headline number is carried by one sector, ask what it would look like without that sector, and how much of the spending stays onshore. The RBA's next full forecasts come with its February meeting (date to be confirmed on the RBA calendar)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "APRA finalises lower credit risk capital settings for banks from 1 April 2027, and removes the Trans-Tasman funding limits on the big four",
+          "d": "APRA said on 2 December it has finalised its credit risk capital changes, which it expects to bring moderately lower capital requirements across the banking system in aggregate, with the revised standards taking effect on 1 April 2027. A separate letter removes the limits on how much non-equity funding the four major banks can provide to their New Zealand operations.",
+          "why": "Capital rules decide how much a bank must hold against each loan, so lower risk weights can free up lending capacity and lift returns for all four majors, Westpac included.",
+          "sources": [
+            {
+              "title": "APRA: Getting the balance right on financial resilience, credit risk capital",
+              "url": "https://www.apra.gov.au/news-and-publications/getting-balance-right-financial-resilience-credit-risk-capital"
+            },
+            {
+              "title": "APRA: APRA consults on changes to bank risk weights designed to support lending and productivity",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-consults-changes-bank-risk-weights-designed-support-lending-and"
+            },
+            {
+              "title": "APRA: News and publications (2 December releases, including the Trans-Tasman funding letter)",
+              "url": "https://www.apra.gov.au/news-and-publications"
+            }
+          ],
+          "when": "Wed 2 Dec",
+          "mention": "Ask how the lower risk weights for some business lending could change the mix between home loans and business loans at a major bank.",
+          "more": [
+            {
+              "h": "Background: what 'credit risk capital' means",
+              "p": "Banks fund loans partly with deposits and borrowing and partly with their own capital, which absorbs losses if borrowers default. Regulators do not require the same capital for every loan. Each type of loan gets a risk weight, a percentage applied to its value to produce risk-weighted assets, and the bank must hold capital equal to a set percentage of that total. A home loan with a low risk weight needs less capital than an unsecured business loan with a high one.\n\nSo changing risk weights is changing the price of different kinds of lending. APRA, Australia's prudential regulator, began consulting on this in June 2026. Its stated aim was to support lending and productivity while keeping the system resilient, and its consultation identified areas of corporate lending where it believed standardised risk weights could be lowered."
+            },
+            {
+              "h": "What APRA announced",
+              "p": "According to APRA's 2 December pages, the final package completes the first workstream of its banking policy roadmap, covering credit risk capital. APRA says the changes should deliver moderately lower capital requirements across authorised deposit-taking institutions (ADIs, the banks and similar lenders it supervises) in aggregate. The revised prudential standards, APS 112, APG 112 and ARS 112.0, take effect on 1 April 2027. APRA received 15 submissions on the proposals, and some points raised were out of scope and not progressed.\n\nThe June consultation had described the package as broadly cost neutral and had said work on liquidity and market risk would follow over 2026 and 2027, so this is one piece of a larger rewrite rather than the end of it. I did not read the final standards in full, so the exact size of the capital reduction for each bank should be checked in APRA's documents."
+            },
+            {
+              "h": "The Trans-Tasman funding letter",
+              "p": "APRA also published a letter removing the Trans-Tasman (non-equity) funding limits that applied to the four major Australian banks' funding of their New Zealand banking operations. In plain terms, the parent banks can now lend or provide funding to their New Zealand subsidiaries without the earlier caps. Westpac, ANZ, ASB (owned by CBA) and BNZ (owned by NAB) all have large New Zealand businesses, so this gives group treasury teams more flexibility in where they fund lending. The detail of any remaining conditions is in the letter itself."
+            },
+            {
+              "h": "What it means for Westpac and the banks, and what to watch",
+              "p": "Lower risk weights mean each dollar of capital supports more lending, which can raise returns on equity or allow lower pricing. Bank analysts will be modelling how much of the benefit goes to shareholders and how much to borrowers, and the answer depends on competition, which is intense for home loans at present. The timing is also notable: it arrives as the RBA holds a 4.85% cash rate and growth is soft, a setting in which regulators are keen for credit to keep flowing to productive business investment.\n\nWatch for each bank's commentary on the impact, likely at investor updates or the first-half results in 2027, and for APRA's next workstreams on liquidity and market risk. The effective date of 1 April 2027 falls in the middle of your first months at Westpac."
+            }
+          ]
+        },
+        {
+          "h": "Background: how a soft GDP quarter reaches a bank's loan book, from household spending to arrears",
+          "d": "The September-quarter GDP data showed households leaning on essentials: ABC reported that discretionary spending fell 0.1% in the quarter, with recreation and culture down 0.4%, while GDP per person was flat. For lenders, that is the early part of the chain that ends in loan arrears.",
+          "why": "Banks do not report the economy directly; they report it through arrears, provisions and loan growth, so reading GDP the way a credit analyst does is a core graduate skill.",
+          "sources": [
+            {
+              "title": "ABC News: Australians pulling back on discretionary spending as economic growth slows",
+              "url": "https://www.abc.net.au/news/2026-12-02/australia-economic-growth-slowing-consumer-spending/107453716"
+            },
+            {
+              "title": "ABC News: Economic growth slows to 1.9 per cent in third quarter",
+              "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+            },
+            {
+              "title": "ABC NewsRadio: Can households keep Australia's economy out of a recession?",
+              "url": "https://www.abc.net.au/listen/programs/abc-newsradio/can-households-keep-australias-economy-out-of-a-recession/107452964"
+            }
+          ],
+          "when": "Background, built on Wed 2 Dec data",
+          "mention": "Ask a credit or business banker which two indicators they watch first when household spending slows.",
+          "more": [
+            {
+              "h": "The chain from spending to arrears",
+              "p": "When household budgets are squeezed, behaviour changes in a predictable order. Discretionary spending, such as travel, dining and recreation, is cut first. Saving is run down. Only later do households fall behind on repayments. Banks see this as arrears (loans 30 or 90 days overdue), then as bigger provisions (money set aside for expected losses), and finally as write-offs.\n\nThe ABS figures reported by ABC show the first stage: discretionary spending down 0.1% in the quarter and recreation and culture down 0.4%. I found conflicting reports of the overall household consumption figure for the quarter, so I have left it out here. The ABC's coverage also reports that essentials spending rose, which is the pattern you would expect when mortgage costs and living costs are high."
+            },
+            {
+              "h": "Why per-person GDP matters",
+              "p": "Total GDP can rise simply because the population grows. GDP per capita divides by population, and ABC reported it was flat in the quarter. For a lender the point is that average income per person is not rising in real terms while the cash rate is 4.85%. Nominal GDP, which is measured in current dollars before removing inflation, rose 2.1% in the quarter according to a single-source summary of the ABS release, which was described as the biggest quarterly rise since June 2022. That gap between nominal growth and real growth of 0.3% is mostly inflation, and it is why the household sector feels worse than the headline suggests.\n\nCommentators are divided on how bad it gets. Deloitte, quoted by ABC, said the figures put the recession risk to bed for now, while HSBC and AMP flagged risks in coming months; the ABC radio summary I saw put AMP's recession odds at 30% over the next year."
+            },
+            {
+              "h": "What it means for Westpac and the big four",
+              "p": "Mortgage books are the largest exposure for all four majors. In a downturn driven by high interest rates and falling house prices, as Cotality's data have shown for the capital cities, the pattern to watch is arrears on recent loans taken at high loan-to-income ratios, and arrears among owner-occupiers with variable rates. Higher business failures matter for the smaller part of the book (see Business banking).\n\nThe offsetting factor is unemployment. The ABC reported unemployment at 4.9% in October, with the Sahm rule indicator (a recession signal based on how fast the unemployment rate is rising) at 0.6 points against a 0.75 threshold. Arrears usually jump only when people lose jobs, not just when they lose spending power."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The next data points are the RBA decision on 8 December, the labour force figures for November (date to be confirmed on the ABS calendar) and the banks' own trading updates, which usually give arrears and provision commentary. For practice, find the latest APRA quarterly bank statistics and look at arrears by loan type, then compare with this chain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "After the GDP miss, markets price about a 97–98% chance the RBA holds at 4.85% on 8 December, with the first cut seen in mid-2027",
+          "d": "Following Wednesday's 0.3% growth result, one report put the chance of a hold at the RBA's 8 December meeting at about 97% and another at nearly 98%, with a cut by June still priced at roughly 73%. The board raised the cash rate to 4.85% in November on a 6–3 vote, and economists differ on whether the next move is a cut or another hike.",
+          "why": "The RBA's decision sets the mortgage and business loan rates Westpac's customers pay, and it is the first big decision day of your graduate year's lead-up.",
+          "sources": [
+            {
+              "title": "FXStreet: Australian Dollar holds gains despite diverging Fed and RBA rate expectations",
+              "url": "https://www.fxstreet.com/news/australian-dollar-holds-gains-despite-diverging-fed-and-rba-rate-expectations-202612021755"
+            },
+            {
+              "title": "FXStreet: Australian Dollar, RBA pause extended as growth cools (UOB)",
+              "url": "https://www.fxstreet.com/news/australian-dollar-rba-pause-extended-as-growth-cools-uob-202612021349"
+            },
+            {
+              "title": "CommBank: RBA pause increasingly likely after November's split vote",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+            },
+            {
+              "title": "ABC News: RBA governor warns inflation remains too high and flags risks from housing downturn",
+              "url": "https://abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+            },
+            {
+              "title": "ABC News: GDP disappoints economic geeks but provides some Christmas cheer",
+              "url": "https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978"
+            }
+          ],
+          "when": "Wed 2 Dec; decision Tue 8 Dec, 2:30pm Sydney",
+          "mention": "Ask how the November 6–3 split vote changes the way economists read the minutes of the 8 December meeting.",
+          "more": [
+            {
+              "h": "Where the RBA stands going into 8 December",
+              "p": "The cash rate is 4.85% after the RBA raised it by 0.25 percentage points in November. CommBank's economists reported that six members of the Monetary Policy Board voted for the rise and three preferred to hold, with the three dissenters worried about a materially sharper downturn. CommBank expects a hold in December and said the next meeting at which another rise could be seriously considered is February.\n\nOn Tuesday 1 December Governor Bullock said October inflation, which rose to 4.9%, was uncomfortably high and flagged that falling house prices were a risk (see Tuesday's brief). Pre-release, markets were already fully priced for a hold; the GDP result strengthened that view."
+            },
+            {
+              "h": "What the GDP data changed",
+              "p": "GDP of 0.3% (consensus about 0.5%) and annual growth of 1.9% (consensus 2.1%) reduce the case for another hike, because they suggest rate rises are working. Two points pull the other way. BBH noted that 1.9% annual growth is still above the 1.6% the RBA forecast for the end of 2026, and that household spending held up in some measures, which could trim cut expectations. And inflation, at 4.9%, is far above the 2.5% target, so a quick pivot to cuts is hard to justify.\n\nThat is why forecasters are split. ANZ sees the next move as a cut as soon as June 2027, Rabobank and UBS see cuts from August 2027, UOB and Oxford Economics expect the cash rate to stay at 4.85% through much of 2027, and one economist quoted said the risk remains tilted to a hike if the RBA moves in 2027. These are single-bank forecasts, collected from FXStreet's summaries, so treat them as a range of opinion rather than a consensus."
+            },
+            {
+              "h": "The Fed gap",
+              "p": "The US Federal Reserve is widely expected to raise rates by 25 basis points on 9 December (Sydney time 10 December morning), and some reports say traders see further hikes in early 2027. If the RBA holds while the Fed hikes, the interest-rate gap between US and Australian assets narrows, which tends to weigh on the Australian dollar. AUD/USD traded around 0.6610 to 0.6620 after the data, per FXStreet, and ABC reported it at 66.17 US cents at midday.\n\nFor banks, the exchange rate matters because Australia's major banks borrow a large share of their wholesale funding offshore, and the cost of hedging that funding depends on interest-rate gaps."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The key dates are the decision and statement on Tuesday 8 December at 2:30pm Sydney time, Governor Bullock's press conference afterwards, and the minutes two weeks later. In the statement, look at the wording on inflation, the housing downturn and the labour market, since the November vote showed the board is divided. US jobs data on Friday 4 December will also move expectations for the Fed, and indirectly for the Australian dollar."
+            }
+          ]
+        },
+        {
+          "h": "Chalmers calls 0.3% growth 'modest' in the face of 'substantial pressures': what the Treasurer's reaction and the quarter's composition show",
+          "d": "Treasurer Jim Chalmers said the result was below expectations but modest growth in the face of substantial pressures, as ABC reported. The detail ABC and others reported was a split economy: nominal GDP rose 2.1%, GDP per person was flat, and investment in data centres and energy infrastructure outweighed softer household spending.",
+          "why": "The Treasurer's framing shows how government will explain a slowing economy, and the composition of growth tells you which sectors banks should expect to lend into.",
+          "sources": [
+            {
+              "title": "ABC News: Economic growth slows to 1.9 per cent in third quarter",
+              "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+            },
+            {
+              "title": "ABC News: GDP disappoints economic geeks but provides some Christmas cheer",
+              "url": "https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978"
+            },
+            {
+              "title": "ABS: Australian National Accounts, September 2026 (release page)",
+              "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+            },
+            {
+              "title": "Capital Brief: Economy grew 0.3% in September quarter, ABS",
+              "url": "https://www.capitalbrief.com/briefing/economy-grew-03-in-september-quarter-abs-a79f51f8-cd88-494a-8b57-240664cfac2e/"
+            }
+          ],
+          "when": "Wed 2 Dec",
+          "mention": "Mention that the quarter had the biggest nominal GDP gain since June 2022 but flat GDP per person, and ask which of the two a bank's customers experience.",
+          "more": [
+            {
+              "h": "The Treasurer's reading",
+              "p": "ABC reported that Chalmers acknowledged the result was below market expectations but described it as modest growth in the face of substantial pressures. The line is deliberately balanced: not a recession, not a boom. A separate ABC analysis the following day argued the result carried some Christmas cheer because the chance of a recession next year looked low enough that emergency rate cuts were not needed, and the RBA looked less likely to hike.\n\nTreasury also has a fiscal interest. Real GDP is the headline, but government revenue follows nominal GDP, and a single-source summary of the ABS data says nominal GDP rose 2.1% in the quarter, the largest quarterly rise since June 2022."
+            },
+            {
+              "h": "What drove growth, and what held it back",
+              "p": "The ABC reported that private investment rose 6.6% in the quarter, driven by data centres and energy infrastructure, while the ABS's own commentary, as summarised in coverage, said investment in new dwellings and state government infrastructure also grew strongly. Against that, the same coverage says federal spending pulled down activity, household consumption was subdued, and imported data-processing equipment lifted imports 3.6% (single-source summary).\n\nPer-person GDP was flat. Productivity, meaning output per hour worked, was reported to have grown 0.9% in the quarter, which is a more positive signal, though that number comes from a single source and I could not confirm it against the ABS."
+            },
+            {
+              "h": "Different views",
+              "p": "Economists split on what it means. Deloitte's Stephen Smith, quoted by ABC, called the economy K-shaped, meaning some groups, such as investors and businesses tied to the building boom, do well while others, such as indebted households, do badly, and said that while Australia is likely to avoid a recession many Australians already feel they are in one. David Bassanese of Betashares called the economy feisty in the face of five rate rises. Others, including AMP and HSBC according to ABC, warned of recession risks in the coming months.\n\nThe politics are also live. ABC published a piece on 3 December arguing the government's strategy rests on inflation forecasts proving correct, which shows how closely the Treasurer is tied to the same data the RBA reads."
+            },
+            {
+              "h": "What it means for Westpac and what to watch",
+              "p": "For a bank the split economy means uneven demand: strong corporate and infrastructure lending, softer household credit, and a mortgage book under pressure from rates. Watch the Treasurer's mid-year budget update (date to be confirmed by Treasury), the November labour force release, and the 8 December RBA decision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "ASIC finds 26 of 50 managed-account advice files failed to show the client's best interests, and 54% of portfolios lagged their benchmark",
+          "d": "ASIC's review of separately managed accounts (SMAs), reported by Capital Brief on 2 December, examined 50 advice files from 10 licensees and 12 advisers. It found compliance with the best interests duty was not demonstrated in 26 files, and that an SMA costing more than the client's existing arrangement was recommended in 34.",
+          "why": "Managed accounts are one of the fastest-growing parts of wealth management, and conflicts between platforms, advisers and products are the kind of issue a Westpac wealth graduate will be trained on.",
+          "sources": [
+            {
+              "title": "Capital Brief: ASIC finds conflicts of interest rife in managed accounts",
+              "url": "https://www.capitalbrief.com/briefing/asic-finds-conflicts-of-interest-rife-in-managed-accounts-c8b9c4f7-6bab-43d6-a712-f4c1738de2d3/"
+            },
+            {
+              "title": "Capital Brief: 'There's funds on these platforms that shouldn't be there': ASIC targets managed accounts in private credit crackdown",
+              "url": "https://www.capitalbrief.com/article/theres-funds-on-these-platforms-that-shouldnt-be-there-asic-targets-managed-accounts-in-private-credit-crackdown-6d52fc79-1601-4d7a-a112-9bb41cafa42d/"
+            }
+          ],
+          "when": "Wed 2 Dec (Capital Brief report)",
+          "mention": "Ask a wealth professional how a licensee shows it has considered a client's best interests when recommending a managed account.",
+          "more": [
+            {
+              "h": "What an SMA is and why it has grown",
+              "p": "A separately managed account (SMA) is an investment portfolio where the investor owns the underlying shares or funds directly, but a manager decides what to buy and sell, usually through an investment platform. It sits between a managed fund, where assets are pooled, and a self-directed portfolio. Platforms and advisers like SMAs because they can be customised and are often cheaper to run for the platform. Capital Brief reported the sector has grown about 40% a year since 2018, while ASIC's earlier announcement of the review said funds under management in the wider sector had grown at about 24% a year since 2019. The two figures use different bases, so treat both as rough guides to fast growth.\n\nASIC began this work after the Shield and First Guardian collapses, where, ASIC said, best interests duties and conflict obligations appear to have been blatantly disregarded."
+            },
+            {
+              "h": "The numbers",
+              "p": "According to Capital Brief, ASIC reviewed 50 advice files from 10 licensees and 12 advisers. In 26 files the adviser failed to demonstrate compliance with the best interests duty, the legal duty to act in the client's best interests and put them first. In 34 files, an SMA that cost more than the client's existing arrangement on a like-for-like basis was recommended. Separately, 54% of 919 SMA portfolios underperformed their chosen benchmark over five years after fees.\n\nCommissioner Alan Kirkland said vertical integration, where one group owns the platform, the manager and sometimes the adviser, can put investors at risk if business interests come before clients' interests. The review covered SMAs offered on platforms including HUB24, Netwealth, MyNorth, Macquarie, Praemium, Navigator, Xplore Wealth and CFS, and ASIC said it is considering regulatory responses including enforcement action."
+            },
+            {
+              "h": "Why conflicts matter in wealth management",
+              "p": "A conflict arises when the adviser or the firm profits more from one recommendation than another. If the platform earns revenue when an adviser puts a client into an in-house SMA, the adviser may be tempted, consciously or not, to prefer it. The law's answer is the best interests duty, plus a ban on conflicted remuneration (payments that could influence advice). Earlier reporting said ASIC had sent notices to providers seeking information on sales targets, inducements and benefits, and that the extent to which platform revenue counts as conflicted remuneration is still unsettled, with little case law.\n\nFor a bank with wealth platforms, the lesson is structural: where one group owns several links in the chain, the evidence of independent decision-making matters as much as the product itself."
+            },
+            {
+              "h": "What to watch next",
+              "p": "ASIC said it is considering regulatory responses, so watch for enforcement announcements, industry guidance, or a consultation on rules for platforms. I could not open the full ASIC report, so exact figures come from Capital Brief's summary; read the report when it is on ASIC's website, which will help for any Westpac wealth interview."
+            }
+          ]
+        },
+        {
+          "h": "The Super Members Council renews its call to ban lead generation outright after ASIC released audio of an AI agent cold-calling about super",
+          "d": "The Super Members Council is calling for an outright ban on lead generation, rather than the licensing the government proposed, after ASIC warned on 30 November that an AI voice agent was cold-calling Australians with free super reviews. ASIC released the call audio and told recipients to hang up on unsolicited super-switching calls. This follows Tuesday's coverage of the AI-bot warning; the new development is the call for a ban.",
+          "why": "Super switching is how advice firms and lenders find customers, so rules on lead generators decide how wealth businesses may attract members.",
+          "sources": [
+            {
+              "title": "ABC News: ASIC releases audio of AI agent call about superannuation amid warning",
+              "url": "https://www.abc.net.au/news/2026-11-30/asic-releases-audio-of-ai-agent-call-about-superannuation/107443174"
+            },
+            {
+              "title": "ABC News: Telemarketers using AI bot cold-calls to target Aussies' super funds, ASIC warns",
+              "url": "https://www.abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534"
+            },
+            {
+              "title": "ABC News: Questionable sales tactics prompting Aussies to switch super",
+              "url": "https://www.abc.net.au/news/2026-11-09/asic-warns-firms-using-lead-generators-to-push-super-switching/107356376"
+            }
+          ],
+          "when": "Thu 3 Dec (SMC call); ASIC warning Mon 30 Nov",
+          "mention": "Ask how a regulated bank's wealth arm should handle leads from third parties, given ASIC's concerns about lead generators.",
+          "more": [
+            {
+              "h": "What happened and what is new",
+              "p": "On 30 November ASIC warned that telemarketers were using AI bots to cold-call Australians about their super, and published audio of a call. In ABC's report, the bot asked consumers whether they had more than $70,000 in super, and a lead generator used AI voice agents to offer free super reviews without disclosing it was AI unless asked. ASIC advised people to hang up, and said it is investigating whether lead generators comply with their legal obligations.\n\nOn 3 December the Super Members Council (SMC), which represents industry funds, renewed its call for a full ban on lead generation. Its chief executive, Misha Schubert, argued that AI gives operators a way to target retirement savings faster and at larger scale. The SMC wants the government to drop its plan to licence such practices, and Super Consumers Australia also wants a total ban."
+            },
+            {
+              "h": "Background: the lead generation model",
+              "p": "A lead generator finds potential customers and sells their details to an advice firm or lender. In the super switching case, the lead generator offers a free review, the member agrees to talk to an adviser, and the adviser may recommend moving their balance to a different fund or product. ASIC has said some lead generators are paid most of a customer's first-year advice fees, which creates a strong incentive to generate switches whether or not they help the member.\n\nASIC announced a review of lead generators pushing super switching in February 2026, and in November it warned firms about questionable sales tactics. The government's earlier plan, announced by Assistant Treasurer Daniel Mulino, was to require lead generators to hold a licence to advertise, and separate reforms would ban unlicensed telemarketers who cold-call to convince people to switch."
+            },
+            {
+              "h": "Different views",
+              "p": "Industry funds, which compete with retail funds and platforms for members, favour a ban. The argument for licensing instead is that lead generation is a legitimate way for advisers to find clients who need advice, and a licence plus conduct rules can control the abuses. A ban, on the other side, is easier to enforce but could also cut off legitimate referrals. I did not find a response from the government or the retail fund sector to the new call.\n\nThere is also a link to ASIC's SMA review above: both concern incentives in the chain between a member's savings and the product they end up in."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for the government's response, any final legislation on lead generation and cold calling, and ASIC's enforcement action in the lead-generator review. In practice, ASIC's guidance is clear for consumers: hang up on unsolicited calls about super."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "The RBA says small business conditions have weakened and stress is likely to build in construction, hospitality, retail, transport and manufacturing",
+          "d": "The RBA's 26 November Bulletin article on small business finds that confidence has fallen, small firms are doing worse than large ones, and finance is more expensive. It expects financial stress to rise for smaller firms in several industries, although so far this has not shown up widely in insolvency rates. The CBA-Macquarie University survey the same week named inflation as the biggest risk.",
+          "why": "Business banking is where a downturn shows up in credit demand and bad debts after households, so small business conditions are an early indicator for the bank's business arm.",
+          "sources": [
+            {
+              "title": "RBA Bulletin, 26 November 2026: Recent Developments in Small Business Economic and Financial Conditions",
+              "url": "https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+            },
+            {
+              "title": "Capital Brief: Inflation remains biggest risk for Australian businesses, CBA-Macquarie University survey",
+              "url": "https://www.capitalbrief.com/briefing/inflation-remains-biggest-risk-for-australian-businesses-cba-macquarie-university-survey-d14796a6-bdd6-48d4-8e6d-01fc4119d91b/"
+            }
+          ],
+          "when": "RBA article 26 Nov; context for Wed 2 Dec GDP",
+          "mention": "Ask a business banker how they judge whether a small business customer's stress is a cash-flow timing issue or a deeper problem.",
+          "more": [
+            {
+              "h": "What the RBA found",
+              "p": "The RBA's article, Recent Developments in Small Business Economic and Financial Conditions, says small business conditions have weakened over the past year. Confidence has fallen, and small and medium enterprises (SMEs) are reporting worse conditions than large firms. Higher input costs, higher interest rates and weaker demand are squeezing profit margins, and many businesses have struggled to pass higher costs on to customers.\n\nIt also says finance is more expensive than it was, and that some firms still find it hard to get loans on suitable terms. A survey measure cited by the RBA, from NAB's quarterly business survey, shows strict lending requirements are the most common challenge SMEs face in accessing finance, and the share reporting it rose from the year before. A second page on the RBA site, the Finance topic summary, carried an older and more positive message, so check the full November article if you quote this."
+            },
+            {
+              "h": "Insolvencies and where stress is likely",
+              "p": "The RBA's reading is that company insolvencies have stabilised after earlier rises from pandemic-era lows, and personal insolvencies remain very low. Hospitality has the highest insolvency rate, and construction is also elevated. The article expects stress to rise more for smaller firms, especially in construction, hospitality, retail, transport and manufacturing, though it has not yet shown widely in insolvency data.\n\nAn earlier RBA analysis in 2025 identified three drivers of the post-pandemic rise in insolvencies: the removal of support measures, weaker trading, and the ATO resuming debt enforcement. It also found banks' loan books were little affected because most insolvent businesses carry little bank debt. That matters for a lender: failures among small firms hurt suppliers, landlords and the tax office more than the banks."
+            },
+            {
+              "h": "The wider picture and different views",
+              "p": "The CBA-Macquarie University Business View survey, as summarised by Capital Brief, found 64% of businesses named inflation as a key risk and profitability remained under pressure. The RBA's own November Statement on Monetary Policy, per search summaries, said funding conditions for most other businesses remained favourable, a sign that the picture splits between large firms with market access and small firms reliant on bank credit.\n\nThis matches the K-shaped economy economists described after the GDP release: investment is strong in data centres and energy, while small domestic businesses face higher costs and weaker spending (see Wednesday's GDP items)."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch NAB's next business survey, ATO debt and insolvency statistics, and bank commentary on business arrears. For Westpac readiness, business banking is a good place to link macro data to individual customers: ask yourself what each indicator would mean for a café, a builder and a trucking firm."
+            }
+          ]
+        },
+        {
+          "h": "A watchdog warns businesses about invoice-like letters, and ASIC has long cautioned about unsolicited company review notices: how to spot a misleading bill",
+          "d": "ABC reported on 3 December that the consumer watchdog has warned businesses about invoice-like letters it considers misleading. ASIC separately advises company and business name holders to check the sender and compare any fee with ASIC's published fees before paying. I found only the headline and ASIC's general guidance, not the full detail of the new warning.",
+          "why": "Small business customers regularly lose money to look-alike invoices, and bankers are often the first to see an unusual payment, so knowing the pattern helps a business banking graduate.",
+          "sources": [
+            {
+              "title": "ABC News: Consumer watchdog issues warning to businesses over 'misleading' invoice-like letters",
+              "url": "https://abc.net.au/news/2026-12-03/consumer-watchdog-issues-warning-over-invoice-like-letters/107440226"
+            },
+            {
+              "title": "ASIC: Unsolicited business name renewal and company review notices",
+              "url": "https://asic.gov.au/about-asic/news-centre/news-items/unsolicited-business-name-renewal-and-company-review-notices/"
+            },
+            {
+              "title": "ACCC: Supplying unrequested products or services",
+              "url": "https://www.accc.gov.au/business/selling-products-and-services/supplying-unrequested-products-or-services"
+            }
+          ],
+          "when": "Thu 3 Dec (ABC); ASIC guidance undated",
+          "more": [
+            {
+              "h": "What the warning is about",
+              "p": "The ABC headline says the consumer watchdog has warned businesses over invoice-like letters it describes as misleading. I could not open the article, so I can only describe the pattern in general terms. Look-alike invoices are paper or email notices that resemble a bill for a service the business already uses, such as a domain name, a directory listing or a company review fee, but are actually an offer from a third party.\n\nASIC's guidance, which is undated on the page I saw, says it is alerting companies and business name holders to unsolicited letters, emails and notices from third-party providers about company annual reviews or business name renewals. Its advice is to check who sent it and compare the fee with ASIC's own published fees before paying."
+            },
+            {
+              "h": "The legal rules behind it",
+              "p": "Australian consumer law has long restricted this behaviour. In the ACCC's explanation of unsolicited goods and services, it is against the law to send a bill or invoice for an unsolicited item unless the sender reasonably believes it is owed or the document carries a prominent warning, with the words 'This is not a bill. You are not required to pay money' as the most prominent text. The ACCC has taken action against companies that sent hundreds of thousands of such notices in the past, including in a case about domain name renewals.\n\nSo the legal test is not whether the letter looks like an invoice but whether it makes clear it is an offer."
+            },
+            {
+              "h": "What it means for business banking",
+              "p": "For a bank, small business fraud losses affect customers' cash flow, and banks run alerts on unusual payments to new payees. A business banker who recognises the pattern can save a customer money and strengthen the relationship. In practice the controls are simple: check the payee against your own records, ask your accountant, and only pay ASIC fees through ASIC's own channels.\n\nThe broader link to Wednesday's data is that stressed small businesses are more vulnerable to payments that look official, which is another reason fraud awareness belongs in business banking."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Read the ABC article and the watchdog's own release when available for the exact scope and any enforcement action, then compare with ASIC's notice. If the watchdog names specific companies or a specific scheme, check whether any bank has issued customer alerts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Iron ore holds near US$90 a tonne as China's steel demand stays soft, while the Australian dollar steadies around 66 US cents after the GDP miss",
+          "d": "ABC's market blog put spot iron ore at about US$90 a tonne on Wednesday, up 0.5%, with the most-traded Dalian contract at 664.5 yuan, up 0.1%. The Australian dollar dipped after the GDP data and was trading at 66.17 US cents at midday Sydney time, then 66.43 cents on Thursday morning.",
+          "why": "Iron ore is Australia's biggest export and China is its main buyer, so Chinese steel demand and the exchange rate feed into the national income, the dollar and bank earnings.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 2 December: ASX shrugs off weak GDP figures as oil bubbles up",
+              "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+            },
+            {
+              "title": "Trading Economics: Iron Ore CNY",
+              "url": "https://tradingeconomics.com/commodity/iron-ore-cny"
+            },
+            {
+              "title": "ABC News market updates, Thursday 3 December",
+              "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+            },
+            {
+              "title": "FXStreet: Australian Dollar slides below 0.6620 as GDP miss backs RBA pause",
+              "url": "https://www.fxstreet.com/news/australian-dollar-slides-below-06620-as-gdp-miss-backs-rba-pause-202612020038"
+            },
+            {
+              "title": "SCMP: Beijing's latest property stimulus falls short in lower-tier cities",
+              "url": "https://www.scmp.com/business/china-business/article/3373497/beijings-latest-property-stimulus-falls-short-lower-tier-cities"
+            }
+          ],
+          "when": "Wed 2 Dec; Thu 3 Dec morning",
+          "mention": "Ask how a Chinese property slowdown shows up in iron ore prices and then in Australian government revenue.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "ABC's live blog for 2 December reported spot iron ore at roughly US$90 a tonne, up 0.5%, and the January Dalian Commodity Exchange contract at 664.5 yuan (US$99.86), up 0.1%. Trading Economics listed the yuan-priced contract at 670.50 on 2 December, up 0.9%, and cited seven consecutive weekly declines in China's hot metal production, which is a measure of steel output, as a sign of weak steel demand. These are different snapshots of the same market, so small differences are normal.\n\nThe Australian dollar fell as much as 0.2% after the GDP data and traded around 0.6610 to 0.6620 US dollars, per FXStreet, and was 66.17 US cents at midday and 66.43 cents on Thursday morning in ABC's blogs. I could not verify an AUD/CNY rate from a source this week, so I have left it out."
+            },
+            {
+              "h": "Why China's steel demand matters",
+              "p": "China uses iron ore to make steel for construction, infrastructure and manufacturing, and its property sector has been a major source of demand. When Chinese property activity falls, steel mills cut output and need less ore, and the price of ore falls. Because iron ore is Australia's largest export, a lower price reduces the country's export income, company profits at miners and the tax they pay.\n\nThe link to the exchange rate runs through the same channel: a lower ore price tends to weaken the Australian dollar. Recent China data are mixed. A regional market note reported a private survey of factory activity at 51.6 in November, a tenth above forecasts but below October's 52.0 (I could not confirm which survey), and the official manufacturing index was 49.4 (see Monday's brief). Property is the weak link: SCMP reported in November that Beijing's latest property support was falling short in lower-tier cities, and Tuesday's rally in developers lacked a clear catalyst."
+            },
+            {
+              "h": "What it means for Westpac and the banks",
+              "p": "A weaker Australian dollar raises the cost of imports and can add to inflation, which the RBA wants to see fall. It also affects Australian banks that borrow in foreign currency and hedge the exposure. For business banking customers, particularly exporters and importers, the exchange rate and the iron ore price drive their margins, which is why a bank's business arm tracks them. China's trade with Australia also drives lending to agribusiness, mining services and logistics.\n\nNote the contrast in the data: Australia's quarter was carried by data centres, while China's demand for steel is carried by exports rather than property."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch China's trade and inflation data later in the month (dates to be confirmed on the NBS and customs calendars), iron ore prices around the Dalian contract, and the RBA's 8 December decision. If the Fed hikes on 9 December as expected, the US dollar could strengthen further and put pressure on both the Australian dollar and the yuan."
+            }
+          ]
+        },
+        {
+          "h": "Nvidia's Huang reportedly acknowledges some AI chips were diverted to China as lawmakers press on export controls",
+          "d": "After almost 11 hours of questioning on Tuesday, a US House committee said Nvidia chief Jensen Huang acknowledged that advanced AI chips had been diverted to China, though ABC reported a congressman said Huang did not say they were Nvidia's own chips. Nvidia shares fell nearly 4% in US trading on Wednesday as a Senate hearing loomed on Thursday.",
+          "why": "US export controls on AI chips shape China's tech sector, the chip stocks that moved Hong Kong this week and the trade politics Australian exporters watch.",
+          "sources": [
+            {
+              "title": "ABC News: Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
+              "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
+            },
+            {
+              "title": "Capital Brief: Huang conceded Nvidia chips were smuggled into China",
+              "url": "https://www.capitalbrief.com/briefing/huang-conceded-nvidia-chips-were-smuggled-into-china-bf18ccf1-d89a-4d06-b182-48c346c4ccb0/"
+            },
+            {
+              "title": "The Standard (HK): US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
+              "url": "https://www.thestandard.com.hk/world/article/350223/US-lawmaker-says-Nvidia-chief-acknowledged-some-chips-diverted-to-China"
+            },
+            {
+              "title": "ABC News: Nvidia CEO denies sharing sensitive information with alleged Chinese spy",
+              "url": "https://abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668"
+            }
+          ],
+          "when": "Tue 1 to Thu 3 Dec",
+          "mention": "Mention it as a live example of how export controls and enforcement can move global tech stocks overnight.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Capital Brief, citing a House Foreign Affairs Committee statement, said Huang finally admitted chip diversion exists during a transcribed interview on Tuesday, and that he declined to say whether he stood by earlier claims that there was no evidence of AI chip diversion. ABC reported a different emphasis: Congressman Gregory Meeks said Huang told committee leaders he was aware advanced AI chips had been diverted to China, but he did not say they were Nvidia chips. Huang also denied knowing of any espionage and denied sharing confidential information with a woman US officials have accused of links to Chinese intelligence, and said to the best of his knowledge the company Megaspeed did not divert AI chips to China.\n\nThe committee chairman described Huang's testimony as showing wilful blindness to security issues. Huang is due before the Senate Banking Committee later this week, according to ABC."
+            },
+            {
+              "h": "Background: why export controls matter",
+              "p": "The United States restricts sales of the most advanced AI chips to China, citing national security. Smuggling and diversion, where chips are sold to a third country and then re-exported, are the main ways around the rules. China's response has been to push its own chip industry. On Wednesday, 21Jingji reported chip stocks bucking the market in Hong Kong, with Hua Hong Semiconductor up 2.73% and SMIC up 1.50%, while carmakers fell."
+            },
+            {
+              "h": "What it means for markets",
+              "p": "The immediate effect is on Nvidia and the broader AI trade. ABC's blog said the Nasdaq fell after the criticism of Huang while the Dow and S&P 500 rose, and FXStreet said the Dow rose a seventh session as Nvidia fell. A tougher stance in Washington could support Chinese chipmakers, which benefit from domestic substitution, and raise risk for companies that depend on selling into China.\n\nFor Australia, the link is indirect: US-China technology tension affects China's growth and demand for resources, and the data-centre buildout that carried Australian growth this quarter depends on imported US chips."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The Senate Banking Committee hearing, which ABC said Huang faces this week, may add detail on enforcement. Then watch for any change in US export rules, Nvidia's response, and Beijing's reaction. Note that coverage is mixed on exactly what Huang admitted, so check primary transcripts or the committee's statement before quoting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Hang Seng falls 0.6% to 22,663.35 as EV makers slump and the tech index drops 1.3%, while chip stocks rise",
+          "d": "The Hang Seng Index ended Wednesday down 137 points, or 0.6%, at 22,663.35, with the Hang Seng Tech Index down 1.3% at about 3,540. Car stocks led the fall: NIO dropped 8.5%, BYD about 6.9% and Geely about 5.1%, while Hua Hong Semiconductor rose 2.73% and SMIC 1.50%.",
+          "why": "Hong Kong's market is where mainland and global capital meet, and a rotation from EVs to chips is the kind of move HK finance teams explain to clients every day.",
+          "sources": [
+            {
+              "title": "The Standard (HK): BYD, NIO and other tech-related shares suffer the most losses on market close",
+              "url": "https://www.thestandard.com.hk/finance/article/350241/BYD-NIO-and-other-tech-related-shares-suffer-the-most-losses-on-market-close"
+            },
+            {
+              "title": "21经济网: 港股午评：恒指、恒科收跌；汽车、电气设备、有色金属下跌；半导体、PCB、HBM、存储芯片上涨",
+              "url": "https://21jingji.com/article/20261202/herald/0a1b2bf2a6282c52d047f04f6ea893fe.html"
+            },
+            {
+              "title": "21财经: 芯片股逆市走强",
+              "url": "https://m.21jingji.com/article/20261202/herald/6bf0c13d4c69068f4f5df25317b74291.html"
+            },
+            {
+              "title": "21经济网: 恒指继续回落，汽车股领跌 高盛看好港股2027年中后期表现",
+              "url": "https://www.21jingji.com/article/20261202/herald/cc7ffe210993fcee57a6b5c555747327.html"
+            }
+          ],
+          "when": "Wed 2 Dec close",
+          "mention": "If you go for Hong Kong roles, being able to say why car and chip stocks moved in opposite directions is a good talking point.",
+          "more": [
+            {
+              "h": "The close",
+              "p": "The Standard in Hong Kong reported the Hang Seng Index slipped 137 points to 22,663 on Wednesday, and 21 Jingji's closing data gave 22,663.35, down 0.6%, with the Hang Seng Tech Index down 1.30% and the China Enterprises Index down 0.92%. This follows Tuesday's 0.44% fall to 22,800.89, which ended a three-day rally. Tencent fell about 1.4% and Alibaba about 0.7%.\n\nCar makers led the fall. NIO fell 8.5%, BYD 6.93% (BYD's other listing 3.84%) and Geely 5.09%. 21 Jingji said several carmakers had just reported November delivery figures, with Leapmotor and Xpeng reaching record deliveries, so the sell-off appears to be a reaction to the numbers and to a crowded sector rather than a collapse in demand; that is my reading of the report, not a stated cause."
+            },
+            {
+              "h": "Chips went the other way",
+              "p": "Semiconductor shares rose against the market. Hua Hong Semiconductor closed up 2.73% and SMIC up 1.50%, according to 21 Jingji's chip stock report. Chinese chip stocks led a rally last week after Beijing urged state-backed investors, known as the national team, to support the market (see Monday's brief). In a week when Washington is pressing Nvidia on chip diversion to China, local chipmakers may also be seen as beneficiaries of self-sufficiency policy, but that connection is my interpretation, not something the reports state.\n\nThe pattern, in which money rotates between sectors instead of leaving the market, is typical of Hong Kong's market, which is driven by flows from mainland investors through Stock Connect as well as global funds."
+            },
+            {
+              "h": "Different views",
+              "p": "Strategists remain divided. 21 Jingji reported that Goldman Sachs is optimistic on Hong Kong stocks for the middle to later part of 2027, expecting a low-then-high pattern. In a separate note, KGI's Cusson Leung said he expects the Hang Seng to peak at 24,000 to 25,000 points in 2027 and doubts Beijing will roll out large-scale stimulus next year, adding that low valuations alone do not justify buying. (See the next item for more on forecasts.)"
+            },
+            {
+              "h": "What to watch next",
+              "p": "US jobs data on Friday 4 December and the Fed decision on 9 December are the major external drivers for Hong Kong's market, since the Hong Kong dollar is pegged to the US dollar and local rates follow US rates. For your own preparation, learn the structure of the index (heavily weighted to tech and financials) and the role of Stock Connect."
+            }
+          ]
+        },
+        {
+          "h": "Strategists' 2027 calls for Hong Kong: KGI sees the Hang Seng peaking at 24,000–25,000 and Goldman has moved H-shares to overweight",
+          "d": "KGI Asia's chief investment officer for international wealth management expects the Hang Seng Index to peak at 24,000 to 25,000 points in 2027, and sees the S&P 500 at 8,600. Goldman Sachs, per Chinese-language coverage of its November outlook, raised Hong Kong-listed H-shares to overweight and cut mainland A-shares to neutral, citing low valuations and expected southbound inflows.",
+          "why": "Year-ahead forecasts are a staple of wealth management, and Hong Kong views differ widely, so they make good practice for assessing a forecast's assumptions.",
+          "sources": [
+            {
+              "title": "The Standard (HK): KGI estimates Hang Seng Index to peak at 24,000 to 25,000 points in 2027",
+              "url": "https://www.thestandard.com.hk/finance/article/350252/KGI-estimates-Hang-Seng-Index-to-peak-at-24000-to-25000-points-in-2027"
+            },
+            {
+              "title": "格隆汇: 高盛2027展望：MSCI中国或涨23%，H股升至超配、A股降至标配",
+              "url": "https://m.gelonghui.com/p/7450010"
+            },
+            {
+              "title": "21经济网: 恒指继续回落，汽车股领跌 高盛看好港股2027年中后期表现",
+              "url": "https://www.21jingji.com/article/20261202/herald/cc7ffe210993fcee57a6b5c555747327.html"
+            },
+            {
+              "title": "SCMP: Goldman Sachs, Morgan Stanley diverge on 2027 calls, H-shares vs A-shares",
+              "url": "https://www.scmp.com/business/markets/article/3374550/goldman-sachs-morgan-stanley-diverge-2027-calls-h-shares-vs-shares"
+            }
+          ],
+          "when": "KGI note 2 Dec; Goldman outlook mid-Nov",
+          "more": [
+            {
+              "h": "Background: what these forecasts are",
+              "p": "Brokers publish year-ahead outlooks in November and December. They give an index level, a view on policy and earnings, and a recommended allocation, such as overweight (hold more than the benchmark), neutral or underweight. They are opinions, and they are often anchored to the current price, so compare the implied return with where the index is now. The Hang Seng closed Wednesday at 22,663.35 (see previous item), so a peak of 24,000 to 25,000 would be roughly 6% to 10% higher; that arithmetic is mine, not KGI's."
+            },
+            {
+              "h": "What KGI and Goldman said",
+              "p": "The Standard reported that KGI Asia's Cusson Leung expects the Hang Seng to peak at 24,000 to 25,000 in 2027, does not expect large-scale Beijing stimulus next year, and said low Hong Kong valuations alone do not justify telling clients to buy. On US markets he expects attention to return to the major cloud providers, and sees the S&P 500 reaching 8,600.\n\nA Chinese-language report on Goldman's 2027 outlook said it upgraded H-shares to overweight and cut A-shares to neutral, expects MSCI China to rise about 23%, sees valuations near cyclical lows at about 9.8 times forward earnings, and expects around US$100 billion of southbound inflows (money from mainland investors buying Hong Kong shares). That was a reversal of its June stance, when it had cut Hong Kong stocks to market weight because of a delayed earnings recovery. Because I read these through search summaries of the reports, the exact figures should be checked in Goldman's note."
+            },
+            {
+              "h": "How to read the disagreement",
+              "p": "SCMP reported that Goldman Sachs and Morgan Stanley diverged in their 2027 calls on H-shares versus A-shares, which shows that even large houses disagree. The useful questions are: what is each forecast assuming about Chinese stimulus, US rates and the AI trade; what is the starting valuation; and how much of the expected return is earnings growth versus a change in valuation multiples?\n\nKGI's scepticism of stimulus and Goldman's reliance on southbound flows are different bets on the same market."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The Central Economic Work Conference in China, usually held in December (date to be confirmed), sets the policy tone for the following year, and Hong Kong IPO activity remains the other big theme. Also watch the Fed on 9 December."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Citi now expects a Fed hike in January as well as December, and says recent data have been 'unambiguously hawkish'",
+          "d": "Citigroup economists said on Wednesday they expect the Fed to raise rates by 25 basis points in January, on top of a likely December hike, after a run of hawkish data. Citi had previously expected the cycle to end in December and still sees cuts starting in June 2027, per The Standard.",
+          "why": "Citi's research moves global rate expectations, and a bank with large Asia and Australia wealth and markets operations lives off those rate and currency moves.",
+          "sources": [
+            {
+              "title": "The Standard (HK): Citigroup adds January Fed hike after run of hawkish data",
+              "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+            },
+            {
+              "title": "The Standard (HK): Citi turns hawkish on Fed after inflation surprise, expects December rate hike",
+              "url": "https://www.thestandard.com.hk/finance/article/345500/Citi-turns-hawkish-on-Fed-after-inflation-surprise-expects-December-rate-hike"
+            },
+            {
+              "title": "FXStreet: Australian Dollar holds gains despite diverging Fed and RBA rate expectations",
+              "url": "https://www.fxstreet.com/news/australian-dollar-holds-gains-despite-diverging-fed-and-rba-rate-expectations-202612021755"
+            },
+            {
+              "title": "The Standard (HK): Goldman adds another rate hike to Fed outlook after hot inflation data",
+              "url": "https://www.thestandard.com.hk/finance/article/348218/Goldman-adds-another-rate-hike-to-Fed-outlook-after-hot-inflation-data"
+            }
+          ],
+          "when": "Wed 2 Dec",
+          "mention": "Mention that Citi's hike call is separate from the RBA story: the Fed and RBA are now moving in different directions.",
+          "more": [
+            {
+              "h": "What Citi said",
+              "p": "According to The Standard in Hong Kong, Citi economists said recent data had been unambiguously hawkish, which means data pointing to higher rates, and now expect a 25 basis point hike in January in addition to the one markets expect on 9 December. In its earlier note in November, Citi had said it expected a December hike after an inflation surprise.\n\nCiti's reasoning, as reported, is that higher policy rates and expectations of further hikes will raise borrowing costs and reduce equity valuations, which raises the cost of capital and limits the funds available for the AI buildout. Outside AI, Citi does not see broad overheating and still expects the Fed to start cutting in June 2027. CME's FedWatch tool had markets pricing about a 91% chance of a 25-point hike next week, per the same coverage."
+            },
+            {
+              "h": "Why the call matters",
+              "p": "A basis point is one hundredth of a percentage point, so 25 basis points is a 0.25 percentage point increase. When a major bank adds a hike, it signals that the middle of the forecast range is moving, and other houses, including Goldman, have recently added hikes as well. For Australia the US-Australia rate gap matters: if the Fed raises rates while the RBA holds at 4.85%, the Australian dollar tends to be weaker, as FXStreet's AUD coverage on Wednesday described.\n\nThe call also affects Asian markets, since Hong Kong's currency peg means HKMA and local rates follow the Fed."
+            },
+            {
+              "h": "What it means for Citi",
+              "p": "Citi earns income from trading (foreign exchange, rates), from wealth management and from servicing. Higher and more volatile rates raise trading volumes and can lift net interest income, but they also hit valuations and borrower stress. In Australia, Citi is much smaller than it once was after its exit from consumer banking in 13 markets (see Tuesday's brief), and its Australian wealth work sits within its Asia North and Australia wealth region.\n\nCiti's CFO, Gonzalo Luchetti, is scheduled to speak at the Goldman Sachs Financial Services Conference on Tuesday 8 December, which is usually where banks update the market on revenue trends."
+            },
+            {
+              "h": "What to watch next",
+              "p": "US jobs data on Friday 4 December (economists polled by Dow Jones expect about 86,000 jobs and unemployment at 4.1%), the Fed meeting on 9 December, and Citi's presentation on 8 December. For you, the habit to build is following one bank research team and tracking when its forecasts change and why."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi's US$35bn risk-weighted assets error at its UK trading unit, reported two weeks ago, and why it matters for its regulatory clean-up",
+          "d": "Reuters reported on 19 November that Citi booked some trades incorrectly at its UK securities unit, understating risk-weighted assets by about US$35 billion. Citi said it identified and resolved an internal capital modelling issue this summer and that the unit stayed within regulatory minimums. This is background from two weeks ago, not a new development.",
+          "why": "Risk controls and data quality are the main reasons Citi has been under a regulatory consent order since 2020, and the episode shows how a modelling error becomes a capital issue.",
+          "sources": [
+            {
+              "title": "The Standard (HK): Citi underestimated risky assets by US$35 billion after incorrectly recording trades, sources say",
+              "url": "https://www.thestandard.com.hk/finance/article/349097/Citi-underestimated-risky-assets-by-US35-billion-after-incorrectly-recording-trades-sources-say"
+            },
+            {
+              "title": "BusinessDay: Citi's $35bn risk error threatens bid to escape US regulatory penalty",
+              "url": "https://www.businessday.co.za/world/international-companies/2026-11-23-citis-35bn-risk-error-threatens-bid-to-escape-us-regulatory-penalty/"
+            },
+            {
+              "title": "Citi: Citi receives approval to establish a wholly owned securities venture in China",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-receives-approval-establish-wholly-owned-securities-venture-china"
+            }
+          ],
+          "when": "Reported 19 Nov (background)",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Per Reuters, as carried by The Standard and BusinessDay, the UK-based unit, Citigroup Global Markets Ltd, measured the risk of some trades with an internal model that regulators had not approved for those kinds of transactions. When the error emerged and the trades were assessed with the correct approach, measured risk rose, and Citi was not holding enough capital against them. The misstatement was about US$35 billion of risk-weighted assets, around 2.7% of Citi's total of about US$1.2 trillion reported in June and September, but more than 20% of the UK unit's total.\n\nCiti said the subsidiary remained above regulatory minimums throughout and that there was no effect on the holding company or main operating bank. Reuters could not tell whether the adjustment was already in Citi's published figures."
+            },
+            {
+              "h": "Background: risk-weighted assets and the consent order",
+              "p": "Risk-weighted assets are the denominator of capital ratios: a bank must hold capital equal to a percentage of its risk-weighted assets, so understating the assets understates the capital needed. This is the same concept APRA is adjusting for Australian banks from 1 April 2027 (see Big four banks). The difference is that Citi's problem was a booking and modelling error, not a policy change.\n\nCiti has been under a regulatory consent order since 2020, and CEO Jane Fraser has said exiting it is her top priority. Wells Fargo analyst Mike Mayo said the error was not material from a regulatory perspective but that the perception was poor given Citi's earlier errors, as reported. BusinessDay's headline framed it as a threat to Citi's bid to escape a US regulatory penalty."
+            },
+            {
+              "h": "Citi's Asia growth strategy, for balance",
+              "p": "Alongside the clean-up, Citi is expanding. In October, it said it had received approval from China's securities regulator to set up a wholly owned securities firm in Shanghai, offering equities brokerage, underwriting, research and principal trading. Reports said Citi applied in December 2021, and the regulator did not formally accept the application for review until December 2023. That is a long runway, and a reminder of how slowly regulated expansion in China moves.\n\nFor you, the link is career optionality: Citi's Asia North and Australia wealth operations and its Hong Kong base are an obvious comparison with Westpac if you later look at Hong Kong roles."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for any regulatory response to the error, Citi's CFO presentation on 8 December, and updates on the consent order. Because the original reporting relied on sources and Citi's response was brief, treat the US$35 billion figure as reported, not confirmed by a regulator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Wall Street's Dow rises a seventh straight session to 51,257.32 while Nvidia drags the Nasdaq, private payrolls rise 76,000 and the 10-year yield stays above 5%",
+          "d": "CNBC reported the Dow added 0.63% to close at 51,257.32 on Wednesday, its longest winning run since May 2025, while the Nasdaq slipped as Nvidia fell. ADP said private employers added 76,000 jobs in November, and the 10-year Treasury yield was reported at about 5.08%, with traders pricing a Fed hike on 9 December at about 91.5%.",
+          "why": "US rates, jobs and the AI trade set the tone for the Australian dollar and share market, and US jobs data on Friday is the next test.",
+          "sources": [
+            {
+              "title": "CNBC: Private companies added 76,000 jobs in November, close to expectations",
+              "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+            },
+            {
+              "title": "CNBC: 10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+              "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+            },
+            {
+              "title": "FXStreet: Dow Jones Industrial Average rises a seventh session as Nvidia falls",
+              "url": "https://www.fxstreet.com/news/dow-jones-industrial-average-rises-a-seventh-session-as-nvidia-falls-202612022158"
+            },
+            {
+              "title": "The Standard (HK): Wall Street ends mixed; Nvidia weighs on Nasdaq",
+              "url": "https://www.thestandard.com.hk/finance/article/350305/Wall-Street-ends-mixed-Nvidia-weighs-on-Nasdaq"
+            },
+            {
+              "title": "ABC News market updates, Thursday 3 December",
+              "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+            }
+          ],
+          "when": "Wed 2 Dec US session; jobs Fri 4 Dec",
+          "mention": "Mention the 10-year yield above 5% when someone asks what higher-for-longer means for valuations.",
+          "more": [
+            {
+              "h": "The session",
+              "p": "US stocks finished mixed, with the Dow up 0.63% to 51,257.32 and its longest winning streak since May 2025, according to CNBC. The Nasdaq was weaker as Nvidia and other AI-related stocks fell, and The Standard described Wall Street as mixed. ABC's Thursday-morning blog described the US session as mixed with the Nasdaq down, and had ASX 200 futures up 0.8% at 9,171. Nvidia dropped nearly 4% after Huang's congressional questioning (see Australia-China).\n\nAfter the ASX 200 closed Wednesday 0.75% higher at 9,066.10, futures pointed to another rise on Thursday."
+            },
+            {
+              "h": "The jobs data and the Fed",
+              "p": "ADP, a payroll processor whose data often precede the official report, said private employers added 76,000 jobs in November, up from a downwardly revised 67,000 in October and 1,000 above the Dow Jones consensus, per CNBC. (Another outlet framed it as slightly below an 80,000 forecast, so consensus numbers differ by source.) The official non-farm payrolls report is due Friday 4 December, with economists polled by Dow Jones expecting about 86,000 jobs and unemployment holding at 4.1%.\n\nCME's FedWatch showed about a 91.5% probability of a 25 basis point hike on 9 December and 8.5% of a 50 basis point move. The ISM services index, a survey of US service businesses, is due Thursday, with forecasts of about 54.5 to 54.6."
+            },
+            {
+              "h": "Why a 5% ten-year yield matters",
+              "p": "The 10-year Treasury yield is the benchmark for long-term borrowing costs worldwide, and CNBC reported it above 5% at about 5.08%. A higher yield makes safe government bonds more attractive relative to shares, and reduces the present value of future profits, which hits growth stocks most. It also flows through to mortgage rates and to funding costs for banks in every market.\n\nThe effect on Australia is through the exchange rate and through Australian bond yields, which tend to follow US yields. I could not verify an Australian 10-year yield for 2 December, so I have left it out of the markets box."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Citi expects another hike in January, while Citi and others still expect cuts to begin in mid-2027, which tells you the debate is about timing. If Friday's payrolls come in strong, the 9 December hike is nearly certain and January pricing rises; a weak number would revive talk of a pause. Also watch the AI trade: a week of congressional pressure on Nvidia is a reminder that a handful of stocks hold up the index."
+            }
+          ]
+        },
+        {
+          "h": "Background: why the Fed hiking while the RBA holds matters for the Australian dollar, bank funding costs and your first-year investing questions",
+          "d": "With the Fed priced to raise rates on 9 December and the RBA expected to hold at 4.85% on 8 December, the policy gap between the US and Australia is widening. FXStreet linked this to the Australian dollar's weakness near 0.66 US dollars, and some reports say traders see more US hikes in early 2027.",
+          "why": "Interest rate differentials move currencies, and currencies move import prices, export earnings and the funding costs of banks that borrow offshore.",
+          "sources": [
+            {
+              "title": "FXStreet: Australian Dollar holds gains despite diverging Fed and RBA rate expectations",
+              "url": "https://www.fxstreet.com/news/australian-dollar-holds-gains-despite-diverging-fed-and-rba-rate-expectations-202612021755"
+            },
+            {
+              "title": "FXStreet: Australian Dollar slides below 0.6620 as GDP miss backs RBA pause",
+              "url": "https://www.fxstreet.com/news/australian-dollar-slides-below-06620-as-gdp-miss-backs-rba-pause-202612020038"
+            },
+            {
+              "title": "The Standard (HK): Citigroup adds January Fed hike after run of hawkish data",
+              "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+            }
+          ],
+          "when": "Background, built on Wed 2 Dec data",
+          "mention": "A good opener for investing conversations: why does the Australian dollar often fall when US rates rise faster than Australian ones?",
+          "more": [
+            {
+              "h": "The mechanism",
+              "p": "Investors earn interest in each currency. If US rates rise relative to Australian rates, holding US dollars becomes relatively more attractive, and demand for them rises against the Australian dollar. This is the idea of the rate differential or carry. It is not the only driver: commodity prices, risk appetite and growth also matter. On Wednesday, AUD/USD fell below 0.6620 after the GDP miss, and FXStreet noted the pair held gains despite the diverging Fed and RBA expectations, which shows other forces at work."
+            },
+            {
+              "h": "Why the gap is widening",
+              "p": "The Fed is expected to hike on 9 December; some reports say traders see consecutive hikes in early 2027, and Citi has added one in January. The RBA, by contrast, is priced to hold on 8 December at 4.85% after a split vote in November. Economists such as ANZ, Rabobank and UBS expect the RBA's next move to be a cut in mid-2027, while others see the risk of a hike. The result is a market where US rates are rising and Australia's are on hold, a classic setup for a weaker Australian dollar if the gap persists."
+            },
+            {
+              "h": "What it means for banks and investors",
+              "p": "A weaker Australian dollar raises the cost of imports, which adds to inflation and can tighten the RBA's options. Banks that fund themselves in US dollars and swap back into Australian dollars face costs that depend on the rate gap. For investors, Australian shares with offshore earnings, such as miners and healthcare companies, benefit from a weaker dollar, while importers lose. Holding unhedged foreign assets also has a currency effect: a US share gains twice if the US dollar rises against the Australian dollar.\n\nThis is general teaching context and not a forecast: the Australian dollar's path will depend on Friday's jobs report and both central banks' statements."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Friday 4 December US payrolls, RBA on Tuesday 8 December at 2:30pm Sydney, and the Fed decision on 9 December US time. Compare AUD/USD before and after each event and note which factor seems to dominate."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Nominal vs real GDP",
+      "text": "Nominal GDP is measured in current dollars; real GDP strips out price changes. In the September quarter real GDP rose 0.3% while nominal GDP was reported to have risen 2.1%, which shows how much of the headline is inflation."
+    },
+    {
+      "term": "Import leakage",
+      "text": "The share of spending that goes on imports rather than local production. Because imports are subtracted from GDP, a data centre built from imported servers adds much less to growth than its headline investment."
+    },
+    {
+      "term": "Risk-weighted assets (RWA)",
+      "text": "A bank's assets weighted by how risky each is. Capital requirements are a percentage of RWA, so changing risk weights, as APRA has done from 1 April 2027, changes how much capital supports each loan."
+    },
+    {
+      "term": "Separately managed account (SMA)",
+      "text": "An investment portfolio the client owns directly but a manager runs, usually on an investment platform. ASIC's review found conflicts and best-interests gaps in many SMA advice files."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-03-q1",
+      "type": "mc",
+      "q": "The ABS reported Australia's September-quarter 2026 GDP growth on 2 December. What was the annual growth rate to September 2026?",
+      "options": [
+        "1.9%",
+        "2.1%",
+        "2.5%",
+        "0.3%"
+      ],
+      "answer": 0,
+      "explain": "GDP rose 0.3% in the quarter and 1.9% over the year, below the roughly 0.5% and 2.1% expected. Westpac had forecast 2.5% for the year, the highest of the big banks.",
+      "from": "Wednesday · Westpac",
+      "topic": "westpac"
+    },
+    {
+      "id": "2026-12-03-q2",
+      "type": "mc",
+      "q": "When do APRA's finalised revised credit risk capital standards (APS 112 and related) take effect?",
+      "options": [
+        "1 April 2027",
+        "1 January 2027",
+        "1 July 2027",
+        "1 December 2026"
+      ],
+      "answer": 0,
+      "explain": "APRA's 2 December release says the revised standards take effect on 1 April 2027, completing the first workstream of its banking roadmap; liquidity and market risk work follows.",
+      "from": "Wednesday · Big four banks",
+      "topic": "banks"
+    },
+    {
+      "id": "2026-12-03-q3",
+      "type": "mc",
+      "q": "Why does a data centre building boom add less to GDP growth than the headline investment figure suggests?",
+      "options": [
+        "Much of the equipment is imported, and imports are subtracted from GDP",
+        "Data centres are not counted as business investment",
+        "They are paid for entirely by government",
+        "GDP only counts housing construction"
+      ],
+      "answer": 0,
+      "explain": "Capital Brief reported the RBA estimates more than two-thirds of data centre investment flows offshore, and Westpac's own work puts the net effect at roughly half the headline.",
+      "from": "Wednesday · Westpac",
+      "topic": "westpac"
+    },
+    {
+      "id": "2026-12-03-q4",
+      "type": "mc",
+      "q": "China's official manufacturing PMI for November was 49.4. What does a reading below 50 indicate?",
+      "options": [
+        "More firms report contraction than expansion",
+        "A recession has been declared",
+        "Factory output doubled",
+        "Inflation is below 2%"
+      ],
+      "answer": 0,
+      "explain": "A PMI of 50 means no change; below 50 means more managers report falling activity. November's 49.4 was up 0.1 point but still below the line.",
+      "from": "Tuesday · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-03-q5",
+      "type": "written",
+      "q": "In about 100 words: September-quarter GDP came in at 0.3% (annual 1.9%) against expectations of about 0.5% (2.1%), with the cash rate at 4.85%, October inflation at 4.9% and the Fed expected to hike on 9 December. Explain what you expect the RBA to do on 8 December and in 2027, and what it means for Westpac's mortgage and business customers.",
+      "topic": "regulation"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "香港"
+      },
+      {
+        "t": "股市"
+      },
+      {
+        "t": "继续",
+        "py": "jìxù"
+      },
+      {
+        "t": "回落",
+        "py": "huíluò"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "汽车",
+        "py": "qìchē"
+      },
+      {
+        "t": "股"
+      },
+      {
+        "t": "跌"
+      },
+      {
+        "t": "得"
+      },
+      {
+        "t": "最"
+      },
+      {
+        "t": "多"
+      },
+      {
+        "t": "。"
+      },
+      {
+        "t": "高盛"
+      },
+      {
+        "t": "看好",
+        "py": "kànhǎo"
+      },
+      {
+        "t": "明年"
+      },
+      {
+        "t": "的"
+      },
+      {
+        "t": "港股"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "Hong Kong's stock market keeps falling back, and car shares fell the most. Goldman Sachs is optimistic about Hong Kong stocks next year.",
+    "original": {
+      "title": "21经济网: 恒指继续回落，汽车股领跌 高盛看好港股2027年中后期表现",
+      "url": "https://www.21jingji.com/article/20261202/herald/cc7ffe210993fcee57a6b5c555747327.html"
+    },
+    "words": [
+      {
+        "hz": "继续",
+        "py": "jìxù",
+        "en": "to continue"
+      },
+      {
+        "hz": "回落",
+        "py": "huíluò",
+        "en": "to fall back, drop after a rise"
+      },
+      {
+        "hz": "汽车",
+        "py": "qìchē",
+        "en": "car, automobile"
+      },
+      {
+        "hz": "看好",
+        "py": "kànhǎo",
+        "en": "to be optimistic about"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "The ASX 200 closed Wednesday 0.75% higher at 9,066.10 as energy shares rose, recovering from a dip after the GDP release (ABC live blog; the index figure also appeared in CNBC's market coverage). The Australian dollar dipped after the data and was 66.17 US cents at midday, then 66.43 cents on Thursday morning (ABC). The Hang Seng fell 0.6% to 22,663.35 and the Tech Index 1.3% (The Standard, 21 Jingji). On Wall Street the Dow rose 0.63% to 51,257.32 for a seventh straight gain while the Nasdaq slipped as Nvidia fell (CNBC, FXStreet), and the US 10-year yield was reported at about 5.08% (CNBC).",
+    "forWestpac": "A 0.3% GDP result and a near-certain RBA hold on 8 December keep Westpac's variable mortgage rates steady for now, but flat income per person and a Fed hike on 9 December that could weigh on the Australian dollar keep pressure on funding costs and household budgets. APRA's lower credit risk capital settings from 1 April 2027 are a medium-term positive for lending capacity.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Hold on 8 Dec priced at about 97–98% (FXStreet); a cut by June priced at about 73% in one report",
+        "value": "4.85%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "ABC blog, midday Wed 2 Dec; 66.43 on Thu morning",
+        "value": "66.17 US¢",
+        "change": "-0.2% after GDP"
+      },
+      {
+        "name": "Iron ore (spot)",
+        "sub": "ABC market blog, Tue close; Dalian January contract 664.5 yuan",
+        "value": "~US$90/t",
+        "change": "+0.5%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "CNBC, Wed 2 Dec",
+        "value": "~5.08%"
+      },
+      {
+        "name": "Fed 9 Dec hike odds",
+        "sub": "CME FedWatch via CNBC: 25bp priced at 91.5%",
+        "value": "91.5%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "The Standard / 21 Jingji, Wed close",
+        "value": "22,663.35",
+        "change": "-0.6%"
+      },
+      {
+        "name": "Dow Jones",
+        "sub": "CNBC, Wed close; seventh straight gain",
+        "value": "51,257.32",
+        "change": "+0.63%"
+      }
+    ]
+  }
+}
