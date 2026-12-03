@@ -1,0 +1,1001 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T22:45:00Z",
+  "readMinutes": 12,
+  "top": [
+    {
+      "h": "US jobs report tonight is the last big test before the Fed's 8–9 December meeting, with about 90,000 jobs expected, and the RBA decides on Tuesday 8 December",
+      "d": "Bloomberg's preview expects nonfarm payrolls of about 90,000 for November, with the Fed widely expected to raise rates at its meeting. The RBA is expected by CommBank and Westpac economists to hold at 4.85% on Tuesday, though CommBank says February could be live. The result is not reported here."
+    },
+    {
+      "h": "Westpac's own post-GDP note says weak household spending was partly offset by data centres, and points to better productivity and easing labour costs",
+      "d": "Westpac IQ's 3 December Morning Report, as summarised, adds a supply-side angle to the 0.3% September-quarter result. Bond yields still rose, because markets see the RBA as hawkish. The ASX 200 closed up 0.6% at 9,121.60, about 1.6% below its August record."
+    },
+    {
+      "h": "Bitcoin falls about 12% to a two-year low near US$52,000 and Hang Seng slips for a third day, while US chip stocks rise 3.9%",
+      "d": "Wall Street ended mixed on Thursday after Nvidia's CEO testified to the Senate: Dow -0.20%, S&P 500 +0.07%, Nasdaq +0.34%. The Hang Seng fell 0.56% to 22,536.62 on its lowest turnover in nearly three weeks, with MiniMax up more than 19%."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Westpac's economists' own read of the GDP miss: soft household spending, a data-centre prop, and a better supply-side story in productivity and labour costs",
+          "d": "Westpac IQ's 3 December Morning Report called the September-quarter GDP result softer than expected, with weaker household spending partly offset by data-centre investment. What is new since yesterday is its supply-side point: improving productivity and easing labour cost pressures, which are the things the RBA wants to see before it can relax.",
+          "why": "A bank's economists reading a miss in public is the best free lesson in how a Westpac view is built, and the productivity point is the part of the story that could eventually turn into lower interest rates.",
+          "sources": [
+            {
+              "title": "Westpac IQ",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/Morning-report-3-Dec-2026"
+            },
+            {
+              "title": "Westpac IQ: Q3 GDP partials and forecast update",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/australia-gdp-partials-Q3-2026"
+            },
+            {
+              "title": "Fixed Income News: Soft 0.3% GDP print fails to pull Australian bond yields lower",
+              "url": "https://fixedincomenews.com.au/soft-0-3-gdp-print-fails-to-pull-australian-bond-yields-lower-as-rba-keeps-hawkish-tone"
+            },
+            {
+              "title": "PIQ Markets: Australia GDP expands 0.3% in third quarter",
+              "url": "https://piqmarkets.com/story/australia-gdp-expands-0-3-in-third-quarter-as-wage-growth-slows"
+            }
+          ],
+          "when": "Thu 3 Dec report; summary seen Fri 4 Dec",
+          "more": [
+            {
+              "h": "What is new since yesterday",
+              "p": "Yesterday's brief covered the headline: GDP grew 0.3% in the September quarter and 1.9% over the year, against expectations of about 0.5%, and Westpac had forecast 0.8%, the highest of the big banks. Today the interesting material is Westpac IQ's follow-up Morning Report on 3 December. I could only see a search summary of it, not the full text, so treat the detail below as that summary's version rather than a full reading.\n\nAccording to that summary, Westpac described the result as weaker than expected, said household spending was soft, and said data-centre investment partly offset the weakness. It also said the supply side looked more encouraging, because productivity was improving and labour cost pressures were easing."
+            },
+            {
+              "h": "Why productivity and labour costs are the key to rates",
+              "p": "Productivity means how much output each hour of work produces. Unit labour costs are what it costs, in wages per unit of output, to produce something. If wages rise 4% but productivity rises 2%, unit labour costs rise about 2%, which is what feeds into prices. A central bank that is worried about inflation staying high watches unit labour costs closely, because they show whether businesses are being squeezed into raising prices.\n\nThat is why the supply-side comment matters. A weak GDP number on its own can mean a weak economy, which argues for lower rates. But the RBA has been raising rates this year (the cash rate is 4.85% after five rises), so it needs evidence that inflation pressure is easing, not just that growth is. Better productivity and easing labour costs are that kind of evidence. They are early signs, though, and one quarter is not a trend."
+            },
+            {
+              "h": "Why bond yields did not fall",
+              "p": "You might expect a weak GDP result to push government bond yields down, since slower growth normally means lower rates ahead. Fixed Income News ran the headline that the soft 0.3% print failed to pull Australian bond yields lower because the RBA is keeping a hawkish tone, which means it is still leaning toward higher rates. Westpac's own summary says Australian bond yields rose, as markets weighed that RBA messaging against the weak data.\n\nThe lesson for a new banker is that markets react to what a number changes about the expected path of interest rates, not to the number itself. A soft GDP figure with a central bank still worried about inflation can leave yields where they were. Yields matter to Westpac because they feed into its funding costs and the rates it can offer on loans."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next checkpoint is the RBA decision on Tuesday 8 December. The US jobs report tonight is the other: it feeds expectations for the Fed meeting on 8 to 9 December, and the US yield moves flow through to Australian funding costs. If you want to practise, write down what you would expect the RBA's post-meeting statement to say about productivity, and compare it with what it says on the day."
+            }
+          ],
+          "mention": "Ask a Westpac economist whether better productivity can bring rate cuts forward, or whether inflation has to fall first."
+        },
+        {
+          "h": "Westpac predicted the RBA would not spoil Christmas with another hike: where that call sits among the big four before 8 December",
+          "d": "In mid-November Westpac's economists predicted the RBA would not raise rates again at its December meeting, citing a weakening economy, a call that this week's GDP result seems to support. CommBank also expects a hold, but says February could still be live if inflation stays strong, so the banks agree on December and differ on what comes next.",
+          "why": "Westpac customers on variable mortgages are waiting on this decision, and the bank's own economists publicly committed to a view three weeks ago that now looks sound.",
+          "sources": [
+            {
+              "title": "The New Daily: Rates at peak, Westpac predicts RBA won't spoil Christmas with another hike",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/11/13/rates-at-peak-westpac-predicts-rba-wont-spoil-christmas-with-another-hike"
+            },
+            {
+              "title": "CommBank: RBA pause increasingly likely after November's split vote",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+            },
+            {
+              "title": "Westpac IQ Morning Report, 3 December 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/Morning-report-3-Dec-2026"
+            }
+          ],
+          "when": "Background: Westpac call, 13 Nov; checked against this week's data",
+          "more": [
+            {
+              "h": "The call",
+              "p": "The RBA raised the cash rate by 25 basis points to 4.85% in November, its fifth increase this year, in a split decision: six Monetary Policy Board members voted to raise and three wanted to hold, according to CommBank's analysis. The New Daily reported on 13 November that Westpac predicted the board would not hike again at its December meeting, because the economy was weakening. Its headline was that rates were at their peak.\n\nThat is a prediction about the next move, not a promise, and the bank has been public about it. For an organisation that sells mortgages as well as forecasts, it is an interesting position: the bank's economists are independent of the lending business in how they form views, but customers and journalists still read the two together."
+            },
+            {
+              "h": "How the other banks compare",
+              "p": "CommBank's economists also expect a hold in December. They say December is not a live meeting after two back-to-back hikes, but that February could still be live if inflation stays stronger than expected. In other words, there is agreement about 8 December and a difference of emphasis about 2027. Another summary of the big four's views, from Canstar, said CBA, NAB and Westpac were predicting a steady cash rate through to August 2027, but that piece was undated in what I could see, so I would not lean on it.\n\nThis week's data pointed in a similar direction. GDP grew 0.3% in the quarter against an expected 0.5%, which is the weakening economy Westpac described. But the RBA has said it has little tolerance for inflation surprises, which is why bond yields did not fall after the GDP print."
+            },
+            {
+              "h": "What it means for customers",
+              "p": "For a household, the difference between a hold and a hike is real money, though the size depends on the loan and I have not seen a bank estimate for this decision. The more useful point is that a bank's predicted peak helps its customers plan: those on variable rates can budget as if rates stay put, and those considering a fixed rate can ask whether the market is already pricing the peak.\n\nIf the RBA does hold on 8 December, Westpac's economists will have called it right three weeks early. If it hikes, expect a lot of questions about what they missed."
+            },
+            {
+              "h": "What to watch",
+              "p": "Tuesday 8 December, 2:30pm Sydney time, is the decision. Before that, tonight's US jobs report, and the Fed on 9 December, which can move the Australian dollar and bond yields even when the RBA does nothing. Afterwards, watch whether the RBA's statement talks about February as live, which is the CommBank scenario."
+            }
+          ],
+          "mention": "A good conversation starter: Westpac said in November that rates were at their peak. How would its economists have to change that view if inflation surprised again?"
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "After the fifth hike the big four's variable rates run from 6.49% at Westpac to 6.75% at ANZ, with the cash rate at its highest since late 2008",
+          "d": "As of 13 November, all five major lenders had passed the RBA's November rise on in full. Westpac's variable rate was 6.49%, NAB's 6.54%, CBA's 6.59% and ANZ's 6.75%, according to mortgage-industry reporting. Today's new angle is the spread between the four, which is 26 basis points from cheapest to dearest.",
+          "why": "Rate differences of a quarter of a percentage point decide which bank wins refinancing customers, and that is where Westpac's business bankers and brokers compete.",
+          "sources": [
+            {
+              "title": "MPA: Major banks lift mortgage rates en masse following latest RBA hike",
+              "url": "https://www.mpamag.com/au/news/general/major-banks-lift-mortgage-rates-en-masse-following-latest-rba-hike/597410"
+            },
+            {
+              "title": "ABC News: Australia's banks lift mortgage rates in wake of RBA's fifth cash rate hike this year",
+              "url": "https://www.abc.net.au/news/2026-11-04/australian-banks-lift-interest-rates-after-rba-cash-rate-hike/107341858"
+            },
+            {
+              "title": "Aussie: What experts predict for the RBA's December 2026 decision",
+              "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/"
+            }
+          ],
+          "when": "Rates as of 13 Nov; checked against this week's RBA outlook",
+          "more": [
+            {
+              "h": "The league table",
+              "p": "After the RBA's November rise to 4.85%, the banks each announced how much of the rise they would pass on. By 13 November, according to the summary I saw of reporting by Aussie, all five major lenders (ANZ, CBA, Westpac, NAB and ING) had passed the rise on in full. The standard variable rates quoted were ANZ 6.75%, CBA 6.59%, NAB 6.54% and Westpac 6.49%. The cash rate of 4.85% is described as the highest since late 2008.\n\nSo Westpac has the lowest of the four on that list and ANZ the highest, a gap of 0.26 percentage points. The arithmetic is mine: 6.75 minus 6.49. On a $500,000 loan, 0.26 percentage points is about $1,300 a year in interest, which is also my own illustration of how big the gap is, not a figure from any bank."
+            },
+            {
+              "h": "What 'passing on in full' means",
+              "p": "The cash rate is the RBA's overnight rate for lending between banks. When it rises, the banks' own funding costs rise, and they decide how much to add to customers' variable mortgage rates. Passing on a rise in full means adding the whole 0.25 percentage points. Banks sometimes pass on slightly less to win customers or more when their funding costs have risen faster. Politicians and journalists watch it closely because it is the most visible way a central bank decision reaches a household.\n\nA variable rate does not move only because of the RBA. Banks also fund themselves by borrowing in wholesale markets and from deposits, and the cost of those can drift independently. That is why bank economists can say the cash rate is at its peak while a bank's own rate still changes a little."
+            },
+            {
+              "h": "The competitive point",
+              "p": "A difference of a quarter point matters mostly at the margin: when a customer is refinancing or a broker is choosing where to place a loan. It does not usually push a loyal customer to switch, because switching has costs and hassle. Banks therefore rely on a mix of headline rates, discounts for new customers and packages with other products. That is the sort of commercial decision a Westpac graduate in the business or wealth side meets early: a bank competes on price at the front end while protecting margin on the book.\n\nCaveat: the rates above are advertised standard variable rates as reported on 13 November. Actual customers pay different rates depending on discounts, and rates may have moved since. Check each bank's site before quoting a figure."
+            },
+            {
+              "h": "What to watch",
+              "p": "The RBA decision on Tuesday 8 December. If the board holds, as the banks' economists expect, expect no change in these rates in the days afterwards. If it hikes, check how fast each bank passes it on: that is the best live test of how competitive the mortgage market is."
+            }
+          ],
+          "mention": "A graduate favourite: who is 'cheapest' depends on whether you mean the advertised variable rate, the discounted rate or the rate after the cashback."
+        },
+        {
+          "h": "CommBank's card data: petrol bills are taking a bigger share of household budgets while spending elsewhere softens, with some of it possibly saved for Black Friday",
+          "d": "CommBank's household spending data for the period to 31 October, plus card-only data to 6 November, shows petrol taking a larger share of spending than a year ago. Electronics were relatively solid and clothing weaker. CommBank economist Clarke said some of the softness in non-fuel spending may be households saving up for Black Friday.",
+          "why": "Banks are not only lenders but the owners of some of the best real-time consumer data in Australia, which is why their economists' notes move markets.",
+          "sources": [
+            {
+              "title": "CommBank: Petrol bills mask softer spending as shoppers wait on Black Friday",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/petrol-spending-black-friday-test.html"
+            },
+            {
+              "title": "CommBank: Spending surprise keeps the risk of more rate rises alive",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/abs-spending-data-interest-rates.html"
+            }
+          ],
+          "when": "Background: CommBank note, November 2026",
+          "more": [
+            {
+              "h": "What the data say",
+              "p": "CommBank's newsroom note on its Household Spending Insights is built from a mix of data: comprehensive spending to 31 October and card-only data to 6 November. Its main finding is that higher fuel costs are taking up a larger share of household budgets, with petrol station spending a bigger share of total household spending than at the same time last year. Outside petrol the picture is mixed: electronics spending was relatively solid, clothing and accessories were weaker.\n\nCommBank economist Clarke suggested some of the weakness in non-fuel spending may be households building up savings to spend on Black Friday sales, and that a late pickup in retail spending may be early sales activity. That is an interpretation, not a measurement, and the note itself treats it that way."
+            },
+            {
+              "h": "Why a bank's own data matter",
+              "p": "Official figures from the ABS arrive late and are revised. A bank like CommBank sees millions of card transactions as they happen, so its economists can publish a read on consumer spending weeks before the official numbers. When Westpac's economists publish a view, they also draw on its card and deposit data. This is a form of competitive advantage and also a public relations product: a bank in the newspapers every month as an authority on the economy.\n\nThe flip side is that bank data covers a bank's own customers, who are not a perfect sample of the country, and card data miss cash and some bill payments. Economists adjust for this, but it is a reason to treat one bank's number as an input, not a verdict."
+            },
+            {
+              "h": "Link to the bigger story",
+              "p": "This week's national accounts showed GDP grew 0.3% in the September quarter with household spending soft, and the RBA decides on 8 December. CommBank's spending note, published earlier in November, is a hint that this softness has been visible in its own data for weeks: households are paying more for petrol and holding back elsewhere.\n\nFor a bank, softer spending is a mixed signal. It means less pressure on inflation, which helps the case for the RBA holding, but it also means retailers and small businesses may see weaker sales and have more trouble repaying loans. That is where consumer data and business banking meet."
+            },
+            {
+              "h": "What to watch",
+              "p": "CommBank's next Household Spending Insights note, due around the next monthly data release, will show whether the Black Friday explanation was right. Official November retail data comes later in the month."
+            }
+          ],
+          "mention": "Banks publish this kind of data partly to build their brand with the media. Ask a CBA contact how often the numbers change an internal credit view."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Before 8 December the big banks' economists mostly expect a hold, with CommBank flagging that February could still be live",
+          "d": "After GDP came in at 0.3%, Westpac and CommBank economists expect the RBA to hold the cash rate at 4.85% on Tuesday 8 December, while CommBank warns that persistent inflation means another rise in 2027 cannot be ruled out. What is new today is that Australian bond yields rose after the GDP result rather than falling, which shows that markets still see the RBA as hawkish.",
+          "why": "The 8 December decision sets the cost of every variable loan at the big four, and the bank economists' preview shows the debate a graduate will be expected to discuss.",
+          "sources": [
+            {
+              "title": "CommBank: RBA pause increasingly likely after November's split vote",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+            },
+            {
+              "title": "CommBank: RBA now likely on hold after split-call November rate rise",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-november-rba-cash-rate-increase-analysis.html"
+            },
+            {
+              "title": "Fixed Income News: Soft 0.3% GDP print fails to pull Australian bond yields lower",
+              "url": "https://fixedincomenews.com.au/soft-0-3-gdp-print-fails-to-pull-australian-bond-yields-lower-as-rba-keeps-hawkish-tone"
+            },
+            {
+              "title": "The New Daily: Westpac predicts RBA won't hike in December",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/11/13/rates-at-peak-westpac-predicts-rba-wont-spoil-christmas-with-another-hike"
+            }
+          ],
+          "when": "Preview for Tue 8 Dec, 2:30pm Sydney",
+          "more": [
+            {
+              "h": "Where the decision stands",
+              "p": "The RBA raised the cash rate to 4.85% in November, its fifth rise this year, by a 6-3 vote of the Monetary Policy Board. CommBank's economists expect it to hold on 8 December and say December is not a live meeting after two back-to-back increases, though February could be live if inflation stays stronger than expected. Westpac's economists predicted a hold in mid-November, citing a weakening economy. Earlier briefs covered the near-certain hold priced by markets, so I will not repeat the odds.\n\nWhat is new is the market's reaction to GDP: Fixed Income News reported that the soft 0.3% figure failed to pull Australian bond yields lower because the RBA keeps a hawkish tone."
+            },
+            {
+              "h": "How to read a decision like this",
+              "p": "A central bank decision has three parts: the rate itself, the vote split, and the language in the statement. A hold with a 6-3 or 5-4 vote leaves room for a rise or a cut next meeting, while a unanimous hold suggests the board is settled. The statement tells the market whether the bias is up, down or neutral, and journalists pick through single words. In November the three dissenters wanted to hold; if one or two of them are joined by others in December, that would show the board moving toward a longer pause.\n\nThe press conference by Governor Bullock after the meeting is the other piece. Her answers about inflation, the labour market and housing are often more important than the statement."
+            },
+            {
+              "h": "Different views",
+              "p": "CommBank and Westpac agree on December but not on tone: CommBank keeps February live, while Westpac's November headline was that rates had peaked. Another view, which appeared in an earlier brief, is that one economist expects a next move up, and ANZ expects cuts from June 2027. The range of views is wide, which is itself a sign that the outlook is unusually uncertain: inflation is above target, the economy is slowing, and the Fed is expected to raise rates in the same week.\n\nFor your own thinking, it is worth working out which data would change your mind. A fall in unemployment or a jump in the next inflation reading would push toward a hike; weak jobs and weak spending would push toward cuts."
+            },
+            {
+              "h": "What to watch",
+              "p": "Tonight's US jobs report, the Fed's decision on 9 December, and then the RBA's decision on 8 December. The RBA meets before the Fed finishes, so Australian markets will be reacting to the US data on the Friday and Monday before the decision."
+            }
+          ],
+          "mention": "Ask what it takes for a central bank to look through one weak GDP quarter when inflation is still high."
+        },
+        {
+          "h": "ASIC puts bank cost-of-living misconduct and harmful technology at the top of its 2027 enforcement priorities",
+          "d": "ASIC's 2027 enforcement priorities, announced by Chair Sarah Court at its annual forum on 18 November, lead with misconduct that makes cost-of-living pressure worse, naming banks, insurers and super trustees. The next priority is harm from poorly implemented technology, including AI and automated systems that make wrong decisions or block customers from getting help.",
+          "why": "These priorities tell a new Westpac graduate what the regulator will look at in 2027: pricing promises, fees, claims handling and automated decisions.",
+          "sources": [
+            {
+              "title": "ASIC: 26-286MR ASIC to target cost of living and tech-related consumer harm in 2027",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-286mr-asic-to-target-cost-of-living-and-tech-related-consumer-harm-in-2027/"
+            },
+            {
+              "title": "Mallesons: AI and cost-of-living pressures in ASIC's sights",
+              "url": "https://www.mallesons.com/au/en/insights/latest-thinking/ai-and-cost-of-living-pressures-in-asics-sights-2027-enforcement-priorities-revealed.html"
+            },
+            {
+              "title": "Broker News: Regulator puts bank cost-of-living misconduct atop 2027 priorities",
+              "url": "https://www.brokernews.com.au/news/breaking-news/regulator-puts-bank-costofliving-misconduct-atop-2027-priorities-290393.aspx"
+            }
+          ],
+          "when": "Background: released 18 Nov; read this week",
+          "more": [
+            {
+              "h": "What ASIC announced",
+              "p": "ASIC released nine enforcement priorities for 2027 in media release 26-286MR. The first is misconduct that compounds cost-of-living pressures, with particular attention to banks, insurers and superannuation trustees. The second is consumer harm from technology, including poorly implemented AI and automated systems that make inappropriate decisions or stop customers getting help. Other priorities include predatory practices aimed at consumers and small businesses in financial difficulty, such as harmful debt collection and debt management, and harmful financial advice and lead generation models.\n\nChair Sarah Court's speech at the ASIC Annual Forum on 18 November gave examples of cost-of-living conduct: pricing promises that are not delivered, discounts that are not passed on, improper fees and poor claims handling. These sit alongside ASIC's standing priorities, such as serious governance failures and systemic compliance failures."
+            },
+            {
+              "h": "Why this is not just a list",
+              "p": "An enforcement priority is a signal about where ASIC will spend its limited investigation and litigation budget. Firms can still be investigated for other things, but a named priority raises the odds of attention. It also affects what a bank's compliance team treats as high risk: if 'discounts not passed on' is a stated priority, the bank will audit every promotion for it. For graduates, that is the practical meaning: you may be asked to document how a product's price or promise is described.\n\nThe technology priority is newer. A bank that uses an automated system to decide hardship requests or to block accounts takes on responsibility for the outcomes, including when the system gets it wrong."
+            },
+            {
+              "h": "What it means for Westpac and the banks",
+              "p": "I did not find a statement from Westpac about these priorities, so I will not suggest it is a target. The priorities name banks as a group. Westpac's customers are both mortgage holders and small business clients, so the debt collection and financial difficulty priorities also apply to how Westpac handles hardship. The same release flags advice and lead generation, which links to the earlier brief on ASIC's AI cold-calling warning and to wealth teams.\n\nA balanced view: regulators announce priorities each year and not all lead to cases. But the list is a reliable guide to the questions you will be asked in your first year, especially around fees and promises."
+            },
+            {
+              "h": "What to watch",
+              "p": "ASIC's regulatory tracker lists consultations closing in December, including a 10 December deadline on relief for financial product application forms. The first enforcement actions under the 2027 priorities will come in the new year."
+            }
+          ],
+          "mention": "Ask what changes when a regulator names 'discounts not passed on' as a target: product teams review how every promotion is disclosed."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "APRA's deputy chair warns that super members drawing down their savings face new risks from payment disruptions, fraud and scams",
+          "d": "In two recent speeches, APRA Deputy Chair David Bradbury said super funds will need to invest more as their members shift from saving to drawing down, because the threats grow with it. The ACTU Superannuation Forum speech set APRA's job as keeping funds safe and resilient and putting members' interests first.",
+          "why": "The retirement phase is where super funds, banks and advisers increasingly compete, and a graduate in Westpac's wealth business will be asked how customers are protected in it.",
+          "sources": [
+            {
+              "title": "APRA: Deputy Chair David Bradbury's remarks, 2026 ACTU Superannuation Forum",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-deputy-chair-david-braburys-remarks-2026-actu-superannuation-forum"
+            },
+            {
+              "title": "APRA: Deputy Chair David Bradbury's speech, 2026 FSC Retirement Summit",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-deputy-chair-david-bradburys-speech-2026-fsc-retirement-summit-building"
+            }
+          ],
+          "when": "Background: speeches in October and November 2026",
+          "more": [
+            {
+              "h": "What was said",
+              "p": "I could see only search summaries of two APRA speeches by Deputy Chair David Bradbury. In his remarks to the 2026 ACTU Superannuation Forum, as summarised, he framed APRA's job as making sure Australians can have confidence that the funds they rely on are safe and resilient, and that they put members' best financial interests first. He also flagged that members will be drawing down more, which could expose them to payment disruptions, fraud and scams. At the FSC Retirement Summit on 22 October, the summary says he warned that these threats will likely need more investment, especially for funds whose members increasingly draw down their balances in retirement.\n\nBecause these are summaries, I am not quoting him, and the detail should be checked against the full speeches."
+            },
+            {
+              "h": "Accumulation versus drawdown",
+              "p": "Most of the super system has been built around accumulation: employers pay contributions, the fund invests them, and the balance grows. Money mostly flows in, and the fund can process contributions in batches. In the drawdown phase (also called the retirement or pension phase) the flow reverses. Members take regular pension payments or lump sums, often to their bank account, and payments must arrive on time and to the right person.\n\nThat creates new operational risk. A missed pension payment is a household problem for someone who relies on it. A fraudster who takes over a member's account can send a withdrawal to their own account. Because retirees often hold large balances and may be less familiar with digital tools, they are targets for scams.\n\nThis is general explanation of the mechanism, not a claim from the speeches."
+            },
+            {
+              "h": "Why banks and advisers care",
+              "p": "Super fund members who retire often keep their money in the fund but move to a pension account, and the payments land in a bank account. That makes banks like Westpac part of the chain: they hold the receiving account and may be asked to detect or block suspicious transfers. Westpac's wealth advisers also help clients decide when and how to draw down. The same ASIC priorities covered in the Regulation section name harmful advice and lead generation as 2027 targets, so the retirement phase attracts attention from both regulators.\n\nA fair counterpoint is that funds already invest heavily in security and the available summaries do not say APRA found a specific failure. The speeches look like a forward-looking warning about direction of travel."
+            },
+            {
+              "h": "What to watch",
+              "p": "APRA's draft SPS 530 on super investment governance, which closes for submissions on 3 February (from an earlier brief), is the more concrete regulatory step. Watch for further APRA statements on operational resilience as the retirement phase grows."
+            }
+          ],
+          "mention": "Ask a wealth professional how a fund tells whether a payment request from a retiree is genuine, and what happens if it is not."
+        },
+        {
+          "h": "Bitcoin falls about 12% to a two-year low near US$52,000 as encryption fears spread: what advisers can learn about volatile assets",
+          "d": "Bitcoin dropped about 12% to around US$52,000 on Thursday, a two-year low, while Strategy, a company that holds bitcoin, fell about 15.5%. Cybersecurity stocks rose after major technology companies warned that advances in AI threaten current encryption standards. Sources differ on exact figures during the day.",
+          "why": "Many young Australians, including future wealth clients, hold or ask about crypto, and a 12% one-day fall is a live case for how advisers talk about risk.",
+          "sources": [
+            {
+              "title": "Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today, Thursday 3 December",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+            },
+            {
+              "title": "ASIC: 26-286MR 2027 enforcement priorities",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-286mr-asic-to-target-cost-of-living-and-tech-related-consumer-harm-in-2027/"
+            }
+          ],
+          "when": "Thu 3 Dec US time",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Market reports for Thursday's US session said bitcoin fell about 12% to around US$52,177, a two-year low, sliding below US$52,000 several times. Strategy, which holds roughly 4% of all bitcoin according to the report, fell about 15.5%. Reports tied the fall in part to concern that advances in AI threaten the encryption standards that secure digital assets, and cybersecurity shares rose. Another report earlier in the session gave a fall of about 9%, so the numbers moved through the day. I did not find a single clear explanation, and the connection to encryption is the explanation reported, not a proven cause.\n\nThe fall continues weakness from November, when other coverage had bitcoin under US$70,000."
+            },
+            {
+              "h": "Why volatility matters for advice",
+              "p": "A 12% fall in one day is huge compared with, say, a diversified share portfolio, where the S&P 500 moved about 0.07% the same day. The difference is volatility: how widely the price swings. High volatility is not the same as high risk of permanent loss, but it means that an investor who needs the money in a given month can be forced to sell at a bad moment.\n\nAn adviser acting in a client's best interests has to understand the client's goals, time frame and tolerance for losses before recommending any asset. A client who bought near the highs and is now down sharply may be tempted to sell in panic or to double down. Good advice slows the decision and checks whether the position fits the client's plan."
+            },
+            {
+              "h": "The regulatory link",
+              "p": "ASIC's 2027 priorities, covered in the Regulation section, include harmful financial advice and lead-generation models. Crypto is a classic area for lead generation: ads promise returns, a lead is sold on to an adviser or broker, and the client may not understand the risk. This is a general connection; I did not find an ASIC action on crypto this week.\n\nFor the wealth business of a bank, the lesson is about process: record why a product suits a client, explain downside risk in plain language, and never rely on past returns."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether the fall extends or reverses over the weekend, since crypto trades around the clock. Tonight's US jobs report and the Fed decision on 9 December are the next big market tests."
+            }
+          ],
+          "mention": "If a client asks about crypto after a fall like this, what does a best-interests duty require an adviser to ask first?"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "David Jones receivers begin closing stores on 19 December: half of 38 sites to shut, with landlords, suppliers and about 6,000 staff exposed",
+          "d": "The ABC's market blog reports David Jones stores will begin closing on 19 December. Receivers FTI Consulting announced last month that 19 of the retailer's 38 stores across Australia and New Zealand will close, and the chain employs about 6,000 people. Nine of the sites are in Westfield centres owned by Scentre.",
+          "why": "A large retail collapse hits suppliers, landlords and trade creditors, which is where business banks like Westpac see the stress first.",
+          "sources": [
+            {
+              "title": "ABC News live blog, 3 December: David Jones stores to begin closing on December 19",
+              "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+            },
+            {
+              "title": "The Canberra Times: Half of stores shuttered in bid to save David Jones",
+              "url": "https://www.canberratimes.com.au/story/9389442/half-of-stores-shuttered-in-bid-to-save-david-jones/"
+            },
+            {
+              "title": "SmartCompany: David Jones to close 19 stores",
+              "url": "https://www.smartcompany.com.au/retail/david-jones-to-close-19-stores/"
+            },
+            {
+              "title": "The Nightly: David Jones to shutter 19 stores nationally",
+              "url": "https://thenightly.com.au/business/david-jones-to-shutter-19-stores-nationally-with-thousands-of-jobs-expected-to-be-axed-c-23147189"
+            }
+          ],
+          "when": "Closures start 19 Dec; announced 11 Nov",
+          "more": [
+            {
+              "h": "What has happened",
+              "p": "David Jones is in receivership. Receivers are a type of external controller appointed, usually at a secured lender's request, to take control of a company's assets and sell or restructure them to repay the lender. FTI Consulting, the receivers, said on 11 November that they will close 19 of David Jones' 38 stores across Australia and New Zealand, according to reporting by The Canberra Times and others. They expected closures by the end of the year without a firm date, and said the chain would trade through Black Friday and Christmas to clear stock. The ABC's 3 December market blog now gives the date that stores begin closing: 19 December.\n\nThe receivers did not give an expected number of job losses at announcement. The chain employs about 6,000 people."
+            },
+            {
+              "h": "Who else is exposed",
+              "p": "Nine of the sites to close are at Westfield centres owned by ASX-listed Scentre, and the rest are in malls owned by GPT, Stockland and Vicinity, according to the reports. Landlords lose rent and may find it hard to re-let large department store spaces quickly. Suppliers who sold goods to David Jones on credit become unsecured creditors and may not be paid in full. Staff are owed wages and entitlements, with some protection through a government scheme in some cases.\n\nThis is the standard chain in a retail failure, and it is why banks watch the shopping-centre and retail supplier sectors. A bank that lent to a small supplier will want to know how much of its sales came from the failed customer."
+            },
+            {
+              "h": "The business banking lens",
+              "p": "The reports I found do not say which banks are David Jones' secured lenders, and I will not guess. For business banking, the important point is the spread of exposure: a collapse like this does not only hit one borrower. It reaches the borrower's landlords, suppliers and staff. A relationship manager at a business bank would check which clients depend on the retailer and talk to them early about cash flow, invoice terms and whether they need short-term finance.\n\nAnother factor is the economy: the RBA's own November bulletin, covered in an earlier brief, said small business conditions have weakened, and CommBank data shows household spending softening, so the failure comes when the sector is already under pressure."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether the receivers announce which stores close first, job numbers, and any sale of the remaining 19 stores or the brand. Administrators and receivers publish creditor reports that show who is owed what, which is the best primary source for a banker."
+            }
+          ],
+          "mention": "Ask a business banker which of their small suppliers or landlord clients are exposed to a department store failure, and how they find out early."
+        },
+        {
+          "h": "Small-business loan enquiries up 8.3% on a year earlier in October while large-business enquiries fell 32.4%, Equifax data show",
+          "d": "According to Equifax data reported by Broker News, enquiries for loans by small and medium businesses rose 8.3% year on year in October 2026, while large businesses cut their enquiries by 32.4%. For September, smaller-business enquiries were up 14% and large ones down 11.4%. The Equifax release itself was not available to me, so the figures are secondhand.",
+          "why": "Small-business borrowers are where Westpac's business bank competes with the other majors and with non-bank lenders, so the direction of demand matters.",
+          "sources": [
+            {
+              "title": "Broker News: Small firms lift borrowing as big business pulls back: Equifax",
+              "url": "https://www.brokernews.com.au/news/breaking-news/small-firms-lift-borrowing-as-big-business-pulls-back-equifax-290385.aspx"
+            },
+            {
+              "title": "MPA: Smaller business loan enquiries jump 14% as large firms pull back",
+              "url": "https://www.mpamag.com/au/news/general/smaller-business-loan-enquiries-jump-14-as-large-firms-pull-back/593975"
+            },
+            {
+              "title": "RBA Bulletin, November 2026: Recent developments in small business economic and financial conditions",
+              "url": "https://www.rba.gov.au/publications/bulletin/2026/nov/pdf/recent-developments-in-small-business-economic-and-financial-conditions.pdf"
+            }
+          ],
+          "when": "Equifax data for October; reported this week",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Broker News reported that Equifax's business credit data showed enquiries from small and medium enterprises (SMEs) for business loans up 8.3% year on year in October 2026, while large businesses' loan enquiries fell 32.4%. Overall business loan demand grew 5.2%, slowing from 10.1% in September. New South Wales recorded the steepest drop in large-business demand at 38.2%, followed by Victoria at 37.3%. A separate report on September said smaller firms' enquiries rose 14% and large firms' fell 11.4%. In August, by contrast, large businesses led the rise with demand up 19.2%.\n\nI found no Equifax primary release to check these numbers, and different outlets give different months, so treat the exact percentages as reported secondhand."
+            },
+            {
+              "h": "What 'enquiries' measure",
+              "p": "A loan enquiry is an application or credit check, not a loan that was approved or drawn. It is a measure of demand, and changes in enquiries can lead changes in actual lending by a month or two. The year-on-year comparison removes seasonal effects but can be distorted by a weak or strong base month. Large-business demand is also lumpy, because a few big deals can swing the numbers.\n\nA second caution is why smaller firms are seeking credit. The September coverage headline said smaller firms chased working capital, meaning money to cover day-to-day costs, as big-business loan demand fell. Working capital demand can mean growth, but in a period of high rates and soft sales it can also mean firms are bridging cash flow gaps."
+            },
+            {
+              "h": "Link to other conditions",
+              "p": "NAB's October business survey, reported in the search results, found retail had the weakest confidence, conditions and forward orders of any industry, and business confidence for September had fallen four points to minus 13 index points, which the bank tied to higher interest rates, global uncertainty and fuel costs. The RBA's November bulletin on small business, covered in an earlier brief, points the same way. So rising small-business enquiries sit alongside weak confidence, which fits the working-capital reading rather than an expansion story.\n\nFor Westpac's business bank, this is both an opportunity (more borrowers) and a risk (borrowers with weaker cash flow). Credit teams will pay attention to how the loans are structured and secured."
+            },
+            {
+              "h": "What to watch",
+              "p": "Equifax's November data, due early in the new year, and the RBA's 8 December decision. Tax-office debt and insolvency figures, covered in earlier briefs, are the other early warning of stress."
+            }
+          ],
+          "mention": "Ask what SMEs are borrowing for: the September reports pointed to working capital, which can be a sign of stress rather than growth."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Background: how BHP's yuan-linked iron ore deal with China's state buyer works, and why the dollar still dominates",
+          "d": "In April 2026 BHP ended a months-long standoff with China's state-backed buyer CMRG by agreeing a deal that prices part of its sales using a yuan-denominated Beijing spot index, according to Caixin and Bloomberg. Reports differ on how large the yuan portion is, with figures of 51% for one product and 30% for spot trade, and the dollar remains dominant. This is a labelled background story, not a new development.",
+          "why": "Iron ore is Australia's biggest export to China, so the currency and pricing it is traded in shapes the Australian dollar, miners' earnings and the bank flows behind them.",
+          "sources": [
+            {
+              "title": "Caixin: BHP shifts to yuan-based pricing in deal with China state buyer",
+              "url": "https://www.caixinglobal.com/2026-04-22/bhp-shifts-to-yuan-based-pricing-in-deal-with-china-state-buyer-102436831.html"
+            },
+            {
+              "title": "Bloomberg: BHP strikes iron ore deal with China after months of talks",
+              "url": "https://www.bloomberg.com/news/articles/2026-04-21/bhp-says-it-has-concluded-iron-ore-sales-negotiations-with-cmrg",
+              "paywalled": true
+            },
+            {
+              "title": "SCMP: Will China's deal with BHP boost yuan internationalisation?",
+              "url": "https://www.scmp.com/economy/china-economy/article/3351333/will-chinas-deal-australian-mining-giant-bhp-boost-yuan-internationalisation"
+            },
+            {
+              "title": "UTS: Australia's trade with China, what is too much of a good thing",
+              "url": "https://www.uts.edu.au/news/2026/11/australias-trade-with-china--what-is-too-much-a-good-thing"
+            }
+          ],
+          "when": "Background: deal concluded 21 Apr 2026; UTS data 11 Nov",
+          "more": [
+            {
+              "h": "The standoff and the deal",
+              "p": "The dispute began in late 2025. China Mineral Resources Group (CMRG) is a state-backed buyer set up to negotiate iron ore purchases for Chinese steelmakers. According to Caixin's coverage, the parties failed to agree on both price terms and the currency of settlement, and reports said CMRG asked steel producers and traders to suspend purchases of dollar-denominated BHP cargoes. In April 2026, Bloomberg and Caixin reported that BHP had concluded sales negotiations. Caixin says BHP will price part of its sales to CMRG using a yuan-denominated Beijing iron ore port spot price index, which it describes as the first long-term adoption of that index by a major miner.\n\nThe size of the yuan share is unclear. Caixin's summary gives 51% for one product (Jimblebar fines, converted to US dollars), while an earlier report from SteelOrbis said 30% of spot trade would settle in yuan. These may refer to different scopes."
+            },
+            {
+              "h": "Pricing versus settling",
+              "p": "Two things are easy to confuse. Pricing means which index sets the price. Settlement means which currency actually changes hands. A deal can use a yuan-based index for the price but still convert to US dollars for payment, which is what Caixin's summary describes for Jimblebar fines. A full yuan settlement would mean BHP receives yuan and has to decide whether to hold them, spend them in China or sell them for Australian dollars.\n\nUTS commentary in 2025 said yuan settlement of Australia's China trade had grown only cautiously and was more common on imports than on bulk exports like iron ore. SCMP analysts quoted after the BHP deal said US dollar dominance remains entrenched for now."
+            },
+            {
+              "h": "Why it matters for Australia",
+              "p": "A November 2026 UTS piece reported that Australia shipped 821 million tonnes of iron ore to China in the prior 12 months, up 4%. ANZ has said it expects China's iron ore demand to plateau around 1.3 billion tonnes in the next few years. So Australia's largest export depends on a single buyer whose demand is flattening, and that buyer is pushing to price in its own currency.\n\nFor Australian banks, this creates demand for yuan hedging and settlement services. Banks with Chinese operations, such as ANZ and Citi, may gain; Westpac's institutional bank offers FX and trade finance, but I did not find a source on its yuan business, so I will not claim one."
+            },
+            {
+              "h": "What to watch",
+              "p": "Iron ore near US$90 a tonne and Chinese steel output in the coming weeks, then the Central Economic Work Conference, usually held in December, for signals on property and consumption. Any news of further miners adopting yuan pricing would be the next development in this story."
+            }
+          ],
+          "mention": "A conversation opener for a trade finance or institutional banker: how does a miner hedge a yuan receivable?"
+        },
+        {
+          "h": "Background: China's central bank has leaned against a fast yuan rise this year, and what a stronger yuan means for an Australian studying in Shanghai",
+          "d": "The yuan has been strong in 2026. The PBOC set the dollar midpoint at 7.0187 on 7 January and, according to Caixin, cut a foreign exchange risk reserve ratio to zero in late February to slow a yuan rally. This is background: I did not find a current AUD/CNY rate, so I am not stating one.",
+          "why": "The AUD/CNY exchange rate decides how far an Australian's money goes in Shanghai and how competitive Australian exports are in China.",
+          "sources": [
+            {
+              "title": "Caixin: China moves to curb yuan rally",
+              "url": "https://www.caixinglobal.com/2026-02-27/china-moves-to-curb-yuan-rally-102417564.html"
+            },
+            {
+              "title": "InvestingLive: PBOC sets USD/CNY midpoint at 7.0187",
+              "url": "https://investinglive.com/centralbank/pboc-sets-usd-cny-mid-point-today-at-70187-vs-estimate-at-69896-20260107"
+            },
+            {
+              "title": "FXStreet: PBOC plans to boost international use of Chinese yuan",
+              "url": "https://www.fxstreet.com/news/pboc-plans-to-boost-international-use-of-chinese-yuan-202605110539"
+            }
+          ],
+          "when": "Background: Jan to May 2026 PBOC moves",
+          "more": [
+            {
+              "h": "What the PBOC did",
+              "p": "On 7 January 2026 the People's Bank of China set its daily midpoint for the yuan against the US dollar at 7.0187, according to InvestingLive. The midpoint is the reference rate around which the yuan is allowed to trade by a set band each day, so it is the central bank's way of signalling the direction it wants. In late February, Caixin reported that China moved to curb the yuan rally, and the summary I saw said it cut a foreign exchange risk reserve ratio to zero. That is a tool that makes it cheaper for banks and companies to buy US dollars and hold them, which reduces upward pressure on the yuan.\n\nIn May, FXStreet reported that the PBOC plans to boost international use of the yuan. These are different aims: a central bank can want its currency to be used widely abroad while not wanting it to rise too fast."
+            },
+            {
+              "h": "Why China leans against a rising currency",
+              "p": "A stronger yuan makes Chinese exports more expensive abroad and imports cheaper. For an economy that relies on exports, too rapid a rise can hurt manufacturers' margins. Beijing therefore prefers a gradual change to a sharp one. It also has tools: the midpoint, reserve requirements on foreign exchange, and guidance to state banks.\n\nThe reasons are my general explanation. I did not find a statement from the PBOC that explains this particular move beyond the headline."
+            },
+            {
+              "h": "What it means for Australia and for you",
+              "p": "The AUD/CNY rate depends on both currencies against the US dollar. The AUD/CNY rate is built from two other rates, AUD/USD and USD/CNY, and I have not seen a current AUD/CNY quote, so I will not compute one from numbers of different dates. The principle is that if the yuan rises against the dollar while the Australian dollar stays weak, the Australian dollar buys fewer yuan, so living costs in Shanghai in Australian dollar terms rise.\n\nFor Australian exporters, a stronger yuan makes their goods cheaper in China. For banks, it affects currency hedging demand. For you, it is a reason to check the live rate before transferring tuition or rent money."
+            },
+            {
+              "h": "What to watch",
+              "p": "The PBOC's daily midpoint, any change to the FX risk reserve ratio, and the Central Economic Work Conference in December. Check a live AUD/CNY quote directly rather than relying on this background."
+            }
+          ],
+          "mention": "A smart question for a markets banker: what does the PBOC want when it leans against the yuan rising too fast?"
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Hang Seng slips for a third day: down 0.56% to 22,536.62 on the lowest turnover in nearly three weeks, while MiniMax jumps more than 19%",
+          "d": "The Hang Seng fell 126.73 points, or 0.56%, to 22,536.62 on Thursday 3 December, its third straight fall, and the Tech Index lost 0.64% to 3,517.81. Turnover was about HK$174 billion. Software and AI shares strengthened in the afternoon, led by MiniMax up more than 19% on new-model buzz, while consumer, car and chip shares fell.",
+          "why": "Hong Kong's market is a live case of narrow leadership: a few AI names rise while the broad index drifts, which is how institutional desks in Hong Kong frame the day.",
+          "sources": [
+            {
+              "title": "The Standard: MiniMax surges 19% on new model buzz, Hong Kong stocks slip",
+              "url": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip"
+            },
+            {
+              "title": "Sina Finance: 港股收评 恒指跌0.56% 科指跌0.64% 应用软件板块午后走强",
+              "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavyue8975222.shtml"
+            },
+            {
+              "title": "i-Cable: 恒指三連挫低收126點報22536點",
+              "url": "https://www.i-cable.com/%E8%B2%A1%E7%B6%93%E8%B3%87%E8%A8%8A/530982/%E6%81%92%E6%8C%87%E4%B8%89%E9%80%A3%E6%8C%AB%E4%BD%8E%E6%94%B6126%E9%BB%9E%E5%A0%B122536%E9%BB%9E"
+            }
+          ],
+          "when": "Thu 3 Dec close",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Several Chinese-language and English-language outlets agree on the close. The Hang Seng Index ended Thursday at 22,536.62, down 126.73 points or 0.56%. The Hang Seng Tech Index fell 0.64% to 3,517.81, and the China Enterprises (H-share) Index fell 0.97% to 7,532.38. Main-board turnover was HK$174.2 billion, which i-Cable described as the lowest in nearly three weeks. The index had opened up 29 points and then turned down, at one point falling about 230 points before recovering some of the loss.\n\nIt was the third straight fall. For comparison, earlier briefs gave closes of 22,902.43 on Monday 30 November, 22,800.89 on Tuesday and 22,663.35 on Wednesday, so the three-day fall is about 1.6%, which is my arithmetic. Yahoo Finance's historical page shows a slightly different close (22,453.98), so I have used the figure that several sources share."
+            },
+            {
+              "h": "Who led and who lagged",
+              "p": "By sector, non-ferrous metals, biopharma, coal and oil stocks rose. Consumer, hardware, car and semiconductor shares fell, and platform and device names such as Meituan, Xiaomi, Li Auto and NIO were weaker, according to the Chinese-language reports. In the afternoon, application software firmed, and MiniMax, an AI company listed in Hong Kong this year, jumped more than 19% on buzz about a new model, according to The Standard.\n\nThat pattern, a few AI stocks rising while the benchmark falls, is the one analysts mean when they call a market narrow. Falling turnover also suggests many investors are waiting, perhaps for tonight's US jobs data and next week's central bank decisions."
+            },
+            {
+              "h": "What to take from it",
+              "p": "One day does not make a trend, and the fall is small. What it shows is that the support signalled from Beijing in late November, which produced a 2.11% jump in one session, has not produced a sustained rally. Earlier briefs covered strategists' calls for 2027 of 24,000 to 25,000, and the index would need to rise roughly 6.5% to 11% to reach that range (my arithmetic).\n\nThe contrast with the US matters too: Wall Street's chip index rose 3.9% on Thursday while Hong Kong's chip shares fell, which suggests Hong Kong's semiconductor names are being driven by different news."
+            },
+            {
+              "h": "What to watch",
+              "p": "Tonight's US jobs report and the Fed on 9 December, which affect the Hong Kong dollar peg and local interest rates. Also watch whether turnover recovers: a rally on thin volume is less reliable."
+            }
+          ],
+          "mention": "For a Hong Kong interview: what does it say about the market when turnover is the lowest in three weeks and the index is falling?"
+        },
+        {
+          "h": "Background: Hong Kong's IPO engine, from a record 2025 to this year's forecasts, and why it matters if you want to work there",
+          "d": "Hong Kong ranked first in the world for IPO fundraising in 2025, with 119 new listings raising HK$285.8 billion according to Fortune's report, and SCMP said the first nine months of 2026 smashed that record pace. Caixin reported forecasts of more than HK$300 billion for 2026. This is a labelled background piece, not a development today.",
+          "why": "Equity capital markets deals are the biggest source of fees for investment banks in Hong Kong, so IPO flow is a leading indicator for hiring.",
+          "sources": [
+            {
+              "title": "Fortune: Hong Kong tops global IPO charts for the first time since 2019",
+              "url": "https://fortune.com/2025/12/23/hong-kong-tops-global-ipo-charts-for-the-first-time-since-2019-for-total-funds-raised-overtaking-new-yorks-stock-exchanges/"
+            },
+            {
+              "title": "SCMP: Hong Kong's IPO haul in first 9 months smashes record despite Nasdaq's fundraising lead",
+              "url": "https://scmp.com/business/banking-finance/article/3369316/hong-kongs-ipo-haul-first-9-months-smashes-record-despite-nasdaqs-fundraising-lead"
+            },
+            {
+              "title": "Caixin: Hong Kong IPOs seen topping HK$300 billion in 2026 on tech boom",
+              "url": "https://www.caixinglobal.com/2026-01-05/hong-kong-ipos-seen-topping-hk300-billion-in-2026-on-tech-boom-102400416.html"
+            }
+          ],
+          "when": "Background: 2025 results and 2026 forecasts",
+          "more": [
+            {
+              "h": "The record year",
+              "p": "Fortune reported on 23 December 2025 that Hong Kong topped the global IPO charts for total funds raised for the first time since 2019, overtaking the New York exchanges. The search summary I saw gives 119 new listings in 2025, up 68% on 2024, raising HK$285.8 billion. In January 2026, Caixin reported that Hong Kong IPOs were seen topping HK$300 billion in 2026 on a tech boom.\n\nA later SCMP headline said Hong Kong's IPO haul in the first nine months of 2026 smashed the record for that period, even as Nasdaq led in fundraising, with the SpaceX listing cited in related coverage. I could not open the articles, so I rely on those headlines and summaries for the direction, not for exact figures."
+            },
+            {
+              "h": "How an IPO makes money for banks",
+              "p": "When a company lists, investment banks act as underwriters: they help set the price, market the shares to investors and commit to selling them. They earn fees as a percentage of the money raised. Equity capital markets (ECM) teams in Hong Kong therefore do better in a year with many large listings. Banks also earn from related work: advising the company, lending to it beforehand and managing wealth for the investors who buy.\n\nChinese issuers dominate. A+H listings, where a company already on a mainland exchange also lists in Hong Kong, and tech listings under the exchange's rules for pre-revenue technology firms have been prominent, according to summaries. An earlier brief covered Alibaba's chip unit T-Head, which has filed."
+            },
+            {
+              "h": "Why this matters for your career",
+              "p": "If you later want a Hong Kong role, the IPO pipeline is the market signal to watch: a busy pipeline means banks hire in equity capital markets, research, and compliance, and wealth teams grow as new listing proceeds and founder wealth need managing. A slow pipeline means hiring freezes.\n\nThere are also risks. A market that depends on a few Chinese technology listings is exposed to Beijing's regulation and to US-China tensions, and listings can underperform after their debut, which hurts investors and the banks' reputations. Cautious voices argue that fundraising totals include some very large deals that skew the numbers."
+            },
+            {
+              "h": "What to watch",
+              "p": "HKEX's year-end statistics in early January and the large listings expected before Christmas. Whether the full-year total beats the HK$300 billion forecasts will be the clearest test."
+            }
+          ],
+          "mention": "If you apply for a Hong Kong role, be ready to explain the difference between an IPO, an A+H listing and a secondary placing."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Citi's Fraser strikes a bullish tone on China after the bank wins approval for a wholly owned securities firm",
+          "d": "SCMP reported that Citigroup CEO Jane Fraser said Citi could become a leading investment bank in mainland China after it received approval for a wholly owned securities firm. This is new relative to earlier briefs, which covered Citi's Hong Kong wealth strategy and its Hang Seng forecast but not the mainland licence.",
+          "why": "A full-owned securities business in China is a rare licence for a foreign bank, and Citi's China push is part of why its Hong Kong and Singapore teams are growing.",
+          "sources": [
+            {
+              "title": "SCMP: Citigroup CEO Jane Fraser strikes bullish tone on China expansion after brokerage approval",
+              "url": "https://www.scmp.com/business/banking-finance/article/3373914/citigroup-ceo-jane-fraser-strikes-bullish-tone-china-expansion-after-brokerage-approval"
+            }
+          ],
+          "when": "SCMP report, November 2026 (date not shown in my results)",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "SCMP's headline says Citigroup CEO Jane Fraser struck a bullish tone on China expansion after brokerage approval. In the summary I saw, Fraser said Citi could become a leading investment bank in mainland China after receiving approval for a wholly owned securities firm. I could not open the article, so I do not have the full quotes, the date of the approval or its conditions, and I am relying on the headline and summary only.\n\nThe approval is described as being for a wholly owned securities business, meaning Citi would hold the licence itself rather than through a joint venture with a Chinese partner."
+            },
+            {
+              "h": "Why ownership matters",
+              "p": "For years foreign banks that wanted to do securities business in China had to form joint ventures with local firms, with the foreign partner limited to a minority stake. Over time China has loosened those caps, allowing foreign groups to own their securities firms outright. A wholly owned firm gives a bank control over strategy, staffing and technology, and lets it keep all of the profit rather than sharing with a partner.\n\nThis is general background that I know from earlier years; the summary I saw does not detail the rule changes. What matters is that Citi has been a long-standing presence in China and sees the licence as a way to grow in underwriting and brokerage for Chinese clients."
+            },
+            {
+              "h": "How it fits Citi's wider strategy",
+              "p": "Citi's strategy under Fraser has been to simplify: exit consumer banking in more than a dozen markets, concentrate on wealth, markets, services and banking for large multinational clients, and grow in Asia. An earlier brief noted that Citi kept wealth and cards in Hong Kong and Singapore. The China licence adds a mainland platform for investment banking, which complements the Hong Kong team's work on listings.\n\nA caveat: a licence is the start, not the result. Competition in Chinese investment banking from domestic firms is strong, and foreign firms have found that winning a licence is easier than winning market share."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether Citi announces hires or a launch date for the securities firm, and how Beijing's treatment of foreign banks changes as US-China tensions rise. Citi's next earnings, in January, will show any early effect."
+            }
+          ],
+          "mention": "If you apply to Citi in Asia, ask what the wholly owned licence lets it do that a joint venture did not."
+        },
+        {
+          "h": "What is new on Citi's Asia wealth push: about 100 private bankers and 400 specialists, and Asia at roughly a third of global wealth revenue",
+          "d": "Citi's global wealth head Sieg said in May that the bank would put a large share of its wealth hiring into Asia, with about 100 private bankers and roughly 400 other specialists planned. Asia wealth revenue was about US$3 billion in 2025, about 35% of global wealth revenue, according to reports. The 1 December brief covered the strategy; the new part here is the hiring numbers.",
+          "why": "A graduate who may later look at Hong Kong roles should know where Citi is hiring and why wealth is the growth engine.",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Asia set to take big share of Citi's global wealth recruitment",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/asia-set-big-share-citi-125147586.html"
+            },
+            {
+              "title": "DealStreetAsia: Citi to boost Asia wealth business with big hires, says global chief",
+              "url": "https://www.dealstreetasia.com/stories/citi-to-boost-asia-wealth-business-with-big-hires-says-global-chief-483249"
+            },
+            {
+              "title": "The Standard: Citi to boost Asia wealth business with significant hires",
+              "url": "https://www.thestandard.com.hk/finance/article/332762/Citi-to-boost-Asia-wealth-business-with-significant-hires-global-head-says"
+            }
+          ],
+          "when": "Background: May 2026 announcement",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "According to Yahoo Finance, DealStreetAsia, The Standard and other outlets, Citi's Sieg said in Hong Kong in May that a large share of Citi's global wealth recruitment would go to Asia. The plan calls for about 100 private bankers globally plus roughly 400 other specialists. The reports say Asia is the fastest-growing part of Citi's private bank and that its Asia wealth business generated about US$3 billion of revenue in 2025, about 35% of global wealth revenue, according to the bank's latest filings as reported.\n\nI found one source that gave Citi's exit from consumer banking as 13 markets and another as 14, so I describe it as more than a dozen."
+            },
+            {
+              "h": "What is new compared with 1 December",
+              "p": "The 1 December brief covered Citi's strategy of building on Hong Kong wealth after exiting consumer banking in many markets. This brief adds the specifics of the hiring plan and the revenue share, which I did not give then. Those numbers are from May, so they are not breaking news, but they are the best indication I have found of the scale of the push.\n\nOne point to be careful with: the figures say the 100 and 400 are global recruitment totals of which Asia takes a large share, not Asia-only numbers."
+            },
+            {
+              "h": "What wealth hiring means in practice",
+              "p": "A private banker advises very wealthy clients and brings in their business: investments, lending, trusts. Specialists support them with products such as structured investments, credit and estate planning. Banks hire in this area when they see assets under management growing, because each banker can be tied to a book of clients and the revenue is fees on assets.\n\nFor a Westpac graduate in wealth, this is the same business at a different scale: advice, platforms and client relationships. The difference is in client size and the importance of cross-border needs, which is why Hong Kong and Singapore matter."
+            },
+            {
+              "h": "What to watch",
+              "p": "Citi's January results and any further commentary from Sieg. Also watch rivals: UBS, HSBC and Standard Chartered all compete for the same bankers, so hiring announcements from them tell you where talent is moving."
+            }
+          ],
+          "mention": "Ask a Citi contact what a 'specialist' means in private banking: lenders, product, or investment counsellors?"
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Wall Street ends mixed as Nvidia's CEO testifies to the Senate: Nasdaq +0.34%, S&P 500 +0.07%, Dow -0.20%, with chip stocks up 3.9%",
+          "d": "The Dow fell 100.86 points, or 0.20%, to 51,156.46 on Thursday, while the S&P 500 rose 0.07% to about 7,406 and the Nasdaq gained 0.34% to 24,773.02. Nvidia closed about 0.8% lower at US$150.57 after CEO Jensen Huang testified to the Senate Banking Committee, yet the broader PHLX chip index rose 3.9%. Reports differ slightly on the exact S&P close.",
+          "why": "A day where the biggest AI chip company fell but the chip sector soared is a clean example of why single-stock news and sector moves can differ, and why markets watch Washington's export-control debate.",
+          "sources": [
+            {
+              "title": "Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today, Thursday 3 December",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+            }
+          ],
+          "when": "Thu 3 Dec US close",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The reported closes for Thursday 3 December are: Dow Jones Industrial Average down 100.86 points, or 0.20%, at 51,156.46; S&P 500 up 4.88 points, or 0.07%, at 7,406.34; Nasdaq Composite up 84.01 points, or 0.34%, at 24,773.02. One report gave the S&P at 7,405.70 and another at 7,405.98, so the last digits vary by source. Nvidia closed about 0.8% lower at US$150.57. The PHLX semiconductor index rose about 3.9%, with AMD and Micron each up more than 5%. The S&P 500 is up about 8% for the year, per the same coverage.\n\nThe Dow's seven-day winning streak, reported in yesterday's brief, ended."
+            },
+            {
+              "h": "The Nvidia hearing",
+              "p": "Reports say Huang testified before the Senate Banking Committee on Thursday. Lawmakers have pressed on whether Nvidia complied with export restrictions on advanced chips to China, and earlier coverage said they also wanted to assess the risks of shipping advanced processors there. Some outlets call Huang the company's reinstated CEO after a November episode in which he left and returned, but the sources I saw differ on the details, and I have not tried to settle the history. The point for today is that Nvidia shares fell less than 1% while the sector rallied.\n\nOne reading is that the hearing contained no surprise that changed the outlook. Another is that other chip makers benefited from investors rotating from the biggest name. Neither reading is confirmed by the sources I saw."
+            },
+            {
+              "h": "How to read a mixed day",
+              "p": "A market index is a weighted average. The Nasdaq rose because of the technology heavyweights and the chip surge, while the Dow, a price-weighted index of 30 companies, fell because a few components dropped. The S&P 500 stayed almost flat. When indices disagree, look at what moved: here it was chips up, bitcoin and related shares down, and the rest roughly flat.\n\nFor a wealth adviser it is a reminder that benchmarks hide what a client's own portfolio did. Someone concentrated in crypto-linked shares had a very different day from someone holding a broad index fund."
+            },
+            {
+              "h": "What to watch",
+              "p": "Tonight's US jobs report, then the Fed on 9 December. For Australian investors, Friday's ASX open will take its lead from this session, with the chip rally and a weak bitcoin as the main themes."
+            }
+          ],
+          "mention": "A neat discussion point: why would chip stocks rally on the day the sector's biggest name is questioned by senators?"
+        },
+        {
+          "h": "Preview: the US jobs report tonight is the last big test before the Fed's 8 to 9 December meeting, with about 90,000 jobs expected",
+          "d": "Economists expect US nonfarm payrolls to have risen about 90,000 in November, according to a Bloomberg preview, with the Fed widely expected to raise rates at its 8 to 9 December meeting. Axios says a strong report could reinforce officials' inclination to keep tightening in 2027. The result is not reported here.",
+          "why": "The US jobs number moves the US dollar and bond yields, and through them the Australian dollar and bank funding costs, so it affects Westpac's customers even though it is an American statistic.",
+          "sources": [
+            {
+              "title": "The Star (Bloomberg): Steady jobs to keep Fed focused on inflation",
+              "url": "https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation"
+            },
+            {
+              "title": "Axios: November jobs report and economic data preview",
+              "url": "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+            }
+          ],
+          "when": "Preview: due Fri 4 Dec US time",
+          "more": [
+            {
+              "h": "What to expect",
+              "p": "A Bloomberg preview carried on 30 November said economists expect nonfarm payrolls to have risen by about 90,000 in November, which would put job growth over the past three months above the August pace, and that the Fed is widely seen going ahead with an interest-rate hike at its meeting on 8 to 9 December because inflation is well above its goal. One economist quoted expects a 25 basis point hike in December with a pause in 2027. Earlier briefs gave a consensus unemployment rate of 4.1%; I did not find a second 2026 preview to confirm that.\n\nAxios's preview says the Fed is widely expected to raise rates and that another strong report could reinforce officials' inclination to keep tightening in 2027."
+            },
+            {
+              "h": "What nonfarm payrolls measure",
+              "p": "Nonfarm payrolls is the monthly count of jobs added or lost in the US, excluding farms, from a survey of employers by the Bureau of Labor Statistics. It is the most watched US data release because it tells markets how hot the labour market is. Strong jobs mean more wage pressure and, for a central bank worried about inflation, a reason to keep rates high. Weak jobs argue for caution.\n\nThe number is noisy: it is revised, and monthly swings of tens of thousands can be statistical noise. The unemployment rate, wages and revisions to earlier months are also read closely."
+            },
+            {
+              "h": "Why Australia cares",
+              "p": "If US jobs are strong, markets raise their expectation of US rates, US yields rise and the US dollar tends to strengthen. That usually pushes the Australian dollar down and lifts Australian bond yields. Bank funding costs in Australia depend partly on global yields. For the RBA, whose decision is on Tuesday 8 December, a strong US result is not a reason to change course, but it narrows the room for rate cuts later because the gap between US and Australian rates affects the currency.\n\nYesterday's brief had the US 10-year yield at about 5.08% and a December hike heavily priced. Those prices were reported on Wednesday and may have moved."
+            },
+            {
+              "h": "What to watch",
+              "p": "I have not reported the result. When it comes out, look at the headline gain against about 90,000, the unemployment rate, and revisions, then at the US dollar and Treasury yields. The Fed decision on 9 December is the next step, and the RBA's on Tuesday 8 December the one that matters for Westpac's customers."
+            }
+          ],
+          "mention": "Ask a markets banker what number would surprise them tonight, and which asset they expect to react first."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Nonfarm payrolls",
+      "text": "The monthly count of jobs added in the US outside farms, from a survey of employers. Tonight's November figure, expected at about 90,000, is the data the Fed and markets will read before the 8–9 December meeting."
+    },
+    {
+      "term": "Receivership",
+      "text": "When a lender appoints receivers to take control of a company's assets and sell or restructure them to repay what is owed. David Jones' receivers, FTI Consulting, are closing 19 of its 38 stores."
+    },
+    {
+      "term": "Drawdown phase",
+      "text": "The stage when a super member stops saving and starts taking money out as a pension or lump sums. APRA's deputy chair has flagged that payment disruptions, fraud and scams are bigger risks in this phase."
+    },
+    {
+      "term": "Pricing versus settlement currency",
+      "text": "The index that sets a price can differ from the currency actually paid. BHP's deal with China's CMRG uses a yuan-denominated index for part of its sales, but reports differ on how much is settled in yuan."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-04-q1",
+      "type": "mc",
+      "q": "Westpac's final dividend of 77 cents is fully franked at the 30% company tax rate. About how large is the franking credit attached to it?",
+      "options": [
+        "About 11 cents",
+        "About 23 cents",
+        "About 33 cents",
+        "About 77 cents"
+      ],
+      "answer": 2,
+      "explain": "The credit is the dividend multiplied by 30 and divided by 70, so 77 x 30 / 70 is about 33 cents, giving a grossed-up dividend of about 110 cents.",
+      "from": "Monday · Westpac",
+      "topic": "westpac"
+    },
+    {
+      "id": "2026-12-04-q2",
+      "type": "mc",
+      "q": "After the New York Fed removed ANZ from its list of FX counterparties, which Australian bank remained on it?",
+      "options": [
+        "Westpac",
+        "Commonwealth Bank",
+        "NAB",
+        "Macquarie"
+      ],
+      "answer": 1,
+      "explain": "Reports said 21 counterparties remained and Commonwealth Bank was the only Australian bank still on the list. The Fed gave no reason for removing ANZ.",
+      "from": "Tuesday · Big four banks",
+      "topic": "banks"
+    },
+    {
+      "id": "2026-12-04-q3",
+      "type": "mc",
+      "q": "The ISM manufacturing 'prices paid' index fell to 70.2 in November from 75.2. What does that index measure?",
+      "options": [
+        "A survey measure of how many firms paid more for inputs",
+        "The change in US consumer prices over the year",
+        "The price of steel on the futures market",
+        "The Fed's own forecast for inflation"
+      ],
+      "answer": 0,
+      "explain": "It is a survey of purchasing managers asking whether they paid more or less for inputs than the month before. A reading above 50 means more firms paid more, and it has been above 70 for ten straight months.",
+      "from": "Wednesday · Global",
+      "topic": "global"
+    },
+    {
+      "id": "2026-12-04-q4",
+      "type": "mc",
+      "q": "Westpac forecast 0.8% growth for the September quarter and the ABS reported 0.3%. By how many percentage points did Westpac miss?",
+      "options": [
+        "0.1",
+        "0.3",
+        "0.5",
+        "0.8"
+      ],
+      "answer": 2,
+      "explain": "0.8 minus 0.3 is 0.5 percentage points on the quarter. Consensus was about 0.5%, so the market missed by about 0.2.",
+      "from": "Thursday · Westpac",
+      "topic": "westpac"
+    },
+    {
+      "id": "2026-12-04-q5",
+      "type": "written",
+      "q": "Friday review, about 100 words: of this week's stories (30 November to 4 December), pick the one you think matters most for a new Westpac graduate. Explain how it reaches the bank's customers, quote one number from the briefs, and name one thing you would watch next week.",
+      "topic": "westpac"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "港股"
+      },
+      {
+        "t": "连续"
+      },
+      {
+        "t": "三天",
+        "py": "sān tiān"
+      },
+      {
+        "t": "下跌"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "消费",
+        "py": "xiāofèi"
+      },
+      {
+        "t": "股"
+      },
+      {
+        "t": "跌"
+      },
+      {
+        "t": "得"
+      },
+      {
+        "t": "多"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "下午",
+        "py": "xiàwǔ"
+      },
+      {
+        "t": "软件",
+        "py": "ruǎnjiàn"
+      },
+      {
+        "t": "股"
+      },
+      {
+        "t": "大涨"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "Hong Kong stocks fell for three days in a row. Consumer stocks fell a lot, but in the afternoon software stocks rose strongly.",
+    "original": {
+      "title": "新浪财经: 港股收评：恒指跌0.56% 科指跌0.64% 应用软件板块午后走强 MINIMAX涨超19%",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavyue8975222.shtml"
+    },
+    "words": [
+      {
+        "hz": "三天",
+        "py": "sān tiān",
+        "en": "three days"
+      },
+      {
+        "hz": "消费",
+        "py": "xiāofèi",
+        "en": "consumption, to spend"
+      },
+      {
+        "hz": "下午",
+        "py": "xiàwǔ",
+        "en": "afternoon"
+      },
+      {
+        "hz": "软件",
+        "py": "ruǎnjiàn",
+        "en": "software"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "The ASX 200 closed Thursday 0.6% higher at 9,121.60, about 1.6% below its August record, with miners, financials and real estate leading and CSL reported down more than 6% in the opening hour (ABC live blog). On Wall Street the Dow fell 0.20% to 51,156.46, the S&P 500 rose 0.07% to about 7,406 and the Nasdaq gained 0.34% to 24,773.02, while Nvidia closed about 0.8% lower at US$150.57, the chip index rose about 3.9%, and bitcoin fell about 12% to around US$52,000, a two-year low (Free Malaysia Today, Yahoo Finance; sources differ slightly on the S&P close). The Hang Seng fell 0.56% to 22,536.62 and the Tech Index 0.64% to 3,517.81 on turnover of about HK$174 billion (Sina Finance, The Standard).",
+    "forWestpac": "A near-certain RBA hold on 8 December keeps mortgage rates steady for now (Westpac was at 6.49% variable in mid-November, per reporting), but a strong US jobs result tonight and a Fed hike on 9 December could lift global yields and weigh on the Australian dollar. Softer household spending and the David Jones closures are reminders that stress shows first in retail and small-business lending.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "CommBank and Westpac economists expect a hold on 8 Dec; CommBank says February could be live",
+        "value": "4.85%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "ABC live blog, Thu 3 Dec close; about 1.6% below the August record",
+        "value": "9,121.60",
+        "change": "+0.6%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Sina Finance / The Standard, Thu close; third straight fall",
+        "value": "22,536.62",
+        "change": "-0.56%"
+      },
+      {
+        "name": "Hang Seng Tech Index",
+        "sub": "Thu close, Chinese-language market reports",
+        "value": "3,517.81",
+        "change": "-0.64%"
+      },
+      {
+        "name": "Dow Jones",
+        "sub": "US close Thu 3 Dec; ends seven-day winning streak",
+        "value": "51,156.46",
+        "change": "-0.20%"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "sub": "US close Thu 3 Dec; PHLX chip index up about 3.9%",
+        "value": "24,773.02",
+        "change": "+0.34%"
+      },
+      {
+        "name": "Bitcoin",
+        "sub": "Reports on Thu 3 Dec session; two-year low, intraday figures varied",
+        "value": "~US$52,000",
+        "change": "-12%"
+      },
+      {
+        "name": "Westpac standard variable rate",
+        "sub": "As quoted mid-Nov (ANZ 6.75%, CBA 6.59%, NAB 6.54%)",
+        "value": "6.49%"
+      }
+    ]
+  },
+  "fullMinutes": 47
+}

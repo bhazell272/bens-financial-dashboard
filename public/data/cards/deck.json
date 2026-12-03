@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "cards": [
     {
       "id": "l2-1-0",
@@ -6912,6 +6912,38 @@
       "py": "kànhǎo",
       "en": "to be optimistic about",
       "pos": "V.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-04-1",
+      "hz": "三天",
+      "py": "sān tiān",
+      "en": "three days",
+      "pos": "N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-04-2",
+      "hz": "消费",
+      "py": "xiāofèi",
+      "en": "consumption, to spend",
+      "pos": "V./N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-04-3",
+      "hz": "下午",
+      "py": "xiàwǔ",
+      "en": "afternoon",
+      "pos": "N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-04-4",
+      "hz": "软件",
+      "py": "ruǎnjiàn",
+      "en": "software",
+      "pos": "N.",
       "deck": "Finance words"
     }
   ]
