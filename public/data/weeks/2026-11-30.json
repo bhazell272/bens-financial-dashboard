@@ -1,0 +1,129 @@
+{
+ "id": "2026-11-30",
+ "range": "30 November – 4 December",
+ "readMinutes": 7,
+ "paragraph": "The week was about a soft economy meeting a hawkish world. China's State Council leaned on the 'national team' to steady stocks, chip shares had a record day, and the ASX 200 rode the rebound (with Wall Street's tech rally) to its best week since August, closing Friday at 9,161.9. Then Wednesday's GDP undercut the mood: the economy grew 0.3% in the September quarter and 1.9% over the year, below the 0.5% and 2.1% expected, with data centres supplying nearly all the growth and household spending barely moving. Bullock had already called October inflation 'uncomfortably high' while warning house prices are falling faster than the RBA expected, and markets now price about a 97-98% chance of a hold at 4.85% on Tuesday 8 December, with the first cut not seen until mid-2027. The Fed is expected to hike the next day, which keeps the policy gap between the two countries wide. For banks, APRA finalised lower credit-risk capital settings from 1 April 2027 and lifted the Trans-Tasman funding limits, the New York Fed dropped ANZ from its FX counterparty list, and Westpac's economists, who had forecast 0.8% for GDP, had the biggest miss in the pack.",
+ "changes": [
+  {
+   "topic": "Rates & RBA",
+   "text": "Bullock called October inflation 'uncomfortably high' and said housing is weakening faster than the RBA expected. After the GDP miss, markets price about a 97-98% chance the RBA holds at 4.85% on 8 December, and the first cut is seen in mid-2027. The big banks' economists mostly expect a hold, though CommBank says February could still be live and ANZ sees some risk of a December hike."
+  },
+  {
+   "topic": "GDP",
+   "text": "The economy grew 0.3% in the September quarter and 1.9% over the year, against 0.5% and 2.1% expected. Westpac's economists credit data centres with 0.25 percentage points of the quarter's growth, and per-person output was flat. Chalmers called growth 'modest' in the face of 'substantial pressures'. October household spending rose just 0.1%."
+  },
+  {
+   "topic": "Westpac",
+   "text": "Westpac's economists forecast 0.8% for GDP and the economy delivered 0.3%; their own post-GDP note stresses weak household spending, a data-centre prop, and a better supply-side story in productivity and labour costs. Westpac shares rose 0.9% on Tuesday as all four big banks gained, though capital-city home values are falling at the fastest pace in 40 years. Its AGM is on 16 December, with the question deadline on 9 December."
+  },
+  {
+   "topic": "Big four banks",
+   "text": "The New York Fed dropped ANZ from its FX counterparty list, leaving CBA as the only Australian bank on it, while Citi stays on. After the fifth hike, big-four variable rates run from 6.49% at Westpac to 6.75% at ANZ. Banks also reportedly moved to end foreclosures without owner contact under the Banking Code."
+  },
+  {
+   "topic": "Regulation",
+   "text": "APRA finalised lower credit-risk capital settings for banks from 1 April 2027 and removed the Trans-Tasman funding limits on the big four. ASIC put bank cost-of-living misconduct and harmful technology at the top of its 2027 enforcement priorities, and told Parliament it is tracing Bathla's $3.4bn and calls private credit opaque."
+  },
+  {
+   "topic": "Wealth & super",
+   "text": "Chant West has the median growth fund up about 4.6% so far in 2026, heading for a fourth straight year of gains. ASIC warned that AI bots are cold-calling Australians about super, and found 26 of 50 managed-account advice files failed to show the client's best interests. APRA's draft SPS 530 would force trustees to set member-level limits on risky options (submissions close 3 February)."
+  },
+  {
+   "topic": "Business banking",
+   "text": "The RBA says small business conditions have weakened and stress is likely to build in construction, hospitality, retail, transport and manufacturing. ATO tax defaults and insolvencies are rising, and David Jones receivers begin closing stores on 19 December, with half of 38 sites to shut."
+  },
+  {
+   "topic": "Australia-China",
+   "text": "Beijing's State Council called for state-backed funds to steady stocks, and chip shares posted a record one-day jump. October industrial profits rose 20.1%, mostly from electronics, and the official November manufacturing PMI edged up to 49.4. Iron ore stayed near US$88-90 a tonne as steel mills cut output, so the rally did not reach the steel chain."
+  },
+  {
+   "topic": "Hong Kong & Citi",
+   "text": "The Hang Seng jumped 2.11% to 22,694.77 on Monday but then fell three days in a row to 22,536.62 on Thursday, with November still down. Citi now expects a Fed hike in January as well as December, and Fraser struck a bullish tone on China after the bank won approval for a wholly owned securities firm."
+  },
+  {
+   "topic": "Global",
+   "text": "Wall Street rose 1.6% (S&P 500) in the Friday half-day, and the Dow later ran seven straight gains to 51,257.32 before slipping 0.20% on Thursday. US manufacturing stayed strong (ISM 55.4), the 10-year yield held above 5%, and bitcoin fell about 12% to a two-year low near US$52,000. The US jobs report, expected near 90,000, was due on Friday night."
+  }
+ ],
+ "dots": "First, the economy is slowing while inflation and the Fed stay hawkish. A 0.3% GDP quarter, flat per-person output and 0.1% household spending sit alongside an 'uncomfortably high' CPI, so the RBA is stuck on hold at 4.85% while the Fed is set to hike. That keeps funding costs and the AUD under pressure and makes relief for borrowers a 2027 story. For Westpac, a hold supports margins for now, but falling house prices and weak spending raise the chance of arrears, and the economists' own GDP miss is a reminder how hard the turn is to call. Second, growth is narrow: data centres delivered nearly all of the quarter's growth, and the AI trade also drove the ASX's rebound and the Hang Seng's moves, so bank shares are trading on global risk appetite as well as on the local cycle. Small businesses carry the stress first, which matters for Westpac's fast-growing business lending. Third, regulators are loosening and tightening at once. APRA's lower credit-risk capital settings and lifted Trans-Tasman limits give banks room to lend, while ASIC's focus on cost-of-living harm, technology and private credit, and the NY Fed's removal of ANZ, show conduct and counterparty standards are rising.",
+ "next": [
+  {
+   "day": "Tue 8",
+   "text": "RBA decision at 2:30pm Sydney time. The cash rate is 4.85% and markets price about 97% for a hold; watch the vote split and whether the statement keeps February alive. The Fed meeting also begins (8-9 December)."
+  },
+  {
+   "day": "Wed 9",
+   "text": "China's November CPI (ING expects 0.6% year on year), plus RBNZ and Bank of Canada decisions. It is also the deadline for questions to Westpac's 16 December AGM. The Fed decision is due at 2pm New York time on Wednesday, which is Thursday morning in Sydney."
+  },
+  {
+   "day": "Thu 10",
+   "text": "US November CPI is listed for this day, the main inflation read after the Fed decision. The SNB also decides."
+  },
+  {
+   "day": "Fri 11",
+   "text": "US retail sales are listed, a read on the consumer after a strong ISM and a weak Australian spending week. China's November trade data is also due in the week (ING forecasts strong exports); the exact day is not confirmed."
+  }
+ ],
+ "sources": [
+  {
+   "title": "ABC News: Economic growth slows to 1.9 per cent in third quarter",
+   "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+  },
+  {
+   "title": "ABS: Australian National Accounts, September 2026",
+   "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+  },
+  {
+   "title": "ABC News: RBA governor warns inflation remains too high",
+   "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+  },
+  {
+   "title": "Westpac IQ: Q3 GDP partials and forecast update",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/australia-gdp-partials-Q3-2026"
+  },
+  {
+   "title": "CommBank: RBA now likely on hold after split-call November rate rise",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-november-rba-cash-rate-increase-analysis.html"
+  },
+  {
+   "title": "APRA: Getting the balance right on financial resilience, credit risk capital",
+   "url": "https://www.apra.gov.au/news-and-publications/getting-balance-right-financial-resilience-credit-risk-capital"
+  },
+  {
+   "title": "ASIC: 26-286MR ASIC to target cost of living and tech-related consumer harm in 2027",
+   "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-286mr-asic-to-target-cost-of-living-and-tech-related-consumer-harm-in-2027/"
+  },
+  {
+   "title": "New York Fed: Foreign exchange counterparties",
+   "url": "https://newyorkfed.org/markets/counterparties/foreign-exchange-counterparties"
+  },
+  {
+   "title": "Cotality: Monthly housing chart pack, November",
+   "url": "https://www.cotality.com/au/insights/articles/monthly-housing-chart-pack-november"
+  },
+  {
+   "title": "RBA Bulletin: Recent developments in small business conditions",
+   "url": "https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+  },
+  {
+   "title": "CNBC: Chinese chip stocks notch biggest ever one-day gains as Beijing signals support",
+   "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+  },
+  {
+   "title": "The Standard (HK): Citigroup adds January Fed hike after run of hawkish data",
+   "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+  },
+  {
+   "title": "CNBC: 10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+   "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+  },
+  {
+   "title": "ING Think: Asia week ahead, RBA rate decision, key China, Taiwan, Japan data",
+   "url": "https://think.ing.com/articles/asia-week-ahead-041226"
+  },
+  {
+   "title": "LiteFinance: Key events for the week 7-13 December 2026",
+   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+  }
+ ]
+}

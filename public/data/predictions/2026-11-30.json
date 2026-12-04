@@ -7,5 +7,15 @@
   ],
   "now": "ASX 200 closed 8,833.6 on Fri 27 Nov (+0.80% on the day, +2.80% on the week), per Sharetrader and Swingfolio market wraps found via search; Thursday's 8,763.8 plus the reported 69.8-point gain matches.",
   "closesAt": "2026-11-30T15:00:00Z",
-  "claude": "eyJjYWxsIjogMCwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIEhpZ2hlci4gVGhlIEFTWCAyMDAgY2xvc2VkIGF0IDgsODMzLjYgb24gMjcgTm92ZW1iZXIsIGJ1dCBXYWxsIFN0cmVldCB0aGVuIHJvc2UgMS42JSBpbiB0aGUgUyZQIDUwMCAoYW5kIDIuMyUgaW4gdGhlIE5hc2RhcSkgYWZ0ZXIgdGhlIEFTWCBoYWQgc2h1dCwgc28gTW9uZGF5IHNob3VsZCBvcGVuIGFib3ZlIHRoYXQgbGV2ZWwgYW5kIHRoZSBpbmRleCBzdGFydHMgdGhlIHdlZWsgd2l0aCBhIGN1c2hpb24uIFRoZSBtZWNoYW5pc20gaXMgdGhhdCBVUyByaXNrIGFwcGV0aXRlIGFuZCBCZWlqaW5nJ3MgbWFya2V0LXN1cHBvcnQgc2lnbmFsIGJvdGggZmVlZCBhIG1hcmtldCB3aG9zZSBiaWcgd2VpZ2h0cywgbWluZXJzIGFuZCBiYW5rcywgd2VyZSBzb2xkIGRvd24gZWFybGllciBpbiBOb3ZlbWJlciBhbmQgaGF2ZSByb29tIHRvIHJlY292ZXIuIFRoZSBtYWluIHJpc2sgaXMgdGhhdCB0aGUgcmVib3VuZCBpcyBmcmFnaWxlOiBXZWRuZXNkYXkncyBHRFAsIGEgaG90IFVTIGpvYnMgcHJpbnQgb3Zlcm5pZ2h0IG9uIEZyaWRheSAoYWZ0ZXIgdGhlIEFTWCBjbG9zZSBidXQgcHJpY2VkIGluIGFkdmFuY2UpLCBhIGhhd2tpc2ggcmVwcmljaW5nIGJlZm9yZSB0aGUgUkJBIG9uIDggRGVjZW1iZXIsIG9yIGFub3RoZXIgQUktbGVkIHNlbGwtb2ZmIGNvdWxkIHNlbmQgdGhlIGluZGV4IGJhY2sgYmVsb3cgOCw4MzMuNi4ifQ=="
+  "claude": "eyJjYWxsIjogMCwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIEhpZ2hlci4gVGhlIEFTWCAyMDAgY2xvc2VkIGF0IDgsODMzLjYgb24gMjcgTm92ZW1iZXIsIGJ1dCBXYWxsIFN0cmVldCB0aGVuIHJvc2UgMS42JSBpbiB0aGUgUyZQIDUwMCAoYW5kIDIuMyUgaW4gdGhlIE5hc2RhcSkgYWZ0ZXIgdGhlIEFTWCBoYWQgc2h1dCwgc28gTW9uZGF5IHNob3VsZCBvcGVuIGFib3ZlIHRoYXQgbGV2ZWwgYW5kIHRoZSBpbmRleCBzdGFydHMgdGhlIHdlZWsgd2l0aCBhIGN1c2hpb24uIFRoZSBtZWNoYW5pc20gaXMgdGhhdCBVUyByaXNrIGFwcGV0aXRlIGFuZCBCZWlqaW5nJ3MgbWFya2V0LXN1cHBvcnQgc2lnbmFsIGJvdGggZmVlZCBhIG1hcmtldCB3aG9zZSBiaWcgd2VpZ2h0cywgbWluZXJzIGFuZCBiYW5rcywgd2VyZSBzb2xkIGRvd24gZWFybGllciBpbiBOb3ZlbWJlciBhbmQgaGF2ZSByb29tIHRvIHJlY292ZXIuIFRoZSBtYWluIHJpc2sgaXMgdGhhdCB0aGUgcmVib3VuZCBpcyBmcmFnaWxlOiBXZWRuZXNkYXkncyBHRFAsIGEgaG90IFVTIGpvYnMgcHJpbnQgb3Zlcm5pZ2h0IG9uIEZyaWRheSAoYWZ0ZXIgdGhlIEFTWCBjbG9zZSBidXQgcHJpY2VkIGluIGFkdmFuY2UpLCBhIGhhd2tpc2ggcmVwcmljaW5nIGJlZm9yZSB0aGUgUkJBIG9uIDggRGVjZW1iZXIsIG9yIGFub3RoZXIgQUktbGVkIHNlbGwtb2ZmIGNvdWxkIHNlbmQgdGhlIGluZGV4IGJhY2sgYmVsb3cgOCw4MzMuNi4ifQ==",
+  "result": {
+    "answer": 0,
+    "actual": "The ASX 200 closed Friday 4 December at 9,161.9 (+0.44% on the day, +3.72% on the week), up from 8,833.6 on 27 November; source: Sharetrader weekly wrap, 4 Dec 2026 (matches Thursday's 9,121.60 plus 40.3 points).",
+    "claude": {
+      "evidence": 3,
+      "mechanism": 2,
+      "risk": 2
+    },
+    "claudeSaw": "The call was right and the overnight US rally did give the index a head start, but the reasoning leaned on a one-day gap and missed what carried the whole week (energy and resources, banks and Beijing's support for chip stocks); the lesson is to name the sector drivers, not just the starting cushion, and note that the risks it listed (GDP, jobs, the RBA) did not stop the rebound."
+  }
 }
