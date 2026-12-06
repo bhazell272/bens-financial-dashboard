@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "cards": [
     {
       "id": "l2-1-0",
@@ -6944,6 +6944,41 @@
       "py": "ruǎnjiàn",
       "en": "software",
       "pos": "N.",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-07-1",
+      "hz": "星期",
+      "py": "xīngqī",
+      "en": "week",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-07-2",
+      "hz": "市场",
+      "py": "shìchǎng",
+      "en": "market",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-07-3",
+      "hz": "四天",
+      "py": "sì tiān",
+      "en": "four days",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-07-4",
+      "hz": "一共",
+      "py": "yígòng",
+      "en": "in total, altogether",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-07-5",
+      "hz": "百分之",
+      "py": "bǎifēnzhī",
+      "en": "percent",
       "deck": "Finance words"
     }
   ]

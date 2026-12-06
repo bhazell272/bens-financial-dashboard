@@ -1,0 +1,11 @@
+{
+  "week": "2026-12-07",
+  "question": "Will the Hang Seng Index close on Friday 11 December above its Friday 4 December close of 22,272.52?",
+  "options": [
+    "Higher",
+    "Lower or unchanged"
+  ],
+  "now": "Hang Seng closed 22,272.52 on Fri 4 Dec (-1.17% on the day, about -1.9% on the week, a fourth straight fall), per China Securities Journal (cs.com.cn), Eastmoney and BigGo reports; the Tech Index closed 3,469.14.",
+  "closesAt": "2026-12-07T15:00:00Z",
+  "claude": "eyJjYWxsIjogMSwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIExvd2VyIG9yIHVuY2hhbmdlZC4gVGhlIEhhbmcgU2VuZyBjbG9zZWQgRnJpZGF5IGF0IDIyLDI3Mi41MiBhZnRlciBmb3VyIHN0cmFpZ2h0IGZhbGxzIGFuZCBhIDEuOSUgd2Vla2x5IGRyb3AsIGFuZCBXYWxsIFN0cmVldCB0aGVuIGZlbGwgaGFyZGVyIGFmdGVyIEhvbmcgS29uZyBoYWQgY2xvc2VkIChTJlAgNTAwIC0xLjQ3JSwgTmFzZGFxIC0yLjM3JSBvbiBBSSB3b3JyaWVzKSwgc28gdGhlIGluZGV4IHByb2JhYmx5IHN0YXJ0cyBNb25kYXkgd2l0aCBhIGdhcCB0byBjbG9zZSBiZWZvcmUgaXQgY2FuIGJlYXQgRnJpZGF5LiBUaGUgbWVjaGFuaXNtIGlzIHRoYXQgdGhlIEhhbmcgU2VuZydzIHJlY2VudCBzd2luZ3MgaGF2ZSBiZWVuIGRyaXZlbiBieSBBSSBhbmQgY2hpcCBzdG9ja3MsIHdoaWNoIGZlbGwgNC42NCUgb24gdGhlIFRlY2ggSW5kZXggbGFzdCB3ZWVrLCBzbyBhIFVTIHRlY2ggc2xpZGUgdHJhbnNtaXRzIHN0cmFpZ2h0IGludG8gSG9uZyBLb25nLCBhbmQgYSBGZWQgaGlrZSBvbiBXZWRuZXNkYXkgaW4gTmV3IFlvcmsgd2l0aCAxMC15ZWFyIHlpZWxkcyBuZWFyIDUlIGtlZXBzIHByZXNzdXJlIG9uIGdyb3d0aCBzaGFyZXMuIE9mZnNldHRpbmcgdGhhdCwgRnJpZGF5J3Mgd2VhayBVUyBqb2JzIHJlcG9ydCBlYXNlZCB5aWVsZHMgc2xpZ2h0bHkgYW5kIEhvbmcgS29uZyBpcyBhbHJlYWR5IGxvd2VyIGFmdGVyIGZvdXIgbG9zaW5nIGRheXMsIHNvIGEgYm91bmNlIGlzIHBsYXVzaWJsZS4gVGhlIG1haW4gcmlzayB0byBteSBjYWxsIGlzIGEgbWVhbi1yZXZlcnNpb24gcmFsbHkgZnJvbSBvdmVyc29sZCBsZXZlbHMsIGhlbHBlZCBieSBDaGluYSdzIHRyYWRlIGRhdGEsIHN0cm9uZ2VyIHRoYW4gZXhwZWN0ZWQsIG9yIGJ5IHJlbmV3ZWQgbWFpbmxhbmQgc3VwcG9ydCBmb3Igc3RvY2tzLCBvciBieSBhIHNvZnRlciBVUyBpbmZsYXRpb24gcHJpbnQgb24gVGh1cnNkYXkuIn0="
+}

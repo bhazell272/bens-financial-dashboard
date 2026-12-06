@@ -1,0 +1,1044 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-06T22:45:00Z",
+ "readMinutes": 12,
+ "fullMinutes": 47,
+ "top": [
+  {
+   "h": "US payrolls fell 6,000 in November against about 86,000 expected, but unemployment dropped to 4.0% and the Fed is still priced to hike on Wednesday",
+   "d": "CNBC, citing the Bureau of Labor Statistics release on Friday, reports payrolls down 6,000 against a Dow Jones consensus gain of 86,000, with unemployment at 4.0% from 4.1%. One account says the labour force shrank by 178,000, which explains the lower rate. CME FedWatch still showed about a 97% chance of a quarter-point hike on 9 December (ABC News)."
+  },
+  {
+   "h": "AI stocks drag Wall Street down after the Asian close: S&P 500 -1.47%, Nasdaq -2.37%, while the Hang Seng had already fallen a fourth day to 22,272.52",
+   "d": "AP reports CoreWeave down 12.2%, AMD 9.1% and Broadcom 8.2% on worries that OpenAI is missing fourth-quarter revenue targets, even though most US stocks rose. The Hang Seng fell 1.17% on Friday and about 1.9% on the week, its Tech Index 4.64%, so Monday's open is the first test. The ASX 200 closed its week up 3.72% at 9,161.9 before the US fall."
+  },
+  {
+   "h": "RBA decides at 2:30pm Sydney on Tuesday with a hold at 4.85% priced at about 97%, and the Fed decides on Wednesday New York time",
+   "d": "The RBA is expected to hold after November's split 6-3 rise and October inflation of 4.9%, and the statement and press conference carry the news. The Australian dollar fell about 0.6% to near 0.6583 on Friday despite the weak US jobs report, as a cautious RBA capped it (FXStreet). US inflation follows on Thursday."
+  }
+ ],
+ "sections": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Westpac's own consumer sentiment index sits at 78.2, its lowest since November 2022, going into the week the RBA is expected to hold",
+     "d": "The Westpac-Melbourne Institute index fell 2.7% in November to 78.2, the lowest reading since November 2022, with Westpac pointing to higher living costs and interest rates. October was 80.4 and September 84.4. The December reading is not yet out and its date is unconfirmed.",
+     "why": "A bank publishes this survey because how households feel today shapes whether they borrow, spend or save tomorrow, which is the demand side of Westpac's loan book.",
+     "sources": [
+      {
+       "title": "Westpac: Festive drear, consumer mood sinks ahead of the silly season",
+       "url": "https://www.westpac.com.au/news/money-matters/2026/11/festive-drear-consumer-mood-sinks-ahead-of-the-silly-season/"
+      },
+      {
+       "title": "Trading Economics: Australia consumer sentiment sinks to 4-year low",
+       "url": "https://tradingeconomics.com/australia/consumer-confidence-mom/news/599744"
+      }
+     ],
+     "when": "November reading; December due later this month",
+     "more": [
+      {
+       "h": "What the index is",
+       "p": "The Westpac-Melbourne Institute Index of Consumer Sentiment is a monthly survey of households. Westpac publishes it, so it is also one of the bank's most visible pieces of economic research. A reading of 100 means optimists and pessimists are about evenly matched; below 100, pessimists outnumber optimists.\n\nI could see Westpac's own write-up headline and a Trading Economics summary, not the full survey release, so the details below come from those two."
+      },
+      {
+       "h": "The numbers",
+       "p": "The index fell 2.7% in November to 78.2, which Trading Economics describes as the lowest level since November 2022. It had fallen 4.7% in October to a six-month low of 80.4, and 5.2% in September to 84.4. That is three falls in a row: roughly 84 to 80 to 78 across three months.\n\nWestpac's report, as summarised, attributed the weakness to higher living costs and higher interest rates. Both fit the backdrop in recent briefs: five RBA rate rises this year, a cash rate of 4.85%, and October inflation at 4.9% a year (Newsquawk's figure for the headline measure)."
+      },
+      {
+       "h": "Why it matters to a bank",
+       "p": "Households that feel poor tend to delay big purchases, borrow less and save more. For a lender that shows up as softer demand for new loans, more caution in the housing market, and, at the margin, more customers asking for help with repayments. Sentiment is a mood measure, so it can move faster than actual spending or arrears, which is why banks watch it as an early signal rather than a result.\n\nThere is also a reflexive link. The RBA is trying to cool demand to bring inflation down. A sentiment index at a four-year low suggests the rate rises are being felt, which is one reason the economists expecting a hold on Tuesday say the board is unlikely to move again straight away."
+      },
+      {
+       "h": "What to watch",
+       "p": "The December survey is the next data point. I could not confirm its release date; past December releases have come in mid-month, but treat that as a pattern, not a schedule. If sentiment rebounds after a hold, that would suggest the rate rises have stopped weighing on mood. If it keeps falling, expect more talk of a consumer-led slowdown, which matters for the retail and small-business customers Westpac lends to."
+      }
+     ],
+     "mention": "Ask someone in Westpac's economics team how closely the sentiment index tracks actual household spending, and what they look at first when it falls."
+    },
+    {
+     "h": "Preview: why a hold at 4.85% on Tuesday is not neutral for a bank like Westpac, and what to watch in its margin",
+     "d": "With about a 97% chance of a hold priced for Tuesday, the big four's variable rates stay where they are: from 6.49% at Westpac to 6.75% at ANZ as at 13 November. A hold stops loan rates rising, but it does not reset the bank's funding costs, which keep moving with global yields.",
+     "why": "The net interest margin, the gap between what a bank earns on loans and pays for money, is the number a Westpac analyst watches most, and a rate hold changes it more slowly than a rate move.",
+     "sources": [
+      {
+       "title": "MPA: Major banks lift mortgage rates en masse following latest RBA hike",
+       "url": "https://www.mpamag.com/au/news/general/major-banks-lift-mortgage-rates-en-masse-following-latest-rba-hike/597410"
+      },
+      {
+       "title": "ABC News: Australian banks lift interest rates after RBA cash rate hike",
+       "url": "https://www.abc.net.au/news/2026-11-04/australian-banks-lift-interest-rates-after-rba-cash-rate-hike/107341858"
+      },
+      {
+       "title": "CommBank: RBA pause increasingly likely after November's split vote",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+      }
+     ],
+     "when": "Preview for Tue 8 Dec",
+     "more": [
+      {
+       "h": "Background: what a margin is",
+       "p": "A bank earns interest on loans and pays interest on deposits and wholesale funding (money borrowed from investors). The net interest margin (NIM) is the difference, expressed as a percentage of earning assets. When the RBA raises the cash rate, loan rates usually rise, but deposit rates rise too and some funding is repriced at different speeds, so the margin does not move one for one.\n\nThis is general mechanism, not a Westpac figure: I did not find a current margin number for Westpac in this week's sources, so I am not quoting one."
+      },
+      {
+       "h": "Where rates stand",
+       "p": "As at 13 November, all five major lenders had passed the RBA's November rise on in full, according to mortgage-industry reporting cited in Friday's brief: Westpac's variable rate was 6.49%, NAB's 6.54%, CBA's 6.59% and ANZ's 6.75%, a 26 basis point spread from cheapest to dearest. A basis point is one hundredth of a percentage point.\n\nCommBank's economists say they expect the cash rate to stay at 4.85% on Tuesday and that December is not a live meeting after two back-to-back rises. A preview from Property Investment Professionals puts the market price at about a 97% chance of a hold. Both describe expectations, not a decision; the RBA announces at 2:30pm Sydney time on Tuesday."
+      },
+      {
+       "h": "Why a hold is not neutral",
+       "p": "Three things still move a bank's margin after a hold. First, funding costs follow global yields: with US ten-year yields reported around 5% on Friday, wholesale money is not getting cheaper. Second, competition: with mortgage rates already high, borrowers shop around, and a bank that cuts price to keep customers gives up margin. Third, mix: if customers shift from variable loans to fixed, or from low-interest transaction accounts to higher-paying savings, the average cost of funds rises even though the cash rate has not changed.\n\nThat is why analysts listen to what the RBA says about the future, not just what it does. A hold with a hint of another rise supports margins differently from a hold with a hint of cuts."
+      },
+      {
+       "h": "What to watch",
+       "p": "After 2:30pm Tuesday, read two things: whether the decision is unanimous (November's was a split vote, per Newsquawk's preview, six to three), and whether the statement and press conference keep February alive, as CommBank says is possible. Then look at how the big four describe margins at their next results. The AGM on 16 December is not a results day, but the chair and CEO speeches often indicate the margin tone."
+      }
+     ],
+     "mention": "Ask a banker whether they think about margin first or volume first when the RBA holds, and why."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "name": "Big four banks",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "The ASX 200 ends its best week since August at 9,161.9, up 3.72%, with banks and resources among the leaders, but Wall Street's Friday slide came after the ASX had closed",
+     "d": "The S&P/ASX 200 closed Friday up 0.44% (40.3 points) at 9,161.90, and rose 3.72% (328.3 points) over the week; one report calls it the seventh straight advance. SmallCaps' wrap says resources and banks lifted the market. The US selloff that followed on Friday night is not yet in these numbers.",
+     "why": "The big four banks are among the heaviest names in the index, so an ASX record week is partly a bank story, and Monday's open will show how much of it survives a bad Friday on Wall Street.",
+     "sources": [
+      {
+       "title": "SmallCaps: Weekly wrap, resources and banks lift ASX as small caps outperform",
+       "url": "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760"
+      },
+      {
+       "title": "Journal Arta: ASX 200 closes at 9,161.90 with its August peak in view",
+       "url": "https://journalarta.com/en/2026/12/04/asx-200-closes-at-9161-90-with-its-august-peak-in-view/"
+      }
+     ],
+     "when": "Fri 4 Dec close",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "The ASX 200 closed Friday at 9,161.90, up 40.3 points, or 0.44%, from Thursday's 9,121.60. For the week it rose 3.72%, a 328.3 point gain. One report calls Friday the seventh consecutive daily advance, though I only saw that in one place. SmallCaps' weekly wrap headline credits resources and banks for the lift and says small caps outperformed.\n\nThe prior brief put the index about 1.6% below its August record after Thursday's close. Friday's gain narrows that gap, and one headline describes the August peak as in view, but I did not see a Friday-close distance to the record, so I will not quote one."
+      },
+      {
+       "h": "Why banks matter to the index",
+       "p": "The ASX 200 weights companies by market value, and the big four banks sit among the largest. When they rise together the index tends to follow, and when the market falls on global news they often fall with it. That is why a bank graduate should read an index move as partly a verdict on banks, not only on the economy.\n\nI could not verify Westpac's own Friday close. One search result gave a price for Westpac that matched a different day's index level, so I have left it out rather than guess."
+      },
+      {
+       "h": "The timing trap",
+       "p": "The ASX closes in the afternoon Sydney time. Wall Street's big move on Friday came after that: the S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78, and the Dow 0.77%, led by AI-linked stocks (AP, The Standard). So the week's gain is already banked, but the Friday night US fall is not yet reflected in Sydney prices.\n\nThe lesson is simple. A weekly number tells you where the market finished, not where it will start. The Monday open is where the US move is priced in, and with the RBA on Tuesday and the Fed on Wednesday in New York, it is a heavy week for news."
+      },
+      {
+       "h": "What to watch",
+       "p": "Watch how the banks trade against the rest of the index on Monday: if they hold up while tech and resources fall, that signals investors treating them as a defensive part of the market; if they fall as much, the market is trading on global risk, not local factors. Then watch the RBA decision at 2:30pm Tuesday, which can move bank shares directly."
+      }
+     ]
+    },
+    {
+     "h": "Background: how a US ten-year yield near 5% and the RBA's hold reach a big bank's funding costs",
+     "d": "Friday's weak US jobs report nudged the ten-year Treasury yield to about 5.01% from 5.07%, according to one report, still historically high. For an Australian bank, that is the price of one of the world's main funding benchmarks, even though the RBA is expected to hold at 4.85% on Tuesday.",
+     "why": "The RBA sets the cash rate, but banks raise a large share of their money offshore and from bond markets, so US yields feed into what Westpac and its peers pay.",
+     "sources": [
+      {
+       "title": "The Business Journal: Wall Street AI stocks slide, weak US jobs report",
+       "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+      },
+      {
+       "title": "ABC News: What does the weak jobs report mean for interest rates?",
+       "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
+      }
+     ],
+     "when": "Fri 4 Dec reports",
+     "more": [
+      {
+       "h": "Background: the three funding sources",
+       "p": "A bank funds loans from three broad places. Customer deposits are the cheapest and largest source. Wholesale funding is money borrowed from investors by issuing bonds, domestically and overseas. The third source is equity, shareholders' own money, which is used to absorb losses and which regulators insist on. Wholesale funding is priced off market benchmarks, which move with bond yields, not with the RBA directly.\n\nThis matters for graduates because a bank's treasury team spends much of its time managing exactly this: when to issue, in which currency, and for how long."
+      },
+      {
+       "h": "The numbers",
+       "p": "The Business Journal's market wrap reports the ten-year Treasury yield fell to 5.01% from 5.07% before the jobs release. A yield is the annual return on a bond; it rises when investors demand more to lend. For comparison, CNBC reported on 2 December that the ten-year was holding above 5%, so Friday's move was a small step within a high range, not a collapse.\n\nABC News, citing the CME FedWatch tool, said the odds of a quarter-point Fed rate rise next week were near 97%, with about 3% for half a point. A hike would keep US short rates high, and with them the cost of dollar funding."
+      },
+      {
+       "h": "Why the gap between the RBA and the Fed matters",
+       "p": "If the Fed raises rates while the RBA holds, US rates move further above Australian ones. That tends to pressure the Australian dollar, and Friday's pattern fits: the Aussie fell about 0.6% to near 0.6583 even after the US jobs miss, because markets still expect the RBA to hold (FXStreet).\n\nA weaker Australian dollar does not directly change a bank's deposit or loan rates. It does matter for banks with foreign-currency borrowing: they hedge that exposure, and the cost of hedging reflects the rate gap between countries. I did not find a specific Westpac funding number this week, so this is the mechanism, not a quoted cost."
+      },
+      {
+       "h": "What to watch",
+       "p": "The Fed decision on Wednesday afternoon New York time (Thursday morning in Sydney) and the US inflation report on Thursday decide whether the ten-year stays at 5%. If it falls, bank funding costs ease at the margin; if it rises, they do not. Either way, the RBA's Tuesday statement and press conference are the local anchor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "name": "Regulation",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "RBA decision Tuesday 2:30pm Sydney: a hold at 4.85% is expected, after November's split 6-3 vote and October inflation of 4.9%",
+     "d": "The RBA board meets on 7-8 December and announces at 2:30pm AEDT on Tuesday 8 December, followed by the Governor's press conference. Markets priced about a 97% chance of a hold, and CommBank says December is not a live meeting. The risk is in the statement, not the rate.",
+     "why": "The RBA decision is the biggest local event of the week and sets the tone for every bank's lending rates, funding costs and borrower stress.",
+     "sources": [
+      {
+       "title": "CommBank: RBA pause increasingly likely after November's split vote",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+      },
+      {
+       "title": "Property Investment Professionals: RBA December 2026 rate decision preview",
+       "url": "https://propertyinvestmentprofessionals.com.au/blog/rba-december-2026-rate-decision-preview-property-investors"
+      },
+      {
+       "title": "Newsquawk: Week in focus, 7-11 December 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      },
+      {
+       "title": "FXStreet: Australian Dollar finds some relief from weak US payrolls, but RBA outlook weighs",
+       "url": "https://www.fxstreet.com/news/australian-dollar-finds-some-relief-from-weak-us-payrolls-but-rba-outlook-weighs-202612041827"
+      }
+     ],
+     "when": "Preview, Tue 8 Dec 2:30pm AEDT",
+     "more": [
+      {
+       "h": "Background: what the board decides",
+       "p": "The RBA's Monetary Policy Board sets the cash rate, the overnight rate banks pay each other, which is the anchor for most other rates in the economy. It aims to keep inflation in a target band while supporting jobs. In 2026 inflation has been the problem: the cash rate is 4.85% after five rises this year.\n\nPreviews say there is no Statement on Monetary Policy at this meeting (the quarterly forecasts come at others), so the post-meeting statement and press conference carry most of the information."
+      },
+      {
+       "h": "The numbers",
+       "p": "Newsquawk's preview says the RBA raised rates by 25 basis points in November, its fifth increase of the year, on a 6-3 vote with three members preferring a pause. It also gives October headline inflation at 4.9% a year (expected 4.7%, previously 4.3%) and the trimmed mean measure, which strips out the biggest price swings, at 3.8%.\n\nMarkets priced about a 97% chance of a hold, per one preview citing the ASX RBA Rate Tracker at the 2 December settlement. CommBank's economists say they judge December will not be a live meeting after two back-to-back rises, though February could still be live if inflation stays stronger than expected."
+      },
+      {
+       "h": "Different views",
+       "p": "The case for a hold: the board was split in November, growth slowed to 0.3% in the September quarter, and consumer sentiment is at a four-year low. The case for another rise: inflation is still well above the RBA's target. FXStreet noted that Bullock called policy restrictive, and the Australian dollar briefly lifted toward 0.6652 on those remarks, then slid back.\n\nI could not find an economist forecasting a December move in what I saw, so there is no reliable evidence of a surprise either way."
+      },
+      {
+       "h": "What to watch",
+       "p": "Three things after 2:30pm: whether the decision is unanimous, whether the statement says the board is open to another rise or prefers to wait, and what Bullock says at the press conference about housing and inflation. The next scheduled decision after this is not one I confirmed, so I will not state it. The Fed decides the next day in New York."
+      }
+     ],
+     "mention": "Ask a banker which they watch first on RBA day: the decision itself or the press conference."
+    },
+    {
+     "h": "APRA and ASIC publish notes from their October super CEO roundtables, with investment governance, geopolitical risk and cyber on the table",
+     "d": "On Friday 4 December APRA published notes from the October superannuation CEO roundtable it ran with ASIC. According to the search summary, the agenda covered APRA's proposed changes to the investment governance standard SPS 530, geopolitical risk and cyber risk. I could see only that summary, not the full notes.",
+     "why": "Roundtable notes show what regulators are telling the largest funds in private, which usually shows up months later as rules, guidance or enforcement priorities.",
+     "sources": [
+      {
+       "title": "APRA: Notes from the October 2026 superannuation CEO roundtable",
+       "url": "https://www.apra.gov.au/node/92205"
+      },
+      {
+       "title": "ASIC and APRA: Superannuation CEO roundtable, October 2026 (PDF)",
+       "url": "https://download.asic.gov.au/media/q2znf0lq/asic-and-apra-superannuation-ceo-roundtable-october-2026.pdf"
+      },
+      {
+       "title": "ASIC: ASIC and APRA host super CEOs to discuss emerging issues and investment governance reforms",
+       "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-and-apra-host-super-ceos-to-discuss-emerging-issues-and-investment-governance-reforms/"
+      }
+     ],
+     "when": "Published Fri 4 Dec",
+     "more": [
+      {
+       "h": "Background: who regulates super",
+       "p": "Superannuation has two main regulators. APRA, the Australian Prudential Regulation Authority, supervises the safety of funds: capital, governance, risk management and the standards trustees must follow. ASIC, the Australian Securities and Investments Commission, polices conduct: disclosure, advice and how members are treated. A joint roundtable means both agree the issues cut across their remits.\n\nThe notes are written by the regulators, so they are a primary source, but they are a summary of what was discussed, not a rule."
+      },
+      {
+       "h": "What the notes cover",
+       "p": "According to the search result summaries of the APRA media release and the ASIC document, the October roundtables discussed APRA's proposed changes to SPS 530, geopolitical risk and cyber risk. SPS 530 is APRA's prudential standard on investment governance, which sets how trustees manage investment risk. The 2 December brief covered APRA's draft that would force trustees to set member-level limits on risky investment options, with submissions closing 3 February.\n\nI have not read the full notes, so I cannot report what the CEOs said or what the regulators asked of them. That is a gap worth closing from the original PDF."
+      },
+      {
+       "h": "Why it matters to a bank",
+       "p": "Super is where bank wealth arms and advice businesses meet the regulators. Westpac's wealth and advice work sits next to funds that are tightening governance, and anything the regulators say about private markets, liquidity or cyber resilience tends to flow into expectations for advisers and platform providers too.\n\nThe cyber point deserves attention: large funds hold members' identities and balances, and regulators have been putting weight on operational resilience across the financial system."
+      },
+      {
+       "h": "What to watch",
+       "p": "Read the notes themselves, and watch for a final SPS 530. I did not confirm a date for it. Also watch for ASIC and APRA wording about the trustees' response to the geopolitical risks they raised."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wealth",
+   "name": "Wealth & super",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "How Friday's AI-led US selloff reaches an Australian super balance, and why a falling Aussie dollar softens it",
+     "d": "The S&P 500 fell 1.47% and the Nasdaq 2.37% on Friday, led by AI-linked stocks, while the Australian dollar slid about 0.6% to near 0.6583. Most super members hold large amounts of overseas shares through their fund's investment option, so a US tech fall is felt here, partly cushioned if the fund leaves currency unhedged.",
+     "why": "Advisers and wealth bankers will field this question from clients on Monday, and the honest answer is a mix of exposure, currency and time horizon.",
+     "sources": [
+      {
+       "title": "AP via ADN: Nvidia, other AI stocks drag down Wall Street even as most stocks rise",
+       "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+      },
+      {
+       "title": "The Standard (HK): Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+       "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"
+      },
+      {
+       "title": "FXStreet: Australian Dollar finds some relief from weak US payrolls, but RBA outlook weighs",
+       "url": "https://www.fxstreet.com/news/australian-dollar-finds-some-relief-from-weak-us-payrolls-but-rba-outlook-weighs-202612041827"
+      }
+     ],
+     "when": "Fri 4 Dec US close; Monday client talking point",
+     "more": [
+      {
+       "h": "Background: the channel from Nasdaq to your fund",
+       "p": "Most Australian super members sit in a diversified option, often called balanced or growth, that holds Australian shares, international shares, property, infrastructure, bonds and cash. The international share slice is where a US tech fall lands. Large US technology and chip companies are a big part of the main global share indexes, so a day when they fall sharply moves the whole global index more than the number of stocks falling would suggest.\n\nI did not find a specific fund exposure figure this week, so I am describing the mechanism, not any single fund's holdings."
+      },
+      {
+       "h": "The numbers",
+       "p": "AP reports that AI stocks fell on Friday on worries that OpenAI was falling short of its own fourth-quarter revenue targets: CoreWeave fell 12.2%, Broadcom 8.2% and AMD 9.1%. The Standard's wrap puts the S&P 500 down 1.47% at 7,297.07 and the Nasdaq Composite down 2.37% at 24,186.78, and says the losses wiped out the week's gain for the market.\n\nIn Sydney, FXStreet had the Australian dollar down about 0.6% at 0.6583 after the US jobs release. When the Aussie falls, overseas assets that are not hedged are worth more in Australian dollars, because each US dollar buys more of them. A 0.6% currency move is small compared with a 1.5% to 2.4% equity fall, so it softens the blow only slightly."
+      },
+      {
+       "h": "What advisers weigh",
+       "p": "A one-day fall tells you little about a retirement saver with a 30-year horizon, but it matters more to someone near retirement, because a bad run early in the withdrawal period can cut lifetime income. That is called sequencing risk. A good adviser talks about the client's time horizon and cash buffer, not about the day's headlines.\n\nThere is also a limit to what I can say: one day is one day, and the report behind Friday's selloff, which concerned a single company's revenue, may or may not prove significant. Markets also sometimes fall on one report and recover when more facts emerge."
+      },
+      {
+       "h": "What to watch",
+       "p": "Monday's ASX open will show how much of Friday night's US fall is priced in. The Fed on Wednesday (New York time) and US inflation on Thursday will move markets further. For the super sector, the more lasting question is how much tech concentration the major global indexes carry, which is the subject of the next story."
+      }
+     ]
+    },
+    {
+     "h": "Concentration risk: Friday's AI selloff hit a few big names while most US stocks rose, and what that means for diversification",
+     "d": "AP's headline captured the split: Nvidia and other AI stocks dragged Wall Street down even as most US stocks rose. A handful of very large companies can move a market-value-weighted index more than hundreds of smaller ones, which is why diversification has to be checked, not assumed.",
+     "why": "Wealth managers sell diversification, so a graduate should know that owning an index fund can still leave a client heavily exposed to one theme.",
+     "sources": [
+      {
+       "title": "AP via ADN: Nvidia, other AI stocks drag down Wall Street even as most stocks rise",
+       "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+      },
+      {
+       "title": "The Standard (HK): Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+       "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"
+      }
+     ],
+     "when": "Fri 4 Dec",
+     "more": [
+      {
+       "h": "Background: how an index is weighted",
+       "p": "The S&P 500 is weighted by market value: the bigger the company, the more its share price moves the index. If a few giants fall sharply while 400 smaller companies rise a little, the index can still fall. That is the pattern AP described on Friday: most US stocks rose, but the AI group's heavy losses outweighed them.\n\nThis is how an index can look more diversified than it is. You can own 500 stocks and still have a large share of your money riding on one theme."
+      },
+      {
+       "h": "What happened on Friday",
+       "p": "AP reports that CoreWeave fell 12.2%, Broadcom 8.2% and AMD 9.1%, with the selloff tied to worries that OpenAI was missing internal revenue targets for the fourth quarter. The Standard says the S&P 500 fell 1.47% and the Nasdaq 2.37%.\n\nI saw one report (TIKR) that Nvidia fell about 8% on the day, citing a Wall Street Journal report that OpenAI's annualised revenue had stalled at around US$50 billion in November, nearly 20% below its own target. That is a single source and a secondary account of the Journal's report, which I did not read, so treat both numbers with caution."
+      },
+      {
+       "h": "What diversification really means",
+       "p": "Real diversification means holdings that do not all move for the same reason. A portfolio of US tech, chip makers and AI-linked cloud companies is diversified by name but not by driver. Adding Australian banks, infrastructure, bonds or property brings in returns that depend on different things, such as rates, local housing or inflation.\n\nIt also cuts the other way: Australian shares are concentrated too, in banks and miners. Friday showed the ASX 200 had its best week since August with banks and resources leading, before Wall Street fell. Different markets, different concentrations."
+      },
+      {
+       "h": "What to watch",
+       "p": "Watch whether the AI group keeps leading markets down or recovers early in the week. If you are asked by a client about a tech-heavy portfolio, the useful question is not whether the stocks are good companies, but how much of the whole portfolio depends on one theme continuing to work."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business banking",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "ASIC's refreshed small business strategy: education, simpler interactions and targeted enforcement, plus a director essentials hub",
+     "d": "ASIC's October corporate insolvency update says it has launched a refreshed small business strategy and a new small business director essentials hub. The strategy centres on education, simpler interactions and enforcement where misconduct harms small businesses. It is new to these briefs, though not new this week.",
+     "why": "Business bankers deal with owners who are also directors, so knowing what ASIC expects of them helps in conversations about stress, restructuring and personal liability.",
+     "sources": [
+      {
+       "title": "ASIC: Corporate Insolvency Update, issue 41, October 2026",
+       "url": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-41-october-2026"
+      }
+     ],
+     "when": "ASIC update, October 2026; first covered here today",
+     "more": [
+      {
+       "h": "Background: why ASIC cares about small businesses",
+       "p": "Most Australian businesses are small, and their owners usually act as company directors. Directors have legal duties, including a duty to avoid trading while insolvent, which means continuing to run up debts when the company cannot pay them. Small business directors often learn this only when they are already in trouble.\n\nASIC regulates companies and insolvency practitioners, so it has an interest in helping directors act early, and in pursuing those who cause harm to small businesses."
+      },
+      {
+       "h": "What the update says",
+       "p": "I could see ASIC's Corporate Insolvency Update, issue 41, only through search results, not the full text. The summary says ASIC has launched a refreshed small business strategy and a new small business director essentials hub, with the strategy centred on education, simpler interactions and targeted enforcement where misconduct harms small businesses.\n\nThat three-part design is common in regulation: tell people the rules clearly, make compliance easy, and use enforcement against the worst behaviour. For readers, the hub is a practical resource for the sorts of customers Westpac's business bankers will meet."
+      },
+      {
+       "h": "How it connects to lending",
+       "p": "A bank's relationship with a small business customer often changes when the business is in difficulty. Knowing the options available to a director, such as an informal arrangement, the small business restructuring process (covered in the 26 November brief) or liquidation, lets a banker have a better conversation and avoid giving anything that sounds like legal advice.\n\nThe ATO is often the largest creditor in these processes, so a business that is behind on tax is often behind on a lot else. That connects to earlier briefs on ATO tax debt as an early-warning sign."
+      },
+      {
+       "h": "What to watch",
+       "p": "I did not find a date for the next ASIC insolvency update or insolvency statistics in this week's sources. The more immediate signals for business customers are Tuesday's RBA decision and the next business sentiment readings, whose release dates I did not confirm."
+      }
+     ]
+    },
+    {
+     "h": "Background: how Tuesday's rate decision reaches a small business loan, from overdrafts to equipment finance",
+     "d": "A hold at 4.85% means the borrowing cost for variable-rate business loans stops rising for now, but five rises this year are still working through. Consumer sentiment at its lowest since 2022 suggests customers are cautious, which squeezes the revenue those loans are repaid from.",
+     "why": "For a business banker, rates hit a customer twice: through the loan repayment and through the customer's own sales.",
+     "sources": [
+      {
+       "title": "CommBank: RBA pause increasingly likely after November's split vote",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+      },
+      {
+       "title": "Westpac: Festive drear, consumer mood sinks ahead of the silly season",
+       "url": "https://www.westpac.com.au/news/money-matters/2026/11/festive-drear-consumer-mood-sinks-ahead-of-the-silly-season/"
+      },
+      {
+       "title": "Trading Economics: Australia consumer sentiment sinks to 4-year low",
+       "url": "https://tradingeconomics.com/australia/consumer-confidence-mom/news/599744"
+      },
+      {
+       "title": "Newsquawk: Week in focus, 7-11 December 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      }
+     ],
+     "when": "Preview for Tue 8 Dec",
+     "more": [
+      {
+       "h": "Background: variable, fixed and the overdraft",
+       "p": "Business borrowing comes in a few forms. An overdraft or line of credit usually has a variable rate that follows the lender's reference rate, so it moves quickly when the RBA changes the cash rate. Term loans for equipment or property may be variable or fixed. A fixed rate holds for an agreed period and then reprices, so businesses that fixed during low-rate years can face a sharp jump at the end of the term.\n\nThis is general structure, not a Westpac product description, and I did not find a figure for Westpac's current business lending rates this week."
+      },
+      {
+       "h": "Where things stand",
+       "p": "The RBA's cash rate is 4.85% after five rises this year, with a split 6-3 vote in November (Newsquawk's preview). CommBank expects a hold on Tuesday and says February could still be live. Newsquawk also gives October headline inflation at 4.9% a year.\n\nOn the demand side, the Westpac-Melbourne Institute consumer sentiment index fell 2.7% in November to 78.2, the lowest since November 2022. A business that sells to households is therefore selling to people who feel poor, while paying more interest."
+      },
+      {
+       "h": "Why the squeeze is two-sided",
+       "p": "When rates rise, a business faces higher repayments on any variable debt. At the same time, households that face higher mortgage and living costs cut discretionary spending, which hits retailers, hospitality and building-related trades first. The loan is serviced from cash flow, so weaker sales and higher interest hit at once.\n\nEarlier briefs this month covered the strain showing up as higher insolvencies and ATO tax debt. The point of a rate hold is that one of the two pressures stops growing; the other, household caution, may not."
+      },
+      {
+       "h": "What to watch",
+       "p": "After the RBA decision, look at what the statement says about household spending and the labour market, since those drive small business sales. The next consumer sentiment release and business surveys are the checks. I did not confirm their dates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "name": "Australia–China",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "China's week ahead: November trade data are due, with the surplus forecast to widen to about US$122 billion, after third-quarter growth of 4.5%",
+     "d": "Trading Economics says investors will watch China's November trade and inflation data this coming week, with the trade balance seen widening to US$122 billion. China's economy grew 4.5% year on year in the third quarter, up from 4.3% in the second, inside the 4.5% to 5% full-year target. The exact release dates are unconfirmed.",
+     "why": "China buys much of Australia's iron ore and other exports, so its trade and growth data move the Australian dollar and the ASX's resource stocks.",
+     "sources": [
+      {
+       "title": "Trading Economics: Week ahead, Dec 7th",
+       "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+      },
+      {
+       "title": "The Standard (HK): Yuan hits 4-year high as strong GDP data tempers need for stimulus",
+       "url": "https://www.thestandard.com.hk/finance/article/345835/Yuan-hits-4-year-high-as-strong-GDP-data-tempers-need-for-stimulus"
+      },
+      {
+       "title": "ING Think: Asia week ahead, RBA rate decision, key China, Taiwan, Japan data",
+       "url": "https://think.ing.com/articles/asia-week-ahead-041226"
+      }
+     ],
+     "when": "Week of 7 Dec; release days unconfirmed",
+     "more": [
+      {
+       "h": "Where growth stands",
+       "p": "According to The Standard's report on the third-quarter figures, China's economy grew 4.5% a year in the third quarter, accelerating from a three-year low of 4.3% in the second and beating forecasts of 4.4%. Growth for the first nine months was 4.6%, which keeps the economy on track for the government's full-year target of 4.5% to 5%. The same report says the strong GDP reduced the need for fresh stimulus and that the yuan had hit a four-year high.\n\nI did not find the November activity data in this week's sources, so I cannot say whether growth has held up since."
+      },
+      {
+       "h": "What the trade data tell us",
+       "p": "A trade balance is exports minus imports. Trading Economics expects the November surplus to widen to US$122 billion, which means China sells much more abroad than it buys. ING, in a preview cited in last week's digest, forecast strong exports and 0.6% annual consumer price inflation. The customs release date was not confirmed in what I saw, so check the calendar.\n\nStrong exports with weak imports tell a story about China: domestic demand is soft while factories sell overseas. Weak imports matter to Australia because iron ore and other raw materials are part of that import bill."
+      },
+      {
+       "h": "Why it matters to Australia",
+       "p": "China is Australia's largest trading partner. When Chinese factories and construction demand more steel, Australian iron ore exports rise, and the Australian dollar tends to follow commodity prices. A very large trade surplus can also attract political attention from trading partners, which adds uncertainty to the trade outlook.\n\nOn Friday the Australian dollar fell about 0.6% to near 0.6583 even though the US jobs report was weak, which shows how much domestic factors, not just China, are driving it right now."
+      },
+      {
+       "h": "What to watch",
+       "p": "Look for the customs release on the calendar, then compare exports and imports with forecasts. China's inflation data are also due this week. If imports surprise on the upside, it would be a positive sign for Australian exporters. If exports are strong and imports weak again, it reinforces the soft domestic demand story."
+      }
+     ]
+    },
+    {
+     "h": "Australia's $326 billion China trade: a business delegation at Shanghai's import expo, and what the number does and does not tell you",
+     "d": "An Australian assistant minister led a business delegation to the China International Import Expo in Shanghai, touting a two-way trade relationship worth $326 billion, according to UTS. The latest full official year, 2024-25, shows A$309.0 billion of two-way trade, including A$188.7 billion of exports to China, per China Briefing.",
+     "why": "For a student in Shanghai who may work in Australian banking, the scale of this trade is why China policy and the yuan matter to Westpac's business and institutional customers.",
+     "sources": [
+      {
+       "title": "UTS: Australia's trade with China, what is too much of a good thing",
+       "url": "https://www.uts.edu.au/news/2026/11/australias-trade-with-china--what-is-too-much-a-good-thing"
+      },
+      {
+       "title": "China Briefing: China-Australia trade reset, what it means for investors in 2026",
+       "url": "https://www.china-briefing.com/news/china-australia-trade-reset-what-it-means-for-investors-in-2026/"
+      }
+     ],
+     "when": "UTS note, early November; first covered here today",
+     "more": [
+      {
+       "h": "Background: why Australia and China trade so much",
+       "p": "China needs raw materials, especially iron ore, for steel, and Australia has large, low-cost supplies. Australia buys manufactured goods, machinery and consumer products back. That pairing makes China Australia's largest trading partner and gives Australian exporters, and banks that finance them, a big stake in Chinese demand.\n\nThe relationship had a rocky period of trade restrictions earlier in the decade, and China Briefing frames the current period as a trade reset. I only saw the headline and summary of that article, not the full text."
+      },
+      {
+       "h": "The numbers",
+       "p": "UTS reports that Assistant Minister for Foreign Affairs and Trade Matt Thistlethwaite led a business delegation to the China International Import Expo in Shanghai and touted a two-way trade relationship worth $326 billion. China Briefing gives the latest full official period, financial year 2024-25, as A$309.0 billion in two-way trade, with Australian exports to China at A$188.7 billion.\n\nThe two figures differ and may measure different periods or concepts; the sources did not say, so I would not treat $326 billion as a new record without checking. The point is the order of magnitude: roughly A$300 billion a year, with Australia exporting far more to China than it imports."
+      },
+      {
+       "h": "What it means for banks",
+       "p": "Trade this large needs financing: letters of credit, foreign exchange, hedging and working capital. Australian banks with Asian networks, including Westpac, earn fees helping exporters get paid and protect themselves from currency moves. A rising share of Chinese trade settled in yuan, which an August 2026 RBA Bulletin article discusses, could change how those services are priced and delivered.\n\nI could not read the Bulletin article in full, so I am noting only its subject, not its findings."
+      },
+      {
+       "h": "What to watch",
+       "p": "Watch China's trade data this week for demand signals, and any follow-up from the delegation. For your own Chinese study, 贸易 (trade) and 出口 (export) are good words to learn in this context, though I have not added them to the deck."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Hang Seng falls for a fourth day, down 1.17% to 22,272.52 and 1.9% on the week, with the Tech Index down 4.6% as AI and chip stocks drop",
+     "d": "The Hang Seng Index closed Friday at 22,272.52, down 264.1 points or 1.17%, its fourth straight loss and about 1.9% down for the week. The Hang Seng Tech Index fell 1.38% on the day to 3,469.14 and 4.64% on the week. PCB, optical-module and chip stocks led the fall, while consumer and home-appliance names rose.",
+     "why": "The Hang Seng is the market a Hong Kong banking graduate would work in, and its week shows how closely it now tracks the global AI trade.",
+     "sources": [
+      {
+       "title": "中国证券报: 港股4日跌1.17% 收报22272.52点",
+       "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html"
+      },
+      {
+       "title": "东方财富网: 12月4日港股收盘，恒指跌1.17% 宁德时代领跌成分股",
+       "url": "https://finance.eastmoney.com/a/202612043947680782.html"
+      },
+      {
+       "title": "BigGo Finance: Hang Seng Index falls 1.17% on Friday",
+       "url": "https://finance.biggo.com/news/ddb24a9a-ded1-4e06-8a4c-777ed753d337"
+      },
+      {
+       "title": "搜狐: 12月4日港股通净买入37.81亿港元",
+       "url": "https://sohu.com/a/1110516870_115433"
+      }
+     ],
+     "when": "Fri 4 Dec close",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "China Securities Journal, Eastmoney and BigGo agree that the Hang Seng Index closed Friday at 22,272.52, down 264.10 points. The China Enterprises Index fell to 7,459.12 and the Tech Index to 3,469.14. The index reached an intraday low of 22,223, with the fall narrowing late.\n\nBy sector, the reports say PCB and CPO (co-packaged optics) stocks, hardware, semiconductors and nonferrous metals fell hard, while home appliances, liquor, food and drink and consumer names rose. SMIC fell more than 4%, CATL more than 6% and CMOC more than 5%, while MiniMax rose more than 17%, and Midea gained more than 2%. Southbound Stock Connect, which is mainland money buying Hong Kong shares, was net HK$3.781 billion on the day, per Sohu."
+      },
+      {
+       "h": "Why it fell",
+       "p": "The reports attribute the pullback mainly to rapid rotation of money among AI-related sectors and weakness in overseas AI stocks. That fits Friday's US move, which came after the Hong Kong close: the Nasdaq fell 2.37% on worries around OpenAI and AI revenue. The Hang Seng Tech Index's 4.64% weekly fall, against 1.86% for the main index, shows how concentrated the pressure was in technology.\n\nContext helps here. Business Today reported on 21 November that the Hang Seng entered a bear market, meaning a fall of 20% or more from a high, and closed at its lowest level in more than a year. So Friday's close sits in that same weak context."
+      },
+      {
+       "h": "What it means for Hong Kong banking",
+       "p": "A falling market hurts three kinds of banking work. Brokerage and trading revenue depends on turnover, which Friday's weak mood may reduce. Wealth management fees depend on client portfolio values. Equity capital markets, the team that helps companies list or raise money, depends on investors being willing to buy new shares. Hong Kong's IPO business has had a very large year, which is the subject of the next story.\n\nI did not find a source quantifying how this week's fall affects any particular bank, so this is the general link."
+      },
+      {
+       "h": "What to watch",
+       "p": "Monday is the first Hong Kong session after Wall Street's Friday slide, and this week brings the Fed decision on Wednesday New York time, US inflation on Thursday and China's trade and inflation data. Whether Hong Kong holds the 22,223 intraday low from Friday is a simple level to follow."
+      }
+     ],
+     "mention": "If you speak to a Hong Kong banker, ask how much of their week is driven by the AI trade versus mainland policy."
+    },
+    {
+     "h": "Hong Kong's IPO haul of about US$52 billion this year is powered by dual listings, with global firms starting to see it as a fundraising hub in its own right",
+     "d": "SCMP headlines say dual listings are powering Hong Kong's IPO haul of about US$52 billion and a bid for the world's number-two spot, and that global firms are eager to list in Hong Kong. A search summary adds that proceeds from overseas firms listing in Hong Kong this year are US$2.06 billion, the highest since 2012.",
+     "why": "A Hong Kong role in equity capital markets would be built on this: listings create underwriting, advisory and wealth management work.",
+     "sources": [
+      {
+       "title": "SCMP: Dual listings power Hong Kong's US$52 billion IPO haul, bid for global No 2 spot",
+       "url": "https://scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot"
+      },
+      {
+       "title": "SCMP: Global firms eager to list in Hong Kong, viewing it as a stand-alone fundraising hub",
+       "url": "https://www.scmp.com/business/banking-finance/article/3376221/global-firms-eager-list-hong-kong-viewing-it-stand-alone-fundraising-hub"
+      }
+     ],
+     "when": "SCMP, late 2026; first covered here today",
+     "more": [
+      {
+       "h": "Background: what a dual listing is",
+       "p": "A dual listing means a company is listed on two exchanges, for example one in the US or mainland China and another in Hong Kong. For Chinese companies already listed in Shanghai or Shenzhen, a Hong Kong listing (an A+H structure) gives them access to international investors. For overseas firms, it offers a base in Asia. In Hong Kong, dual listings are a significant share of 2026's activity according to the SCMP headline.\n\nThe terms IPO (initial public offering) and ECM (equity capital markets) are the jargon: an IPO is when a company first sells shares to the public, and ECM is the banking division that arranges it."
+      },
+      {
+       "h": "The numbers",
+       "p": "SCMP's headline gives the year's IPO haul as about US$52 billion and says Hong Kong is bidding for the global number-two spot. The search summary of a related SCMP piece says three overseas firms have gone public in Hong Kong in 2026, with total proceeds of US$2.06 billion, the highest since 2012. A Bloomberg item dated 10 November, seen through the same search, puts the year's fundraising at US$51.9 billion, the highest in six years and the second-highest on record.\n\nThese are secondary accounts through search summaries, so check the originals before quoting them. They line up with the HK$320 billion to HK$430 billion forecast range reported in an earlier brief, but that range was a different measure in a different currency."
+      },
+      {
+       "h": "Why a weak market matters",
+       "p": "An IPO needs buyers. When the Hang Seng falls, as it did four sessions in a row to Friday, companies may delay listings or price them lower, and investors may be more selective. Friday's decline in AI-linked stocks could matter especially, because many of the recent listings have been technology businesses.\n\nOn the other hand, a large pipeline can persist through a weak spell. I could not confirm December listing dates this year, and I saw a report about listings on 22 December whose year I could not verify, so I have not used it."
+      },
+      {
+       "h": "What to watch",
+       "p": "For a future Hong Kong career, watch how many listings reach the market before year end and how they trade after debut. HKEX publishes listing statistics, which would give a firm year-end figure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Citi changes its Fed call again: first cut pushed to June 2027 in September, then a January 2027 hike added on 2 December, now tested by Friday's payroll fall",
+     "d": "On 4 September Citi pushed its first Fed cut to June 2027 after a strong jobs report. On 2 December it added a 25 basis point hike in January 2027, previously no hikes in 2027, saying recent data were unambiguously hawkish. Friday's payrolls fell 6,000, but I found no Citi response yet.",
+     "why": "Watching how a global bank updates a forecast, and how fast, is the best free lesson in what a rates view is for.",
+     "sources": [
+      {
+       "title": "Kitco (Reuters): Citigroup adds January Fed hike after run of hawkish data",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/citigroup-adds-january-fed-hike-after-run-hawkish-data"
+      },
+      {
+       "title": "The Standard (HK): Citigroup adds January Fed hike after run of hawkish data",
+       "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+      },
+      {
+       "title": "Kitco (Reuters): Citigroup delays Fed rate-cut forecast to 2027 after strong US jobs",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-09-04/citigroup-delays-fed-rate-cut-forecast-2027-after-strong-us-jobs"
+      },
+      {
+       "title": "CNBC: Jobs report November 2026, payrolls drop 6,000, unemployment 4%",
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+     ],
+     "when": "Citi calls 4 Sep and 2 Dec; jobs data Fri 4 Dec",
+     "more": [
+      {
+       "h": "Background: why economists change calls",
+       "p": "A bank economist's forecast is a statement about the most likely path of a central bank's rate, based on data. When the data change, the forecast should too. That is not flip-flopping; it is the job. What clients want to know is why the call changed and what would change it back.\n\nCiti's recent history shows this. The point is not whether it turns out right, but that the reasoning is visible."
+      },
+      {
+       "h": "The sequence",
+       "p": "Kitco, relaying Reuters, reported on 4 September that Citigroup delayed its Fed rate-cut forecast to 2027 after a strong US jobs report, moving the first cut to June 2027. Newsquawk's headline of 2 December says Citi now expects the Fed to hike by 25 basis points in January 2027, after previously forecasting no hikes in 2027. Reuters, as carried by Kitco and The Standard, adds that the bank had earlier expected the tightening cycle to end in December, and quotes its economists saying recent data had been unambiguously hawkish.\n\nSo in three months the call moved from a delayed cut to an extra hike. That is a large swing in a short time, and it shows how much the 2026 US data has surprised economists."
+      },
+      {
+       "h": "The test on Friday",
+       "p": "CNBC reports that nonfarm payrolls fell 6,000 in November against a Dow Jones consensus of a rise of 86,000, while the unemployment rate dropped to 4.0% from 4.1%. Morningstar says the report is seen slowing 2027 rate hikes modestly, though analysts still see a December hike as highly likely, and ABC News says CME FedWatch has about a 97% chance of a quarter-point hike next week.\n\nI did not find any Citi statement after Friday's data, so I do not know whether it keeps the January call. The unemployment rate fell because the labour force shrank, which can support a hawkish reading: fewer people looking for work keeps wage pressure up."
+      },
+      {
+       "h": "What to watch",
+       "p": "Wednesday's Fed decision (New York time) and the updated projections will show how the committee sees 2027. US inflation on Thursday is the next test. If either surprises, expect another round of revised bank forecasts."
+      }
+     ]
+    },
+    {
+     "h": "Citi's warning that higher borrowing costs could slow AI spending meets its first real test in Friday's OpenAI-driven tech selloff",
+     "d": "A Stocktwits report, undated in what I saw, says Citi expects back-to-back Fed hikes and warns that higher borrowing costs could limit the funding available for the AI infrastructure build of 2026. On Friday AI stocks fell on a report that OpenAI was missing revenue targets. The two are separate events, but they point at the same worry.",
+     "why": "If financing gets more expensive just as AI revenue is questioned, the weakness could spread from tech stocks to the banks and funds that lend to them.",
+     "sources": [
+      {
+       "title": "Stocktwits: Citi expects back-to-back Fed rate hikes, warns higher borrowing costs could slow AI spending",
+       "url": "https://stocktwits.com/news-articles/markets/equity/citi-expects-back-to-back-fed-rate-hikes-warns-higher-borrowing-costs-could-slow-ai-spending/cN5T8hLR9pu"
+      },
+      {
+       "title": "AP via ADN: Nvidia, other AI stocks drag down Wall Street even as most stocks rise",
+       "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+      },
+      {
+       "title": "The Standard (HK): Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+       "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"
+      }
+     ],
+     "when": "Citi note undated; selloff Fri 4 Dec",
+     "more": [
+      {
+       "h": "Background: why borrowing costs matter for AI",
+       "p": "Building data centres and buying chips takes enormous amounts of money, much of it borrowed or raised from investors. Higher interest rates make that borrowing dearer and raise the bar for projects to pay off. So a Fed that keeps raising rates is a headwind for an industry whose spending depends on cheap funding.\n\nCiti's argument, as summarised, is that higher costs could slow how much funding is available to keep up the pace of 2026's AI build-out."
+      },
+      {
+       "h": "What happened on Friday",
+       "p": "AP reports that AI stocks fell on worries that OpenAI was missing internal fourth-quarter revenue targets: CoreWeave fell 12.2%, Broadcom 8.2% and AMD 9.1%. The Standard says the S&P 500 fell 1.47% and the Nasdaq 2.37%. A single source (TIKR) says Nvidia fell about 8%, citing a Wall Street Journal report on OpenAI revenue; I could not verify that figure or read the Journal's report.\n\nThe Stocktwits report on Citi is undated in the search results, so I cannot say whether the note predates the week's market moves. It is Citi's view, summarised by a third party, not a quote from the bank."
+      },
+      {
+       "h": "Different views",
+       "p": "One reading is that Friday's fall is a company-specific scare: one major customer missing a target is bad for its suppliers, but does not prove demand has collapsed. Another is that the market is increasingly sensitive to any sign AI revenue lags AI spending. AP's headline notes most US stocks rose, so the damage was concentrated.\n\nFor banks, a concentrated tech fall is less of a worry than a broad credit problem. I saw no source this week showing bank losses on AI lending, so that risk is a question to watch, not a finding."
+      },
+      {
+       "h": "What to watch",
+       "p": "The Fed decision on Wednesday and US inflation on Thursday will set the interest-rate backdrop for these companies. Watch whether the AI group recovers on Monday and whether any bank or analyst note links the selloff to lending exposure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "Global",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "US payrolls fell 6,000 in November, against about 86,000 expected, yet unemployment dropped to 4.0% and the Fed is still priced to hike on Wednesday",
+     "d": "Nonfarm payrolls fell by a seasonally adjusted 6,000 in November, against a Dow Jones consensus of a 86,000 gain, while the unemployment rate fell to 4.0% from 4.1% (CNBC, citing BLS data released 4 December). The odds of a quarter-point Fed rise next week stayed near 97% per CME FedWatch, according to ABC News.",
+     "why": "A jobs number that falls while unemployment falls is a puzzle, and how the Fed reads it decides US rates, the US dollar and the cost of money for Australian banks.",
+     "sources": [
+      {
+       "title": "CNBC: Jobs report November 2026, payrolls drop 6,000, unemployment 4%",
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+       "title": "Morningstar: November's weak jobs report seen slowing 2027 rate hikes",
+       "url": "https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes"
+      },
+      {
+       "title": "HousingWire: U.S. job market cools in November, payrolls fall 6,000",
+       "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+      },
+      {
+       "title": "ABC News: What does the weak jobs report mean for interest rates?",
+       "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
+      }
+     ],
+     "when": "Released Fri 4 Dec (Shanghai Sat early morning)",
+     "more": [
+      {
+       "h": "What the report said",
+       "p": "According to CNBC's headline, payrolls dropped 6,000 and unemployment was 4% in the November 2026 report. Search summaries add that September was revised to a gain of 3,000 and October to a gain of 144,000, that healthcare added 17,000 jobs and manufacturing 13,000 while government payrolls fell 12,000, and that wages were up about 3% on the year per an IBTimes headline. Consensus was about 86,000 per CNBC's Dow Jones survey and 90,000 per Morningstar.\n\nI could not open the Bureau of Labor Statistics release itself from this environment, so these figures rest on the news reports above, which agree on the headline numbers."
+      },
+      {
+       "h": "Why unemployment fell while jobs fell",
+       "p": "The payroll figure comes from a survey of employers, counting jobs. The unemployment rate comes from a separate survey of households, counting people looking for work as a share of the labour force. If the labour force shrinks, for instance because fewer people are looking for work, unemployment can fall even when jobs fall. One account says the civilian labour force fell by 178,000 in November while the population grew by 117,000; I only saw that in one place.\n\nIt makes the report hard to read. A falling labour force might reflect lower immigration or people leaving the market, which some economists argue means the economy needs fewer new jobs to keep unemployment steady. Others see it as a warning sign."
+      },
+      {
+       "h": "What it means for the Fed",
+       "p": "ABC News, citing CME FedWatch, put the odds of a quarter-point hike next week at nearly 97% and a half-point at about 3%. Morningstar says investors expect the Fed to slow future hikes modestly after the report, but still sees a December hike as highly likely, and notes a Vanguard economist arguing one weak report does not make a weak labour market.\n\nA business-cycle puzzle: employment is falling while the Fed is raising rates. The Fed's concern is inflation, which has been the 2026 problem, so a hawkish decision despite weak jobs is consistent."
+      },
+      {
+       "h": "What it means for Australia",
+       "p": "The Australian dollar fell about 0.6% to near 0.6583 after the report, even though weak US data would normally lift it. FXStreet puts that down to a cautious RBA outlook capping any rally. Stocks fell too: the S&P 500 down 1.47% on the day, mostly on AI worries.\n\nWhat to watch: the Fed on Wednesday at 2pm New York time, then US inflation on Thursday, then retail sales on Friday as listed in last week's digest."
+      }
+     ]
+    },
+    {
+     "h": "Wall Street's Friday: AI stocks drop on an OpenAI revenue report, S&P 500 down 1.47% to 7,297.07 and Nasdaq down 2.37%, wiping out the week's gain",
+     "d": "AP says AI stocks resumed falling on Friday and dragged down Wall Street even though most US stocks rose, with CoreWeave down 12.2%, AMD 9.1% and Broadcom 8.2% on worries about OpenAI's revenue. The Standard reports the S&P 500 at 7,297.07, the Nasdaq at 24,186.78 and the Dow down 0.77%. West Texas crude fell about 1.5% to US$83.06 in one report.",
+     "why": "The US moved after Asia and Australia had closed, so Monday's open is where Friday's AI worries first hit Hang Seng, the ASX and Australian super funds.",
+     "sources": [
+      {
+       "title": "AP via ADN: Nvidia, other AI stocks drag down Wall Street even as most stocks rise",
+       "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+      },
+      {
+       "title": "The Standard (HK): Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+       "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"
+      },
+      {
+       "title": "The Business Journal: Wall Street AI stocks slide, weak US jobs report",
+       "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+      }
+     ],
+     "when": "Fri 4 Dec New York close",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "AP's report says AI-related stocks were again falling and dragging on Wall Street, though a majority of US stocks rose. It names CoreWeave (down 12.2%), Broadcom (down 8.2%) and AMD (down 9.1%) and ties the fall to worries that OpenAI is falling behind internal fourth-quarter revenue targets. A Wall Street Journal report was the trigger, according to the coverage I saw, but I did not read the Journal piece.\n\nThe Standard's wrap gives the S&P 500 down 1.47% at 7,297.07, the Nasdaq Composite down 2.37% at 24,186.78 and the Dow down 0.77%, and one report described the close as firmly risk-off. A second report says the 10-year Treasury yield eased to 5.01% from 5.07%."
+      },
+      {
+       "h": "Why OpenAI matters to chip stocks",
+       "p": "OpenAI is one of the biggest buyers of AI computing power, directly or through cloud partners. If it grows more slowly than it planned, the companies that sell it chips and rent it computing capacity may earn less than investors assumed. That is why a report about one company's revenue can hit chipmakers and cloud providers at once.\n\nTIKR, a single source, says Nvidia fell about 8% and that the WSJ reported OpenAI's annualised revenue stalled around US$50 billion in November, nearly 20% below its target. I could not verify either number independently."
+      },
+      {
+       "h": "Risk-off, and the oil clue",
+       "p": "Risk-off means investors shift from riskier assets, like growth shares, to safer ones, like government bonds. Falling Treasury yields and falling stocks together are a classic risk-off pattern, and the 5.07% to 5.01% yield move fits it. Oil falling about 1.5% fits too, as investors price weaker growth, though I saw that oil figure in one report only.\n\nThe difference from a broad panic is that most US stocks rose on the day. This was a concentrated fall in the AI group, not an across-the-board rout."
+      },
+      {
+       "h": "What to watch",
+       "p": "Monday's Asian open is the first reaction. Then the Fed on Wednesday and US inflation on Thursday. For the AI group, the question is whether more reports about OpenAI's finances follow, since one data point does not make a trend."
+      }
+     ]
+    },
+    {
+     "h": "The week ahead: RBA on Tuesday, Fed on Wednesday New York time, then US inflation on Thursday and retail sales on Friday",
+     "d": "The RBA decides at 2:30pm Sydney on Tuesday 8 December. The Fed meets 8 to 9 December, deciding at 2pm New York on Wednesday, which is Thursday morning in Sydney, and RBNZ and the Bank of Canada decide the same day. US November inflation is listed for Thursday with the SNB, and US retail sales and a US government funding deadline for Friday.",
+     "why": "Four central banks and the US inflation report land in one week, so it is the week to understand how each decision feeds the next.",
+     "sources": [
+      {
+       "title": "Newsquawk: Week in focus, 7-11 December 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      },
+      {
+       "title": "Trading Economics: Week ahead, Dec 7th",
+       "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+      },
+      {
+       "title": "LiteFinance: Key events for the week 7-13 December 2026",
+       "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+      },
+      {
+       "title": "CommBank: RBA pause increasingly likely after November's split vote",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+      },
+      {
+       "title": "ABC News: What does the weak jobs report mean for interest rates?",
+       "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
+      }
+     ],
+     "when": "Mon 7 Dec to Fri 11 Dec",
+     "more": [
+      {
+       "h": "The calendar",
+       "p": "Tuesday 8: RBA, 2:30pm Sydney time, with a hold at 4.85% widely expected. Wednesday 9: the Fed's decision at 2pm New York time, plus RBNZ and Bank of Canada decisions, per Newsquawk's week-in-focus headline and earlier digest. Thursday 10: US November CPI, the main inflation read, and the SNB (Swiss National Bank). Friday 11: US retail sales, per LiteFinance's calendar, and a US government funding deadline flagged by Newsquawk.\n\nUK GDP is also listed that week, and China's November trade and inflation data are due during it, though I did not confirm the exact days."
+      },
+      {
+       "h": "How the decisions connect",
+       "p": "Central banks watch each other. If the Fed raises on Wednesday while the RBA holds on Tuesday, the gap between US and Australian rates widens, which tends to weigh on the Australian dollar. Friday's data fit that: the Aussie fell even after weak US jobs.\n\nThe Fed has the heavier influence on global markets, because US rates anchor the global cost of money. The RBA's decision matters most for local borrowers and banks."
+      },
+      {
+       "h": "The numbers going in",
+       "p": "Markets priced about a 97% chance of a hold at 4.85% for the RBA, according to a preview citing the ASX RBA tracker. For the Fed, ABC News cites CME FedWatch at near 97% for a 25 basis point hike and about 3% for 50 basis points. Morningstar describes the jumbo-hike odds as falling from 7% to 5% after Friday's report; the two sources differ slightly on that tail.\n\nI did not find consensus forecasts for US inflation in this week's search results, so I am not quoting one."
+      },
+      {
+       "h": "What to watch",
+       "p": "The signal in each meeting is the forward guidance: what each bank says about the next move. December Fed meetings typically include updated projections, which I have not confirmed for this one. The most useful habit for a graduate is to write down your expectation before each release and compare it with the result."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "primer": [
+  {
+   "term": "Labour force (and the unemployment rate)",
+   "text": "The labour force is everyone working or actively looking for work. The unemployment rate is the share of that group without a job, so it can fall when people stop looking even if jobs fall. That is how US unemployment dropped to 4.0% while payrolls fell 6,000 in November."
+  },
+  {
+   "term": "Risk-off",
+   "text": "A market mood where investors sell riskier assets like growth shares and buy safer ones like government bonds. Friday's pattern of falling US stocks and a slightly lower Treasury yield fits it, though most US stocks actually rose and the damage was concentrated in AI names."
+  },
+  {
+   "term": "Dual listing",
+   "text": "When a company's shares trade on two exchanges, for example Shanghai and Hong Kong, or the US and Hong Kong. SCMP says dual listings are powering Hong Kong's roughly US$52 billion IPO haul this year."
+  },
+  {
+   "term": "Net interest margin (NIM)",
+   "text": "The gap between what a bank earns on its loans and pays for its funding, as a percentage of earning assets. A rate hold stops loan rates rising but does not stop funding costs moving, so margins can still change."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-12-07-q1",
+   "type": "mc",
+   "q": "US payrolls fell 6,000 in November, yet the unemployment rate fell to 4.0%. What best explains how both can happen?",
+   "options": [
+    "Payrolls count jobs from an employer survey, while unemployment is a share of the labour force, which can shrink",
+    "The two numbers come from the same survey, so one must be wrong",
+    "Unemployment only counts people who lost jobs in the past month",
+    "The Fed adjusts the unemployment rate before publication"
+   ],
+   "answer": 0,
+   "explain": "Payrolls come from a survey of employers and the unemployment rate from a household survey. If fewer people are looking for work, the labour force shrinks and the rate can fall even as jobs fall. One account said the labour force fell by 178,000 in November.",
+   "from": "Monday · Global",
+   "topic": "global"
+  },
+  {
+   "id": "2026-12-07-q2",
+   "type": "mc",
+   "q": "After the weak US jobs report on Friday, the Australian dollar fell about 0.6% rather than rising. What was the main reason given?",
+   "options": [
+    "Markets expected the RBA to hold and sound cautious while the Fed was still seen hiking",
+    "China cut interest rates",
+    "The RBA announced a surprise rate cut",
+    "Iron ore prices collapsed"
+   ],
+   "answer": 0,
+   "explain": "FXStreet said a cautious RBA outlook capped any rally in the Aussie, with about a 97% chance of a hold priced for 8 December. A Fed still expected to hike widens the US-Australia rate gap, which weighs on the Australian dollar.",
+   "from": "Monday · Regulation",
+   "topic": "regulation"
+  },
+  {
+   "id": "2026-12-07-q3",
+   "type": "mc",
+   "q": "The Hang Seng Index fell about 1.9% last week, but the Hang Seng Tech Index fell about 4.6%. What does the gap suggest?",
+   "options": [
+    "The selling was concentrated in technology and AI-linked stocks",
+    "Property stocks led the fall",
+    "Banks fell more than tech stocks",
+    "The market was closed for part of the week"
+   ],
+   "answer": 0,
+   "explain": "The Tech Index fell 4.64% against 1.86% for the main index, and reports pointed to PCB, optical-module and chip stocks, while consumer and home-appliance names rose.",
+   "from": "Monday · Hong Kong",
+   "topic": "hk"
+  },
+  {
+   "id": "2026-12-07-q4",
+   "type": "mc",
+   "q": "The Westpac-Melbourne Institute consumer sentiment index fell to 78.2 in November. What does a reading below 100 mean?",
+   "options": [
+    "Pessimists outnumber optimists",
+    "Optimists outnumber pessimists",
+    "Household spending is falling by 22% a year",
+    "Inflation is below target"
+   ],
+   "answer": 0,
+   "explain": "A reading of 100 means optimists and pessimists are about evenly matched, so 78.2 means pessimists clearly outnumber optimists. It was the lowest since November 2022.",
+   "from": "Monday · Westpac",
+   "topic": "westpac"
+  },
+  {
+   "id": "2026-12-07-q5",
+   "type": "written",
+   "q": "Friday's US payrolls fell 6,000, yet markets still priced about a 97% chance that the Fed raises rates on Wednesday, and the Australian dollar fell. In about 150 words, explain why a weak jobs number does not automatically mean the Fed holds, and what a Fed hike alongside an RBA hold means for an Australian bank's funding costs.",
+   "topic": "global"
+  }
+ ],
+ "chinese": {
+  "segments": [
+   {
+    "t": "这个"
+   },
+   {
+    "t": "星期",
+    "py": "xīngqī"
+   },
+   {
+    "t": "，"
+   },
+   {
+    "t": "港股"
+   },
+   {
+    "t": "市场",
+    "py": "shìchǎng"
+   },
+   {
+    "t": "连续"
+   },
+   {
+    "t": "四天",
+    "py": "sì tiān"
+   },
+   {
+    "t": "下跌"
+   },
+   {
+    "t": "，"
+   },
+   {
+    "t": "一共",
+    "py": "yígòng"
+   },
+   {
+    "t": "跌"
+   },
+   {
+    "t": "了"
+   },
+   {
+    "t": "快"
+   },
+   {
+    "t": "百分之",
+    "py": "bǎifēnzhī"
+   },
+   {
+    "t": "二"
+   },
+   {
+    "t": "。"
+   }
+  ],
+  "english": "This week the Hong Kong stock market fell four days in a row. In total it fell by almost two percent.",
+  "original": {
+   "title": "中国证券报: 港股4日跌1.17% 收报22272.52点",
+   "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html"
+  },
+  "words": [
+   {
+    "hz": "星期",
+    "py": "xīngqī",
+    "en": "week"
+   },
+   {
+    "hz": "市场",
+    "py": "shìchǎng",
+    "en": "market"
+   },
+   {
+    "hz": "四天",
+    "py": "sì tiān",
+    "en": "four days"
+   },
+   {
+    "hz": "一共",
+    "py": "yígòng",
+    "en": "in total, altogether"
+   },
+   {
+    "hz": "百分之",
+    "py": "bǎifēnzhī",
+    "en": "percent"
+   }
+  ]
+ },
+ "markets": {
+  "summary": "The ASX 200 closed Friday up 0.44% at 9,161.90 and 3.72% higher on the week (Journal Arta, SmallCaps), before Wall Street fell: the S&P 500 down 1.47% to 7,297.07, the Nasdaq down 2.37% to 24,186.78 and the Dow down 0.77% as AI stocks dropped (The Standard, AP). The Hang Seng fell 1.17% to 22,272.52, its fourth straight fall and about 1.9% down on the week, with the Tech Index at 3,469.14 (China Securities Journal, Eastmoney). US payrolls fell 6,000 in November and unemployment dropped to 4.0% (CNBC), and the Australian dollar fell about 0.6% to near 0.6583 (FXStreet).",
+  "forWestpac": "A hold at 4.85% on Tuesday, priced at about 97%, would keep the big four's variable rates where they are, with Westpac's at 6.49% as at mid-November, but a Fed hike on Wednesday New York time with US ten-year yields near 5% keeps funding costs high. Consumer sentiment at its lowest since 2022 is the demand-side risk, and Friday's US AI selloff is the first test for the Monday open.",
+  "extras": [
+   {
+    "name": "RBA cash rate",
+    "sub": "Hold on Tue 8 Dec priced about 97%; CommBank says December is not a live meeting",
+    "value": "4.85%"
+   },
+   {
+    "name": "ASX 200",
+    "sub": "Fri 4 Dec close, Journal Arta; +3.72% on the week, before Wall Street's Friday fall",
+    "value": "9,161.90",
+    "change": "+0.44%"
+   },
+   {
+    "name": "Hang Seng Index",
+    "sub": "Fri 4 Dec close, China Securities Journal and Eastmoney; fourth straight fall, -1.9% on the week",
+    "value": "22,272.52",
+    "change": "-1.17%"
+   },
+   {
+    "name": "Hang Seng Tech Index",
+    "sub": "Fri 4 Dec close; -4.64% on the week",
+    "value": "3,469.14",
+    "change": "-1.38%"
+   },
+   {
+    "name": "S&P 500",
+    "sub": "Fri 4 Dec US close, per The Standard (HK)",
+    "value": "7,297.07",
+    "change": "-1.47%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "sub": "Fri 4 Dec US close, per The Standard (HK)",
+    "value": "24,186.78",
+    "change": "-2.37%"
+   },
+   {
+    "name": "AUD/USD",
+    "sub": "After the US jobs release, FXStreet; low of 0.6554",
+    "value": "~0.6583",
+    "change": "-0.6%"
+   },
+   {
+    "name": "US nonfarm payrolls, November",
+    "sub": "CNBC; consensus about +86,000; unemployment rate 4.0%",
+    "value": "-6,000"
+   },
+   {
+    "name": "US 10-year Treasury yield",
+    "sub": "One report, Fri 4 Dec, after the jobs release; from 5.07% before",
+    "value": "5.01%"
+   },
+   {
+    "name": "Westpac standard variable rate",
+    "sub": "As at 13 Nov, mortgage-industry reporting (ANZ 6.75%, CBA 6.59%, NAB 6.54%)",
+    "value": "6.49%"
+   }
+  ]
+ }
+}
