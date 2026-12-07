@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "cards": [
     {
       "id": "l2-1-0",
@@ -6979,6 +6979,34 @@
       "hz": "百分之",
       "py": "bǎifēnzhī",
       "en": "percent",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-08-1",
+      "hz": "美联储",
+      "py": "měiliánchǔ",
+      "en": "the US Federal Reserve",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-08-2",
+      "hz": "会议",
+      "py": "huìyì",
+      "en": "meeting",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-08-3",
+      "hz": "预计",
+      "py": "yùjì",
+      "en": "to expect, to forecast",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-08-4",
+      "hz": "通胀",
+      "py": "tōngzhàng",
+      "en": "inflation",
       "deck": "Finance words"
     }
   ]
