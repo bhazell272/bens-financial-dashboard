@@ -14,6 +14,7 @@ import CareersPage from './pages/Careers';
 import Archive from './pages/Archive';
 import PredictionPage from './pages/Prediction';
 import Device from './pages/Device';
+import Actions from './pages/Actions';
 
 // Hash routes keep the site working from any folder (GitHub Pages, localhost)
 // and when opened from the home screen.
@@ -65,6 +66,7 @@ export default function App() {
       else if (sub === 'archive') page = arg ? <Brief date={arg} /> : <Archive />;
       else if (sub === 'prediction') page = <PredictionPage />;
       else if (sub === 'device') page = <Device />;
+      else if (sub === 'actions') page = <Actions />;
       else page = <More />;
       break;
     default:

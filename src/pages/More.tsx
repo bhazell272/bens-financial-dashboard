@@ -1,5 +1,5 @@
 import { useIndex, usePrediction, useProgress } from '../lib/data';
-import { usePredictionState } from '../lib/state';
+import { useActionsState, usePredictionState } from '../lib/state';
 import { getToken } from '../lib/sync';
 import { askClaudeUrl, Row } from '../ui';
 
@@ -10,6 +10,8 @@ export default function More() {
   const [mine] = usePredictionState(week);
   const { data: progress } = useProgress();
   const synced = !!getToken();
+  const [log] = useActionsState();
+  const laterCount = Object.values(log.actions).filter((a) => a.status === 'later').length;
 
   const predictionStatus = !prediction
     ? null
@@ -40,6 +42,7 @@ export default function More() {
       ) : null}
 
       <div className="list" style={{ marginTop: 24 }}>
+        <Row href="#/more/actions" title="Actions" sub={laterCount ? `${laterCount} saved for later` : 'What you did with each “So what”'} />
         <Row href="#/more/progress" title="Progress" sub="Streak, quiz accuracy, you vs Claude" />
         <Row href="#/more/week" title="This week" sub="Friday digest of the week" />
         <Row href="#/more/careers" title="Careers" sub="Grad programs and deadlines" />

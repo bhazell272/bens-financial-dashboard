@@ -31,6 +31,33 @@ export interface Section {
   minutes: number; // full read time for the section, deep dives included
   items: Story[];
   background?: { h: string; d: string }; // used on quiet days instead of items
+  soWhat?: SoWhat; // what to actually do with this section
+}
+
+// "So what": turning a section into action, and into an argument for a meeting.
+export interface Action {
+  id: string; // `${date}-${sectionId}-${n}`, stable so its status can be saved
+  kind: 'work' | 'personal';
+  area?: 'super' | 'investing' | 'everyday'; // personal actions only
+  title: string; // the action, imperative ("Check your super's investment option")
+  steps: string[]; // 2–4 concrete steps
+  when?: string; // e.g. "This week", "Before the RBA on Tuesday"
+}
+
+export interface Pitch {
+  answer: string; // the recommendation, one sentence, said first
+  reasons: { point: string; evidence: string }[]; // 3 supporting reasons
+  whyBank: string; // why it matters for Westpac
+  risk: string; // the strongest counterpoint, and how to handle it
+  ask: string; // the specific, grad-sized ask
+}
+
+export interface SoWhat {
+  verdict: 'act' | 'watch' | 'none'; // act now, keep an eye on it, or nothing to do
+  takeaway: string; // the so-what in one sentence
+  actions: Action[]; // 1–2 when verdict is act or watch; may be empty for none
+  noActionWhy?: string; // required when verdict is none
+  pitch?: Pitch; // how to make the case in a team meeting
 }
 
 export interface QuizMC {

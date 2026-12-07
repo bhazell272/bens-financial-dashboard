@@ -32,6 +32,25 @@ All dates are Shanghai dates (`Asia/Shanghai`), `YYYY-MM-DD`.
      source you saw.
      On a quiet topic, `items: []` and a `background: {h, d}` explainer that
      hasn't been used in the last 10 days.
+   - Every section also ends with a `soWhat` (types `SoWhat`, `Action`,
+     `Pitch`): turning what he read into action. The user wants to build an
+     aggressive, action-taking habit, so lean to `verdict: "act"`; use
+     `"watch"` with a concrete trigger ("if the RBA hikes, then…"), and
+     `"none"` only when nothing applies, with `noActionWhy`.
+     - `takeaway`: the so-what in one sharp sentence.
+     - `actions`: 1–2, ids `<date>-<sectionId>-<n>`. `kind: "work"` sized
+       for a graduate in Westpac Wealth & Business (a one-page note, a
+       question for the team meeting, a small analysis, a chat with a
+       client-facing colleague) or `kind: "personal"` with `area` `super`,
+       `investing` (shares/ETFs) or `everyday` (spending, saving rate, fees,
+       AUD/CNY conversion while in China; no mortgage). 2–4 concrete steps
+       each, optional `when`. At least 3 personal actions across the day.
+       Personal actions are general education, never product advice, and
+       never suggest trading Westpac shares.
+     - `pitch` (for act/watch): answer-first. `answer` (the recommendation
+       in one sentence), exactly 3 `reasons` `{point, evidence}` using
+       facts from the stories, `whyBank`, `risk` (strongest counterargument
+       plus a one-line response), and a grad-sized `ask`.
    - `readMinutes`: time to skim the summaries, aim 10–15.
    - `fullMinutes`: time to read everything including deep dives (~200 words a minute).
    - `primer`: 2–4 `{term, text}` concepts used in today's stories, not

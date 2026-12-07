@@ -102,3 +102,25 @@ export function schedule(p: CardProgress | undefined, knew: boolean, today: stri
     lapses: (p?.lapses ?? 0) + (knew ? 0 : 1),
   };
 }
+
+// What you decided to do with each "So what" action: state/actions.json.
+// The action's title and context are saved alongside, so the Actions page
+// can list them without loading every past briefing.
+export type ActionStatus = 'done' | 'later' | 'skip';
+export interface ActionRecord {
+  status: ActionStatus;
+  at: string; // ISO time of the last change
+  date: string; // the briefing it came from
+  section: string; // section name, e.g. "Westpac"
+  title: string;
+  kind: 'work' | 'personal';
+  area?: string;
+}
+export interface ActionsState {
+  [key: string]: unknown;
+  actions: Record<string, ActionRecord>;
+}
+
+export function useActionsState() {
+  return useStateFile<ActionsState>('actions.json', { actions: {} });
+}

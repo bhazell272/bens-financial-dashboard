@@ -1,5 +1,6 @@
 import { Back, Empty, Row } from '../ui';
 import { useProgress } from '../lib/data';
+import { useActionsState } from '../lib/state';
 
 function path(values: (number | null)[], max = 9, w = 320, h = 120, pad = 8) {
   const pts = values.map((v, i) => (v === null ? null : [(i / Math.max(values.length - 1, 1)) * w, pad + (1 - v / max) * (h - pad * 2)]));
@@ -18,6 +19,10 @@ function path(values: (number | null)[], max = 9, w = 320, h = 120, pad = 8) {
 
 export default function ProgressPage() {
   const { data: p, loading } = useProgress();
+  const [log] = useActionsState();
+  const acts = Object.values(log.actions);
+  const doneN = acts.filter((a) => a.status === 'done').length;
+  const laterN = acts.filter((a) => a.status === 'later').length;
   if (loading) return <div className="page" aria-busy="true" />;
   return (
     <div className="page">
@@ -67,6 +72,7 @@ export default function ProgressPage() {
             <Row title="Written answers" right={<span className="num">{p.writtenAvg === null ? '—' : `${p.writtenAvg} / 10`}</span>} />
             <Row title="Predictions right" right={<span className="num">You {p.predictions.you} · Claude {p.predictions.claude}</span>} />
             <Row title="Chinese words known" right={<span className="num">{p.wordsKnown}</span>} />
+            <Row href="#/more/actions" title="Actions taken" right={<span className="num">{doneN} done · {laterN} saved</span>} />
           </div>
 
           {p.weakest.length ? (

@@ -53,7 +53,44 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Westpac.",
+    "actions": [
+     {
+      "id": "2026-11-19-westpac-1",
+      "kind": "work",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "banks",
@@ -120,7 +157,45 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Big four banks.",
+    "actions": [
+     {
+      "id": "2026-11-19-banks-1",
+      "kind": "personal",
+      "area": "investing",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "regulation",
@@ -157,7 +232,44 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "watch",
+    "takeaway": "Sample: the one-sentence so-what for Regulation.",
+    "actions": [
+     {
+      "id": "2026-11-19-regulation-1",
+      "kind": "work",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "wealth",
@@ -167,6 +279,12 @@
    "background": {
     "h": "Background: how super flows into banks",
     "d": "On a quiet day, a short explainer builds understanding of the topic instead."
+   },
+   "soWhat": {
+    "verdict": "none",
+    "takeaway": "Sample: nothing to change from a quiet day.",
+    "actions": [],
+    "noActionWhy": "Sample: background only, no new development to act on."
    }
   },
   {
@@ -204,7 +322,44 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Business banking.",
+    "actions": [
+     {
+      "id": "2026-11-19-business-1",
+      "kind": "work",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "china",
@@ -241,7 +396,45 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Australia–China.",
+    "actions": [
+     {
+      "id": "2026-11-19-china-1",
+      "kind": "personal",
+      "area": "everyday",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "hk",
@@ -278,7 +471,44 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Hong Kong.",
+    "actions": [
+     {
+      "id": "2026-11-19-hk-1",
+      "kind": "work",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "citi",
@@ -315,7 +545,45 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Citi.",
+    "actions": [
+     {
+      "id": "2026-11-19-citi-1",
+      "kind": "personal",
+      "area": "investing",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   },
   {
    "id": "global",
@@ -352,7 +620,44 @@
       }
      ]
     }
-   ]
+   ],
+   "soWhat": {
+    "verdict": "act",
+    "takeaway": "Sample: the one-sentence so-what for Global.",
+    "actions": [
+     {
+      "id": "2026-11-19-global-1",
+      "kind": "work",
+      "title": "Sample action: do one specific thing with this",
+      "steps": [
+       "Sample step one: what to look up",
+       "Sample step two: what to compare or calculate",
+       "Sample step three: what to write down"
+      ],
+      "when": "This week"
+     }
+    ],
+    "pitch": {
+     "answer": "Sample: the recommendation, said first.",
+     "reasons": [
+      {
+       "point": "Reason one.",
+       "evidence": "Evidence from the story."
+      },
+      {
+       "point": "Reason two.",
+       "evidence": "Evidence."
+      },
+      {
+       "point": "Reason three.",
+       "evidence": "Evidence."
+      }
+     ],
+     "whyBank": "Sample: why it matters for Westpac.",
+     "risk": "Sample: the strongest pushback, and your answer.",
+     "ask": "Sample: can I spend two hours on a one-pager for Thursday?"
+    }
+   }
   }
  ],
  "primer": [

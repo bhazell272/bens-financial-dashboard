@@ -59,6 +59,31 @@ for (const f of await list('days/')) {
       need(Array.isArray(it.sources) && it.sources.length > 0 && it.sources.every((x) => str(x.title) && /^https?:\/\//.test(x.url)), `${at} ${s.id}`, `story "${it.h}" needs sources with real URLs`);
     }
   }
+  // "So what" boxes: required on every section from 7 December 2026.
+  for (const s of d.sections ?? []) {
+    const w = s.soWhat;
+    const where = `${at} ${s.id} soWhat`;
+    if (!w) {
+      need(d.date < '2026-12-07', where, 'missing (every section needs a So what)');
+      continue;
+    }
+    need(['act', 'watch', 'none'].includes(w.verdict), where, 'verdict must be act, watch or none');
+    need(str(w.takeaway), where, 'takeaway missing');
+    need(Array.isArray(w.actions) && w.actions.length <= 2, where, 'actions must be an array of at most 2');
+    if (w.verdict === 'none') need(str(w.noActionWhy), where, 'noActionWhy required when verdict is none');
+    else {
+      need(w.actions.length >= 1, where, 'act/watch needs at least one action');
+      const p = w.pitch;
+      need(p && str(p.answer) && str(p.whyBank) && str(p.risk) && str(p.ask), where, 'pitch needs answer, whyBank, risk and ask');
+      need(Array.isArray(p?.reasons) && p.reasons.length === 3 && p.reasons.every((r) => str(r.point) && str(r.evidence)), where, 'pitch needs exactly 3 reasons {point, evidence}');
+    }
+    for (const a of w.actions ?? []) {
+      need(str(a.id) && a.id.startsWith(`${d.date}-${s.id}-`), where, `action id must be ${d.date}-${s.id}-<n>`);
+      need(['work', 'personal'].includes(a.kind), where, 'action kind must be work or personal');
+      if (a.kind === 'personal') need(['super', 'investing', 'everyday'].includes(a.area), where, 'personal action needs area super, investing or everyday');
+      need(str(a.title) && Array.isArray(a.steps) && a.steps.length >= 2 && a.steps.length <= 4 && a.steps.every(str), where, `action "${a.title}" needs a title and 2–4 steps`);
+    }
+  }
   need(Array.isArray(d.quiz) && d.quiz.length === 5, at, 'quiz must have exactly 5 questions');
   const ids = new Set();
   for (const q of d.quiz ?? []) {

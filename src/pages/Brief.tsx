@@ -3,6 +3,7 @@ import { AskClaude, Back, Empty, Icon, Sources } from '../ui';
 import { greeting, longDate, todayShanghai, useDay, useIndex } from '../lib/data';
 import { useDayState } from '../lib/state';
 import type { Story } from '../lib/types';
+import SoWhat from '../SoWhat';
 
 const NAME = 'Ben';
 const PREF = 'dfnw.headlinesOnly';
@@ -187,6 +188,7 @@ export default function Brief({ date }: { date?: string }) {
                 const key = `${s.id}-${i}`;
                 return <StoryView key={key} story={it} open={open.has(key)} onToggle={() => toggle([key])} />;
               })}
+              {s.soWhat ? <SoWhat data={s.soWhat} date={data.date} section={s.name} /> : null}
               {!date ? (
                 <button type="button" className="btn outline pill" style={{ marginTop: 14 }} onClick={() => markRead(s.id)} disabled={read.has(s.id)}>
                   {read.has(s.id) ? (
