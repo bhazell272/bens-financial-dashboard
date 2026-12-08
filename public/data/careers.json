@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-01T00:00:00Z",
+ "checked": "2026-12-08T00:00:00Z",
  "soon": [
   {
    "name": "Standard Chartered Hong Kong 2027 graduate programmes (Wealth & Retail, Transaction Services, Treasury)",
-   "sub": "Search results of the official postings show a 31 Dec 2026 close and July 2027 start. Pages could not be opened to confirm. Final-year students graduating by July 2027 are targeted, so check eligibility and work rights",
+   "sub": "Posting seen in search on 1 Dec showed a 31 Dec 2026 close and July 2027 start; not re-confirmed on 8 Dec and the page could not be opened. Final-year targeting, so check eligibility and work rights",
    "closes": "2026-12-31",
    "confirmed": false,
    "url": "https://jobs.standardchartered.com/job/Wealth-&-Retail-Banking-Graduate-Hong-Kong-2027/63827-en_GB/"
@@ -12,7 +12,7 @@
  "watch": [
   {
    "name": "Westpac graduate program",
-   "sub": "You start early 2027. 2027 applications closed; 2028 round likely opens around July 2027 (inference from the usual pattern)",
+   "sub": "You start early 2027. 2027 applications closed; Westpac's site pattern is general round opens July, closes August, Feb start (2028 dates not published)",
    "status": "Joined"
   },
   {
@@ -27,12 +27,12 @@
   },
   {
    "name": "ANZ graduate program",
-   "sub": "For comparison, 2028 intake. Expression of interest listed; full applications expected early 2027",
+   "sub": "For comparison, 2028 intake. Expression of interest listed; applications expected early 2027, no official date seen",
    "status": "EOI open"
   },
   {
    "name": "Citi Hong Kong analyst programs",
-   "sub": "Citigold summer analyst closed 30 Nov and IB, capital markets and private bank closed 30 Oct; no extension found. Markets Sales and Trading summer analyst 2027 listing seen, no deadline found (rolling review). Penultimate-year targeting",
+   "sub": "Citigold summer analyst closed 30 Nov; Corporate Banking and IB, capital markets, private bank closed by 30 Oct. Markets Sales and Trading summer analyst 2027 listing still seen with no deadline (rolling review, penultimate year). Full-time Markets analyst 2027 is final-year only. No Citi events found",
    "status": "Open"
   },
   {
@@ -42,7 +42,7 @@
   },
   {
    "name": "Standard Chartered Hong Kong",
-   "sub": "2027 graduate programmes open, close 31 Dec 2026 (see Closing soon)",
+   "sub": "2027 graduate programmes reportedly close 31 Dec 2026 (see Closing soon); not re-confirmed",
    "status": "Open"
   },
   {
@@ -52,8 +52,8 @@
   },
   {
    "name": "BNP Paribas APAC graduate programme, Hong Kong",
-   "sub": "2027 Wealth Management and Investment Services, July 2027 start, two years. Closing date not found",
-   "status": "Open"
+   "sub": "Global Markets 2027 closed 4 Oct 2026. Wealth Management and Investment Services, July 2027 start: closing date not found",
+   "status": "Check"
   }
  ],
  "events": []
