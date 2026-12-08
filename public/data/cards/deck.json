@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7007,6 +7007,34 @@
       "hz": "通胀",
       "py": "tōngzhàng",
       "en": "inflation",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-09-1",
+      "hz": "外贸",
+      "py": "wàimào",
+      "en": "foreign trade",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-09-2",
+      "hz": "增长",
+      "py": "zēngzhǎng",
+      "en": "to grow; growth",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-09-3",
+      "hz": "出口",
+      "py": "chūkǒu",
+      "en": "to export; exports",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-09-4",
+      "hz": "进口",
+      "py": "jìnkǒu",
+      "en": "to import; imports",
       "deck": "Finance words"
     }
   ]

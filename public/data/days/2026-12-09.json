@@ -1,0 +1,1453 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T22:45:00Z",
+  "readMinutes": 13,
+  "fullMinutes": 60,
+  "top": [
+    {
+      "h": "RBA holds the cash rate at 4.85% in a unanimous vote, but Governor Bullock says 'the job is not done' and 2027 will be a difficult year",
+      "d": "The board said conditions are restrictive and expects inflation above 3% for most of 2027 (news coverage of the statement; I could not open rba.gov.au). The ASX 200 ended down 0.07% with banks up about 0.6%, the Australian dollar touched a yearly low near 65.5 US cents, and Westpac's economists said the hold solidifies their view that hiking is done. Next checkpoint: February."
+    },
+    {
+      "h": "China's November exports rose 30.2% and imports 41.8%, the fastest since May 2021, with a record US$1.16 trillion surplus over 11 months",
+      "d": "Reuters-based coverage says exports were just below the 30.5% poll and the November surplus of US$117.54bn missed the roughly US$122bn forecast, as oil and chip imports surged and factories rushed shipments before 2027 tariffs. The release does not show what it means for Australian exports."
+    },
+    {
+      "h": "The Fed decides tonight New York time: a quarter-point hike is about 95% priced, and the dot plot and Chair Warsh's press conference are the real test",
+      "d": "CNBC reported CME FedWatch at 94.9% for a 25 basis point rise, with the decision at 2pm New York, 6am Thursday in Sydney and 3am in Shanghai. Previews differ on how many more hikes follow in 2027: Morningstar says markets expect at least two, ING at least one in the dots, and Citi one in January then cuts from June."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "items": [
+        {
+          "h": "Westpac's economists say the RBA hold 'solidifies' their view that the hiking is done, while Bullock says the job is not",
+          "d": "Coverage of Westpac's post-decision note says the 4.85% hold solidifies its view that the RBA is likely done hiking. The Governor said the opposite in tone: inflation is too high and it is unclear whether 4.85% is restrictive enough. What is new since yesterday's brief is that the forecasts and the Governor now point in different directions.",
+          "why": "Westpac's economists are the bank's public voice on rates, and clients will ask a new graduate which of the two messages to believe.",
+          "sources": [
+            {
+              "title": "Domain: LIVE: RBA holds interest rates, but the cost of living will feel worse next year anyway",
+              "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
+            },
+            {
+              "title": "Westpac IQ: Luci's weekly note, 13 November 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/lucis-weekly-note-13-november-2026"
+            },
+            {
+              "title": "InvestingLive: Bullock says RBA's job not done, unsure if 4.85% is restrictive enough",
+              "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/"
+            }
+          ],
+          "when": "RBA decision Tue 8 Dec; Westpac note same day (as quoted in search summaries); update on yesterday's preview",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The RBA held the cash rate at 4.85% on Tuesday 8 December, a unanimous decision, after five rises this year. Search coverage of Westpac's reaction quotes the bank's economists as saying the decision solidifies their view that the RBA is likely done hiking. I could see summaries of that note, not the full note, so I am relying on how it was reported.\n\nGovernor Michele Bullock's message, as reported by InvestingLive and others, was that the decision does not mean the job is done, inflation remains too high, and the board is not sure 4.85% is restrictive enough. That is a real tension: one of Australia's big four banks says the cycle is over, while the central bank refuses to say so."
+            },
+            {
+              "h": "Why Westpac thinks the cycle is over",
+              "p": "Westpac's 13 November weekly note, as summarised in search results and Westpac's own Money Matters page, gave three reasons for its done-hiking call: a deepening housing downturn, early signs of consumer weakness, and oil and fuel prices running materially lower than the RBA had assumed in its forecasts. The same coverage says Westpac's base case is that the cash rate stays on hold through 2027, while it does not rule out a February 2027 hike.\n\nThat differs from yesterday's brief, which cited a summary saying Westpac pencilled in cuts from August 2027. The two summaries disagree, and I could not open the original notes, so treat Westpac's exact 2027 path as unconfirmed and check Westpac IQ before quoting it to anyone."
+            },
+            {
+              "h": "How to read a bank economist versus a central banker",
+              "p": "A bank's economics team forecasts what the central bank will do; the central bank is trying to keep its options open. Bullock's job is to keep inflation expectations anchored, so she will not promise the hiking is over even if the board privately thinks it is. Economists, by contrast, are paid to commit to a call, and they can change it within a meeting, as the split 6-3 vote in November showed.\n\nFor a graduate in wealth or business banking, the useful habit is to state both: 'our economists expect no more rises; the RBA says it has not ruled one out, and the next checkpoint is February.' Clients can then decide how much of that to build into a fixed or variable rate choice."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The labour force data on 17 December (one source) and the February meeting are the next two tests. If unemployment keeps rising from the five-year high of 4.9% reported for October, Westpac's view gains support. If inflation data surprise upward, Bullock's caution will look wiser. This is education about how forecasts work, not a view on Westpac shares."
+            }
+          ],
+          "mention": "Ask a colleague how clients react when the bank's economists and the RBA Governor appear to disagree."
+        },
+        {
+          "h": "Background: why Westpac points to a housing downturn, weak consumers and cheaper oil as its reasons to stop hiking",
+          "d": "Westpac's November analysis (13 November weekly note and a Money Matters article) argues the economy is weakening in housing and consumer spending, and that lower oil prices cut inflation risk. Today's RBA hold keeps that argument alive, while GDP grew only 0.3% in the September quarter and unemployment hit 4.9% in October, per RBA coverage. This is background, from mid-November, placed next to the decision.",
+          "why": "A graduate in Westpac's wealth or business teams will hear these three themes in client conversations, so it helps to know the evidence behind each.",
+          "sources": [
+            {
+              "title": "Westpac: Have interest rates hit their peak? Westpac economics thinks so",
+              "url": "https://www.westpac.com.au/news/money-matters/2026/11/have-interest-rates-hit-their-peak-westpac-economics-thinks-so/"
+            },
+            {
+              "title": "The New Daily: Rates at peak? Westpac predicts RBA won't spoil Christmas with another hike (13 Nov)",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/11/13/rates-at-peak-westpac-predicts-rba-wont-spoil-christmas-with-another-hike"
+            },
+            {
+              "title": "World Today News: RBA holds cash rate at 4.85% in unanimous decision",
+              "url": "https://www.world-today-news.com/rba-holds-cash-rate-at-4-85-in-unanimous-decision-bullock-warns-2027-difficult-year/"
+            }
+          ],
+          "when": "Background: Westpac note 13 Nov; economic data per 8 Dec coverage",
+          "more": [
+            {
+              "h": "The three arguments",
+              "p": "First, housing. Westpac's economists describe a deeper housing downturn. Five rises this year have cut how much people can borrow and raised repayments on variable loans, which tends to slow both sales and prices. Second, consumers. Westpac points to early signs of weakness in household spending. Third, oil. Fuel and oil prices are materially lower than the RBA assumed in its forecasts, which lowers one of the sources of headline inflation.\n\nEach is a plausible mechanism, and none is proof on its own. Economists usually weigh them together because any single indicator can mislead."
+            },
+            {
+              "h": "What the latest data add",
+              "p": "Coverage of Tuesday's decision cites GDP growth of just 0.3% in the September quarter and an unemployment rate that rose to a five-year high of 4.9% in October. Both fit the story that demand is cooling. Coverage also says the board expects inflation to stay above 3% for most of 2027, which is why it is reluctant to declare victory.\n\nThe point for a bank is that a weaker economy can hold down inflation but also raise the chance that some borrowers fall behind. A bank's credit costs, the money set aside for bad loans, tend to rise after a period of high rates, with a lag."
+            },
+            {
+              "h": "What it means for Westpac and the banks",
+              "p": "If hiking is over, the question becomes how long rates stay at 4.85%. The longer they do, the more the squeeze on household budgets shows up as arrears (missed repayments) rather than as new rate rises. Westpac's FY26 result, covered earlier in this series, showed margin and capital; the next result will show whether credit costs began to rise.\n\nFor wealth clients, the same facts push in a different direction: cash and term deposits pay well, but the central bank is not promising cuts."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch the monthly unemployment rate (next release 17 December per one source), household spending data and the housing market. A fall in unemployment would weaken Westpac's case; a further rise would strengthen it. Treat every forecast as provisional."
+            }
+          ],
+          "mention": "Ask someone in credit risk which early-warning signs they watch first after a run of rate rises."
+        }
+      ],
+      "minutes": 7,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "When the bank's economists and the central bank disagree, the useful skill is stating both views, the evidence for each and the date that settles it.",
+        "actions": [
+          {
+            "id": "2026-12-09-westpac-1",
+            "kind": "work",
+            "title": "Write a one-page 'two views' note on the RBA hold: Westpac's economists versus the Governor",
+            "steps": [
+              "List what Westpac's economists say (done hiking, reasons) and what Bullock said (job not done) with the source and date for each.",
+              "Mark the disagreement on the 2027 path (summaries differ on hold versus cuts) and say it needs checking against Westpac IQ.",
+              "Add the two dates that decide it: labour force on 17 December and the February RBA meeting.",
+              "Send it to your buddy or a colleague in the economics team for one correction."
+            ],
+            "when": "This week, before the team meeting"
+          },
+          {
+            "id": "2026-12-09-westpac-2",
+            "kind": "personal",
+            "area": "everyday",
+            "title": "Test your own budget against 4.85% staying for most of next year",
+            "steps": [
+              "Pick the fixed costs in your Shanghai budget that depend on rates or on AUD (any Australian debt, HECS/HELP indexation, savings account rate).",
+              "Check what rate your Australian savings account pays and whether a bonus condition is being met.",
+              "Write down your monthly saving amount and what you would change if the AUD fell a further 3%.",
+              "This is general education about everyday money, not product advice."
+            ],
+            "when": "This weekend"
+          }
+        ],
+        "pitch": {
+          "answer": "We should brief new graduates on both the economists' view and the central bank's stance after each RBA meeting, so client talk is balanced rather than a single forecast.",
+          "reasons": [
+            {
+              "point": "The two views now differ",
+              "evidence": "Coverage quotes Westpac as saying the hold solidifies its view that the RBA is likely done hiking, while Bullock said the job is not done and she is unsure 4.85% is restrictive enough."
+            },
+            {
+              "point": "Westpac has reasons, but they are provisional",
+              "evidence": "Its 13 November note cites a housing downturn, consumer weakness and lower oil prices, and summaries still leave a February hike not ruled out."
+            },
+            {
+              "point": "The data are moving",
+              "evidence": "GDP rose 0.3% in the September quarter and unemployment hit 4.9% in October, per RBA decision-day coverage, with the next labour data on 17 December."
+            }
+          ],
+          "whyBank": "Clients judge a bank by whether its people explain rates consistently, and a clear two-view note avoids over-promising on the rate path.",
+          "risk": "A forecast can change within one meeting, so a note may date quickly; the response is to date-stamp it and re-check it after each RBA meeting.",
+          "ask": "Can I draft a one-page post-RBA note for the graduate cohort each meeting and have someone in economics check it?"
+        }
+      }
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "items": [
+        {
+          "h": "ASX 200 edges down 0.07% to about 9,135.8 after the RBA hold, but financials rise about 0.6% after Monday's 1.6% fall",
+          "d": "Coverage of Tuesday's close has the ASX 200 down 6.3 points, or 0.07%, at 9,135.8, turning negative late in the session. Financials rose about 0.6%, which limited the damage and partly reversed Monday's bank-led fall. The Australian dollar slipped to about 65.7 US cents.",
+          "why": "A bank share price move on decision day shows whether investors read the hold as good or bad for margins and credit quality.",
+          "sources": [
+            {
+              "title": "CommBank newsroom: Aussie shares inch lower after RBA's cautious rate hold",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html"
+            },
+            {
+              "title": "ABC: RBA interest rates and ASX markets, live updates, 8 December",
+              "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
+            },
+            {
+              "title": "FXStreet: Australian dollar recovers as RBA doubts over adequacy of policy restrictiveness",
+              "url": "https://www.fxstreet.com/news/australian-dollar-recovers-as-rba-doubts-over-adequacy-of-policy-restrictiveness-202612080928"
+            }
+          ],
+          "when": "Tue 8 Dec close; follows Monday's 0.22% fall to 9,142.1 covered yesterday",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "A search summary of Tuesday's close says the S&P/ASX 200 slipped 6.30 points, or 0.07%, to 9,135.80, after being higher earlier in the day. It says financials rose about 0.6%. Monday's close was 9,142.1, down 0.22%, with financials down about 1.6%, so the sum of the two days is a bank-sector fall that was partly recovered. Reports vary slightly on exact levels, so check a final market table before quoting.\n\nThe Australian dollar, according to the same coverage, fell to about 65.73 US cents from 65.83 at Monday's 5pm, after touching a yearly low of 65.50 and then recovering. One outlet headlined that the Australian dollar hit a one-year low after the hold; I could not see the full article."
+            },
+            {
+              "h": "Why a hold can lift banks",
+              "p": "Banks earn a margin on the gap between what they charge borrowers and pay for funding. Five rises this year have lifted lending rates, but they also raise funding costs and strain borrowers. A hold removes the risk of more strain and leaves the margin where it is. It also removes the risk of a surprise hike that would hit loan demand.\n\nOn the other hand, an RBA that says it is not sure rates are high enough keeps the option of a further rise open, which is why the move was small. Markets were already pricing a hold of about 97% (ASX tracker as of 2 December, per search coverage), so the surprise was in the tone, not the decision."
+            },
+            {
+              "h": "What it means for the big four",
+              "p": "The four major banks, Commonwealth Bank, Westpac, NAB and ANZ, make up a large share of the ASX 200 by weight, so a bank-sector move shows up in the index and in most Australians' super balances. A 0.6% rise in financials after a 1.6% fall does not change a bank's profit; it reflects investors adjusting expectations about how long rates stay high.\n\nFor graduates, the point is how to describe a market day without overstating it: report the number, the date and the source, then say what is known and what is guesswork."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Thursday morning Sydney time brings the Fed decision, which can move the ASX and the dollar again. Watch how banks trade on that day compared with Tuesday, and whether the dollar stays near its recent low."
+            }
+          ],
+          "mention": "Ask a colleague which bank shares they watch on decision days and why."
+        },
+        {
+          "h": "Woolworths says about 14 million customer records were accessed: why bank fraud teams care about the scam wave that follows a data breach",
+          "d": "Woolworths disclosed on Friday 4 December that unauthorised access to a customer database, reported at about 14 million records, had been found. SBS says it held loyalty and online-shopper details but not card details, banking details or passwords. Experts warned of scam messages impersonating Woolworths, which is where banks come in.",
+          "why": "A breach at a retailer does not touch a bank's systems, but it feeds the scam attempts that bank customers and fraud teams then have to stop.",
+          "sources": [
+            {
+              "title": "Woolworths Group: cyber incident media release (4 Dec)",
+              "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+            },
+            {
+              "title": "SBS: Woolworths Everyday Rewards hack and scam warning",
+              "url": "https://www.sbs.com.au/news/article/woolworths-my-rewards-hack-scam/xk1258mn4"
+            },
+            {
+              "title": "BleepingComputer: Woolworths discloses data breach affecting 14 million Australians",
+              "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-14-million-australians"
+            },
+            {
+              "title": "ACS Information Age: Coles launches investigation into cyber incident",
+              "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html"
+            }
+          ],
+          "when": "Woolworths disclosure Fri 4 Dec; new topic for this series, not a bank story as such",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Woolworths said on Friday 4 December that it had found unauthorised access to its customer database, and cyber criminals reportedly gained access to a database containing about 14 million customer records (the figure comes from outlets such as BleepingComputer and SmartCompany, not from Woolworths' release as I saw it). SBS reports that the data covered loyalty members and online shoppers but did not include credit card information, banking details, passwords, transaction histories or government identity documents. Stores and online shopping were running normally, and access to the Everyday Rewards app and website was restricted as a precaution. Woolworths said only its Australian customers were affected. Coverage notes that the rival Coles had also disclosed a cyber incident weeks earlier.\n\nI have not seen any bank named as affected."
+            },
+            {
+              "h": "Why this reaches banks",
+              "p": "Data like names, emails, phone numbers and shopping history is not a password, but it is exactly what scammers need to sound convincing. Experts quoted by SBS warned about messages impersonating Woolworths by email, text or call. A message that knows your name and that you shop there is more believable than a generic one.\n\nWhen a customer falls for it and gives away a banking login or a one-time code, the loss lands on the bank's fraud and customer teams. Banks respond with payment warnings, delays on new payees and limits, which add friction for honest customers. That trade-off between safety and convenience is a live topic in Australian banking."
+            },
+            {
+              "h": "What it means for Westpac and the banks",
+              "p": "The banks cannot stop a retailer's breach, but they can prepare: warning customers early, tightening checks on new payees and staffing scam response. For a graduate, it is a practical example of how a risk outside the bank becomes a cost inside it. I did not find a bank statement on this incident, so I cannot say what any bank is doing in response."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for Woolworths updates on exactly which fields were taken, for regulator comments, and for banks' scam warnings to customers. Anything beyond what is in the cited reports is not confirmed."
+            }
+          ],
+          "mention": "Ask someone in fraud or customer protection how they brief branch and call-centre staff after a big retailer breach."
+        }
+      ],
+      "minutes": 6,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Decision-day moves are small; the durable skill is reporting a market day accurately and spotting how outside events (a retailer breach) become a bank's workload.",
+        "actions": [
+          {
+            "id": "2026-12-09-banks-1",
+            "kind": "work",
+            "title": "Write a three-line 'market day' note on the RBA hold, with numbers and sources",
+            "steps": [
+              "Record the ASX 200 close (9,135.8, -0.07%), financials (+0.6%) and AUD (about 65.7 US cents) with the source and 'check final close' flagged.",
+              "Add one sentence on why a hold can lift banks and one on why the move was small.",
+              "Compare it with Monday's note and say what changed.",
+              "Share it in your team chat and ask whether the wording is how colleagues would say it."
+            ],
+            "when": "Today"
+          },
+          {
+            "id": "2026-12-09-banks-2",
+            "kind": "personal",
+            "area": "everyday",
+            "title": "Scam-proof your own banking in 20 minutes",
+            "steps": [
+              "Turn on payment and login alerts in each banking app you use, in Australia and China.",
+              "Change the password on any account that reuses your Woolworths or Coles login and turn on two-factor sign-in.",
+              "Write down the number to call your bank on the back of your card, so you never use a number from a text.",
+              "Practice the rule: if a message asks for a code or a login, stop and contact the bank yourself. General education, not product advice."
+            ],
+            "when": "Today"
+          }
+        ],
+        "pitch": {
+          "answer": "We should send graduates a short guide that links outside events, like a retailer breach, to the scam load on the bank's fraud and customer teams.",
+          "reasons": [
+            {
+              "point": "The breach is large",
+              "evidence": "About 14 million customer records were reportedly accessed at Woolworths, disclosed on 4 December (BleepingComputer, SmartCompany)."
+            },
+            {
+              "point": "Scam risk follows",
+              "evidence": "SBS reports experts warning of scammers impersonating Woolworths in emails, texts and calls even though card, banking and password data were not included."
+            },
+            {
+              "point": "It is a pattern",
+              "evidence": "Coles disclosed its own cyber incident weeks earlier, per coverage of the Woolworths event."
+            }
+          ],
+          "whyBank": "Scam losses and customer trust sit with the bank's fraud and relationship teams, so early, consistent warnings protect customers and the bank's reputation.",
+          "risk": "Over-warning can numb customers and slow genuine payments; the response is short, specific alerts tied to named events.",
+          "ask": "Can I draft a half-page 'what to say to a worried client' sheet and have the fraud team check it?"
+        }
+      }
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "items": [
+        {
+          "h": "RBA holds the cash rate at 4.85% in a unanimous decision, saying financial conditions are restrictive and inflation will stay above 3% for most of 2027",
+          "d": "The RBA's Monetary Policy Board held the cash rate at 4.85% on 8 December, a unanimous vote and its first pause since August after five rises this year. Coverage of the statement says conditions are restrictive after the increases and that inflation is expected above 3% for most of 2027, returning to the top of the 2 to 3% band late next year. I could not reach rba.gov.au, so this rests on news and market coverage of the statement.",
+          "why": "The decision sets the cost of nearly every loan and deposit the big banks sell, and the tone matters more than the hold.",
+          "sources": [
+            {
+              "title": "Domain: LIVE: RBA holds interest rates",
+              "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
+            },
+            {
+              "title": "World Today News: RBA holds cash rate at 4.85% in unanimous decision",
+              "url": "https://www.world-today-news.com/rba-holds-cash-rate-at-4-85-in-unanimous-decision-bullock-warns-2027-difficult-year/"
+            },
+            {
+              "title": "Babypips: RBA held rates at 4.85% but Bullock keeps tightening risk alive",
+              "url": "https://www.babypips.com/news/headline-rba-held-rates-485-bullock-tightening-hopes-alive-2026-12-08"
+            },
+            {
+              "title": "Australia News Beep: RBA holds interest rates at 4.85% in final decision of 2026",
+              "url": "https://www.newsbeep.com/au/991619/"
+            }
+          ],
+          "when": "Announced Tue 8 Dec, 2:30pm Sydney; resolves yesterday's preview",
+          "more": [
+            {
+              "h": "The decision",
+              "p": "The Reserve Bank's board held the cash rate at 4.85% on Tuesday 8 December. Several outlets report the vote as unanimous, which compares with the split 6-3 vote on 3 November when the board raised rates for the fifth time this year. It is the first hold since August, after rises in February, March, May, September and November, as reported. Domain reported that the board did not consider raising the rate at this meeting, and other coverage says it did not discuss a cut.\n\nThe hold was the near-unanimous forecast: an ASX tracker showed about a 97% chance of no change as of 2 December, per search coverage, and bank economists mostly expected it. The news was the tone."
+            },
+            {
+              "h": "The statement's key messages",
+              "p": "As reported, the board's statement said financial conditions are restrictive as a result of the increases in the cash rate since the start of the year. 'Restrictive' means rates are high enough to slow spending and so reduce inflation. It said inflation remains elevated and broadly based, and expects it to stay above 3% for most of 2027, returning to the top of the 2 to 3% target band only late next year.\n\nThe economic backdrop quoted in coverage: GDP grew 0.3% in the September quarter, and unemployment rose to a five-year high of 4.9% in October. The statement text itself I could not read directly, so the wording above is from coverage."
+            },
+            {
+              "h": "Why 'unanimous' and 'not done' can both be true",
+              "p": "A unanimous hold means all nine members agreed to wait. It does not mean all agree rates are high enough. The Governor's message at the press conference (see next story) was that the board is judging whether it is restrictive enough, which keeps a hike possible. For borrowers it means no relief; for savers it means deposit rates stay high; for banks it keeps the margin and credit-risk balance where it is."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Per search coverage, the February meeting is the next checkpoint, with labour force data on 17 December before it. The RBA's own media release would be the primary source for the full statement; I could not open it from this session, so read it directly before quoting wording."
+            }
+          ],
+          "mention": "Ask a colleague what they listened for in the 3:30pm press conference."
+        },
+        {
+          "h": "Bullock's press conference: 'our job is not done', 2027 'a difficult year', no cut discussed and a recession not the base case",
+          "d": "Governor Michele Bullock said the hold does not mean the job is done, inflation remains too high and financial conditions must stay restrictive. She said it is unclear whether 4.85% is restrictive enough and warned 2027 would be a difficult year for many Australians. Reports say a recession is not the base case and that February is the next checkpoint.",
+          "why": "Her words, more than the hold, decide whether markets price another hike, and clients repeat them back to bankers.",
+          "sources": [
+            {
+              "title": "InvestingLive: Bullock says RBA's job not done, unsure if 4.85% is restrictive enough",
+              "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/"
+            },
+            {
+              "title": "News24 Australia: RBA holds rates at 4.85pc as Michele Bullock issues jobs warning",
+              "url": "https://www.news24.com.au/latest/asx-slips-into-red-as-rba-governor-michele-bullock-warns-of-rising-unemployment/news-story/bdde4dd2003a7394661a9e37ca5b3b0e?nk=b074a41756e5472be23622e7416a7e53-1796730276"
+            },
+            {
+              "title": "Babypips: Bullock keeps tightening risk alive",
+              "url": "https://www.babypips.com/news/headline-rba-held-rates-485-bullock-tightening-hopes-alive-2026-12-08"
+            },
+            {
+              "title": "FXStreet: RBA Governor Bullock discusses interest rate outlook after holding at 4.85%",
+              "url": "https://www.fxstreet.com/news/rba-expected-to-hold-interest-rates-at-485-amid-persistent-inflation-slower-growth-202612072330"
+            }
+          ],
+          "when": "Press conference Tue 8 Dec, 3:30pm Sydney",
+          "more": [
+            {
+              "h": "What she said",
+              "p": "Coverage quotes Bullock as saying the decision does not mean the job is done, that inflation remains too high and that financial conditions need to stay restrictive. On whether policy is tight enough, she said it can take some time to judge. Outlets report she warned that 2027 will be a difficult year for many Australians and that there is no painless way to bring inflation back to target. A recession is not the RBA's base case, she said, and the board did not discuss a cut. The next meeting in February was described as an important checkpoint.\n\nThese are from news and market summaries rather than a transcript. The RBA publishes the transcript on its website."
+            },
+            {
+              "h": "The jobs warning",
+              "p": "One outlet headlined her remarks as a jobs warning. Earlier this year, as reported by CommBank's newsroom and others, she said unemployment may need to rise as high as about 5% to bring inflation down, and that rising unemployment does not mean people are being tossed out of jobs. The October rate was already 4.9%. The logic is simple: if demand and hiring cool, firms have less room to raise prices and wages, so inflation eases. The cost is that some people lose work or cannot find it.\n\nThat is a hard message, and it is why bank staff may hear from worried customers."
+            },
+            {
+              "h": "Market and bank reaction",
+              "p": "The Australian dollar fell towards 65.7 US cents and recovered from a one-year low of about 65.50, per FXStreet-based coverage, as markets weighed whether tightening was finished. MUFG's FX analysts said the RBA looked to be at or near the peak. Westpac's economists said the decision solidifies their view that the RBA is likely done hiking. The ASX 200 ended about flat (down 0.07%) with banks up about 0.6%. Together, that is a market that heard a cautious hold and not a pivot."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch the labour force report on 17 December and the Fed's decision later this week for clues on global rates. In February, look for whether the board's language on 'restrictive' changes. Do not treat any one quote as policy; the statement and minutes are the record."
+            }
+          ],
+          "mention": "Ask a colleague which line from the press conference they would repeat to a client."
+        },
+        {
+          "h": "ASIC's December market integrity update: a $2m fine on Shaw and Partners for leaking client deals to media, reported as a first of its kind",
+          "d": "ASIC's Market Integrity Update issue 180 (December 2026), as summarised in search results, reports a $2 million penalty against Shaw and Partners for repeatedly leaking client deals to the media. The summary calls it the first fine of its type on an Australian corporate advisory firm. This is background to today's regulation news, and I could only see a search summary.",
+          "why": "Confidentiality is a licence condition for anyone near deals, which is why graduates are trained on it from week one.",
+          "sources": [
+            {
+              "title": "ASIC Market Integrity Update, Issue 180, December 2026",
+              "url": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/market-integrity-update/miu-issue-180-december-2026"
+            }
+          ],
+          "when": "December 2026 newsletter; background, exact release date not confirmed",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "According to a search summary of ASIC's newsletter, the regulator fined Shaw and Partners $2 million for repeatedly leaking client deals to the media. ASIC calls it, per the summary, the first Australian fine imposed on a corporate advisory firm for leaking client information to the media. I did not see the full newsletter, the dates of the leaks or the deals involved, so details are limited to this."
+            },
+            {
+              "h": "Why it matters in a bank",
+              "p": "Information about a planned takeover, capital raising or earnings can move a share price before it is public. Anyone who knows it, from a banker to a junior analyst, has a duty to keep it confidential. Banks use wall-crossing, controlled lists and restricted-trading rules to manage this. A leak harms the client and breaches the firm's obligations to ASIC, as well as the trust that wins mandates.\n\nFor a graduate, the lesson is practical: do not discuss client matters on social media, in a pub or in group chats, even in general terms."
+            },
+            {
+              "h": "What to watch next",
+              "p": "ASIC's next market integrity updates and any court dates; I did not find a date. For your own habit, read the confidentiality and conflicts policy in your first-week induction and note the three rules you would break by accident."
+            }
+          ],
+          "mention": "Ask a colleague how the team handles confidential client information in everyday chat."
+        }
+      ],
+      "minutes": 7,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "The RBA's tone, not its hold, is what clients will ask about, so build a habit of writing a if-then reaction after every central bank meeting and scoring it.",
+        "actions": [
+          {
+            "id": "2026-12-09-regulation-1",
+            "kind": "work",
+            "title": "Score yesterday's RBA if-then grid against what actually happened",
+            "steps": [
+              "Open the reaction note you prepared before the decision (or write a short one now) and mark each prediction right or wrong.",
+              "Add the actual statement phrases reported (restrictive conditions, inflation above 3% for most of 2027) and Bullock's 'not done' message.",
+              "Write one line on what surprised you and what you would change for the February meeting.",
+              "Show it to a senior colleague and ask what they would add."
+            ],
+            "when": "Today"
+          },
+          {
+            "id": "2026-12-09-regulation-2",
+            "kind": "work",
+            "title": "Read the RBA statement and the transcript yourself, and compare to the news summaries",
+            "steps": [
+              "Find the 8 December statement and the press conference transcript on rba.gov.au (this session could not open it).",
+              "Underline three phrases that differ from the news coverage or that coverage left out.",
+              "Bring one of them to your next team meeting as a question."
+            ],
+            "when": "This week"
+          }
+        ],
+        "pitch": {
+          "answer": "We should make a short, scored reaction note after each RBA meeting a graduate habit, because the tone, not the decision, is what clients ask about.",
+          "reasons": [
+            {
+              "point": "The decision was priced, the tone was not",
+              "evidence": "An ASX tracker showed about 97% for a hold as of 2 December, yet the ASX 200 and the dollar still moved on Bullock's 'not done' message."
+            },
+            {
+              "point": "The path is uncertain",
+              "evidence": "Coverage says the board expects inflation above 3% for most of 2027, and Bullock is unsure 4.85% is restrictive enough."
+            },
+            {
+              "point": "The data are weakening",
+              "evidence": "GDP grew 0.3% in the September quarter and unemployment hit 4.9% in October."
+            }
+          ],
+          "whyBank": "Rate talk drives client calls on loans and deposits, and consistent, accurate commentary protects the bank's credibility.",
+          "risk": "Notes can look like forecasting without accountability; the response is to score them against outcomes and keep them to facts and if-then logic.",
+          "ask": "Can I run a five-minute 'what we heard from the RBA' slot at the next team meeting each month?"
+        }
+      }
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "items": [
+        {
+          "h": "A hold at 4.85% with 'restrictive' conditions: what it means for cash, term deposits and growth options inside super",
+          "d": "With the RBA holding at 4.85% and saying inflation will stay above 3% for most of 2027, cash and term deposits keep paying well while the Governor will not promise cuts. For a super member, the question is how much sits in cash-like options versus growth assets, and over what horizon. This is an explainer built on today's decision, not a news report on super funds.",
+          "why": "Advisers and wealth bankers get asked 'should I move to cash?' every time rates are high and shares are volatile.",
+          "sources": [
+            {
+              "title": "Domain: LIVE: RBA holds interest rates, but the cost of living will feel worse next year anyway",
+              "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
+            },
+            {
+              "title": "InvestingLive: Bullock says RBA's job not done",
+              "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/"
+            },
+            {
+              "title": "Babypips: RBA held rates at 4.85% but Bullock keeps tightening risk alive",
+              "url": "https://www.babypips.com/news/headline-rba-held-rates-485-bullock-tightening-hopes-alive-2026-12-08"
+            }
+          ],
+          "when": "Built on the 8 Dec decision; explainer, label as analysis rather than news",
+          "more": [
+            {
+              "h": "The setting",
+              "p": "The cash rate is 4.85%. That is the rate banks pay to borrow overnight, and it pulls deposit and short-term rates up with it. The RBA says conditions are restrictive and inflation will stay above 3% for most of 2027 (as reported). Governor Bullock said she is unsure 4.85% is high enough, and no cut was discussed.\n\nFor savers, that is a good yield on cash. For long-term investors, a high cash rate is a competitor to shares and bonds, because cash now pays something real with little risk of loss in the short term."
+            },
+            {
+              "h": "Cash versus growth inside super",
+              "p": "Most super funds offer a menu: cash, fixed interest, balanced and growth options, with a default MySuper product for people who do not choose. A cash option pays close to the cash rate (after fees and tax) and does not fall in a share-market selloff. A growth option holds mostly shares and has higher expected returns over decades but can fall sharply in a year, as the US AI-led selloff on Friday 4 December reminded members (S&P 500 down 1.47% per the earlier brief).\n\nThe trap is switching after a fall: you lock in the loss and miss the recovery. The reverse trap is staying in cash for years because the yield feels comfortable. A person in their twenties, with 40 years until retirement, has a very different answer from someone drawing a pension."
+            },
+            {
+              "h": "What it means for advice",
+              "p": "Under Australian rules, advisers must act in the client's best interests and keep records of why a recommendation suits that person. A good conversation starts with goals and time horizon, not with the latest rate. The risk to a wealth business is the client who moves everything to cash at the top of a rate cycle and then complains when markets recover.\n\nGeneral education like this is not personal advice; only a licensed adviser can recommend a specific product to a specific person."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch the Fed decision (Thursday morning Sydney) and the labour force data on 17 December for the direction of rates. If the RBA eventually cuts, term deposit rates fall first and the cash option's return follows."
+            }
+          ],
+          "mention": "Ask a wealth colleague how they steer a client who wants to move everything to cash."
+        },
+        {
+          "h": "Background: the 2026 super reforms, with a higher tax on very large balances and a low-income offset, passed Parliament in March",
+          "d": "Search results show Parliament passed the Treasury Laws Amendment (Building a Stronger and Fairer Super System) Bill 2026 in March, following the Treasurer's revised package of six changes in October 2025. Summaries describe a higher tax on balances above $3 million, indexed thresholds and a low-income super tax offset with its benefit tied to workers earning up to $45,000. This is background; I did not see December 2026 super news, and details come from search summaries.",
+          "why": "Super tax rules shape how wealth teams advise high-balance clients and how funds describe their products.",
+          "sources": [
+            {
+              "title": "Treasurer: Government's super reforms pass Parliament (10 March 2026)",
+              "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/governments-super-reforms-pass-parliament"
+            },
+            {
+              "title": "SBS: The six superannuation changes in Treasurer Jim Chalmers' surprise announcement",
+              "url": "https://www.sbs.com.au/news/article/the-six-superannuation-changes-in-treasurer-jim-chalmers-surprise-announcement/bz4k2c5zs"
+            },
+            {
+              "title": "ATO: Changes to the superannuation tax breaks",
+              "url": "https://ato.gov.au/General/New-legislation/In-detail/Super/Changes-to-the-superannuation-tax-breaks"
+            }
+          ],
+          "when": "Background: bill passed March 2026; package revised October 2025",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "A Treasurer's media release dated 10 March 2026, as shown in search results, says the Building a Stronger and Fairer Super System Bill 2026 passed the Senate without amendment. Earlier, in October 2025, SBS and others reported the Treasurer announcing six changes after the original plan to tax unrealised gains drew criticism. Search summaries say the revised package taxes balances above $3 million at a higher rate, indexes the thresholds so bracket creep does not drag in more people, and adds a low-income super tax offset (LISTO) for workers earning up to $45,000, with the LISTO change timed for 2027. An older summary put the number affected by the $3 million tax at around 80,000 people; I could not confirm the current figure.\n\nI did not open the bill or ATO pages, so check dates and thresholds there before relying on them."
+            },
+            {
+              "h": "Why it matters",
+              "p": "A tax on large balances changes where clients hold money. A couple with a combined $6 million may split balances, use other structures or draw earlier, each with its own rules. For a bank's wealth team, that is a reason to understand the rules well before anyone gives advice, because a wrong move can cost a client tax or lock money in.\n\nA low-income offset helps people on lower wages build a balance; if it does not reach the people it is meant for, funds and employers need to explain it clearly."
+            },
+            {
+              "h": "Different views",
+              "p": "Coverage from the time shows the Greens saying the reforms were weakened by pressure from the wealthy and big business, while the Opposition called the revision a humiliation. Industry groups generally welcomed the dropping of the tax on unrealised gains. These are political positions as reported, not findings."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Check the ATO's pages for the start dates of each measure and the funds' guidance to members. A graduate can learn the rules by writing a one-page summary and having a colleague correct it."
+            }
+          ],
+          "mention": "Ask a wealth colleague which of the super tax changes clients ask about most."
+        }
+      ],
+      "minutes": 6,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "You are still decades from retirement, so the useful move now is to know what your super holds and what it costs, not to react to this week's rate.",
+        "actions": [
+          {
+            "id": "2026-12-09-wealth-1",
+            "kind": "personal",
+            "area": "super",
+            "title": "Find out whether your super sits in a cash-like or a growth option, and what you pay",
+            "steps": [
+              "Log in to your super fund and read the name of your investment option and its asset mix (shares, bonds, cash).",
+              "Find the total fee in dollars per year, not just a percentage, and note it.",
+              "Write one sentence on your time horizon and whether the option matches it.",
+              "Do not change anything this week; write down your questions and look at the fund's guide. General education, not advice."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-09-wealth-2",
+            "kind": "work",
+            "title": "Write a one-page note on how the 2026 super changes affect a client with a large balance",
+            "steps": [
+              "Use the Treasurer's March release and the ATO page, not summaries, as your sources.",
+              "List the start date, threshold and who is affected for each change, and mark anything you could not confirm.",
+              "Add two questions an adviser would ask the client before doing anything.",
+              "Ask a wealth colleague to mark up errors."
+            ],
+            "when": "This fortnight"
+          }
+        ],
+        "pitch": {
+          "answer": "We should give graduates a short, checked guide to the 2026 super changes and to 'cash versus growth' conversations so we do not repeat a headline as advice.",
+          "reasons": [
+            {
+              "point": "Rates are high and the RBA is not promising cuts",
+              "evidence": "The cash rate is 4.85%, inflation is expected above 3% for most of 2027, and no cut was discussed (decision coverage, 8 December)."
+            },
+            {
+              "point": "Rules changed",
+              "evidence": "The 2026 super bill passed in March, per the Treasurer's release, with a higher tax on large balances and a low-income offset, according to summaries."
+            },
+            {
+              "point": "Markets are volatile",
+              "evidence": "Friday's AI-led US selloff took the S&P 500 down 1.47% and the Nasdaq 2.37%, per the previous brief."
+            }
+          ],
+          "whyBank": "Wealth clients move money on headlines, and a bank that gives consistent, record-backed guidance keeps them and avoids complaints.",
+          "risk": "General guides can drift into personal advice; the response is clear scope wording and review by a licensed adviser.",
+          "ask": "Can I draft the guide with an adviser as reviewer and test it on two clients' common questions?"
+        }
+      }
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "items": [
+        {
+          "h": "A hold gives small business a pause, not relief: inflation above 3% for most of 2027, GDP up 0.3% and the RBA's own bulletin flags rising stress",
+          "d": "The RBA's hold at 4.85% stops the rises, but five increases this year still flow through to variable-rate business loans. Decision-day coverage cites GDP growth of 0.3% in the September quarter, unemployment at 4.9% and inflation staying above 3% for most of 2027. The RBA's November Bulletin says small-business conditions and confidence have weakened and that insolvency figures may not yet show the full stress.",
+          "why": "Business bankers meet clients at exactly this point in a cycle, when the cost is high and sales are soft but insolvencies have not yet shown up.",
+          "sources": [
+            {
+              "title": "RBA Bulletin, November 2026: Recent developments in small business economic and financial conditions",
+              "url": "https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+            },
+            {
+              "title": "RBA Financial Stability Review, October 2026: Resilience of households and businesses",
+              "url": "https://www.rba.gov.au/publications/fsr/2026/oct/resilience-of-australian-households-and-businesses.html"
+            },
+            {
+              "title": "Domain: LIVE: RBA holds interest rates",
+              "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
+            }
+          ],
+          "when": "RBA decision 8 Dec; Bulletin November; update on the 8 Dec brief's coverage of the Bulletin",
+          "more": [
+            {
+              "h": "What is new",
+              "p": "Yesterday's brief covered the RBA's Bulletin article on small business. The new part is the decision: with the hold confirmed, small-business borrowers know rates are not rising this month, but the board's message was that conditions must stay restrictive and 2027 would be a difficult year, as reported. GDP rose just 0.3% in the September quarter, so sales growth for many firms is likely soft."
+            },
+            {
+              "h": "What the Bulletin says about stress",
+              "p": "According to a search summary of the November Bulletin, economic conditions for small businesses have weakened over the past year and confidence has fallen, with higher interest rates and global developments cited. It says increased financial stress has not been widely evident in insolvency rates, but warns that insolvency is the final stage of stress and may lag weaker conditions and pressure on margins. It also notes manufacturers are more exposed to cost increases linked to the Middle East conflict. Earlier in 2026, the RBA's March Financial Stability Review said company insolvencies had stabilised around longer-run averages economy-wide, with hospitality and construction still elevated.\n\nI saw summaries, not the full documents."
+            },
+            {
+              "h": "What it means for a business banker",
+              "p": "Insolvency lags: a firm can run out of cash months after its sales fall. Bankers watch earlier signs: late payments to suppliers, rising use of overdrafts, requests to extend terms and falling account balances. A good conversation is early and specific, not a reminder after a default.\n\nFor the bank, the risk is that a loan book looks fine until arrears jump. For the client, the risk is waiting too long to ask for help. Banks generally have hardship and restructure options, which work best when raised early."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch the 17 December labour data, the next NAB business survey and monthly insolvency figures. If unemployment rises, small firms in retail and hospitality tend to feel it first through weaker sales."
+            }
+          ],
+          "mention": "Ask a business banker which early warning sign they trust most before a loan goes bad."
+        },
+        {
+          "h": "The dollar near 65.7 US cents and a Fed hike tonight: why importers and exporters should look at hedging, not just the cash rate",
+          "d": "The Australian dollar slipped to about 65.73 US cents after the RBA hold and touched a yearly low near 65.50, per FXStreet-based coverage. A quarter-point Fed rise is about 95% priced for Wednesday New York time. A weaker dollar helps exporters and raises costs for firms that buy in US dollars.",
+          "why": "Business banks sell FX hedging, and a client with a US-dollar invoice and an Australian-dollar cost base is exposed whichever central bank moves.",
+          "sources": [
+            {
+              "title": "FXStreet: Australian dollar recovers as RBA doubts over adequacy of policy restrictiveness",
+              "url": "https://www.fxstreet.com/news/australian-dollar-recovers-as-rba-doubts-over-adequacy-of-policy-restrictiveness-202612080928"
+            },
+            {
+              "title": "FXStreet: Australian dollar, RBA rates at or near their peak (MUFG)",
+              "url": "https://www.fxstreet.com/news/australian-dollar-rba-rates-at-or-near-their-peak-mufg-202612081434"
+            },
+            {
+              "title": "CNBC: Fed December interest rate hike, what borrowers should know (7 Dec)",
+              "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+            }
+          ],
+          "when": "Tue 8 Dec; AUD figures vary slightly by report",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Coverage of the RBA decision has the Australian dollar at about 65.73 US cents on Tuesday from 65.83 on Monday, with one report putting it at 65.78. It touched a yearly low near 65.50 before recovering. MUFG's FX analysts said the RBA looked at or near the end of its tightening cycle, which tends to reduce support for a currency because higher relative rates attract buyers.\n\nCNBC reported CME FedWatch pricing of about 94.9% for a quarter-point Fed rise on Monday. A higher US rate usually supports the US dollar, which pushes the Australian dollar down, all else equal."
+            },
+            {
+              "h": "Who wins and who loses",
+              "p": "A firm that sells in US dollars (a miner, farmer or tech exporter) earns more Australian dollars when the local currency falls. A firm that buys in US dollars (an importer of parts, equipment or fuel) pays more. The effect is partly offset if costs are also in US dollars. Many small firms are importers and are not hedged, so a gradual fall can erode margins without anyone deciding to take a currency risk.\n\nA forward contract fixes a rate for a future date; an option gives the right but not the obligation to deal at a rate. Both cost something and neither removes the risk of getting the timing wrong."
+            },
+            {
+              "h": "What it means for a business banker",
+              "p": "Currency cover is a service a bank sells, but it must be explained as a way to protect budgets, not a bet. A banker's first question should be: where are your costs and revenues priced, and what happens to margin if the dollar moves 5%? That conversation is easier before a move than after."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The Fed decision is at 2pm New York on Wednesday, which is Thursday morning in Sydney. A hike larger than expected or a hawkish dot plot could push the Australian dollar lower again. Do not treat a one-day level as a forecast."
+            }
+          ],
+          "mention": "Ask a business banker how often small clients ask about hedging, and what triggers the question."
+        }
+      ],
+      "minutes": 5,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "A client's cash, not the cash rate, is what fails first, so learn to ask about margin and currency before the numbers go wrong.",
+        "actions": [
+          {
+            "id": "2026-12-09-business-1",
+            "kind": "work",
+            "title": "Build a five-question 'early conversation' sheet for a small business client under pressure",
+            "steps": [
+              "Ask about payment terms with suppliers and customers, last three months' sales, overdraft use, upcoming big costs and US-dollar exposure.",
+              "Add one line on what the bank can offer (restructure, hardship, hedging) per answer, checked against bank policy.",
+              "Test it on a friend who runs a small business and note where the questions felt intrusive.",
+              "Bring the sheet to your team and ask a business banker for edits."
+            ],
+            "when": "Next two weeks"
+          }
+        ],
+        "pitch": {
+          "answer": "We should give graduates an early-conversation checklist for stressed small-business clients, covering margins and currency, because the stress shows in conversations before it shows in arrears.",
+          "reasons": [
+            {
+              "point": "Stress lags",
+              "evidence": "The RBA's November Bulletin warns that insolvencies are the final stage of stress and may not yet reflect weaker conditions."
+            },
+            {
+              "point": "Growth is soft and inflation sticky",
+              "evidence": "GDP grew 0.3% in the September quarter and inflation is expected above 3% for most of 2027, per decision-day coverage."
+            },
+            {
+              "point": "Currency adds risk",
+              "evidence": "The Australian dollar touched about 65.50 US cents on 8 December with a Fed hike about 95% priced."
+            }
+          ],
+          "whyBank": "Early conversations help the bank catch stress sooner and give clients time to use restructure or hedging options.",
+          "risk": "Scripts can feel intrusive to clients; the response is to keep questions short and tied to a service the bank can offer.",
+          "ask": "Can I draft the checklist and have a business banker mark it up for one team trial?"
+        }
+      }
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "items": [
+        {
+          "h": "China's November exports rise 30.2% and imports jump 41.8%, the fastest since May 2021, while the surplus reaches US$117.5bn and a record US$1.16 trillion for 11 months",
+          "d": "Customs data released on 8 December show November exports up 30.2% year on year to US$429.73bn, slightly below the 30.5% Reuters poll, and imports up 41.8% to US$312.19bn. The November surplus was US$117.54bn, below the roughly US$122bn expected, and the January to November surplus reached a record US$1.16 trillion. Coverage ties part of the surge to firms rushing shipments ahead of 2027 tariffs.",
+          "why": "China is Australia's biggest trading partner, and strong imports can mean strong demand for what Australia sells, though the mix matters.",
+          "sources": [
+            {
+              "title": "Quartz: China's trade surplus swells to $1.16 trillion, shy of 2025 record",
+              "url": "https://qz.com/china-trade-surplus-116-trillion-record-imports-120826"
+            },
+            {
+              "title": "MLQ: China's November exports rise 30.2% as imports jump 41.8%",
+              "url": "https://mlq.ai/news/chinas-november-exports-rise-302-as-imports-jump-418/"
+            },
+            {
+              "title": "The Economy: China's November goods surplus rises to $117.54 billion",
+              "url": "https://economy.com.pk/china-november-2026-goods-trade-surplus-exports-imports-customs/"
+            },
+            {
+              "title": "StockCircle: China imports jump 42% as factories rush to beat 2027 tariffs",
+              "url": "https://stockcircle.com/feed/6858f624-16b3-4c6a-918f-37e36b777637/china-imports-jump-42-as-factories-rush-to-beat-2027-tariffs"
+            }
+          ],
+          "when": "Released Tue 8 Dec; resolves yesterday's preview (poll: exports 30.5%, imports 40%, surplus ~US$122bn)",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "China's customs data, as reported by Reuters-based coverage, show November exports rose 30.2% from a year earlier in US dollar terms to US$429.73bn, just under the 30.5% median of a Reuters poll and below October's 35.2%. Imports rose 41.8% to US$312.19bn, the fastest growth since May 2021 and above the 40% poll. Imports have now outpaced exports for two months in a row. The monthly surplus was US$117.54bn, up from US$105.28bn in October but below the roughly US$122bn forecast. The January to November surplus was US$1.16 trillion, a record for the period and close to the full-year 2025 record of US$1.18 trillion.\n\nA trade surplus is exports minus imports. A fast-rising import figure narrows it, which is why the monthly surplus came in below forecast despite strong exports."
+            },
+            {
+              "h": "What drove it",
+              "p": "Coverage attributes much of the import jump to crude oil, as refiners rebuilt inventories, and to chips, with chip import values up more than 70%. Exports to the EU rose 24.6% and high-tech exports jumped 57.6%. One headline says factories were rushing to beat 2027 tariffs, which means some of the strength may be pulled forward from future months and could fade. I did not see the full customs release; figures are from the news summaries.\n\nTwo cautions. Values are in US dollars, so oil and chip price changes inflate the figures even if volumes are flat. Always check the currency basis before comparing figures."
+            },
+            {
+              "h": "What it means for Australia and Westpac",
+              "p": "Australia sells China iron ore, coal, gas, agricultural goods and education. This release does not break out Australia, and I did not find any figure for Australian shipments, so I cannot say it helps iron ore or coal. What it does show is that China's import demand is strong in value terms but driven by oil and chips, not obviously by the raw materials Australia exports.\n\nFor Westpac's business clients who export to China, the useful point is that a strong month is not the same as a strong trend, and tariff-driven front-loading can leave a gap later."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch December data due in January, any change to the US tariff truce (an earlier brief said it expires on 10 January, per its source) and the yuan. Also watch whether commodity imports, not just oil and chips, pick up."
+            }
+          ],
+          "mention": "Ask a business banker with China clients what a strong import month means for them."
+        },
+        {
+          "h": "In yuan terms: November trade up 27.8% to 4.99 trillion yuan, chip exports doubling over 11 months and exports to the US up 40.2%, per Chinese coverage",
+          "d": "Chinese-language reports of the customs release give yuan-terms figures: November trade of 4.99 trillion yuan, up 27.8%, with exports up 23.4% and imports up 34.3%. For January to November, trade was 49.8 trillion yuan, up 20.8%. One report says integrated-circuit exports roughly doubled over the 11 months, up 102.6%.",
+          "why": "Yuan and dollar figures differ a lot, and reading both stops you quoting the wrong one in front of a client.",
+          "sources": [
+            {
+              "title": "21 Jingji (21经济网): 海关总署发布！进出口增速，连续8个月双位数增长",
+              "url": "https://m.21jingji.com/article/20261208/herald/aeb4e443381e83e551c2671f1325a193.html"
+            },
+            {
+              "title": "JRJ (金融界): 前11个月我国货物贸易进出口总值49.8万亿元 同比增长20.8%",
+              "url": "https://finance.jrj.com.cn/2026/12/08112559406540.shtml"
+            },
+            {
+              "title": "SMM (上海有色网): 中国11月出口同比增30.2%进口同比增41.8%",
+              "url": "https://news.smm.cn/news/H62O3D7XFMWQD3DSRWLRPSOEH6N6IYRBSX7KN3A"
+            }
+          ],
+          "when": "Customs release 8 Dec; Chinese-language coverage",
+          "more": [
+            {
+              "h": "The numbers in yuan",
+              "p": "Chinese outlets, citing the General Administration of Customs, say November trade was 4.99 trillion yuan, up 27.8%, with exports of 2.89 trillion yuan (up 23.4%) and imports of 2.1 trillion yuan (up 34.3%). For January to November, goods trade was 49.8 trillion yuan, up 20.8%, with exports of 28.87 trillion yuan (up 18.1%) and imports of 20.93 trillion yuan (up 24.6%). They also say trade has topped 4 trillion yuan for nine straight months.\n\nThe gap between 30.2% and 23.4% for exports is mostly the exchange rate: when the yuan strengthens against the US dollar, a given amount of trade shows a smaller yuan growth rate than dollar growth rate. I did not verify the yuan level, so this is a general explanation."
+            },
+            {
+              "h": "What the details say",
+              "p": "A report says exports to the US rose 40.2% in dollar terms in November and that integrated-circuit exports doubled over the first 11 months, up 102.6%. Another says crude oil import value rose 74.7% in November while the volume for the 11 months was 450 million tonnes, down 13.7%. The two together show a price-driven jump in oil value, not a flood of extra barrels, which matches the English coverage's view of a restocking effect on a rising value.\n\nI could not confirm the sources' wording beyond the search summaries."
+            },
+            {
+              "h": "What it means for you",
+              "p": "For a student in Shanghai, the lesson is practical: customs releases come in at least two currencies and every analyst picks one. When you meet a client or colleague who quotes a trade number, ask 'dollar or yuan?' and 'year to date or month?'. It is also a good vocabulary exercise, covered in today's Chinese section."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The next customs data come in early January. Watch whether imports keep outpacing exports and whether chip and oil values stay high. The yuan level relative to the Australian dollar affects what Australian exporters earn in Australian dollars; I did not verify today's AUD/CNY rate."
+            }
+          ],
+          "mention": "Ask a Chinese colleague or teacher how the news in Chinese framed the same data."
+        }
+      ],
+      "minutes": 6,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Always ask 'which currency, which period, what drove it' before using a trade number, and use your time in Shanghai to read the original in Chinese.",
+        "actions": [
+          {
+            "id": "2026-12-09-china-1",
+            "kind": "work",
+            "title": "Write a five-line note on China's November trade data that states the currency basis and one caveat",
+            "steps": [
+              "Put the dollar figures (exports +30.2%, imports +41.8%, surplus US$117.54bn) and the yuan figures (exports +23.4%, imports +34.3%) in two columns.",
+              "Add the drivers reported (oil restocking, chips, tariff front-loading) and what the release does not say about Australia.",
+              "Mark any figure you could not verify against the customs release.",
+              "Share with a business banker and ask what their China clients actually watch."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-09-china-2",
+            "kind": "personal",
+            "area": "everyday",
+            "title": "Set a simple rule for converting AUD to yuan while the dollar is near a one-year low",
+            "steps": [
+              "Check your monthly yuan need and your AUD balance in Australia.",
+              "Split large transfers into two or three smaller ones across weeks rather than one big conversion on one day.",
+              "Compare the all-in cost (rate plus fee) at two providers each time and write it down.",
+              "This is general education about everyday money, not product advice."
+            ],
+            "when": "This month"
+          }
+        ],
+        "pitch": {
+          "answer": "We should brief China-exposed clients with a one-page note that separates headline trade strength from what drives it and from what reaches Australia.",
+          "reasons": [
+            {
+              "point": "Headline strength is real",
+              "evidence": "November exports rose 30.2% and imports 41.8% in US dollar terms, the fastest import growth since May 2021."
+            },
+            {
+              "point": "The drivers are narrow",
+              "evidence": "Coverage points to crude oil restocking and chip imports, and a headline says firms are rushing shipments ahead of 2027 tariffs."
+            },
+            {
+              "point": "The currency basis changes the story",
+              "evidence": "Chinese coverage gives 23.4% for exports and 34.3% for imports in yuan terms, against 30.2% and 41.8% in dollars."
+            }
+          ],
+          "whyBank": "Westpac's business and institutional clients with China exposure judge the bank by whether it explains data accurately rather than repeating a headline.",
+          "risk": "A one-month release can mislead and the note could date fast; the response is to label it as a snapshot and link to the customs release.",
+          "ask": "Can I draft the note and test it with one China-focused banker for a monthly slot?"
+        }
+      }
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "items": [
+        {
+          "h": "How Hong Kong and Malaysia's 'single submission' dual-listing route works, and why it matters for a Hong Kong IPO market that has raised about US$52bn this year",
+          "d": "Hong Kong's SFC and Malaysia's Securities Commission published a Single Submission Arrangement on 30 September that lets a company seek a primary listing in one market and a secondary listing in the other with one set of documents. Bloomberg-sourced reports put Hong Kong's 2026 IPO fundraising at US$51.9bn as of 10 November, the highest in six years. This is background to a market covered in earlier briefs.",
+          "why": "Hong Kong roles in equity capital markets depend on a steady flow of listings, and simpler cross-border rules are one way to keep it flowing.",
+          "sources": [
+            {
+              "title": "The Standard (HK): Hong Kong and Malaysia unveil simplified dual IPO listing framework",
+              "url": "https://www.thestandard.com.hk/finance/article/344277/Hong-Kong-and-Malaysia-unveils-simplified-dual-IPO-listing-framework"
+            },
+            {
+              "title": "Securities Commission Malaysia: SC, Hong Kong SFC announce Single Submission Arrangement",
+              "url": "https://www.sc.com.my/resources/media/media-release/sc-hong-kong-sfc-announce-single-submission-arrangement-to-streamline-simultaneous-listings-in-malaysia-and-hong-kong"
+            },
+            {
+              "title": "Business Today Malaysia: Malaysia, Hong Kong launch single submission framework for dual IPO listings (30 Sep)",
+              "url": "https://www.businesstoday.com.my/2026/09/30/malaysia-hong-kong-launch-single-submission-framework-for-dual-ipo-listings/"
+            },
+            {
+              "title": "etnet: HKEX news list, IPO fundraising US$51.9bn (Bloomberg, 10 Nov)",
+              "url": "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_list.php?code=388&section=sdi"
+            }
+          ],
+          "when": "Framework announced 30 Sep (MoU 23 Jul); IPO total as of 10 Nov; background, new mechanism for this series",
+          "more": [
+            {
+              "h": "What the arrangement does",
+              "p": "According to search summaries of the regulators' announcements, the Single Submission Arrangement covers a company that wants a primary listing on either the Stock Exchange of Hong Kong Main Board or Bursa Malaysia's MAIN Market and a simultaneous secondary listing on the other. The company submits one set of documents, including the prospectus, through the regulator of the primary listing. Both regulators set up dedicated review teams to coordinate questions. The aim, as reported, is to cut duplicated work and cost at the application stage. It follows a memorandum of understanding signed on 23 July 2026, which also widened recognition of funds to include ETFs and REITs. Sources vary on whether it started in September or was 'announced' on 30 September."
+            },
+            {
+              "h": "Why dual listings matter",
+              "p": "A primary listing is the home market; a secondary listing lets the same shares trade on another exchange, reaching more investors. Dual listings can raise more money and improve trading. Earlier briefs reported that dual listings are powering Hong Kong's IPO haul. A rule that cuts cost for a company seeking Malaysian and Hong Kong investors is part of the same trend of Hong Kong competing as a fundraising centre.\n\nThe number: Bloomberg, as listed on etnet's news feed, put 2026 Hong Kong IPO fundraising at US$51.9bn as of 10 November, the highest in six years and the second-highest on record. An etnet item dated 13 November said 121 new listings in the first ten months. A pipeline example from October coverage was Dongshan Precision's planned HK$23.4bn raise, which I did not verify."
+            },
+            {
+              "h": "What it means for a Hong Kong career",
+              "p": "Equity capital markets (ECM) teams, law firms and sponsors do the work behind each listing. A rule that makes dual listings simpler creates work in documentation, compliance and investor marketing. If you later apply for Hong Kong roles, being able to explain this in two sentences, and why Chinese issuers dominate the proceeds (98.5% in the first half per one source), is a conversation starter."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch the first company to use the arrangement, HKEX's monthly listing data and whether volatility, such as the recent Hang Seng falls, delays deals. I did not find any December debuts."
+            }
+          ],
+          "mention": "Ask a capital markets contact what makes a company choose a second listing."
+        },
+        {
+          "h": "A Fed hike tonight and Hong Kong: why the HKD peg makes US rates a local mortgage and funding story",
+          "d": "Hong Kong's currency is pegged to the US dollar, so its interbank rates tend to follow US rates. With a quarter-point Fed rise about 95% priced for Wednesday New York time, Hong Kong borrowers and banks watch the decision as closely as Americans do. This is an explainer built on the Fed preview, not a news report from Hong Kong.",
+          "why": "A graduate eyeing Hong Kong roles should be able to explain why the Fed matters more there than the People's Bank of China does for the HKD.",
+          "sources": [
+            {
+              "title": "CNBC: Fed December interest rate hike, what borrowers should know",
+              "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+            },
+            {
+              "title": "Axios: What to expect from this week's Federal Reserve meeting",
+              "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+            },
+            {
+              "title": "Business Today Malaysia: Hang Seng falls 1.86% for the week as AI concerns weigh",
+              "url": "https://www.businesstoday.com.my/2026/12/06/hang-seng-falls-1-86-for-the-week-ai-concerns-weigh-on-hong-kong-stocks/"
+            }
+          ],
+          "when": "Explainer for Thu 10 Dec (Asia) Fed reaction; Hang Seng weekly move as of 4 Dec",
+          "more": [
+            {
+              "h": "The mechanism",
+              "p": "Hong Kong runs a linked exchange rate: the Hong Kong dollar is allowed to trade only in a narrow band against the US dollar. The Hong Kong Monetary Authority, the territory's central bank, defends the band by buying or selling currency. Because money can flow to wherever pays more, Hong Kong's short-term interest rates are pulled towards US rates. When the Fed raises rates, Hong Kong's interbank rates tend to rise too, even if Hong Kong's own economy is not overheating.\n\nThis is general background, not a figure from today's reports; I did not check current Hong Kong interbank rates."
+            },
+            {
+              "h": "Today's setting",
+              "p": "CNBC reported CME FedWatch pricing of about 94.9% for a quarter-point rise at the 8 to 9 December meeting, with the decision at 2pm New York on Wednesday, which is 3am Thursday in Hong Kong and Shanghai. Previews say the dot plot, the Fed's published rate projections, matter as much as the move. Meanwhile the Hang Seng fell 1.86% last week on AI concerns (Business Today), and a rate rise adds pressure on stocks that depend on cheap funding, including property and technology.\n\nHong Kong's property market and banks are directly exposed: higher local rates raise mortgage costs and bank funding costs, but can widen net interest margins for banks with lots of cheap deposits."
+            },
+            {
+              "h": "Why a graduate should know this",
+              "p": "Most of Hong Kong's banking and wealth work, from private banking to ECM, depends on global rates and flows of capital between China and the rest of the world. A good interview answer links the peg to the Fed, then to property, deposits and IPO sentiment. It also shows you follow US policy, not just China news."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The Fed's statement and dot plot (Thursday morning Asia time), Hong Kong's open the same day, and whether the HKMA follows with its own rate announcement, which it usually does by moving its base rate in step. I did not verify that practice for this meeting."
+            }
+          ],
+          "mention": "Ask a Hong Kong-based contact how local clients talk about US rates and the peg."
+        }
+      ],
+      "minutes": 6,
+      "soWhat": {
+        "verdict": "watch",
+        "takeaway": "Hong Kong careers are linked to US rates and the IPO cycle, so build your explanation now and look for a trigger to act on later.",
+        "actions": [
+          {
+            "id": "2026-12-09-hk-1",
+            "kind": "work",
+            "title": "Draft a 90-second answer: 'Why does the Fed matter for Hong Kong banking?'",
+            "steps": [
+              "Write three sentences: the peg, the link to Hong Kong interest rates, and one effect on property or banks.",
+              "Add one number you have verified (for example the Fed's decision after Thursday morning Asia time).",
+              "Read it aloud in Chinese using one new word from today's deck if you can.",
+              "Send it to a contact in Hong Kong or an alumni network and ask what they would add."
+            ],
+            "when": "After the Fed decision (Thursday)"
+          }
+        ],
+        "pitch": {
+          "answer": "We should keep a short running note on Hong Kong's rate and IPO links so staff can speak to clients and candidates with checked facts.",
+          "reasons": [
+            {
+              "point": "US rates reach Hong Kong",
+              "evidence": "The Fed decision is about 95% priced as a quarter-point rise, per CNBC's reading of CME FedWatch, and Hong Kong's currency is pegged to the US dollar."
+            },
+            {
+              "point": "The IPO market is large",
+              "evidence": "Hong Kong's 2026 IPO fundraising was reported at US$51.9bn as of 10 November, the highest in six years."
+            },
+            {
+              "point": "Rules are simplifying",
+              "evidence": "The SFC and Malaysia's SC published a single-submission dual-listing arrangement on 30 September."
+            }
+          ],
+          "whyBank": "Westpac's institutional and wealth clients with Asian exposure ask about Hong Kong rates and listings, and consistent answers show regional knowledge.",
+          "risk": "Hong Kong is a secondary focus for a domestic retail and business bank; the response is to keep the note short and only act if clients or the team show interest.",
+          "ask": "Is there a colleague in institutional or international who would spend ten minutes checking a one-page Hong Kong note?"
+        }
+      }
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "items": [
+        {
+          "h": "Citi's Fed call goes into decision day: a hike on 9 December, another in January 2027, then cuts in June, September and November, according to Reuters-based coverage",
+          "d": "Reuters-based coverage on 2 December said Citi expects the Fed to raise rates by 25 basis points in January 2027 as well as the hike the following week, calling recent data 'unambiguously hawkish'. It sees the Fed starting to cut later in 2027, in June, September and November. The call is tested by Wednesday's decision, and the new detail here is the three-cut path.",
+          "why": "Citi is one of the global banks Westpac competes with for institutional business, and its macro calls are quoted to clients across Asia and Australia.",
+          "sources": [
+            {
+              "title": "Kitco (Reuters): Citigroup adds January Fed hike after run of hawkish data",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/citigroup-adds-january-fed-hike-after-run-hawkish-data"
+            },
+            {
+              "title": "The Standard (HK): Citigroup adds January Fed hike after run of hawkish data",
+              "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+            },
+            {
+              "title": "Newsquawk: Citi now expects the Fed to hike by 25bps in January 2027",
+              "url": "https://www.newsquawk.com/headlines/citi-c-now-expects-the-fed-to-hike-by-25bps-in-january-2027-prev-no-hikes-in-2027"
+            }
+          ],
+          "when": "Call 2 Dec; decision Wed 9 Dec New York; update on the earlier brief's Citi item",
+          "more": [
+            {
+              "h": "The call",
+              "p": "Per Reuters-based coverage on 2 December, Citigroup said it now expects the Fed to raise rates by 25 basis points in January, in addition to a likely increase the following week, because strong data and stabilising equity markets bolster the case for more tightening. Its economists called recent data unambiguously hawkish, meaning pointing towards higher rates. Before then Citi had expected the cycle to end with the December rise. The same coverage says Citi does not see the US economy as broadly overheating and expects easing to begin later in 2027, with cuts in June, September and November. The Fed's first 2027 meeting is on 26 to 27 January."
+            },
+            {
+              "h": "What it is being tested against",
+              "p": "Since that call, US payrolls for November fell by 6,000 against about 86,000 expected, per the previous brief, while the unemployment rate dropped to 4.0%, and the market still priced a December rise at about 95%. Fed governor Waller said that if the Fed hikes by a quarter point it should signal a follow-up of the same size in January, or else deliver a larger 50 basis point rise now, per one preview. That is close to Citi's January view.\n\nA forecast like this is a bet on a pattern: inflation staying high and jobs not collapsing. If the Fed's dot plot shows few officials expecting another hike, Citi's January call would look stretched."
+            },
+            {
+              "h": "Why Westpac readers care",
+              "p": "Large banks publish forecasts partly to win trading and advisory business. Clients compare the views of Citi, Westpac's own economists and others. When forecasts differ, as they do here (Westpac says the RBA is done; Citi sees the Fed hiking twice), the bank's job is to explain the reasoning rather than defend a number.\n\nI did not find any Citi call on the RBA after today's hold, so I cannot compare it with Westpac's."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The dot plot and Warsh's press conference on Wednesday New York time (Thursday morning Asia), then US inflation data on Thursday and the January meeting. Check whether Citi updates its call within a day."
+            }
+          ],
+          "mention": "Ask a markets colleague how often bank forecasts for the Fed actually change within a quarter."
+        },
+        {
+          "h": "Citi's RBA call: it forecast two more hikes in 2026, and the RBA delivered in September and November before holding yesterday",
+          "d": "In September, coverage from The Nightly and the Motley Fool said Citi forecast two more RBA rate rises in 2026. The RBA raised in September and November, then held at 4.85% on 8 December. This is background on how one global bank's call compares with outcomes; I did not find Citi's view after the hold.",
+          "why": "Tracking calls against outcomes is how analysts and clients decide whose forecasts to trust, and it is a habit graduates can start now.",
+          "sources": [
+            {
+              "title": "The Nightly: RBA interest rates, Citi tips two more rate rises to come for 2026",
+              "url": "https://thenightly.com.au/business/rba-interest-rates-citi-tips-two-more-rate-rises-to-come-for-2026-c-22854404"
+            },
+            {
+              "title": "Motley Fool Australia: Brace for impact, why Citi forecasts 2 more RBA interest rate hikes in 2026 (11 Sep)",
+              "url": "https://www.fool.com.au/2026/09/11/brace-for-impact-why-citi-forecasts-2-more-rba-interest-rate-hikes-in-2026/"
+            },
+            {
+              "title": "Domain: LIVE: RBA holds interest rates (8 Dec)",
+              "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
+            }
+          ],
+          "when": "Citi call September; RBA outcomes Sep, Nov, Dec; background",
+          "more": [
+            {
+              "h": "What Citi said",
+              "p": "Per The Nightly and the Motley Fool on 11 September, Citi forecast two further RBA rate rises in 2026. A search summary of the broker's later view says it pushed its first cut forecast to the fourth quarter of 2027, but I could not date that update, so treat it as unconfirmed. The RBA raised the cash rate in September (to 4.60%, per FXStreet coverage) and in November (to 4.85%, per earlier briefs), and then held on 8 December. On that narrow measure, the call was consistent with outcomes."
+            },
+            {
+              "h": "How to judge a forecast",
+              "p": "One right call does not make a forecaster good. Useful tests are: was the reasoning clear, did it name risks, and did the bank change the view when facts changed? Citi's Fed call has moved several times in 2026, as covered in earlier briefs (a cut delay in June, a December hike call in October, a January hike on 2 December). Changing a view is not a flaw if the reasons are stated.\n\nSimilarly Westpac's economists changed their RBA call during the year, as earlier briefs noted. Writing your own calls down with reasons, and scoring them, is the fastest way to learn."
+            },
+            {
+              "h": "What it means for a graduate",
+              "p": "In banking, being credible matters more than being first. If you can say 'this bank forecast X on this date for these reasons; the outcome was Y', clients and senior colleagues take you seriously. It also teaches humility: a forecast is a view held with a probability, not a promise."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for any Citi update to its RBA and Fed paths after the decisions this week, and note the date of each change in a simple log."
+            }
+          ],
+          "mention": "Ask a markets colleague how their desk keeps score on forecasts."
+        }
+      ],
+      "minutes": 5,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Forecast-tracking is a cheap habit that builds credibility: log who said what, when and why, then score them.",
+        "actions": [
+          {
+            "id": "2026-12-09-citi-1",
+            "kind": "work",
+            "title": "Start a forecast log with three banks' RBA and Fed calls and score it after Thursday",
+            "steps": [
+              "Make a small table: bank, date, call, reasons, source (Westpac, CommBank, Citi, plus your own).",
+              "Fill in the Fed hike (Citi: 9 December and January 2027) and RBA (Westpac: done hiking; Citi: unconfirmed after the hold).",
+              "After the Fed decision on Thursday morning Asia time, mark each call right, wrong or pending.",
+              "Bring one lesson from the log to a team meeting."
+            ],
+            "when": "Start today; score Thursday"
+          }
+        ],
+        "pitch": {
+          "answer": "We should keep a simple, shared log of forecasts from competitors and ourselves so the graduate cohort learns to judge calls by reasons and results.",
+          "reasons": [
+            {
+              "point": "Calls change often",
+              "evidence": "Citi moved its Fed view in June, October and on 2 December (adding a January 2027 hike), per Reuters-based coverage."
+            },
+            {
+              "point": "Outcomes can be checked",
+              "evidence": "Citi forecast two more RBA rises in 2026 in September and the RBA raised in September and November before holding at 4.85%."
+            },
+            {
+              "point": "The next test is days away",
+              "evidence": "A Fed hike is about 95% priced for 9 December with Citi expecting another in January."
+            }
+          ],
+          "whyBank": "Clients ask whose forecast to trust, and a team that can show reasons and a track record is more credible.",
+          "risk": "A log can look like second-guessing colleagues; the response is to include our own calls and keep it educational.",
+          "ask": "Can I set up the log as a shared sheet for the graduate cohort for one quarter?"
+        }
+      }
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "items": [
+        {
+          "h": "Fed decides tonight: a quarter-point hike to 4.00%-4.25% is about 95% priced, with the dot plot and Chair Warsh's press conference the real uncertainty",
+          "d": "The FOMC announces at 2pm New York on Wednesday 9 December, which is 6am Thursday in Sydney and 3am in Shanghai, with Chair Kevin Warsh's press conference at 2:30pm. CNBC reported CME FedWatch at about 94.9% for a quarter-point rise, taking the range to 4.00%-4.25% (one source gives a different starting range, so check). Governor Waller has said a 50 basis point move could be considered, though he would support 25.",
+          "why": "US rates set the price of dollars worldwide, which reaches Australian banks' funding costs, the Australian dollar and every global share price.",
+          "sources": [
+            {
+              "title": "CNBC: Fed December interest rate hike, what borrowers should know",
+              "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+            },
+            {
+              "title": "Axios: What to expect from this week's Federal Reserve meeting",
+              "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+            },
+            {
+              "title": "CBS News: The Fed is expected to raise interest rates Wednesday, how many more hikes in 2027?",
+              "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
+            },
+            {
+              "title": "Fox Business: Fed expected to hike rates 25 basis points as FOMC decision looms",
+              "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
+            }
+          ],
+          "when": "Decision Wed 9 Dec 2pm New York; preview, result not known at publication",
+          "more": [
+            {
+              "h": "What is expected",
+              "p": "Search coverage of the previews says the Fed is widely expected to raise rates by 0.25 percentage points. CNBC reported CME FedWatch pricing of about 94.9% on Monday. Several outlets give the new range as 4.00% to 4.25%, while another gives a different range; ranges are the Fed's target band for its policy rate, and the sources do not fully agree on the starting point, so check the Fed's statement. The decision is due at 2pm New York on Wednesday 9 December, with the chair's press conference following.\n\nPrevious briefs covered the weak November payrolls (down 6,000 against about 86,000 expected) alongside a fall in the unemployment rate to 4.0%. A William Blair analyst, as summarised, said the weak report would not dissuade the Fed."
+            },
+            {
+              "h": "The size debate",
+              "p": "One preview says Governor Chris Waller argued that if the Fed hikes 25 basis points this week it will need to signal a follow-up of the same size in January, or else deliver a 50 basis point rise now, though he would support 25. A search summary says annual inflation is rising towards 3.8%; I did not verify that figure against official data. A 50 basis point surprise is not priced, which is why it would move markets."
+            },
+            {
+              "h": "The dot plot and the new chair",
+              "p": "The dot plot is a chart of where each Fed official expects the policy rate to be at the end of each year. It is published quarterly with the decision. Axios says the projections will show how many top officials are in each camp, and one preview says traders are watching whether the median for 2027 stays near 4.1%, which would signal a pause, or rises. A summary says Chair Kevin Warsh does not take part in the projections and has cut back forward guidance, which means the dots and his press conference carry more weight; I could not verify that detail beyond that summary."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "A higher US rate usually supports the US dollar, which can push the Australian dollar lower, as it did to a yearly low near 65.50 US cents on Tuesday. It also keeps US ten-year yields high (about 5.01% on Friday, per an earlier brief), which sets the global price of borrowing for banks, including Westpac's offshore funding.\n\nFor your own timing: the decision lands overnight for Sydney and Shanghai, so the market reaction shows up at Asia's open on Thursday. I do not know the outcome; this is a preview."
+            }
+          ],
+          "mention": "Ask a treasury colleague how they track US rates when planning the bank's funding."
+        },
+        {
+          "h": "After the hike: markets price at least two more in 2027, ING sees one in the dots and Vanguard's base case is one",
+          "d": "Morningstar says financial markets expect at least two more rate rises in 2027, ING says the Fed is likely to show at least one further rise in its forecasts, and Vanguard's base case is one. Citi expects one in January 2027 followed by three cuts later in 2027. The spread of views is the uncertainty the dot plot will narrow.",
+          "why": "The path after tonight, not tonight itself, drives funding costs, the currency and super returns for the next year.",
+          "sources": [
+            {
+              "title": "Morningstar: What to expect from the US Fed's last meeting of 2026",
+              "url": "https://global.morningstar.com/en-gb/economy/what-expect-us-feds-last-meeting-2026"
+            },
+            {
+              "title": "ING: Fed to return to hiking and signal more for 2027",
+              "url": "https://think.ing.com/articles/fed-returns-to-hiking-and-will-signal-more-for-2027/"
+            },
+            {
+              "title": "Quartz: Federal Reserve poised to raise interest rates as inflation worsens",
+              "url": "https://qz.com/federal-reserve-rate-hike-inflation-warsh-120826"
+            },
+            {
+              "title": "US News: Fed on the hot seat with likely interest rate hike (7 Dec)",
+              "url": "https://www.usnews.com/news/national-news/articles/2026-12-07/fed-on-the-hot-seat-with-likely-interest-rate-hike"
+            }
+          ],
+          "when": "Previews 7-8 Dec; first time the competing 2027 forecasts are set side by side in this series",
+          "more": [
+            {
+              "h": "The competing views",
+              "p": "According to search summaries, Morningstar says financial markets expect at least two more rate rises in 2027. ING says the Fed is likely to show at least one further rise in 2027 in its projections. Vanguard's base case is one rise in 2027, a change from zero in the current projection. Citi, as covered in the Citi section, expects one in January and then cuts in June, September and November. Waller's comments, in one preview, point to a possible January follow-up.\n\nThese are forecasts from the previews I could see, not the Fed's decisions."
+            },
+            {
+              "h": "Why forecasts differ",
+              "p": "Everyone sees the same data but weighs it differently. A forecaster who expects inflation to stay near 3.8% will see more hikes; one who focuses on the weak payrolls will see fewer, and cuts sooner. Futures markets average the views and add a premium for uncertainty. When the dot plot arrives, the surprise is the gap between the median dot and the market price."
+            },
+            {
+              "h": "Spillovers",
+              "p": "For Australia, a longer US hiking path means higher global yields and a stronger US dollar, which pressures the Australian dollar and raises costs for firms that import. It also changes the case for how long the RBA can hold, since a weaker dollar adds to import prices and inflation. For super members, higher yields can cut bond prices and weigh on high-growth share valuations, which was part of the AI selloff story in earlier briefs."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The statement, the median dot for 2027 and Warsh's press conference at 2:30pm New York. Then US inflation on Thursday and the Fed's January 26 to 27 meeting. I cannot say how the outcome will compare; check the result after you read this."
+            }
+          ],
+          "mention": "Ask a colleague which indicator they trust most when forecasters disagree."
+        }
+      ],
+      "minutes": 6,
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "The Fed decision lands while you sleep, so decide your reaction rules first, then check the result against them.",
+        "actions": [
+          {
+            "id": "2026-12-09-global-1",
+            "kind": "work",
+            "title": "Write your pre-decision notes and score them after the Fed's statement",
+            "steps": [
+              "Write three lines before you sleep: your guess on the move (25 or 50), the 2027 median dot, and Warsh's tone, each with a reason.",
+              "After the decision (Thursday morning), record what happened and mark each guess.",
+              "Add one line on what the result means for Westpac's funding and for the Australian dollar.",
+              "Bring the best insight to your next team meeting."
+            ],
+            "when": "Tonight and Thursday morning"
+          },
+          {
+            "id": "2026-12-09-global-2",
+            "kind": "personal",
+            "area": "investing",
+            "title": "Set a rebalancing rule for your own investments before markets move",
+            "steps": [
+              "Write down your target split (for example Australian shares, global shares, cash) and the band that triggers a review, such as 5 points either side.",
+              "Check how much your super option and any ETF hold in US shares, which swing most on Fed days.",
+              "Decide in advance that you will not trade on the Thursday move; add a review date in two weeks.",
+              "General education, not advice, and never trading Westpac shares."
+            ],
+            "when": "Before Thursday"
+          }
+        ],
+        "pitch": {
+          "answer": "We should build a habit of pre-registering our view before central bank decisions and scoring it afterwards, because it is the fastest way to learn what moves clients' money.",
+          "reasons": [
+            {
+              "point": "The move is priced, the path is not",
+              "evidence": "CME FedWatch showed about 94.9% for a quarter-point rise, while forecasts for 2027 range from at least one rise to at least two (ING, Morningstar) and Citi's one rise plus cuts."
+            },
+            {
+              "point": "It reaches Australia quickly",
+              "evidence": "The Australian dollar touched about 65.50 US cents on Tuesday, a yearly low, with a Fed hike pending."
+            },
+            {
+              "point": "The communication is changing",
+              "evidence": "A summary says Warsh has cut back forward guidance, so the dot plot and press conference carry more weight."
+            }
+          ],
+          "whyBank": "The bank's funding costs and its clients' currency and investment decisions both move with US rates, so being ready on the morning after helps client conversations.",
+          "risk": "Pre-registering views can feel like gambling on outcomes; the response is to focus on the reasons and risks, not the hit rate.",
+          "ask": "Can the graduate cohort share a Thursday morning 'what the Fed did and what we said before' note in the team chat?"
+        }
+      }
+    }
+  ],
+  "primer": [
+    {
+      "term": "Dot plot",
+      "text": "A chart the Fed publishes four times a year showing where each official expects the policy interest rate to be at the end of the next few years. The middle dot (the median) is watched for hints on future moves. Tonight's version will show how many officials expect more rises in 2027."
+    },
+    {
+      "term": "Restrictive policy",
+      "text": "Interest rates high enough to slow spending and hiring, so inflation falls. The RBA's statement said conditions are restrictive after this year's rises, but Governor Bullock was unsure 4.85% is restrictive enough. Neutral means neither slowing nor speeding the economy."
+    },
+    {
+      "term": "Trade surplus",
+      "text": "Exports minus imports over a period. China's November surplus was US$117.54bn: exports of US$429.73bn less imports of US$312.19bn. A surplus can shrink even when exports boom, if imports grow faster."
+    },
+    {
+      "term": "Value versus volume (trade)",
+      "text": "Trade values are prices times quantities. A jump in oil import value, such as the 74.7% rise reported in Chinese coverage, can come from higher prices or restocking, while the volume for 11 months was down 13.7%. Always ask which one moved."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-09-q1",
+      "type": "mc",
+      "q": "What did the RBA decide on Tuesday 8 December, according to coverage?",
+      "options": [
+        "Raised the cash rate to 5.10% in a split vote",
+        "Cut the cash rate to 4.60%",
+        "Held at 4.85% in a unanimous vote",
+        "Held at 4.85% in a 6-3 vote"
+      ],
+      "answer": 2,
+      "explain": "Several outlets reported a unanimous hold at 4.85%, the first pause since August after five rises this year. The 6-3 split was the November decision.",
+      "from": "Wednesday · Regulation",
+      "topic": "regulation"
+    },
+    {
+      "id": "2026-12-09-q2",
+      "type": "mc",
+      "q": "China's November exports rose 30.2% and imports 41.8%. Why was the monthly trade surplus below forecast?",
+      "options": [
+        "Exports fell short of the previous month",
+        "Imports grew faster than exports",
+        "Customs changed how it counts trade",
+        "The yuan fell sharply"
+      ],
+      "answer": 1,
+      "explain": "Imports rose faster than exports, narrowing the surplus to US$117.54bn against about US$122bn expected, even though exports were strong.",
+      "from": "Wednesday · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-09-q3",
+      "type": "mc",
+      "q": "What does the Fed's 'dot plot' show?",
+      "options": [
+        "Each country's central bank rate side by side",
+        "Where each Fed official expects the policy rate to be in future years",
+        "The share price of banks on decision day",
+        "How many people voted against the chair"
+      ],
+      "answer": 1,
+      "explain": "The dot plot is published with the decision and shows each official's rate expectation for the end of each year. The median dot for 2027 is the watched number.",
+      "from": "Wednesday · Global",
+      "topic": "global"
+    },
+    {
+      "id": "2026-12-09-q4",
+      "type": "mc",
+      "q": "Which path matches Citi's Fed call as reported on 2 December?",
+      "options": [
+        "Hikes in December and January 2027, then cuts in June, September and November",
+        "Hold in December, hike in January, cuts from March",
+        "Hike in December only, no cuts in 2027",
+        "Two hikes in January and February 2027"
+      ],
+      "answer": 0,
+      "explain": "Reuters-based coverage said Citi added a January 2027 hike to the December rise and expects cuts in June, September and November 2027.",
+      "from": "Wednesday · Citi",
+      "topic": "citi"
+    },
+    {
+      "id": "2026-12-09-q5",
+      "type": "written",
+      "q": "The RBA held at 4.85% but Governor Bullock said the job is not done and she is unsure the rate is restrictive enough. In 100 to 150 words, explain why a central bank might hold while keeping the option to hike, and name one effect on a bank's customers and one on the Australian dollar.",
+      "topic": "regulation"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十一月，中国的"
+      },
+      {
+        "t": "外贸",
+        "py": "wàimào"
+      },
+      {
+        "t": "增长",
+        "py": "zēngzhǎng"
+      },
+      {
+        "t": "了很多。"
+      },
+      {
+        "t": "出口",
+        "py": "chūkǒu"
+      },
+      {
+        "t": "增长"
+      },
+      {
+        "t": "了百分之三十，"
+      },
+      {
+        "t": "进口",
+        "py": "jìnkǒu"
+      },
+      {
+        "t": "增长"
+      },
+      {
+        "t": "了更多。"
+      }
+    ],
+    "english": "In November China's foreign trade grew a lot. Exports grew by 30 per cent, and imports grew by even more.",
+    "original": {
+      "title": "21经济网: 海关总署发布！进出口增速，连续8个月双位数增长",
+      "url": "https://m.21jingji.com/article/20261208/herald/aeb4e443381e83e551c2671f1325a193.html"
+    },
+    "words": [
+      {
+        "hz": "外贸",
+        "py": "wàimào",
+        "en": "foreign trade"
+      },
+      {
+        "hz": "增长",
+        "py": "zēngzhǎng",
+        "en": "to grow; growth"
+      },
+      {
+        "hz": "出口",
+        "py": "chūkǒu",
+        "en": "to export; exports"
+      },
+      {
+        "hz": "进口",
+        "py": "jìnkǒu",
+        "en": "to import; imports"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "The ASX 200 closed Tuesday down 0.07% at about 9,135.8 with financials up about 0.6% after Monday's 1.6% fall (CommBank newsroom, search summary). The Australian dollar slipped to about 65.73 US cents, after touching a yearly low near 65.50 (FXStreet-based coverage; reports vary slightly). The RBA held at 4.85% in a unanimous vote, with the Governor saying the job is not done. China's November exports rose 30.2% and imports 41.8% in US dollar terms. I could not find Tuesday's Hang Seng or Wall Street closes, so none are given. The Fed decides at 2pm New York on Wednesday, which is Thursday morning in Sydney and Shanghai.",
+    "forWestpac": "A unanimous hold with a 'not done' message leaves Westpac's borrowers at the same rate for now but with the option of a hike open, while Westpac's own economists say the RBA is likely done. Banks recovered about 0.6% on the day, a small move after Monday's fall. The risk is overseas: a Fed rise tonight with a hawkish 2027 path could lift global funding costs and weigh on the Australian dollar further.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec, unanimous; Bullock says the job is not done (market-implied next move not found)",
+        "value": "4.85%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Tue 8 Dec close (CommBank newsroom, search summary); financials about +0.6%",
+        "value": "9,135.8",
+        "change": "-0.07%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "Tue 8 Dec; from 65.83 on Monday; yearly low near 65.50 (FXStreet-based coverage)",
+        "value": "about 0.6573"
+      },
+      {
+        "name": "US Fed hike odds, 9 Dec",
+        "sub": "CME FedWatch as of Monday, per CNBC; decision Wed 2pm New York (Thu 6am Sydney)",
+        "value": "94.9%"
+      },
+      {
+        "name": "China exports, November",
+        "sub": "Customs data 8 Dec, USD, year on year (Reuters-based coverage); October +35.2%",
+        "value": "+30.2%"
+      },
+      {
+        "name": "China imports, November",
+        "sub": "Customs data 8 Dec, USD; fastest since May 2021",
+        "value": "+41.8%"
+      },
+      {
+        "name": "China trade surplus, November",
+        "sub": "Customs data 8 Dec; poll about US$122bn; Jan-Nov record US$1.16tn",
+        "value": "US$117.54bn"
+      }
+    ]
+  }
+}
