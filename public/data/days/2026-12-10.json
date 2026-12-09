@@ -1,0 +1,1506 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T22:45:00Z",
+  "readMinutes": 14,
+  "fullMinutes": 79,
+  "top": [
+    {
+      "h": "The Fed raises rates a quarter point to 4.00%-4.25% in a unanimous vote and its median points to two more hikes in 2027; stocks swung but the S&P 500 closed flat",
+      "d": "Reuters and the Fed's implementation note report the 12-0 vote, the second hike of 2026, with a median 4.6% end-2027 rate, eight of 18 officials pencilling in a third hike and 2026 growth lifted to 2.9%. Chair Warsh said inflation has been too high and the dot plot will change next year (CNBC). For Australia the Fed's range is still below the RBA's 4.85%, but the gap is narrowing and the AUD was already near 65.7 US cents; I found no post-decision AUD level."
+    },
+    {
+      "h": "NAB's online banking was down for hours on Wednesday evening after a DDoS attack, while CommBank, Westpac and ANZ stayed up",
+      "d": "NAB said the attack knocked out internet banking and the app from about 4:45pm Sydney time and that it found no evidence of compromised data; the ABC reported two other major banks fended off attacks. No group has claimed it, and it follows cyber attacks on Woolworths and Australia Post."
+    },
+    {
+      "h": "China's November prices: CPI +0.6%, but producer prices +5.3% on the year and down 0.3% on the month; the next Australian test is the 17 December jobs report",
+      "d": "China's statistics bureau said factory-gate prices fell on the month for the first time since July as oil and metals eased. Australian unemployment was 4.9% in October, the highest since October 2021, and the ABS lists the November report for 17 December; I found no major Australian data released on Wednesday or Thursday."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "items": [
+        {
+          "h": "The Fed hikes to 4.00%-4.25% and points to two more in 2027: what it means for the AUD, the RBA and Westpac's borrowers",
+          "d": "The Fed raised rates a quarter point overnight and its projections point to roughly two more rises in 2027. The Fed's range is still well below the RBA's 4.85%, but the Australian dollar was already near 65.7 US cents before the decision and I could not find a post-decision AUD level. What is new since yesterday: the global rate path Westpac's economists were weighing has moved up, while their own call is that the RBA is done.",
+          "why": "Westpac's customers feel the RBA directly, but the AUD and the cost of the bank's offshore funding follow what the Fed does.",
+          "sources": [
+            {
+              "title": "Federal Reserve: Implementation Note issued 9 December 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            },
+            {
+              "title": "Westpac IQ: Australian dollar update, 7 December 2026",
+              "url": "https://www.westpaciq.com.au/markets/2026/12/australian_dollar_update_20261207"
+            },
+            {
+              "title": "Westpac: Have interest rates hit their peak? Westpac Economics thinks so",
+              "url": "https://www.westpac.com.au/news/money-matters/2026/11/have-interest-rates-hit-their-peak-westpac-economics-thinks-so/"
+            },
+            {
+              "title": "Westpac IQ: Luci's weekly note, 13 November 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/lucis-weekly-note-13-november-2026"
+            }
+          ],
+          "when": "Fed decision Wed 9 Dec New York time (Thu 10 Dec Sydney); Westpac view from 13 Nov",
+          "more": [
+            {
+              "h": "What changed overnight",
+              "p": "The Federal Reserve raised its target range for the federal funds rate by a quarter of a percentage point to 4% to 4.25%, its second rise of 2026, in a unanimous vote, according to Reuters and the Fed's own implementation note. Its median projection for the end of 2027 is 4.6%, which implies about two further quarter-point rises next year (the detail is in the Global section).\n\nFor Westpac the useful question is not 'what did the Fed do' but 'which of the bank's numbers does that touch'. Three things: the Australian dollar, the gap between US and Australian interest rates, and the cost of the money the bank borrows offshore."
+            },
+            {
+              "h": "Three channels to Westpac",
+              "p": "First, the dollar. Westpac IQ's weekly currency note on 7 December had the Australian dollar near 0.6570 US dollars and said still-high US yields, Fed officials stressing inflation risk and year-end rebalancing flows seemed to be holding it back. A Fed that signals more hikes tends to support the US dollar, which is a headwind for the AUD. I did not find a post-decision AUD price, so check a live feed before quoting one.\n\nSecond, the rate gap. The RBA's cash rate is 4.85% and the Fed's top of range is 4.25%, so Australia still pays more. The gap is narrowing from the US side, which removes one reason investors have held Australian dollars.\n\nThird, funding. Big banks borrow from offshore wholesale markets as well as from deposits, and global yields feed into that cost. A US ten-year yield near 4.95% (Reuters, as relayed in search summaries) keeps that cost high. That is general mechanism, not a Westpac disclosure."
+            },
+            {
+              "h": "Westpac's own call, and the other view",
+              "p": "Westpac's economists said on 13 November that weaker signals had hardened their view that the cash rate has peaked at 4.85%, expect unemployment to peak above 5%, and chief economist Luci Ellis said a December hike would be unlikely and undesirable (Westpac Money Matters). The RBA then held on 8 December. Unemployment was 4.9% in October, the highest since October 2021, per the ABS.\n\nThe tension for them is a weaker Australian dollar. A falling AUD makes imports dearer, which can keep inflation high even as spending slows, and that is the argument for a central bank not to relax. Westpac's view is that domestic weakness wins; the RBA Governor said on Tuesday the job is not done. Expect clients to ask which is right."
+            },
+            {
+              "h": "What to watch",
+              "p": "Verified dates: the ABS November labour force report on 17 December (the ABS lists it as the next release; dates can change), and the RBA's next meeting in February. US November inflation is due Thursday in New York, per Westpac IQ's note, and is the next test of whether the Fed's path is right. If the AUD falls sharply while Australian unemployment rises, the 'hold for longer' case gets harder to dismiss."
+            }
+          ],
+          "mention": "Ask: 'The Fed range is 4.25% and ours is 4.85%. How much of the AUD story is the gap, and how much is the dollar?'"
+        },
+        {
+          "h": "Westpac's AGM is on 16 December: questions closed today, final dividend is 77 cents paid on 21 December",
+          "d": "Westpac's annual general meeting is at 10am Sydney time on Wednesday 16 December at the Western Sydney Convention Centre. Shareholder questions were due by 5pm today, proxies are due on Monday, and the company has said it received shareholder-requisitioned resolutions for the meeting. The final dividend is 77 cents a share, paid on 21 December, with a reinvestment price of $36.56.",
+          "why": "The AGM is the one public moment each year when management answers shareholders on record, and it is a free source of material on the bank's priorities.",
+          "sources": [
+            {
+              "title": "Kalkine: Westpac to hold 2026 AGM at Western Sydney Convention Centre on 16 December",
+              "url": "https://kalkine.com.au/news/announcements/westpac-banking-corporation-to-hold-2026-agm-at-western-sydney-convention-centre-on-16-december"
+            },
+            {
+              "title": "Kalkine: Westpac receives shareholder-requisitioned resolutions for 2026 AGM",
+              "url": "https://kalkine.com.au/news/announcements/westpac-receives-shareholder-requisitioned-resolutions-for-2026-agm-on-16-december"
+            },
+            {
+              "title": "Kalkine: Westpac sets DRP price at $36.56 for December 2026 final dividend",
+              "url": "https://kalkine.com.au/news/announcements/westpac-banking-corporation-sets-drp-price-at-3656-for-december-2026-final-dividend-payment"
+            },
+            {
+              "title": "Westpac: 2026 Annual General Meeting page",
+              "url": "https://www.westpac.com.au/about-westpac/investor-centre/events-and-presentations/latest-agm"
+            },
+            {
+              "title": "Westpac media release, 2 November 2026: FY26 result",
+              "url": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/2-november/"
+            }
+          ],
+          "when": "AGM Wed 16 Dec, 10am Sydney; dividend paid 21 Dec",
+          "more": [
+            {
+              "h": "Background: what an AGM is for",
+              "p": "An annual general meeting is where shareholders vote on the directors, on the remuneration report and on any resolutions put to them, and where the chair and CEO take questions. Westpac issued its notice of meeting on 2 November, the same day as its full-year result. The dates reported in announcement summaries are: questions due by 5pm Sydney time on Wednesday 9 December, proxy and direct votes due by 10am on Monday 14 December, and the meeting at 10am on Wednesday 16 December.\n\nThe result it follows is $6.8bn statutory net profit for FY26, down 1% on FY25, and $7.0bn excluding notable items, flat on the year, according to Westpac's 2 November media release as summarised in search results. I could not open the full release."
+            },
+            {
+              "h": "The money: dividend and reinvestment",
+              "p": "Westpac's final ordinary dividend is 77 cents per share, payable on 21 December, according to announcement summaries. Shareholders who join the dividend reinvestment plan (DRP) receive new shares rather than cash, and the plan's issue price was set at $36.56. Separate distributions on Capital Notes 7 and 9 are due on 22 December, at $1.4179 per note each (TipRanks summaries of ASX notices).\n\nFor a graduate the lesson is how a bank turns profit into returns: earnings, then the board's decision on how much to pay out, then the capital left behind to support lending. Banks pay out a large share but must keep capital above regulatory minimums, which is why a profit that is flat leaves little room for faster dividend growth."
+            },
+            {
+              "h": "Requisitioned resolutions and what to listen for",
+              "p": "A requisitioned resolution is put forward by shareholders, not the board, and the board usually recommends a vote against. A Kalkine headline says Westpac received such resolutions for this meeting, but I could not open the notice of meeting, so I cannot tell you what they ask. The 2025 meeting also had two shareholder-requisitioned resolutions on climate and governance (a FilingReader summary from October 2025), so the topic is not new.\n\nWhat to listen for: how the chair and CEO describe the cost-of-living pressure on customers, the technology transformation program, and anything on cyber resilience, given this week's NAB outage. Westpac usually publishes a transcript afterwards, which is useful reading before your first team meeting."
+            }
+          ],
+          "mention": "Ask: 'Is anyone from our division going to the AGM, and will the transcript be shared on the intranet?'"
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "The Fed and the RBA are now pulling in different directions, and the AGM is the next time Westpac's leaders will explain their view in public.",
+        "actions": [
+          {
+            "id": "2026-12-10-westpac-1",
+            "kind": "work",
+            "title": "Write a half-page 'AUD, rate gap, funding' note on the Fed hike and test it on a colleague",
+            "steps": [
+              "Put three headings: the US dollar, the Fed-RBA rate gap (4.25% versus 4.85%), and funding costs.",
+              "Under each, write one fact with its source and date, from the Westpac IQ note of 7 December and the Fed's implementation note.",
+              "Mark what you could not verify (the post-decision AUD level) and fill it from a live feed before you send it.",
+              "Ask someone in economics or markets for one correction."
+            ],
+            "when": "By Friday, before the AGM"
+          },
+          {
+            "id": "2026-12-10-westpac-2",
+            "kind": "personal",
+            "title": "Check how an AUD at about 65 US cents changes your Shanghai budget",
+            "steps": [
+              "Look at your bank app's AUD to CNY rate today and write it down next to the date.",
+              "List your three biggest monthly costs in yuan and what they cost in AUD at today's rate.",
+              "Work out what a 3% weaker AUD would add per month, and whether you would cut spending or accept it.",
+              "This is general education about everyday money, not product advice."
+            ],
+            "area": "everyday",
+            "when": "This weekend"
+          }
+        ],
+        "pitch": {
+          "answer": "I should prepare a one-page note each time the Fed or RBA moves, showing how it reaches the AUD, the rate gap and funding costs, so I can brief clients accurately from day one.",
+          "reasons": [
+            {
+              "point": "The Fed has moved and signalled more",
+              "evidence": "The Fed raised to 4.00%-4.25% in a unanimous vote and the median projection for end-2027 is 4.6%, per Reuters and the Fed's materials."
+            },
+            {
+              "point": "Australia and the US are converging",
+              "evidence": "The RBA's cash rate is 4.85% against the Fed's top of 4.25%, and Westpac IQ had the AUD near 0.6570 on 7 December with high US yields holding it back."
+            },
+            {
+              "point": "Westpac has taken a public view",
+              "evidence": "Westpac's economists say the cash rate has peaked and expect unemployment to peak above 5%, while ABS October unemployment was 4.9%, the highest since October 2021."
+            }
+          ],
+          "whyBank": "Clients ask the bank to explain currency and rate moves, and a consistent, sourced explanation builds trust and cuts the time senior bankers spend on basic questions.",
+          "risk": "A note can be overtaken by data within a day, for example Thursday's US inflation figure; the response is to date-stamp it and list what would change the view.",
+          "ask": "Can I draft the note for the next RBA or Fed meeting and have one person in economics review it?"
+        }
+      },
+      "minutes": 9
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "items": [
+        {
+          "h": "NAB's online banking was knocked out for hours by a DDoS attack on Wednesday evening; CommBank, Westpac and ANZ stayed up, and NAB says no data was compromised",
+          "d": "NAB said a distributed denial-of-service attack took its internet banking and app offline from about 4:45pm Sydney time, and services were restored later that evening. NAB said it found no evidence customer accounts or data were compromised, and the ABC reported two other major banks fended off attacks. New today: no group has claimed it, and the attack follows the Woolworths and Australia Post incidents.",
+          "why": "Every bank, Westpac included, is judged on whether customers can reach their money, and a few hours offline is a front-page event.",
+          "sources": [
+            {
+              "title": "ABC News: Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            },
+            {
+              "title": "Canberra Times: Cyberattack halts big four bank's customers from access",
+              "url": "https://canberratimes.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers"
+            },
+            {
+              "title": "The Standard: NAB online services restored after cyber attack",
+              "url": "https://www.standard.net.au/story/9406427/nab-online-services-restored-after-cyber-attack/"
+            },
+            {
+              "title": "Reuters via WTBX: Australian online banking services disrupted; Westpac NZ fixes payments issue (headline only)",
+              "url": "https://wtbx.com/2026/12/09/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue/"
+            }
+          ],
+          "when": "Wed 9 Dec, from about 4:45pm Sydney time",
+          "more": [
+            {
+              "h": "What happened, and what is not known",
+              "p": "NAB's internet banking and mobile app stopped working for customers on Wednesday afternoon, from about 4:45pm Sydney time, and stayed down for several hours. NAB then said services had been restored. The ABC reported that NAB attributed the outage to a distributed denial-of-service (DDoS) attack, and NAB said this was not a hack to steal data and it had no evidence customer accounts or data were compromised.\n\nAccording to the ABC, two other major banks successfully fended off similar attacks. CommBank separately reported a brief NetBank access problem that it said was resolved, and there was no confirmation it was linked. Westpac's and ANZ's online services were reported as working. A Reuters headline also mentions that Westpac NZ fixed a payments issue; I could not read that article, so I cannot say whether it is connected. No group had claimed the attack in the coverage I found."
+            },
+            {
+              "h": "How a DDoS works",
+              "p": "A DDoS attack floods a website or app with so much junk traffic, usually from thousands of hijacked devices, that real customers cannot get through. It is a bit like thousands of people crowding a branch door so nobody can reach a teller. It does not usually break into accounts, which is why NAB's statement that data was not compromised is plausible, but it can still cause real harm: customers cannot pay bills, and the bank's call centres and branches take the overflow.\n\nBanks defend against it with traffic-filtering services that sit in front of their systems and absorb or block the flood, and with spare capacity. The skill is telling real customers from the flood quickly. That the ABC says two other banks held up suggests defences work when they are tested, although I cannot see how severe those attempts were."
+            },
+            {
+              "h": "Why it matters beyond NAB",
+              "p": "Coverage links this week's outage to cyber attacks on Woolworths, announced on 4 December, and Australia Post, so there is a pattern of incidents in a short window. Regulators have been watching: ASIC's September supervisory letter to banks, as summarised in search results, lists scams prevention among its 2026-27 focus areas (see Regulation).\n\nFor Westpac the lessons are practical: what its fallback is when a channel is down (branches, phone, card networks), how fast it tells customers, and whether it can prove resilience to the regulator. A graduate in wealth or business banking is likely to be asked by a client, 'Is my bank safe?'. A calm, accurate answer that separates 'outage' from 'breach' is valuable."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether NAB or any government agency identifies the source; whether a regulator comments on the outage; and whether other banks report similar attempts in the days ahead. Each is open at this point and I found no confirmed dates."
+            }
+          ],
+          "mention": "Ask: 'How do we explain the difference between an outage and a breach to a client who calls worried?'"
+        },
+        {
+          "h": "Background: NAB's plan to cut up to 2,500 jobs, with 1,500 by the end of 2026, shows how big banks are cutting costs while rates stay high",
+          "d": "Background from October: NAB said it would cut up to 2,500 roles, about 6% of its workforce, with up to 1,500 before the end of 2026 and about 1,000 in 2027. Coverage says a pre-tax charge of around $300m is expected and the Finance Sector Union said it was appalled. Why it matters today: NAB is dealing with a cyber outage in the middle of a restructure.",
+          "why": "Cost cutting by a rival tells you what the pressure on bank profits looks like, and what customers and staff may see at Westpac.",
+          "sources": [
+            {
+              "title": "The New Daily: NAB to slash 2,500 jobs, thousands of roles to go by Christmas",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/finance-news/2026/10/20/nab-to-slash-2500-jobs-thousands-of-roles-to-go-by-christmas"
+            },
+            {
+              "title": "Forbes Australia: NAB to cut 2,500 roles in restructure amid economic turbulence",
+              "url": "https://www.forbes.com.au/news/leadership/nab-cuts-2500-roles-restructure/"
+            },
+            {
+              "title": "Fintech Futures: NAB plans to cut 2,500 jobs in FY27",
+              "url": "https://www.fintechfutures.com/job-cuts-new-hires/nab-plans-to-cut-2500-jobs-in-fy27"
+            }
+          ],
+          "when": "Announced around 20 October 2026; background",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "Coverage from October says NAB plans to reduce its workforce by up to 2,500 roles, with up to 1,500 going before the end of 2026 and about 1,000 more in 2027, finishing around mid-2027. Reports put the cut at roughly 6% of a workforce of more than 41,000, falling mostly on corporate functions instead of customer-facing roles, with a pre-tax charge of around $300m in 2027. The Finance Sector Union said it was appalled and ready to fight, and said around 180 roles would move to NAB offices in Vietnam and India.\n\nI am reporting these figures as they appeared in the news coverage and have not seen NAB's own release."
+            },
+            {
+              "h": "Why banks cut costs when rates are high",
+              "p": "A bank's profit is roughly the gap between what it earns on loans and pays on deposits, minus what it costs to run. When rates stop rising, competition for borrowers makes it harder to widen the gap, so banks look at the other side of the equation: costs. Technology is the lever mentioned in coverage. A one-off charge now buys a lower cost base later.\n\nThis is the same logic behind the 'cost-to-income ratio', which measures how many cents it costs to earn each dollar of income. Every big four bank is trying to push it down. Westpac has its own multi-year transformation program, which it described in its FY26 result as investing for momentum (media release summary)."
+            },
+            {
+              "h": "What it means for a graduate",
+              "p": "Two practical points. First, the work that is being automated or offshored is mostly process-heavy and back-office; the roles that grow are the ones close to clients and risk. Second, the combination of cuts and a cyber outage is a reminder that cost savings must not cut resilience; regulators will ask exactly that question.\n\nA fair counterpoint: banks have announced job cuts in earlier cycles and then hired in other areas, so the net effect on headcount is often smaller than the headline. Treat the numbers as a direction, not a forecast."
+            }
+          ],
+          "mention": "Ask: 'Where do you think the growth roles will be in wealth and business banking over the next three years?'"
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "A cyber outage is a service problem first and a trust problem second, and the person who can explain the difference clearly to a client is useful on day one.",
+        "actions": [
+          {
+            "id": "2026-12-10-banks-1",
+            "kind": "work",
+            "title": "Draft a client-ready 'outage versus breach' explainer in five sentences",
+            "steps": [
+              "Write one sentence each on what a DDoS attack is, what NAB said (no evidence data was compromised), and what customers should do.",
+              "Add what a customer should do if they cannot reach online banking (phone, branch, card).",
+              "Cite the ABC article and the date, and flag that no group has claimed the attack.",
+              "Ask a client-facing colleague whether they would use it, and edit once."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-banks-2",
+            "kind": "personal",
+            "title": "Make your own banking outage plan in 15 minutes",
+            "steps": [
+              "Note the phone numbers and the app or card features you would use if your main bank app were down.",
+              "Check that you have a second way to pay in China (for example a card that works overseas or a payment app) and what it costs.",
+              "Keep a small emergency amount reachable outside your main app.",
+              "This is general education about everyday money, not product advice."
+            ],
+            "area": "everyday",
+            "when": "Tonight"
+          }
+        ],
+        "pitch": {
+          "answer": "We should give graduates a short, shared script for explaining outages and cyber incidents to clients, because trust is won or lost in the first call.",
+          "reasons": [
+            {
+              "point": "Outages are now in the news cycle",
+              "evidence": "NAB's internet banking and app were out for hours from about 4:45pm Sydney time on 9 December after a DDoS attack, per the ABC."
+            },
+            {
+              "point": "The facts are easy to confuse",
+              "evidence": "NAB said it was not a hack to steal data and found no evidence of compromised accounts, while two other major banks fended off attacks, and CommBank had a separate brief login problem."
+            },
+            {
+              "point": "Pressure on costs is real",
+              "evidence": "NAB plans up to 2,500 job cuts, including up to 1,500 by the end of 2026, per October coverage, so resilience and cost-cutting will be tested together."
+            }
+          ],
+          "whyBank": "Customers choose and keep a bank on trust, and regulators are asking about scams and resilience, so a consistent explanation protects the franchise.",
+          "risk": "A script can sound defensive or hide detail; the response is to use only confirmed facts, name what is unknown, and let the incident team own the technical message.",
+          "ask": "Can I draft a one-page 'what to say' guide for graduates and have it checked by someone in the incident or communications team?"
+        }
+      },
+      "minutes": 8
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "items": [
+        {
+          "h": "No major Australian data landed on Wednesday or Thursday that I could verify; the next test is the 17 December jobs report, after unemployment hit 4.9% in October",
+          "d": "The RBA held at 4.85% on Tuesday and the Fed has now hiked, but the next Australian data point is the ABS November labour force report on 17 December. October unemployment was 4.9%, the highest since October 2021, and youth unemployment was 11.3%. New today: the Fed hike makes that report more important for the AUD and for the RBA's February meeting.",
+          "why": "The jobs report is the number most likely to move the RBA's next decision, and therefore every Westpac mortgage customer.",
+          "sources": [
+            {
+              "title": "ABS: Labour Force, Australia, October 2026",
+              "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026"
+            },
+            {
+              "title": "ABS media release: Unemployment rate rises to 4.9%",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+            },
+            {
+              "title": "Westpac: Have interest rates hit their peak? Westpac Economics thinks so",
+              "url": "https://www.westpac.com.au/news/money-matters/2026/11/have-interest-rates-hit-their-peak-westpac-economics-thinks-so/"
+            },
+            {
+              "title": "Westpac IQ: Luci's weekly note, 13 November 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/lucis-weekly-note-13-november-2026"
+            }
+          ],
+          "when": "ABS release 17 Dec (per ABS calendar listing; dates can change)",
+          "more": [
+            {
+              "h": "What I could and could not find",
+              "p": "You asked about Australian data released on Wednesday or Thursday. I searched for it and found no major ABS or RBA release dated 9 or 10 December that I could verify, so I am not going to invent one. The November labour force report is not out yet. Search results from the ABS release calendar list it for 17 December 2026, with December data due on 21 January 2027, and note that the ABS is changing some table formats and timing, so check the calendar before relying on the date.\n\nThat makes this a preview. The ABS's October release, published on 19 November, is the latest hard number."
+            },
+            {
+              "h": "The numbers so far",
+              "p": "According to the ABS release summaries, the seasonally adjusted unemployment rate rose 0.1 percentage points to 4.9% in October, the highest since October 2021. The male rate rose 0.1 points to 5.0%, the female rate to 4.7%, and youth unemployment to 11.3%. A separate listing for September described the trend rate as 4.6%, which is a different, smoothed measure; do not compare trend and seasonally adjusted numbers directly.\n\nWestpac's economists expect the rate to peak above 5%, and Westpac's chief economist said on 13 November a December hike would be unlikely and undesirable. A reading of 5.0% or more on 17 December would be a clean confirmation of their case; a fall back toward 4.7% would support the RBA Governor's line that the job is not done."
+            },
+            {
+              "h": "Why a Fed hike raises the stakes",
+              "p": "The Fed's decision lifts US rates toward the RBA's, and the Fed's projections point to more in 2027. If Australian unemployment keeps rising while US rates climb, the case for the RBA to cut before the US does strengthens, but the weaker AUD that would follow can push inflation up, which argues against cutting. That trade-off is the central bank's problem for 2027.\n\nA useful habit: treat the labour force report as a binary test for each side. For the 'done hiking' side the test is unemployment at or above 5.0%. For the 'job not done' side it is a rate below 4.9% with solid hours worked. Write your prediction down before the release and score it afterwards."
+            }
+          ],
+          "mention": "Ask: 'What would the number have to be on the 17th for your view of the February RBA meeting to change?'"
+        },
+        {
+          "h": "Background: ASIC's September supervisory letter to banks puts scams, offset accounts and AI at the centre, and this week's cyber outage makes it more relevant",
+          "d": "Background: ASIC's 30 September 2026 supervisory letter to banks, as summarised in search results, sets its focus areas for 2026-27, including scams prevention and offset account practices, and an October regulatory update says ASIC will also review banks' use of AI. The NAB outage this week is a different risk, but the same regulators will ask the same question: can the bank show its controls work?",
+          "why": "Banks that can show regulators evidence, not just policy, spend less time in remediation and more time on clients.",
+          "sources": [
+            {
+              "title": "ASIC: Supervisory letter to banks, published 30 September 2026 (PDF)",
+              "url": "https://download.asic.gov.au/media/0tobhg1c/26-232mr-asic-supervisory-letter-banking-published-30-september-2026.pdf"
+            },
+            {
+              "title": "Allens: Financial services regulatory update, 13 October 2026",
+              "url": "https://www.allens.com.au/insights-news/insights/2026/10/financial-services-regulatory-update-13-october/"
+            }
+          ],
+          "when": "ASIC letter 30 Sep; Allens update 13 Oct; background",
+          "more": [
+            {
+              "h": "What the letter covers",
+              "p": "A supervisory letter is a regulator's way of telling an industry what it will look at, in plain terms and ahead of time. Search summaries say ASIC's letter to banks published on 30 September 2026 lists scams prevention and offset-account practices among its priorities, and the Allens update of 13 October adds that ASIC's 2026-27 priorities include a review of banks' use of AI. I have not read the letter itself, only those summaries.\n\nThe regulator does not need a new law to act on these: it can ask for information, run reviews and, if it finds poor outcomes for customers, take enforcement action."
+            },
+            {
+              "h": "Why these three topics",
+              "p": "Scams: customers lose money to fraudsters and the bank's detection and friction (delays, warnings) are what stop it. Offset accounts: a feature that cuts mortgage interest by netting a savings balance against the loan, where ASIC can ask whether customers are told and treated fairly. AI: banks are starting to use it in service and decisions, and regulators want to see governance, testing and who is accountable.\n\nThe common thread is that a bank must evidence outcomes for customers, not just describe procedures."
+            },
+            {
+              "h": "Where the NAB outage fits",
+              "p": "The DDoS attack is an operational-resilience event, not a scam, but the question a regulator asks is similar: what controls did you have, how fast did you recover, and did you tell customers clearly? APRA, not ASIC, sets the prudential rules on operational risk (the standard is CPS 230), and ASIC cares about what customers are told. No regulator had commented in the coverage I found, so do not assume an investigation.\n\nAlso on the horizon, per the Allens update, APRA proposed tougher investment governance standards for super trustees with submissions due 3 February 2027, which is an example of a rule being drafted openly with a date you can check."
+            }
+          ]
+        },
+        {
+          "h": "Background: Treasury's July 2026 'statements of expectations' ask APRA and ASIC to weigh growth as well as safety, which shapes how banks are supervised",
+          "d": "Background: On 16 July 2026 the government released new Statements of Expectations for APRA and ASIC asking them to focus more on growth, and the Australian Banking Association welcomed the move. Earlier, on 29 June, APRA began consulting on changes to credit risk capital settings aimed at supporting lending while keeping capital strong.",
+          "why": "How the regulators balance growth against safety sets how much capital banks like Westpac must hold, and so how much they can lend.",
+          "sources": [
+            {
+              "title": "Treasury ministers: New Statements of Expectations for APRA and ASIC, focus more on growth",
+              "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-statements-expectations-apra-and-asic-focus-more"
+            },
+            {
+              "title": "Allens: Financial services regulatory update, 13 October 2026",
+              "url": "https://www.allens.com.au/insights-news/insights/2026/10/financial-services-regulatory-update-13-october/"
+            }
+          ],
+          "when": "Statements 16 Jul 2026; APRA consultation began 29 Jun; background",
+          "more": [
+            {
+              "h": "What a Statement of Expectations is",
+              "p": "A Statement of Expectations is a letter from the responsible minister to a regulator setting out what the government wants it to prioritise. It is not law, but regulators respond with a statement of intent and report against it. Search summaries of the 16 July release say the new statements ask APRA and ASIC to weigh growth and productivity more, and the Australian Banking Association welcomed them.\n\nI have not read the statements, so treat the detail as secondhand."
+            },
+            {
+              "h": "From letter to capital rules",
+              "p": "A regulator's tone shows up in numbers. APRA's June consultation proposed changes to credit risk capital, the buffer banks must hold against loan losses, intended to support lending while keeping the system sound, according to an APRA media release summary. Lower required capital means a bank can lend more per dollar of equity, which lifts return on equity but reduces the cushion.\n\nThe risk to watch is the one a Westpac credit officer would name: capital is the cushion for a downturn, and unemployment is rising."
+            },
+            {
+              "h": "Different views",
+              "p": "Banks and business groups argue lighter-touch rules free up credit for housing and small business. Critics argue the 2008-style lesson is that cushions are cheapest to build before they are needed. Neither side is simply right; the policy choice is a trade-off. For a graduate, the habit to build is asking of any rule change: who gains lending capacity, and who bears the risk if a downturn comes?"
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "The 17 December jobs number decides how credible 'done hiking' looks, so make a written prediction now and score it afterwards.",
+        "actions": [
+          {
+            "id": "2026-12-10-regulation-1",
+            "kind": "work",
+            "title": "Write a dated prediction for the 17 December unemployment rate and score it afterwards",
+            "steps": [
+              "Write your call for the November unemployment rate (for example 4.9% or 5.0%) and two reasons, using the ABS October figure of 4.9%.",
+              "State what a 5.0% or higher reading would mean for the February RBA meeting, and what 4.7% would mean.",
+              "Send it to a colleague before the release so it is time-stamped.",
+              "After 17 December, record the actual number and what you got wrong."
+            ],
+            "when": "Before 17 December"
+          },
+          {
+            "id": "2026-12-10-regulation-2",
+            "kind": "work",
+            "title": "Read ASIC's supervisory letter to banks and list three questions it raises for your division",
+            "steps": [
+              "Open the ASIC letter of 30 September 2026 and highlight the scams, offset account and AI sections.",
+              "For each, write one question a client or manager might ask you.",
+              "Bring the shortest of the three to a team meeting."
+            ],
+            "when": "Next week"
+          }
+        ],
+        "pitch": {
+          "answer": "I should make a written, scored prediction for each major Australian data release, starting with the 17 December jobs report, to build the habit of forecasting before the numbers arrive.",
+          "reasons": [
+            {
+              "point": "The data is a decision point",
+              "evidence": "October unemployment was 4.9%, the highest since October 2021, and the ABS lists the November report for 17 December, ahead of the RBA's February meeting."
+            },
+            {
+              "point": "Westpac has a stated view to test",
+              "evidence": "Westpac's economists expect unemployment to peak above 5% and said a December hike would be unlikely and undesirable."
+            },
+            {
+              "point": "Regulators are telling banks what they will test",
+              "evidence": "ASIC's 30 September supervisory letter lists scams and offset accounts as priorities and a review of AI use is planned, per an Allens update."
+            }
+          ],
+          "whyBank": "A graduate who forecasts and scores their own calls learns faster and can give clients calibrated, honest views on rates.",
+          "risk": "Predictions can look foolish when wrong; the response is that the scoring sheet is private and the point is the reasoning, not the call.",
+          "ask": "Can I share my prediction and score with my buddy or a team economist, and get ten minutes of feedback after the release?"
+        }
+      },
+      "minutes": 9
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "items": [
+        {
+          "h": "Background: the government will extend the super performance test to more products, with a new benchmark from the 2028-29 test, after 12 products failed in 2026",
+          "d": "Background: A Treasury document dated November 2026 says the annual super performance test will be extended to externally directed accumulation products, with a new benchmark available for the 2028-29 test. APRA's 2026 results had 12 of 547 products fail, mostly on investment performance and mostly platform products. What is new relative to earlier briefs: the government has confirmed it is going ahead, not just consulting.",
+          "why": "Super is the long-term savings account of nearly every client Westpac Wealth will meet, and test results decide which products survive.",
+          "sources": [
+            {
+              "title": "Treasury: Strengthening the Annual Superannuation Performance Test",
+              "url": "https://treasury.gov.au/publications/p2026-823578"
+            },
+            {
+              "title": "APRA: 2026 annual superannuation performance test results and product insights",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-releases-2026-superannuation-performance-test-and-product-insights"
+            },
+            {
+              "title": "APRA: 2026 comprehensive product performance package, key insights slide pack (PDF)",
+              "url": "https://www.apra.gov.au/system/files/2026-08/2026%20CPPP%20key%20insights%20slide%20pack.pdf"
+            },
+            {
+              "title": "MinterEllison: Proposed changes to the superannuation performance test",
+              "url": "https://www.minterellison.com/insights/2026/05/proposed-changes-to-the-superannuation-performance-test"
+            }
+          ],
+          "when": "Treasury document Nov 2026; APRA results late Aug 2026; background",
+          "more": [
+            {
+              "h": "How the test works",
+              "p": "Each year APRA compares super products' returns, net of fees and taxes, against a benchmark built from a mix of asset classes, over a period of years. A product that falls too far behind fails, must tell its members, and may be closed to new members if it fails twice. It is meant to protect savers from products that cost a lot and deliver little.\n\nAPRA's 2026 results, per its release and slide pack as summarised in search results, assessed 547 products covering about 61% of APRA-regulated super member benefits. Twelve did not pass, largely because of poorer investment performance, and failures remain mostly in platform products. All 356 non-platform trustee-directed products passed, and one of 50 MySuper products failed for the first time."
+            },
+            {
+              "h": "What the November document changes",
+              "p": "Treasury's November document, per search summaries, says the test will be extended to externally directed accumulation products, meaning products where an adviser or platform, not the trustee, picks the investments, focusing on diversified products with some exclusions. Earlier reporting estimated this could capture up to 7,500 additional products across 37 entities. It adds a new benchmark intended for use in the 2028-29 test and says the government is weighing options to move results from August to September.\n\nThe Actuaries Institute backed extending the test in principle, while the Financial Services Council was more cautious about covering advised products, arguing that a test on investment performance and fees is not straightforward where members get professional advice."
+            },
+            {
+              "h": "Why it matters for Westpac Wealth",
+              "p": "A bank with a wealth arm and an advice network will have clients in these products. If more advised products face a public pass or fail, advisers will have to explain not only the fees but the product's performance against the benchmark. That favours simple, low-cost, clearly benchmarked options and adds pressure on platform pricing.\n\nWhat to watch: the actual draft legislation and any consultation timeline, which I did not find. Until then treat the November document as direction, not law."
+            }
+          ],
+          "mention": "Ask: 'How would an advised client in a platform product react if it showed up on a performance-test list?'"
+        },
+        {
+          "h": "Background: after Shield and First Guardian, the government is proposing ASIC power to order super trustees to remediate and an ATO block on rollovers to new SMSFs under investigation",
+          "d": "Background: Treasury's August 2026 response to the Shield and First Guardian collapses proposes letting ASIC order super trustees to start remediation when an investment option fails, and letting the ATO block rollovers into new SMSFs where fraud or misconduct is under investigation. Coverage notes a plan to require reporting of high-risk switching was dropped in favour of ASIC-ATO data sharing, and the advice industry warned a levy would make advice dearer.",
+          "why": "Advice and super rules are changing in ways that determine what a graduate in Westpac Wealth can sell, say and document.",
+          "sources": [
+            {
+              "title": "Allens: Treasury unveils measured policy responses to Shield and First Guardian collapses",
+              "url": "https://www.allens.com.au/insights-news/insights/2026/08/treasury-unveils-measured-policy-responses-to-shield-and-first-guardian-collapses/"
+            },
+            {
+              "title": "Treasury: fact sheet (August 2026, PDF)",
+              "url": "https://treasury.gov.au/sites/default/files/2026-08/p2026-797028-npc-fact-sheet.pdf"
+            },
+            {
+              "title": "The Nightly: Super shake-up, full-loss payouts and easier advice planned",
+              "url": "https://thenightly.com.au/business/super-shake-up-full-loss-payouts-and-easier-advice-planned-for-millions-of-members-c-22748582"
+            },
+            {
+              "title": "ASIC: Financial advice update, September 2026",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/financial-advice-update-september-2026/"
+            }
+          ],
+          "when": "Treasury package Aug 2026; ASIC advice update Sep 2026; background",
+          "more": [
+            {
+              "h": "What went wrong, in one paragraph",
+              "p": "Shield and First Guardian were investment products that collapsed, with members' super money tied up in them. The policy question became how money moved from ordinary super funds into those products, who advised the switch, and who pays when it fails. The advice collapses also feature in other coverage as the basis of ASIC's enforcement work (see earlier briefs). I have not seen a December update on the policy itself, so this is background.\n\nThe Allens summary describes the government's response as measured, meaning targeted fixes rather than a rewrite of the system."
+            },
+            {
+              "h": "What is proposed",
+              "p": "From the Allens and Treasury fact sheet summaries: ASIC would be able to order trustees to begin remediation when an investment option fails; the ATO could block rollovers into new self-managed super funds where it is investigating fraud or misconduct, and would collect more information on advisers; a plan requiring trustees to report high-risk switching was replaced by stronger ASIC-ATO data sharing. The Nightly adds that Assistant Treasurer Daniel Mulino announced a package of super and advice reforms, and that the Financial Advice Association warned a levy would raise the cost of advice.\n\nSeparately, ASIC's September advice update covers licensee requirements including a professional indemnity insurance threshold."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Consumer groups argue that the faster the regulator can order remediation, the less harm. The advice industry argues levies and tighter rules push cost onto advisers and, ultimately, clients, which can leave more people unadvised. The Financial Services Council has also raised a 'new class of adviser' idea so funds and insurers could give basic advice, which would change who competes with a bank's advisers.\n\nI did not find final legislation or dates. Watch Treasury's consultation page for the exposure draft, and ASIC's next advice update."
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Super rules are tightening around fees, performance and advice, so know your own fund's numbers before you try to explain anyone else's.",
+        "actions": [
+          {
+            "id": "2026-12-10-wealth-1",
+            "kind": "personal",
+            "title": "Look up your own super fund's performance-test result and fees",
+            "steps": [
+              "Log in or find your latest annual statement and write down your investment option, its fee and its 5-year return.",
+              "Search APRA's 2026 performance test list for your fund and note whether it passed.",
+              "Write one sentence on whether you understand why your option is cash-like, balanced or growth.",
+              "This is general education, not product advice."
+            ],
+            "area": "super",
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-wealth-2",
+            "kind": "work",
+            "title": "Write a one-page 'what the performance test means for a client' note",
+            "steps": [
+              "Summarise how the test works in three bullets and cite APRA's 2026 results (547 products, 12 failed).",
+              "Add one bullet on the proposed extension to externally directed products and the 2028-29 benchmark.",
+              "Show it to a colleague in wealth and ask what a client would ask next."
+            ],
+            "when": "Next week"
+          }
+        ],
+        "pitch": {
+          "answer": "I should learn the performance test well enough to explain it to a client in two minutes, because it is about to cover more of the products an adviser might recommend.",
+          "reasons": [
+            {
+              "point": "The test is expanding",
+              "evidence": "Treasury's November document says it will extend to externally directed accumulation products, with a new benchmark for the 2028-29 test."
+            },
+            {
+              "point": "Failures are real",
+              "evidence": "APRA's 2026 results had 12 of 547 products fail, mostly platform products, and one of 50 MySuper products fail for the first time."
+            },
+            {
+              "point": "The advice rules are shifting",
+              "evidence": "The government proposes ASIC powers to order remediation and an ATO block on rollovers to new SMSFs under investigation, per Treasury's fact sheet."
+            }
+          ],
+          "whyBank": "Wealth clients trust a bank that can explain super outcomes and fees plainly, and the rules are moving towards more disclosure and comparison.",
+          "risk": "The extension could be delayed or changed, and a note might date; the response is to date it and mark what is a proposal versus law.",
+          "ask": "Could I join one client-facing wealth meeting as an observer to hear how the test comes up in practice?"
+        }
+      },
+      "minutes": 7
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "items": [
+        {
+          "h": "NAB's outage is a small business problem too: what a few hours without online banking means for payroll, suppliers and customers",
+          "d": "When internet banking and apps went down for hours at NAB, business customers could not check balances, approve payments or pay suppliers. NAB said no data was compromised, and the outage came days after cyber attacks on Woolworths and Australia Post. The new angle today is the business-banking one: a continuity checklist for a small business client.",
+          "why": "A business banker earns trust by helping clients plan for the day the bank's system is down, not just the day it works.",
+          "sources": [
+            {
+              "title": "ABC News: Cyber attack behind NAB online banking outage",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            },
+            {
+              "title": "Canberra Times: Cyberattack halts big four bank's customers from access",
+              "url": "https://canberratimes.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers"
+            },
+            {
+              "title": "RBA Bulletin (November 2026): Recent developments in small business economic and financial conditions",
+              "url": "https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+            }
+          ],
+          "when": "Wed 9 Dec; checklist is general teaching context",
+          "more": [
+            {
+              "h": "What a bank outage costs a business",
+              "p": "According to coverage, NAB's online banking and app were unavailable for several hours from about 4:45pm Sydney time on Wednesday. For a business, that window matters if it falls on a pay run, a supplier cut-off or a day when customers pay by transfer. A few hours is rarely fatal, but December is a heavy month for payments, and many small businesses have all their banking on one provider and one app.\n\nThis is general teaching context, not reporting on how many businesses were affected, which I did not find."
+            },
+            {
+              "h": "The continuity checklist",
+              "p": "Five questions a banker can ask a client: Do you have a second account at a different bank for emergencies? Who has authority to approve payments and are two people set up, not one? Do you know the bank's business phone line and out-of-hours number? Can you accept card payments if your online banking is down, and does your payment terminal rely on the same bank? How much cash buffer would you need to cover a week without access to a main account?\n\nNone of this needs technology; it needs a plan written on a page. The RBA's November Bulletin notes that small business conditions are under strain, as covered in earlier briefs, which makes a continuity plan more urgent as buffers thin."
+            },
+            {
+              "h": "Different views",
+              "p": "Some will say a few hours' outage is overblown, and banks have strong uptime. That is fair: services were restored the same evening and the other big banks were reported working. The counter is that attacks are repeated and unpredictable, and the cost of preparing is low. A banker who raises it unprompted looks like an adviser, not a seller.\n\nWhat to watch: whether the banks or the Australian Banking Association say anything about shared defences, which I did not find."
+            }
+          ]
+        },
+        {
+          "h": "China's factory-gate prices are still up 5.3% on a year ago: what that means for Australian importers and retailers buying Chinese goods",
+          "d": "China's producer price index (PPI), the price of goods leaving factories, was 5.3% higher in November than a year earlier, though it fell 0.3% on the month, the first monthly fall since July, as oil and metals eased. For an Australian importer, factory prices matter more than China's consumer prices. What is new: the monthly fall is the first sign in months that input costs have stopped rising.",
+          "why": "A business client who imports from China will ask a banker whether supplier prices and the AUD are going up or down.",
+          "sources": [
+            {
+              "title": "Xinhua: China's PPI rises 5.3 pct in November",
+              "url": "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html"
+            },
+            {
+              "title": "MLQ.ai: China's consumer and producer inflation cool in November as energy-price surge fades",
+              "url": "https://mlq.ai/news/chinas-consumer-and-producer-inflation-cool-in-november-as-energy-price-surge-fades/"
+            },
+            {
+              "title": "Xinhua (Chinese): 11月份我国CPI同比上涨0.6%",
+              "url": "https://www.news.cn/fortune/20261209/1bda01b7a9cf43e7aef87a9882e298c7/c.html"
+            }
+          ],
+          "when": "NBS release Wed 9 Dec 2026",
+          "more": [
+            {
+              "h": "The numbers, and the base",
+              "p": "The National Bureau of Statistics said producer prices rose 5.3% year on year in November, down from 5.7% in October, and fell 0.3% from October, after a 0.7% monthly rise the month before, according to Xinhua and Chinese-language reports. It attributed the monthly fall to lower international oil and non-ferrous metal prices. Consumer prices rose 0.6% on the year and fell 0.2% on the month.\n\nA caution about the annual figure: it is high partly because it is measured against a low base a year earlier, when Chinese factory prices were falling about 2.2% (a different, earlier NBS release). A high year-on-year number can coexist with a falling monthly number."
+            },
+            {
+              "h": "How it reaches an Australian importer",
+              "p": "Factory-gate prices are what a Chinese manufacturer receives. An importer pays that price in US dollars or yuan plus freight and margin, then converts to Australian dollars. So the cost depends on three things: China's factory prices, the currency of the contract, and the AUD. With the AUD near 65.7 US cents before the Fed decision, a US-dollar invoice costs more in Australian dollars than a year ago for the same US dollar price.\n\nThe first monthly fall in factory prices since July is mildly good news for importers, but it does not undo a 5.3% year-on-year rise already in last year's contracts."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Capital Economics, as reported in search summaries, expects Chinese producer prices to return to deflation during 2027 and consumer inflation to average about 0.6%, which would help importers. Others point out that consumer-goods prices have been falling year on year for many months, a sign of weak demand, and that weakness can produce discounting that benefits buyers.\n\nFor the client conversation: ask whether they invoice in US dollars, whether they hedge, and when they next reprice. The next China price data is due in January; I did not verify the date."
+            }
+          ],
+          "mention": "Ask: 'Do many of our importer clients hedge, or do they just absorb the move?'"
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "A business banker earns trust by asking the continuity and currency questions before the client has a problem.",
+        "actions": [
+          {
+            "id": "2026-12-10-business-1",
+            "kind": "work",
+            "title": "Turn the five-question continuity checklist into a one-page client conversation guide",
+            "steps": [
+              "Write the five questions (second bank, two approvers, phone numbers, card acceptance, cash buffer) with one-line reasons.",
+              "Add the NAB outage as an example, citing the ABC article.",
+              "Ask a business banker which question clients find hardest to answer and adjust."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-business-2",
+            "kind": "work",
+            "title": "Build a three-row table: importer cost in AUD at three AUD levels",
+            "steps": [
+              "Take a US$10,000 import invoice and compute the AUD cost at 0.65, 0.67 and 0.70 (check each result).",
+              "Add one line on China's PPI (+5.3% on the year, -0.3% on the month) and what it implies for the next price list.",
+              "Use it to practise explaining hedging in plain words to a non-specialist."
+            ],
+            "when": "Next week"
+          }
+        ],
+        "pitch": {
+          "answer": "I should prepare two simple client tools, a continuity checklist and a currency cost table, so small business conversations start with useful questions.",
+          "reasons": [
+            {
+              "point": "Outages are happening",
+              "evidence": "NAB's internet banking and app were down for hours from about 4:45pm on 9 December after a DDoS attack, per the ABC."
+            },
+            {
+              "point": "Small businesses are under strain",
+              "evidence": "The RBA's November Bulletin and earlier coverage describe weakening small business conditions and rising stress."
+            },
+            {
+              "point": "Input costs are moving",
+              "evidence": "China's PPI was +5.3% on the year but -0.3% on the month in November, and the AUD was near 65.7 US cents before the Fed decision."
+            }
+          ],
+          "whyBank": "Business customers stay with a bank that helps them avoid problems, and a proactive conversation is cheaper than a distressed one.",
+          "risk": "A checklist can feel like homework for a busy owner; the response is to keep it to five questions and ask them in conversation.",
+          "ask": "Can I sit in on two business banking client calls and test the checklist with the banker afterwards?"
+        }
+      },
+      "minutes": 7
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "items": [
+        {
+          "h": "China's November prices: consumer inflation 0.6%, factory-gate prices +5.3% on the year but down 0.3% on the month, as oil and metals eased",
+          "d": "China's statistics bureau said consumer prices rose 0.6% from a year earlier in November (down 0.2% on the month), with core inflation at 0.8%. Producer prices rose 5.3% on the year, easing from 5.7%, and fell 0.3% on the month after a 0.7% rise in October. What is new since yesterday's trade data: the price side shows an economy where factory costs are high, but households are not facing much inflation.",
+          "why": "For Australia, China's prices tell you whether the resource-heavy boom is feeding inflation or fading, and what pricing power exporters have.",
+          "sources": [
+            {
+              "title": "Xinhua (Chinese): 11月份我国CPI同比上涨0.6%",
+              "url": "https://www.news.cn/fortune/20261209/1bda01b7a9cf43e7aef87a9882e298c7/c.html"
+            },
+            {
+              "title": "Xinhua: China's PPI rises 5.3 pct in November",
+              "url": "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html"
+            },
+            {
+              "title": "Sina Finance: 国家统计局 11月份CPI温和上涨 PPI涨幅有所回落",
+              "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcnwnw2486803.shtml"
+            },
+            {
+              "title": "MLQ.ai: China's consumer and producer inflation cool in November",
+              "url": "https://mlq.ai/news/chinas-consumer-and-producer-inflation-cool-in-november-as-energy-price-surge-fades/"
+            }
+          ],
+          "when": "NBS release Wed 9 Dec 2026",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Chinese-language reports of the National Bureau of Statistics release say consumer prices (CPI) rose 0.6% year on year in November, 0.1 points less than October, and fell 0.2% month on month. Core CPI, which excludes food and energy, rose 0.8%, unchanged. Food prices fell 3.7% on the year, a bigger fall than in October, while service prices rose 1.0%. Producer prices (PPI) rose 5.3% on the year, 0.4 points less than October, and fell 0.3% on the month after rising 0.7% in October, with the bureau pointing to lower international crude oil and non-ferrous metal prices.\n\nEnglish coverage adds that this is the first monthly PPI fall since July, and that the consumer-goods part of PPI has been negative on the year for a long run of months, per MLQ.ai (one outlet's analysis)."
+            },
+            {
+              "h": "Reading the two together",
+              "p": "CPI measures what households pay in shops; PPI measures what factories charge. A PPI of +5.3% with CPI at +0.6% means producers are being squeezed or passing little on, which fits an economy with weak consumer demand and strong export and commodity-linked prices. In plain terms: costs at the factory gate are high largely because of energy and metals, while shoppers still face falling food prices.\n\nA caution on the year-on-year PPI: November 2025's PPI fell about 2.2% (an earlier NBS release), so part of 2026's high annual rate is a base effect, meaning comparison with an unusually low starting point."
+            },
+            {
+              "h": "What it means for Australia, the AUD and Westpac",
+              "p": "Lower oil and metals prices mean less support for commodity-linked prices, which matters for Australian exporters but eases input costs for importers (see Business). The AUD often trades with Chinese demand, but I found no AUD/CNY level for today, only an XE snapshot of about 4.68 yuan per Australian dollar on 21 October, which is stale.\n\nFor Westpac, weak consumer inflation in China is not a direct credit risk; the link is through exporters and the AUD. Capital Economics, via search summaries, expects Chinese producer prices to fall back into deflation in 2027, which would weigh on commodity prices and Australian export earnings."
+            },
+            {
+              "h": "What to watch",
+              "p": "China's Central Economic Work Conference, which usually sets next year's priorities in December (see the next story), and January's price data. Yesterday's trade release (exports +30.2%) and today's prices point in different directions on demand; the gap is the story."
+            }
+          ],
+          "mention": "Ask: 'Chinese factory prices are up while shop prices are flat. Which of our clients feels that first?'"
+        },
+        {
+          "h": "Background: China's December Central Economic Work Conference is the next policy signal; last year's set a looser tone for 2026, and analysts are forecasting 4.5% growth for 2027",
+          "d": "Background: the Central Economic Work Conference (CEWC) usually meets in December to set the next year's economic priorities. I found no confirmed 2026 date or outcome. Last December's meeting pledged a more proactive fiscal policy and moderately loose monetary policy and put domestic demand first, and forecasters such as Goldman Sachs see 2027 growth of 4.5%.",
+          "why": "China's growth target and stimulus shape Australian export demand and the AUD, which in turn reach Westpac's business customers.",
+          "sources": [
+            {
+              "title": "Caixin: China sets 2026 economic priorities with demand revival at the core",
+              "url": "https://www.caixinglobal.com/2025-12-12/china-sets-2026-economic-priorities-with-demand-revival-at-the-core-102392421.html"
+            },
+            {
+              "title": "Asia News Network: China to foster new growth drivers in 2027",
+              "url": "https://asianews.network/china-to-foster-new-growth-drivers-in-2027/"
+            },
+            {
+              "title": "People's Daily Online: China's 2026 economic agenda charts path of certainty",
+              "url": "https://en.people.cn/n3/2025/1213/c90000-20402001.html"
+            }
+          ],
+          "when": "December 2025 meeting background; 2026 meeting not yet confirmed",
+          "more": [
+            {
+              "h": "What the CEWC is",
+              "p": "The Central Economic Work Conference is a closed-door meeting of China's top leaders, normally in December, whose readout sets the tone for the next year: the growth goal (announced formally in March), how loose fiscal and monetary policy should be, and priorities such as consumption or technology. Markets read the language closely, for example whether fiscal policy is 'more proactive' and monetary policy 'moderately loose'.\n\nI found no announcement of this year's dates or outcome, so what follows is last year's template and forecasters' expectations."
+            },
+            {
+              "h": "Last year's template",
+              "p": "The December 2025 meeting, per Caixin and People's Daily summaries, pledged a more proactive fiscal policy and a moderately loose monetary policy, and made reviving domestic demand a central priority for 2026, the first year of the 15th Five-Year Plan. UBS's baseline at the time, per a search summary, was a 20 basis point policy rate cut and a 25-50 basis point cut in banks' required reserves.\n\nTo judge the 2026 meeting, compare its wording with that template. A shift in emphasis from consumption to technology or exports would matter for Australia, because consumption leans on services and food while technology-led exports lean on different inputs."
+            },
+            {
+              "h": "Forecasts and why they matter",
+              "p": "Search summaries say Goldman Sachs expects Chinese GDP growth of 4.5% in 2027, and DBS economist Ji Mo sees growth driven by AI-related exports, advanced manufacturing and strategic infrastructure. Both are forecasts, not policy.\n\nThe Australian link: iron ore and steel-making demand depend heavily on property and infrastructure investment, not export electronics, so a growth mix tilted to technology can be good for headline GDP and neutral or weaker for Australian commodities. That is why the AUD sometimes does not follow Chinese growth numbers."
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Chinese prices and policy matter to Australia through exporters and the AUD, so learn to read the signals, not just the headline growth number.",
+        "actions": [
+          {
+            "id": "2026-12-10-china-1",
+            "kind": "work",
+            "title": "Write a five-line note on China's November prices with the CPI/PPI split and one Australian implication",
+            "steps": [
+              "Line 1: CPI +0.6% and PPI +5.3% on the year, with the NBS as source.",
+              "Line 2: the monthly PPI fall of 0.3% and what the bureau blamed (oil and metals).",
+              "Line 3: the base effect from last year's -2.2%; lines 4 and 5: one implication for an exporter and one for an importer.",
+              "Mark what you could not verify (the AUD/CNY level) and send it to a colleague."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-china-2",
+            "kind": "personal",
+            "title": "Build a three-scenario table for your yuan budget at three AUD/CNY levels",
+            "steps": [
+              "Look up today's AUD/CNY in your bank app or a live feed and write it down.",
+              "List your monthly yuan spending in three groups (rent, food, travel).",
+              "Compute the AUD cost at today's rate, 3% lower and 3% higher.",
+              "Decide the one spending line you could trim if the AUD fell further. General education, not advice."
+            ],
+            "area": "everyday",
+            "when": "This weekend"
+          }
+        ],
+        "pitch": {
+          "answer": "I should track Chinese price and policy signals each month and tie them to an Australian client implication, starting with today's CPI and PPI data.",
+          "reasons": [
+            {
+              "point": "The data diverge",
+              "evidence": "China's CPI was +0.6% on the year while PPI was +5.3%, and PPI fell 0.3% on the month, the first monthly fall since July."
+            },
+            {
+              "point": "Policy is the next catalyst",
+              "evidence": "The CEWC usually sets the next year's tone in December, and last year's pledged more proactive fiscal and moderately loose monetary policy."
+            },
+            {
+              "point": "Forecasters differ on the mix",
+              "evidence": "Goldman Sachs expects 4.5% growth for 2027, and DBS sees AI exports and manufacturing as drivers, which does not mean more iron ore demand."
+            }
+          ],
+          "whyBank": "Westpac's business and institutional clients in resources and agriculture depend on Chinese demand, and a graduate who can read the signals is a useful early contributor.",
+          "risk": "Chinese statistics are revised and read differently by analysts; the response is to state the source, date and base effect every time.",
+          "ask": "Can I send a short monthly China note to one or two colleagues on the business banking team and ask what they would add?"
+        }
+      },
+      "minutes": 7
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "items": [
+        {
+          "h": "The Fed's hike should push Hong Kong's base rate up to 4.50% on Thursday morning under the HKMA's formula; the decision itself is not out yet",
+          "d": "The HKMA's base rate has been 4.25% since 17 September, and under its pre-set formula it moves to 0.50 points above the bottom of the Fed's range. With the Fed's range now 4.00%-4.25%, the formula implies 4.50%, but I could not find the HKMA's announcement, which usually comes Hong Kong time the morning after. Banks set their own prime rates, which have been held steady at past moves.",
+          "why": "Hong Kong mortgages and bank profits move with US rates because the HKD is tied to the USD, a point graduates eyeing Hong Kong roles should know cold.",
+          "sources": [
+            {
+              "title": "HKMA: Adjustment of Base Rate, 17 September 2026",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260917-3/"
+            },
+            {
+              "title": "InvestingLive: Hong Kong holds base rate at 4.25%, why the HKMA moves in lockstep with the Fed",
+              "url": "https://investinglive.com/central-banks/hong-kong-holds-base-rate-at-4-25-why-the-hkma-always-moves-in-lockstep-with-the-fed/"
+            },
+            {
+              "title": "SCMP: After US rate hikes, HKMA says Hong Kong dollar could come under pressure",
+              "url": "https://www.scmp.com/business/banking-finance/article/3367783/hkma-raises-base-rate-quarter-point-425-first-increase-2023?pgtype=live"
+            },
+            {
+              "title": "Federal Reserve: Implementation Note issued 9 December 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            }
+          ],
+          "when": "Fed 9 Dec New York; HKMA response expected Thu 10 Dec Hong Kong (not yet confirmed)",
+          "more": [
+            {
+              "h": "The formula",
+              "p": "Hong Kong's currency is linked to the US dollar, so its central bank, the HKMA, does not set interest rates independently. Its 'base rate' is the higher of two numbers: the bottom of the Fed's target range plus 0.50 percentage points, and the average of the five-day moving averages of overnight and one-month HIBOR (the Hong Kong interbank rate). On 17 September 2026 the HKMA set the base rate at 4.25% with immediate effect after the Fed's range went to 3.75%-4.00%, per its press release.\n\nThe Fed's new range of 4.00%-4.25% implies a base rate of 4.50%, unless interbank rates sit higher. I have not seen the HKMA's December announcement, so treat 4.50% as the formula's implication, not a fact."
+            },
+            {
+              "h": "What actually moves for customers",
+              "p": "The base rate applies to the HKMA's discount window; banks' own prime rates and mortgage pricing move separately. In September, per search summaries, HSBC, its subsidiary Hang Seng Bank and Bank of China (Hong Kong) kept their best lending rate unchanged at 5.00% after the HKMA raised the base rate. Most mortgages in Hong Kong are priced off HIBOR plus a margin, so what matters for borrowers is HIBOR, which can rise before or after the HKMA acts.\n\nThe SCMP's September piece quotes the HKMA warning that the Hong Kong dollar could come under pressure after US rate rises. In practice that means keeping the HKD within its band through liquidity operations, not through setting its own interest rate."
+            },
+            {
+              "h": "Why this matters for Westpac-type careers",
+              "p": "Banks in Hong Kong earn on the gap between what they lend and what they pay on deposits. When US rates rise, deposit rates tend to lag, which can lift margins; when borrowers struggle, bad loans can follow. The same logic runs in Sydney with the RBA, which makes Hong Kong a useful comparison: a rate set by another country's central bank.\n\nWhat to watch: the HKMA announcement on Thursday morning, any move in HSBC or Bank of China (Hong Kong) prime rates, and whether HIBOR rises toward the new base rate. I did not find confirmation of any of these yet."
+            }
+          ],
+          "mention": "Ask: 'In Hong Kong the base rate follows the Fed. How does that change how a bank manages deposits?'"
+        },
+        {
+          "h": "The Hang Seng has fallen about 10% since mid-September while the Fed hiked and signalled more, a pattern worth watching on Thursday's open",
+          "d": "The Hang Seng closed at 24,713 on 16 September before the Fed's first hike of the year, per Trading Economics, and at 22,351.86 on Monday 7 December per Longbridge. That is a fall of about 9.6%, and on the day after the September hike it dipped 0.4% to 24,604 (Trading Economics). I could not find Tuesday's or Wednesday's closes.",
+          "why": "Hong Kong stocks and IPOs react to US rates and AI sentiment, which affects how many deals banks like Citi and HSBC get.",
+          "sources": [
+            {
+              "title": "Trading Economics: Hang Seng edges higher as tech shares lead",
+              "url": "https://tradingeconomics.com/hong-kong/stock-market/news/584051"
+            },
+            {
+              "title": "Trading Economics: Hong Kong stocks drop after Fed rate hike",
+              "url": "https://tradingeconomics.com/hong-kong/stock-market/news/584408"
+            },
+            {
+              "title": "Longbridge: HK stocks close (Dec 7)",
+              "url": "https://longbridge.com/en/news/307920075"
+            },
+            {
+              "title": "SCMP: Hong Kong stocks decline after Fed raises interest rates and signals more come",
+              "url": "https://www.scmp.com/business/china-business/article/3367790/hong-kong-stocks-decline-after-fed-raises-interest-rates-and-signals-more-come"
+            }
+          ],
+          "when": "Index levels 16-17 Sep and 7 Dec; Tue-Wed closes not found",
+          "more": [
+            {
+              "h": "The arithmetic",
+              "p": "Search summaries from Trading Economics say the Hang Seng rose 47 points, or 0.2%, to close at 24,713 on Wednesday 16 September 2026, ahead of the Fed's hike that evening, and then fell 0.4% to 24,604 on the Thursday after, having been down about 1% earlier in the session. On Monday 7 December the index closed at 22,351.86 on coverage in this brief's previous editions, after a four-day losing run. The fall from 24,713 to 22,351.86 is about 9.6%.\n\nI could not verify the Tuesday or Wednesday closes, so I do not know where the index stands before the Fed's decision reaches Hong Kong's market."
+            },
+            {
+              "h": "Why the Fed matters to Hong Kong shares",
+              "p": "Hong Kong's market is full of Chinese technology and property names that are sensitive to global interest rates: higher US rates raise the discount rate applied to future profits, which hurts growth stocks, and the HKD peg means local funding costs rise alongside US rates. A hawkish Fed also tends to strengthen the US dollar, which can pull money out of Asian markets.\n\nOvernight US stocks closed roughly flat after swinging (see Global), which is a mild signal for Thursday, but it is not a forecast; the dot plot was more hawkish than a flat close suggests."
+            },
+            {
+              "h": "What could change the picture",
+              "p": "A positive surprise would be policy support from China's December economic work conference. A negative one would be a further US tech sell-off. Hong Kong's market also reacts to a steady flow of IPOs and cornerstone investors, and weak demand for new listings can feed back into banks' fee income, as covered in earlier briefs.\n\nFor a career lens: the ability to explain why the index moved in one sentence, with a number and a cause, is what investment and wealth interviews test. Practise it on Thursday's open."
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "watch",
+        "takeaway": "If the HKMA matches the Fed on Thursday, Hong Kong borrowers and banks feel it through HIBOR, so watch that number, not only the base rate.",
+        "actions": [
+          {
+            "id": "2026-12-10-hk-1",
+            "kind": "work",
+            "title": "Draft a 90-second answer to 'Why does the Fed set Hong Kong's interest rates?' and check it after the HKMA announcement",
+            "steps": [
+              "Write the formula in one sentence: the bottom of the Fed range plus 0.50 points, or HIBOR if higher.",
+              "Add what the HKMA actually announces on Thursday and the date, once you have seen it.",
+              "Add one example of how a Hong Kong bank's margin could change when US rates rise.",
+              "Say it aloud twice and ask a friend to stop you at any jargon."
+            ],
+            "when": "Thursday, after the HKMA announcement"
+          }
+        ],
+        "pitch": {
+          "answer": "If the HKMA moves to 4.50% on Thursday and HIBOR follows, I should add a short Hong Kong rates comparison to my notes on how the RBA and the Fed affect Westpac.",
+          "reasons": [
+            {
+              "point": "The mechanism is formulaic",
+              "evidence": "The HKMA set 4.25% on 17 September after the Fed's range went to 3.75%-4.00%, a 0.50 point margin, per its release."
+            },
+            {
+              "point": "The input has moved",
+              "evidence": "The Fed's range is now 4.00%-4.25%, which implies 4.50% if the formula binds."
+            },
+            {
+              "point": "Equities are showing stress",
+              "evidence": "The Hang Seng closed at 22,351.86 on 7 December, about 9.6% below its 16 September close of 24,713."
+            }
+          ],
+          "whyBank": "Westpac's institutional and trade clients with Asian exposure care about funding costs in Hong Kong, and my interest in Hong Kong roles gives me a reason to learn it early.",
+          "risk": "I have not confirmed the announcement; the response is to treat 4.50% as the formula's implication until the HKMA release is seen.",
+          "ask": "Could I have a 15-minute chat with someone in Westpac's Asia or institutional team about how Hong Kong rates affect trade clients?"
+        }
+      },
+      "minutes": 7
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "items": [
+        {
+          "h": "Citi's Fed call meets the dot plot: earlier briefs had Citi expecting a hike now and cuts from mid-2027, while the Fed's median points to two more hikes",
+          "d": "Earlier this week's briefs recorded Citi expecting a December and January hike and then cuts from June 2027. The Fed's new median projection shows rates at 4.6% at the end of 2027, which is about two more quarter-point hikes, with no cuts. What is new: the dot plot is more hawkish than the Citi path as I have it, and I could not find Citi's post-decision note.",
+          "why": "Citi is a major rival and counterparty to Westpac, and its Fed call shows how a global bank's economists think about markets.",
+          "sources": [
+            {
+              "title": "Hellenic Shipping News: Why Fed pricing may be turning too hawkish (Citi note, undated)",
+              "url": "https://www.hellenicshippingnews.com/why-fed-pricing-may-be-turning-too-hawkish/"
+            },
+            {
+              "title": "Citi Research: Markets Edition transcript, 16 November 2026 (PDF)",
+              "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Research-Citi-Markets-Edition-Transcript-11-16-26.pdf"
+            },
+            {
+              "title": "Kitco: Citi delays Fed rate-cut timeline (June 2026)",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-06-18/citi-delays-fed-rate-cut-timeline-data-speeches-now-key-after-guidance"
+            },
+            {
+              "title": "InvestingLive: FOMC dot plot and economic projections for December 2026",
+              "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+            },
+            {
+              "title": "CNBC: Fed raises rates, signals two more hikes coming in 2027 (live updates)",
+              "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+            }
+          ],
+          "when": "Fed 9 Dec; Citi's earlier views reported 3-7 Dec",
+          "more": [
+            {
+              "h": "Citi's path as reported",
+              "p": "The search results show a changing Citi view. In June, Citi said it expected Fed cuts later than it had thought. A Citi note summarised by Hellenic Shipping News (undated) said Citi expected Chair Warsh to describe a hike as a slight adjustment or calibration and the median dots to show one more hike this year with cuts resuming in 2027. Earlier briefs this week, built on CNBC-based coverage, recorded Citi expecting a hike on 9 December and another in January, with the first cut pushed to June 2027.\n\nI could not reconcile the undated note with the earlier briefs, so treat Citi's exact path as unconfirmed."
+            },
+            {
+              "h": "What the Fed actually showed",
+              "p": "The Fed's median projection, per Reuters and InvestingLive summaries, has the policy rate at 4.6% at the end of 2027, roughly two more quarter-point rises from the new 4.00%-4.25% range, and eight of 18 officials pencilled in a third hike. The Fed's own inflation projections have core PCE inflation at 2.7% for 2027, revised up from the previous projection. That is a path with no cuts in 2027.\n\nIf Citi's call for cuts from June 2027 is still its view, it is more dovish than the Fed's median, which is not unusual: bank economists sometimes bet that the Fed will blink. The risk is that they are wrong."
+            },
+            {
+              "h": "Why a Westpac graduate cares",
+              "p": "Forecast gaps are tradeable and teachable. When a global bank disagrees with the central bank, the first question is what data would settle it: US inflation figures, the labour market, and the Fed's own communication. Warsh said the dot plot will change in the new year, which makes it harder to compare 'Fed says' with 'bank says' next time.\n\nThe practical habit is the forecast log: write down who predicted what and on which date, and score it later. If you can say 'Citi said X in November, the Fed showed Y on 9 December, and here is what changed', you are a step ahead of most graduates."
+            }
+          ],
+          "mention": "Ask: 'Do we track how our economists' calls compare with Citi's and the Fed's, or just publish ours?'"
+        },
+        {
+          "h": "Background: Citi's centenary in Australia, its custody work for Hostplus and a new head of equity capital markets for 2027 show the bank staying big in institutional services here",
+          "d": "Background: Citi marked 100 years in Australia with a Centenary Week from 19 to 23 October, and in April extended its custodial and fund services partnership with Hostplus. Reuters, relayed by Finimize and undated, said Citi lined up Barrenjoey co-founder Mark Bellofiore to run equity capital markets in Australia and New Zealand from 2027.",
+          "why": "Citi competes with Westpac's institutional bank for corporate and super fund clients, even though it exited retail banking here.",
+          "sources": [
+            {
+              "title": "Citi: Citi celebrates centenary week, 100 years in Australia (October 2026)",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-celebrates-centenary-week-100-years-in-australia"
+            },
+            {
+              "title": "Citi: Citi extends partnership with Hostplus to provide custodial and fund services",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-extends-partnership-with-hostplus-to-provide-custodial-and-fund-services"
+            },
+            {
+              "title": "American Banker: Citi marks latest milestone in overseas consumer retreats",
+              "url": "https://www.americanbanker.com/news/citi-marks-latest-milestone-in-overseas-consumer-retreats"
+            },
+            {
+              "title": "Finimize: Citi lines up a new ECM chief for Australia and New Zealand (undated)",
+              "url": "https://finimize.com/content/citi-lines-up-a-new-ecm-chief-for-australia-and-new-zealand"
+            }
+          ],
+          "when": "Centenary 19-23 Oct 2026; Hostplus Apr 2026; ECM hire undated; background",
+          "more": [
+            {
+              "h": "What Citi does here today",
+              "p": "Citi sold its Australian consumer banking business to NAB years ago, and a Citi spokesperson later said the wind-down was pretty much complete (American Banker). What remains is an institutional business: corporate banking, markets, capital markets and services such as custody. Citi's October release marked 100 years in Australia, with a Centenary Week of events that included the Citi A50 Australian Economic Forum in Sydney, and quoted Citi Australia CEO Mark Woodruff calling it a momentous occasion."
+            },
+            {
+              "h": "Custody and super",
+              "p": "Custody means safekeeping a fund's assets and settling its trades, a back-office service that matters for big super funds. Citi's April release said it extended its partnership with Hostplus, one of Australia's largest super funds, to provide custodial and fund services. These are sticky, high-volume relationships: switching custodians is a big project, so the revenue is steady.\n\nFor Westpac, institutional and super clients are part of the competitive landscape in business and wealth banking, even where Westpac's own role is different. Understanding who serves the fund your client uses is basic commercial awareness."
+            },
+            {
+              "h": "People moves and the 2027 market",
+              "p": "Finimize, relaying Reuters, said Citi lined up Mark Bellofiore, a Barrenjoey co-founder, to run equity capital markets in Australia and New Zealand from 2027; the item is undated in my search result. Hiring a head of equity capital markets signals confidence that share sales, IPOs and block trades will be active. Citi's Asia IPO activity, including Hong Kong, is separate.\n\nA fair counterpoint: banks hire ahead of deal cycles that sometimes do not arrive. Watch whether Australian IPO volumes and Hong Kong listings, which have been mixed, support the bet."
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "Forecast logs and competitor maps are cheap habits that make you sound informed in your first month.",
+        "actions": [
+          {
+            "id": "2026-12-10-citi-1",
+            "kind": "work",
+            "title": "Start a three-row forecast log: Fed (9 Dec), Citi, Westpac economists, with dates and sources",
+            "steps": [
+              "Row 1: Fed median 4.6% for end-2027 and 2.7% core PCE for 2027 (Reuters, InvestingLive).",
+              "Row 2: Citi as last reported, marked 'unconfirmed after the decision'.",
+              "Row 3: Westpac economists: peak at 4.85%, unemployment to peak above 5%.",
+              "Add a date to check each (for example the 17 December jobs report) and score it then."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-citi-2",
+            "kind": "work",
+            "title": "Make a one-page map of who serves a big super fund: custodian, administrator, investment managers",
+            "steps": [
+              "Use Citi's Hostplus custody release as the example.",
+              "Add one line on what each role does and where a bank earns fees.",
+              "Ask a colleague in wealth or institutional which part Westpac competes in."
+            ],
+            "when": "Next week"
+          }
+        ],
+        "pitch": {
+          "answer": "I should keep a public-source forecast log comparing the Fed, global banks and Westpac's economists, and a simple map of competitors' institutional services.",
+          "reasons": [
+            {
+              "point": "Forecasts diverge from the Fed",
+              "evidence": "The Fed's median shows 4.6% at the end of 2027, while Citi's earlier path, as reported this week, had cuts from June 2027."
+            },
+            {
+              "point": "Competitors are building",
+              "evidence": "Citi extended its Hostplus custody partnership in April and lined up a new equity capital markets head for 2027, per Citi and Finimize."
+            },
+            {
+              "point": "A track record helps",
+              "evidence": "Warsh said the dot plot will change in the new year, so comparing forecasts will need a log that does not rely on it."
+            }
+          ],
+          "whyBank": "Understanding peers and tracking calls helps Westpac's graduates ask better questions of clients and of senior people.",
+          "risk": "Public information is incomplete and a log can look like gossip; the response is to keep it factual, dated and sourced, and share only internally.",
+          "ask": "Can I show my forecast log to a market economist and ask what they would add?"
+        }
+      },
+      "minutes": 7
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "items": [
+        {
+          "h": "The Fed raises rates a quarter point to 4.00%-4.25% in a unanimous 12-0 vote; Warsh says inflation is too high and does not rule out more",
+          "d": "The Federal Open Market Committee raised the federal funds target range by 25 basis points to 4% to 4-1/4%, its second hike of 2026, with no dissents, according to Reuters and the Fed's own implementation note. CNBC reported the statement described activity as expanding at a strong pace and the hike as supporting a timely return of inflation to 2%. At his press conference, Chair Kevin Warsh said inflation has been too high and told reporters the dot plot will change next year.",
+          "why": "The Fed sets the price of US dollars for the world, so this reaches the AUD, Australian funding costs and every market Westpac's clients invest in.",
+          "sources": [
+            {
+              "title": "Federal Reserve: Implementation Note issued 9 December 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            },
+            {
+              "title": "Federal Reserve: FOMC statement, 9 December 2026 (PDF)",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+            },
+            {
+              "title": "Federal Reserve: Chair Warsh's press conference opening statement, 9 December 2026 (PDF)",
+              "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+            },
+            {
+              "title": "Reuters via Kitco: Fed unanimously raises rates; Treasury yields pull back",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+            },
+            {
+              "title": "CNBC: Five key takeaways from the Fed rate decision and Warsh's press conference",
+              "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+            },
+            {
+              "title": "NBC News: Federal Reserve ignores Trump's demands, votes unanimously to raise interest rates",
+              "url": "https://nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372"
+            },
+            {
+              "title": "Longbridge: Warsh says inflation is too high but not worsening; the Fed is not behind the curve",
+              "url": "https://longbridge.com/en/news/308258856"
+            }
+          ],
+          "when": "Wed 9 Dec, 2pm New York (Thu 10 Dec 6am Sydney, 3am Shanghai)",
+          "more": [
+            {
+              "h": "The decision",
+              "p": "The Federal Reserve's policy committee voted to raise the target range for the federal funds rate, the rate banks charge each other for overnight loans, by a quarter of a percentage point to 4% to 4-1/4%. Reuters, CBS, NBC and others say the vote was unanimous, which accounts reported as 12-0, and that it was the second increase this year after the September hike. The Fed's implementation note says it raised the interest rate on reserve balances to 4.15% and the primary credit rate to 4.25%, effective 10 December.\n\nThe move was almost fully expected: CME FedWatch had put the chance of a quarter-point hike at about 95% before the meeting. The news was the path ahead, which is covered in the next story."
+            },
+            {
+              "h": "The statement and the press conference",
+              "p": "I could not open the full statement. According to CNBC's reporting, it said economic activity is expanding at a strong pace and that the rate rise would help support a timely return of inflation to the Fed's 2% goal. Warsh's opening remarks, as summarised by CNBC and the Fed's transcript listing, said inflation had been too high and also pointed to rising uncertainty, in part because of geopolitical developments.\n\nThree other points from coverage. Warsh said he did not submit a dot plot projection, and said communication from the Fed will look different next year, with advance notice. He said independence does not mean isolation, in response to questions about President Trump's calls for cuts. CNBC reported that Natalie Harp, described as a close confidante of the President, emailed Fed governors other than Warsh to press for lower rates; I only know this from CNBC's account. Longbridge's headline summarised Warsh as saying inflation is too high but not worsening and that the Fed is not behind the curve."
+            },
+            {
+              "h": "Different views",
+              "p": "Hawks welcomed a Fed that is willing to hike despite political pressure, and commentators noted the hawks did not need to dissent because they got the path they wanted. Doves, and the President's allies, argue the economy does not need higher rates: one headline this week says payroll growth stalled, and Tuesday's brief recorded November payrolls down 6,000. Warsh said he was not terribly focused on stock moves when judging financial conditions, per CNBC.\n\nThe disagreement is about timing: is inflation of about 3.7% on headline PCE (the Fed's own projection) a one-off from energy or something sticky? The answer determines whether two more hikes in 2027 happen."
+            }
+          ],
+          "mention": "Ask: 'Warsh says the dot plot will change. How would you read the Fed without it?'"
+        },
+        {
+          "h": "The projections: median 4.6% at end-2027 means about two more hikes, growth for 2026 is revised up to 2.9%, and 17 of 18 officials see upside inflation risk",
+          "d": "The Fed's new projections have the policy rate at 4.6% at the end of 2027, up from a projection of no further hikes in September, and eight of 18 officials pencilled in a third hike. Growth for 2026 was lifted to 2.9% from 2.3%, headline inflation (PCE) is 3.7% for 2026 and 2.4% for 2027, and core PCE is 3.3% then 2.7%. The table shows a Fed expecting a strong economy and slow inflation progress.",
+          "why": "The projections tell you what the Fed will do if nothing surprises it, which is what markets, the AUD and bank funding costs price in.",
+          "sources": [
+            {
+              "title": "Federal Reserve: FOMC projections materials, 9 December 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+            },
+            {
+              "title": "InvestingLive: FOMC dot plot and economic projections for December 2026",
+              "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+            },
+            {
+              "title": "Reuters via Investing.com: Instant view, Fed unanimously raises rates by a quarter-point",
+              "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+            },
+            {
+              "title": "FX Broker Trust: Fed's December 2026 FOMC dot plot and economic forecasts",
+              "url": "https://www.fxbrokertrust.com/insights/feds-december-2026-fomc-dot-plot-and-economic-forecasts"
+            },
+            {
+              "title": "KPMG: Fed hikes, signals more to come",
+              "url": "https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html"
+            }
+          ],
+          "when": "Fed projections published Wed 9 Dec 2026",
+          "more": [
+            {
+              "h": "The table, in plain English",
+              "p": "Median figures, as reported by InvestingLive and others from the Fed's table: real GDP growth of 2.9% for 2026 (up from 2.3% in September), 2.5% for 2027 (from 2.4%). Unemployment of 4.1% for 2026 and 4.2% for 2027. Headline PCE inflation, the Fed's preferred price measure, of 3.7% for 2026, 2.4% for 2027, 2.2% for 2028 and 2.0% in 2029. Core PCE, which excludes food and energy, of 3.3% for 2026 (down 0.1 point), 2.7% for 2027 and 2.3% for 2028, both revised up. The median federal funds rate is 4.6% at the end of 2027.\n\nSummary: strong growth, stable unemployment, and inflation taking three more years to reach target."
+            },
+            {
+              "h": "Reading the dots",
+              "p": "The 4.6% median sits about half a point above the current range's midpoint (4.125%), which equals about two quarter-point hikes. Reuters reported that eight of the 18 officials submitting projections pencilled in a third hike, and a summary says 17 of 18 see risks to PCE inflation weighted to the upside, meaning they worry about inflation coming in higher. Warsh submits no dot, so 18 is the number of other participants.\n\nSources conflict slightly on how to describe the dots (one report says 17 of 18 expect rates above the midpoint), so read the Fed's table for the exact distribution. Warsh also said the dot plot format will change in the new year."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Two numbers matter. First, if US rates reach about 4.6% by end-2027 and the RBA stays at 4.85% or cuts, the US-Australia gap shrinks to almost nothing, which tends to weigh on the AUD. Second, a higher-for-longer US path keeps global bond yields up, and Australian bank funding is linked to those yields.\n\nWestpac's economists think the RBA is done hiking; the Fed's path means they are done while the Fed is not. Beware over-reading one table: the Fed's projections have been wrong in both directions before, and they were revised up sharply this year."
+            }
+          ],
+          "mention": "Ask: 'The dots say two hikes, but the market says one. Which do you believe, and what would change your mind?'"
+        },
+        {
+          "h": "Markets after the Fed: stocks swung from a 1.4% loss to a flat S&P 500 close, Treasury yields eased from highs, and the US dollar was reported stronger in some accounts and limited in others",
+          "d": "The S&P 500 finished up 0.01% at 7,258.07 after being down 1.4% at its lows, the Nasdaq rose 0.16% to 24,063.38, and the Dow dipped 3.63 points to 50,735.17 (CNBC, AP). Reuters-based reports had the two-year yield about 3 basis points lower at 4.79% and the ten-year about 6 basis points lower at 4.95%. The dollar index was reported up 0.4% to its highest since March 2025 in one account, while another said gains were limited.",
+          "why": "A flat close hides a hawkish message: the next test is Thursday's Asian open and US inflation data.",
+          "sources": [
+            {
+              "title": "CNBC: S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge",
+              "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Associated Press via CT Post: How major US stock indexes fared Wednesday 12/9/2026",
+              "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-wednesday-22573290.php"
+            },
+            {
+              "title": "Swingfolio: US close, 9 December 2026",
+              "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon"
+            },
+            {
+              "title": "Reuters via Kitco: Fed unanimously raises rates; Treasury yields pull back",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+            },
+            {
+              "title": "GSM Global News: Warsh says the dot plot will change; stocks slip, 10-year yield falls to about 4.94 percent",
+              "url": "https://gsmglobalnews.com/article/d20261209-warshqa1.html"
+            }
+          ],
+          "when": "Wed 9 Dec US close; Asian and Australian markets open Thu 10 Dec",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "From CNBC and the AP closing table: the S&P 500 ended at 7,258.07, up 0.01%, after being as much as 1.4% lower; the Nasdaq Composite rose 0.16% to 24,063.38; and the Dow Jones Industrial Average slipped about 3.63 points to 50,735.17, after falling nearly 600 points at its low, per CNBC. Swingfolio's summary records Micron up about 11% and Microsoft down about 4%.\n\nAccounts of the intraday move differ: one said the Nasdaq and S&P 500 fell 0.9%, another 0.5% after Warsh began speaking, a third that the S&P and Dow each fell 1%. They are describing different moments of a volatile session, and the closing figures above are the ones to use."
+            },
+            {
+              "h": "Bonds and the dollar",
+              "p": "A Reuters-based summary has yields easing from earlier highs: the 2-year Treasury down about 3 basis points to 4.79% and the 10-year down about 6 basis points to 4.95%, with the gap between the two (the yield curve) the flattest in two years. GSM Global News put the 10-year at about 4.94%. A flat curve means short-term rates are catching up with long-term ones, often read as the market expecting slower growth later.\n\nOn the dollar, one summary says the US dollar index rose 0.4% to its highest since March 2025; another says dollar strength was limited because yields fell when equities came under pressure. I could not find an Australian dollar level after the decision."
+            },
+            {
+              "h": "What to watch next",
+              "p": "US November inflation data is due Thursday in New York, per Westpac IQ's weekly note, and is the next check on the Fed's story. Asian markets open first: Hong Kong and Shanghai on Thursday morning, then the HKMA's response, then Sydney. I did not find Wednesday's ASX close or any Thursday ASX futures level.\n\nThe lesson for market literacy: judge the Fed day by three things, the surprise (the dots), the market's first reaction, and where prices end, because early moves often reverse."
+            }
+          ]
+        }
+      ],
+      "soWhat": {
+        "verdict": "act",
+        "takeaway": "The Fed day showed that the first move, the close and the message can all disagree, and a market-literate graduate learns to check all three.",
+        "actions": [
+          {
+            "id": "2026-12-10-global-1",
+            "kind": "work",
+            "title": "Read the Fed's projections table yourself and write a five-line summary with the numbers that changed",
+            "steps": [
+              "Open the Fed's 9 December projections table and note the 2026 and 2027 rows for GDP, unemployment, PCE and the policy rate.",
+              "Write which numbers moved from September (GDP 2.3% to 2.9%, the 2027 rate path).",
+              "Add one sentence on what it implies for the AUD and one for Westpac's funding.",
+              "Compare your summary with a news article and note anything the article got wrong or left out."
+            ],
+            "when": "This week"
+          },
+          {
+            "id": "2026-12-10-global-2",
+            "kind": "personal",
+            "title": "Compare a cash or bond ETF's yield and duration with inflation, as a learning exercise",
+            "steps": [
+              "Pick one cash or short-term bond ETF and one longer-term bond ETF listed in Australia and find each fund's yield and duration (both appear in the factsheet).",
+              "Write what a one-point rise in yields would do to each, using duration as a rough guide.",
+              "Write what the US 10-year at about 4.95% means for the longer fund.",
+              "This is general education, not a recommendation, and does not involve any individual bank's shares."
+            ],
+            "area": "investing",
+            "when": "This weekend"
+          }
+        ],
+        "pitch": {
+          "answer": "I should build a one-page Fed summary I can update after each meeting, so I can explain rate moves to clients with the actual numbers.",
+          "reasons": [
+            {
+              "point": "The hike was unanimous and expected, but the path was new",
+              "evidence": "The Fed raised to 4%-4.25% in a 12-0 vote, and the median 2027 rate of 4.6% implies about two more hikes."
+            },
+            {
+              "point": "The numbers are strong",
+              "evidence": "The Fed lifted 2026 growth to 2.9% from 2.3% and has headline PCE inflation at 3.7% for 2026."
+            },
+            {
+              "point": "The market message was mixed",
+              "evidence": "The S&P 500 closed up 0.01% after a 1.4% intraday fall, and the 10-year yield eased about 6 basis points to 4.95%, per Reuters-based reports."
+            }
+          ],
+          "whyBank": "Westpac's clients ask what the Fed means for their loans, super and currency, and a clear, numbers-first answer builds credibility.",
+          "risk": "The Fed's views can change quickly with data, so a summary can date; the response is to date it and list the data (US inflation, jobs) that would change it.",
+          "ask": "Can I share a one-page Fed summary with the team before the next meeting and ask for corrections?"
+        }
+      },
+      "minutes": 11
+    }
+  ],
+  "primer": [
+    {
+      "term": "Yield curve (2-year versus 10-year)",
+      "text": "A chart or gap comparing what governments pay to borrow for short and long periods. After the Fed, reports had the US 2-year yield at about 4.79% and the 10-year at about 4.95%, a small gap. A very flat curve means the market sees short-term rates catching up with long-term ones, often read as slower growth ahead."
+    },
+    {
+      "term": "DDoS attack",
+      "text": "A distributed denial-of-service attack floods a website or app with so much traffic from many hijacked devices that real customers cannot get in. It usually blocks access rather than stealing data, which is why NAB could say there was no evidence of compromised accounts while customers were still locked out for hours."
+    },
+    {
+      "term": "Producer price index (PPI)",
+      "text": "A measure of the prices factories and producers receive, before shops add their margin. China's November PPI was up 5.3% on the year but down 0.3% on the month. Compare it with CPI (consumer prices), up 0.6%, to see whether cost pressure is reaching households."
+    },
+    {
+      "term": "Interest on reserve balances",
+      "text": "The rate the Fed pays banks on money they keep at the Fed. It acts as a floor for short-term rates. The Fed's implementation note put it at 4.15% from 10 December, inside the new 4.00%-4.25% target range."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-10-q1",
+      "type": "mc",
+      "q": "What did the Federal Reserve decide on Wednesday 9 December (New York time), according to Reuters and the Fed's implementation note?",
+      "options": [
+        "Held the range at 3.75%-4.00% in a split vote",
+        "Raised the range by a quarter point to 4.00%-4.25% in a unanimous vote",
+        "Raised the range by half a point to 4.25%-4.50%",
+        "Cut the range to 3.50%-3.75%"
+      ],
+      "answer": 1,
+      "explain": "The FOMC raised its target range by 25 basis points to 4% to 4-1/4%, its second hike of 2026, in a unanimous vote reported as 12-0.",
+      "from": "Thursday · Global",
+      "topic": "global"
+    },
+    {
+      "id": "2026-12-10-q2",
+      "type": "mc",
+      "q": "The Fed's median projection puts the policy rate at 4.6% at the end of 2027, from a 4.00%-4.25% range now. Roughly what does that imply?",
+      "options": [
+        "No change",
+        "About one quarter-point cut",
+        "About two more quarter-point hikes",
+        "About four more quarter-point hikes"
+      ],
+      "answer": 2,
+      "explain": "The midpoint of 4.00%-4.25% is 4.125%, and 4.6% is about half a point higher, or about two quarter-point increases. The dot plot shows where officials expect rates, not a promise.",
+      "from": "Thursday · Global (re-tests Wednesday's dot plot primer)",
+      "topic": "global"
+    },
+    {
+      "id": "2026-12-10-q3",
+      "type": "mc",
+      "q": "China's November producer prices rose 5.3% on the year but fell 0.3% on the month. What is the best reading?",
+      "options": [
+        "Factory prices are still higher than a year ago, but fell during November",
+        "Factory prices are falling by 5.3% a year",
+        "China is in deflation across all prices",
+        "The figures contradict each other and one must be wrong"
+      ],
+      "answer": 0,
+      "explain": "Year-on-year compares with November 2025; month-on-month compares with October 2026. Prices can be higher than a year ago while falling on the month, helped here by a low base and lower oil and metals prices.",
+      "from": "Thursday · Australia–China",
+      "topic": "china"
+    },
+    {
+      "id": "2026-12-10-q4",
+      "type": "mc",
+      "q": "NAB said a distributed denial-of-service (DDoS) attack caused Wednesday's outage. What does that kind of attack do?",
+      "options": [
+        "Steals customer passwords from a bank's database",
+        "Floods a service with traffic so genuine customers cannot get in",
+        "Encrypts files and demands a ransom",
+        "Changes account balances inside the bank's systems"
+      ],
+      "answer": 1,
+      "explain": "A DDoS attack overwhelms a service with junk traffic from many devices. NAB said it found no evidence that customer accounts or data were compromised.",
+      "from": "Thursday · Big four banks",
+      "topic": "banks"
+    },
+    {
+      "id": "2026-12-10-q5",
+      "type": "written",
+      "q": "The Fed raised rates to 4.00%-4.25% and signalled about two more hikes in 2027, while the RBA held at 4.85% and Westpac's economists say its hiking is done. In 100 to 150 words, explain what this could mean for the Australian dollar and one effect on a Westpac borrower or on the bank's funding, and name one data release that could change the picture.",
+      "topic": "global"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十一月，中国的物价上涨了百分之零点六。"
+      },
+      {
+        "t": "食品",
+        "py": "shípǐn"
+      },
+      {
+        "t": "价格",
+        "py": "jiàgé"
+      },
+      {
+        "t": "下降",
+        "py": "xiàjiàng"
+      },
+      {
+        "t": "了，"
+      },
+      {
+        "t": "工业",
+        "py": "gōngyè"
+      },
+      {
+        "t": "价格也比上个月"
+      },
+      {
+        "t": "下降",
+        "py": "xiàjiàng"
+      },
+      {
+        "t": "了。"
+      }
+    ],
+    "english": "In November, China's prices rose 0.6 per cent. Food prices fell, and industrial prices also fell compared with last month.",
+    "original": {
+      "title": "新华网: 11月份我国CPI同比上涨0.6%",
+      "url": "https://www.news.cn/fortune/20261209/1bda01b7a9cf43e7aef87a9882e298c7/c.html"
+    },
+    "words": [
+      {
+        "hz": "食品",
+        "py": "shípǐn",
+        "en": "food"
+      },
+      {
+        "hz": "价格",
+        "py": "jiàgé",
+        "en": "price"
+      },
+      {
+        "hz": "下降",
+        "py": "xiàjiàng",
+        "en": "to fall; to decline"
+      },
+      {
+        "hz": "工业",
+        "py": "gōngyè",
+        "en": "industry; industrial"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Wall Street the S&P 500 closed up 0.01% at 7,258.07 after being down 1.4% at its lows, the Nasdaq rose 0.16% to 24,063.38 and the Dow slipped about 4 points to 50,735.17 (CNBC, AP). The Fed raised its range to 4.00%-4.25% in a unanimous vote; Reuters-based reports had the 10-year Treasury yield about 4.95% and the 2-year about 4.79%. China's November CPI was +0.6% and PPI +5.3% on the year. I could not find Wednesday's ASX 200 or Hang Seng closes, the Australian dollar after the decision, or any Thursday ASX futures level, so none are given.",
+    "forWestpac": "A Fed that has hiked and signals about two more in 2027 narrows the gap with the RBA's 4.85% and keeps global yields, and so offshore funding costs, high, while Westpac's economists say the RBA's own hiking is done. The AUD was near 65.7 US cents on 7 December (Westpac IQ) and a stronger US dollar is a headwind. The NAB outage is a reminder that banks are judged on resilience as well as margins.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec at 4.85%; Westpac economists say hiking is done (market-implied next move not found)",
+        "value": "4.85%"
+      },
+      {
+        "name": "US federal funds target",
+        "sub": "Raised 9 Dec, unanimous; median end-2027 dot 4.6% (Fed, Reuters)",
+        "value": "4.00%-4.25%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "Wed 9 Dec after the Fed, Reuters-based report; GSM puts it at about 4.94%",
+        "value": "about 4.95%",
+        "change": "-6bp"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Wed 9 Dec close (CNBC); intraday low was -1.4%",
+        "value": "7,258.07",
+        "change": "+0.01%"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "sub": "Wed 9 Dec close (CNBC, AP)",
+        "value": "24,063.38",
+        "change": "+0.16%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "Westpac IQ, 7 Dec (no post-Fed level found)",
+        "value": "about 0.6570"
+      },
+      {
+        "name": "China CPI, November",
+        "sub": "NBS, year on year; core CPI +0.8%",
+        "value": "+0.6%"
+      },
+      {
+        "name": "China PPI, November",
+        "sub": "NBS, year on year; -0.3% on the month, first monthly fall since July",
+        "value": "+5.3%"
+      },
+      {
+        "name": "Australian unemployment, October",
+        "sub": "ABS, seasonally adjusted; November report listed for 17 Dec",
+        "value": "4.9%"
+      }
+    ]
+  }
+}
