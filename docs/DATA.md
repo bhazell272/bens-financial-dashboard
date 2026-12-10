@@ -16,9 +16,9 @@ All dates are Shanghai dates (`Asia/Shanghai`), `YYYY-MM-DD`.
 2. Write `public/data/days/<today>.json` (`Day` type):
    - `top`: 3 items `{h, d}`, most important first.
    - `sections`: always these ids, in this order, with these names:
-     `westpac` Westpac · `banks` Big four banks · `regulation` Regulation ·
-     `wealth` Wealth & super · `business` Business banking ·
-     `china` Australia–China · `hk` Hong Kong · `citi` Citi · `global` Global.
+     `westpac` Westpac · `banks` Big four banks · `hk` Hong Kong · `citi` Citi ·
+     `regulation` Regulation · `wealth` Wealth & super ·
+     `business` Business banking · `china` Australia–China · `global` Global.
      Each has `minutes` (full read time, deep dives included) and 2–4
      `items` `{h, d, why, more, sources:[{title,url,paywalled?}], when?, mention?}`.
      `d` is the 2–3 sentence summary for skimming. `more` is the in-depth
@@ -32,34 +32,29 @@ All dates are Shanghai dates (`Asia/Shanghai`), `YYYY-MM-DD`.
      source you saw.
      On a quiet topic, `items: []` and a `background: {h, d}` explainer that
      hasn't been used in the last 10 days.
-   - Every section also ends with a `soWhat` (types `SoWhat`, `Action`,
-     `Pitch`): turning what he read into action. The user wants to build an
-     aggressive, action-taking habit, so lean to `verdict: "act"`; use
-     `"watch"` with a concrete trigger ("if the RBA hikes, then…"), and
-     `"none"` only when nothing applies, with `noActionWhy`.
-     - `takeaway`: the so-what in one sharp sentence.
-     - `actions`: 1–2, ids `<date>-<sectionId>-<n>`. `kind: "work"` sized
-       for a graduate in Westpac Wealth & Business (a one-page note, a
-       question for the team meeting, a small analysis, a chat with a
-       client-facing colleague) or `kind: "personal"` with `area` `super`,
-       `investing` (shares/ETFs) or `everyday` (spending, saving rate, fees,
-       AUD/CNY conversion while in China; no mortgage). 2–4 concrete steps
-       each, optional `when`. At least 3 personal actions across the day.
-       Personal actions are general education, never product advice, and
-       never suggest trading Westpac shares.
-     - `pitch` (for act/watch): answer-first. `answer` (the recommendation
-       in one sentence), exactly 3 `reasons` `{point, evidence}` using
-       facts from the stories, `whyBank`, `risk` (strongest counterargument
-       plus a one-line response), and a grad-sized `ask`.
+   - Every section ends with `check`: exactly 3 multiple-choice questions
+     (type `CheckQuestion`) that train cause-and-effect thinking, never
+     number or name recall. Patterns: "Because X happened, what is the most
+     likely effect on Y?", "Which mechanism best explains why X led to Y?",
+     "If X continues, what would you expect for Y?", "What would most weaken
+     the link between X and Y?", "Why does X matter more for Westpac than
+     for Z?". Ground each in the section's facts (a figure may appear in the
+     stem, but the answer must turn on the mechanism). 4 options; distractors
+     are real misconceptions (wrong direction, wrong mechanism, correlation
+     as cause, cash rate vs funding costs). Vary the correct index across
+     questions. `explain`: 1–3 sentences giving the causal chain (A → B → C)
+     and why the most tempting wrong option is wrong. Cover different links
+     across the 3 (direct effect, second-order effect for the bank, what
+     would change the outcome). Ids `<date>-<sectionId>-c<n>`. Do not write
+     `soWhat` any more.
    - `readMinutes`: time to skim the summaries, aim 10–15.
    - `fullMinutes`: time to read everything including deep dives (~200 words a minute).
    - `primer`: 2–4 `{term, text}` concepts used in today's stories, not
      repeated from the last 10 days.
-   - `quiz`: exactly 5. Four `mc` `{id, type:'mc', q, options[4], answer,
-     explain, from, topic}` and one `written` `{id, type:'written', q, topic}`
-     last. Ids are `<date>-q1`…`q5`. At least 2 mc questions re-test material
-     the user got wrong on earlier days (see step 4); the rest come from
-     the last 3 days of briefs. `topic` is a section id.
+   - `quiz`: just the daily written question,
+     `[{id: "<date>-q1", type: "written", q, topic}]`: an "explain why"
+     question tying together the day's biggest cause-and-effect story. The
+     app's Quiz tab reviews wrong section answers itself.
    - `chinese`: one real Chinese finance headline rewritten at HSK 2,
      `segments` with `py` only on the 3–5 new words, `english`, `original`
      (real URL), `words`. New words must not already be in
@@ -72,8 +67,9 @@ All dates are Shanghai dates (`Asia/Shanghai`), `YYYY-MM-DD`.
      `{name, sub, value, change?}`. Never invent a number: leave it out.
 3. Append today's new Chinese words to `public/data/cards/deck.json` with
    `deck: "Finance words"` and ids `fin-<date>-<n>`.
-4. Spaced repetition: read the last 14 `state:days/*.json`. Wrong mc answers
-   (`quiz[id] !== answer`) are candidates to re-test, rephrased.
+4. Weakest topics: read the last 14 `state:days/*.json`. Section answers
+   are saved under the question id (and `review:<id>` for re-tries); use
+   them for progress accuracy and to pick which mechanisms to test again.
 5. Update `public/data/index.json`: `latest` = today, prepend to `days`.
 6. Update `public/data/progress.json` (`Progress` type) from the state
    branch: streak = consecutive weekdays with `opened`, quiz accuracy over

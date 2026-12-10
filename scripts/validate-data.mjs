@@ -64,7 +64,7 @@ for (const f of await list('days/')) {
     const w = s.soWhat;
     const where = `${at} ${s.id} soWhat`;
     if (!w) {
-      need(d.date < '2026-12-07', where, 'missing (every section needs a So what)');
+      need(d.date < '2026-12-07' || d.date >= '2026-12-10', where, 'missing (7–9 Dec briefings need a So what)');
       continue;
     }
     need(['act', 'watch', 'none'].includes(w.verdict), where, 'verdict must be act, watch or none');
@@ -84,7 +84,22 @@ for (const f of await list('days/')) {
       need(str(a.title) && Array.isArray(a.steps) && a.steps.length >= 2 && a.steps.length <= 4 && a.steps.every(str), where, `action "${a.title}" needs a title and 2–4 steps`);
     }
   }
-  need(Array.isArray(d.quiz) && d.quiz.length === 5, at, 'quiz must have exactly 5 questions');
+  // Section questions ("Check yourself"): 3 cause-and-effect questions per section from 10 December 2026.
+  for (const s of d.sections ?? []) {
+    const where = `${at} ${s.id} check`;
+    if (!s.check) {
+      need(d.date < '2026-12-10', where, 'missing (every section needs 3 check questions)');
+      continue;
+    }
+    need(Array.isArray(s.check) && s.check.length === 3, where, 'needs exactly 3 questions');
+    for (const c of s.check) {
+      need(str(c.id) && c.id.startsWith(`${d.date}-${s.id}-c`), where, `question id must be ${d.date}-${s.id}-c<n>`);
+      need(str(c.q) && str(c.explain), where, `question ${c.id} needs q and explain`);
+      need(Array.isArray(c.options) && c.options.length === 4 && c.options.every(str), where, `question ${c.id} needs 4 options`);
+      need(Number.isInteger(c.answer) && c.answer >= 0 && c.answer < 4, where, `question ${c.id} answer out of range`);
+    }
+  }
+  need(Array.isArray(d.quiz) && (d.date >= '2026-12-11' ? d.quiz.length >= 1 && d.quiz.length <= 5 : d.quiz.length === 5), at, d.date >= '2026-12-11' ? 'quiz needs the written question (1–5 items)' : 'quiz must have exactly 5 questions');
   const ids = new Set();
   for (const q of d.quiz ?? []) {
     need(!ids.has(q.id), at, `duplicate quiz id ${q.id}`);

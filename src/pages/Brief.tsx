@@ -4,6 +4,11 @@ import { greeting, longDate, todayShanghai, useDay, useIndex } from '../lib/data
 import { useDayState } from '../lib/state';
 import type { Story } from '../lib/types';
 import SoWhat from '../SoWhat';
+import SectionCheck from '../SectionCheck';
+
+// Reading order (applies to past briefings too).
+const ORDER = ['westpac', 'banks', 'hk', 'citi', 'regulation', 'wealth', 'business', 'china', 'global'];
+const rank = (id: string) => (ORDER.indexOf(id) === -1 ? ORDER.length : ORDER.indexOf(id));
 
 const NAME = 'Ben';
 const PREF = 'dfnw.headlinesOnly';
@@ -63,7 +68,7 @@ export default function Brief({ date }: { date?: string }) {
     );
   }
 
-  const sections = data.sections;
+  const sections = [...data.sections].sort((a, b) => rank(a.id) - rank(b.id));
   const read = new Set(state.read);
   const readCount = sections.filter((s) => read.has(s.id)).length;
   const minsLeft = sections.filter((s) => !read.has(s.id)).reduce((n, s) => n + s.minutes, 0);
@@ -188,7 +193,16 @@ export default function Brief({ date }: { date?: string }) {
                 const key = `${s.id}-${i}`;
                 return <StoryView key={key} story={it} open={open.has(key)} onToggle={() => toggle([key])} />;
               })}
-              {s.soWhat ? <SoWhat data={s.soWhat} date={data.date} section={s.name} /> : null}
+              {s.check?.length ? (
+                <SectionCheck
+                  questions={s.check}
+                  section={s.name}
+                  answers={state.quiz}
+                  onAnswer={(id, k) => update((st) => ({ ...st, quiz: { ...st.quiz, [id]: k } }), `Check ${id}`)}
+                />
+              ) : s.soWhat ? (
+                <SoWhat data={s.soWhat} date={data.date} section={s.name} />
+              ) : null}
               {!date ? (
                 <button type="button" className="btn outline pill" style={{ marginTop: 14 }} onClick={() => markRead(s.id)} disabled={read.has(s.id)}>
                   {read.has(s.id) ? (
@@ -223,7 +237,7 @@ export default function Brief({ date }: { date?: string }) {
             <a className="next-card" id="up-next" href="#/quiz">
               <span>
                 <small>When you're done</small>
-                <strong>Take today's quiz · {data.quiz.length} questions</strong>
+                <strong>Review what you missed · written answer</strong>
               </span>
               <Icon.arrow />
             </a>

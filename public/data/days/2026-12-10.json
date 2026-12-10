@@ -109,58 +109,45 @@
           "mention": "Ask: 'Is anyone from our division going to the AGM, and will the transcript be shared on the intranet?'"
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "The Fed and the RBA are now pulling in different directions, and the AGM is the next time Westpac's leaders will explain their view in public.",
-        "actions": [
-          {
-            "id": "2026-12-10-westpac-1",
-            "kind": "work",
-            "title": "Write a half-page 'AUD, rate gap, funding' note on the Fed hike and test it on a colleague",
-            "steps": [
-              "Put three headings: the US dollar, the Fed-RBA rate gap (4.25% versus 4.85%), and funding costs.",
-              "Under each, write one fact with its source and date, from the Westpac IQ note of 7 December and the Fed's implementation note.",
-              "Mark what you could not verify (the post-decision AUD level) and fill it from a live feed before you send it.",
-              "Ask someone in economics or markets for one correction."
-            ],
-            "when": "By Friday, before the AGM"
-          },
-          {
-            "id": "2026-12-10-westpac-2",
-            "kind": "personal",
-            "title": "Check how an AUD at about 65 US cents changes your Shanghai budget",
-            "steps": [
-              "Look at your bank app's AUD to CNY rate today and write it down next to the date.",
-              "List your three biggest monthly costs in yuan and what they cost in AUD at today's rate.",
-              "Work out what a 3% weaker AUD would add per month, and whether you would cut spending or accept it.",
-              "This is general education about everyday money, not product advice."
-            ],
-            "area": "everyday",
-            "when": "This weekend"
-          }
-        ],
-        "pitch": {
-          "answer": "I should prepare a one-page note each time the Fed or RBA moves, showing how it reaches the AUD, the rate gap and funding costs, so I can brief clients accurately from day one.",
-          "reasons": [
-            {
-              "point": "The Fed has moved and signalled more",
-              "evidence": "The Fed raised to 4.00%-4.25% in a unanimous vote and the median projection for end-2027 is 4.6%, per Reuters and the Fed's materials."
-            },
-            {
-              "point": "Australia and the US are converging",
-              "evidence": "The RBA's cash rate is 4.85% against the Fed's top of 4.25%, and Westpac IQ had the AUD near 0.6570 on 7 December with high US yields holding it back."
-            },
-            {
-              "point": "Westpac has taken a public view",
-              "evidence": "Westpac's economists say the cash rate has peaked and expect unemployment to peak above 5%, while ABS October unemployment was 4.9%, the highest since October 2021."
-            }
+      "minutes": 9,
+      "check": [
+        {
+          "id": "2026-12-10-westpac-c1",
+          "q": "Because the Fed has hiked and signalled more rises in 2027 while the RBA is seen as finished, what is the most likely effect on the Australian dollar, and why?",
+          "options": [
+            "It rises, because higher US rates make Australian borrowing relatively cheap",
+            "It is pushed lower, because the interest-rate gap narrows from the US side and removes a reason to hold AUD",
+            "It is unaffected, because only the RBA's cash rate drives the AUD",
+            "It rises, because a strong US economy lifts demand for Australian exports"
           ],
-          "whyBank": "Clients ask the bank to explain currency and rate moves, and a consistent, sourced explanation builds trust and cuts the time senior bankers spend on basic questions.",
-          "risk": "A note can be overtaken by data within a day, for example Thursday's US inflation figure; the response is to date-stamp it and list what would change the view.",
-          "ask": "Can I draft the note for the next RBA or Fed meeting and have one person in economics review it?"
+          "answer": 1,
+          "explain": "Fed hikes narrow the gap to the RBA's 4.85% → investors have less reason to hold AUD → pressure on the AUD. The tempting 'unaffected' option is wrong because the AUD prices relative rates and the US dollar, not just the RBA."
+        },
+        {
+          "id": "2026-12-10-westpac-c2",
+          "q": "Why can a Fed hike raise Westpac's costs even though the RBA did not move?",
+          "options": [
+            "Westpac's home loans are priced directly off the US federal funds rate",
+            "The RBA is legally required to follow the Fed within weeks",
+            "Westpac borrows part of its funding in offshore wholesale markets, where global yields set the price",
+            "Westpac's deposit rates automatically move with the Fed"
+          ],
+          "answer": 2,
+          "explain": "Fed path → higher global yields (US 10-year near 4.95%) → dearer offshore wholesale funding → higher cost of money for the bank. Confusing the cash rate with funding costs is the trap: the RBA sets the cash rate, but funding costs follow global markets as well."
+        },
+        {
+          "id": "2026-12-10-westpac-c3",
+          "q": "Westpac's economists argue domestic weakness will outweigh the inflation risk from a weaker AUD. Which factor would most weaken the link between a weaker AUD and persistent inflation?",
+          "options": [
+            "The Fed hikes again in 2027",
+            "Most Australian imports are paid for in Australian dollars at fixed multi-year prices",
+            "The AUD falls further against the US dollar",
+            "Rising unemployment makes households cut spending, so retailers cannot pass higher import costs on"
+          ],
+          "answer": 3,
+          "explain": "Weaker AUD → dearer imports → inflation only if firms can pass costs on; weak demand (unemployment 4.9% and rising) squeezes pass-through. A further AUD fall would strengthen, not weaken, the link."
         }
-      },
-      "minutes": 9
+      ]
     },
     {
       "id": "banks",
@@ -245,58 +232,45 @@
           "mention": "Ask: 'Where do you think the growth roles will be in wealth and business banking over the next three years?'"
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "A cyber outage is a service problem first and a trust problem second, and the person who can explain the difference clearly to a client is useful on day one.",
-        "actions": [
-          {
-            "id": "2026-12-10-banks-1",
-            "kind": "work",
-            "title": "Draft a client-ready 'outage versus breach' explainer in five sentences",
-            "steps": [
-              "Write one sentence each on what a DDoS attack is, what NAB said (no evidence data was compromised), and what customers should do.",
-              "Add what a customer should do if they cannot reach online banking (phone, branch, card).",
-              "Cite the ABC article and the date, and flag that no group has claimed the attack.",
-              "Ask a client-facing colleague whether they would use it, and edit once."
-            ],
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-banks-2",
-            "kind": "personal",
-            "title": "Make your own banking outage plan in 15 minutes",
-            "steps": [
-              "Note the phone numbers and the app or card features you would use if your main bank app were down.",
-              "Check that you have a second way to pay in China (for example a card that works overseas or a payment app) and what it costs.",
-              "Keep a small emergency amount reachable outside your main app.",
-              "This is general education about everyday money, not product advice."
-            ],
-            "area": "everyday",
-            "when": "Tonight"
-          }
-        ],
-        "pitch": {
-          "answer": "We should give graduates a short, shared script for explaining outages and cyber incidents to clients, because trust is won or lost in the first call.",
-          "reasons": [
-            {
-              "point": "Outages are now in the news cycle",
-              "evidence": "NAB's internet banking and app were out for hours from about 4:45pm Sydney time on 9 December after a DDoS attack, per the ABC."
-            },
-            {
-              "point": "The facts are easy to confuse",
-              "evidence": "NAB said it was not a hack to steal data and found no evidence of compromised accounts, while two other major banks fended off attacks, and CommBank had a separate brief login problem."
-            },
-            {
-              "point": "Pressure on costs is real",
-              "evidence": "NAB plans up to 2,500 job cuts, including up to 1,500 by the end of 2026, per October coverage, so resilience and cost-cutting will be tested together."
-            }
+      "minutes": 8,
+      "check": [
+        {
+          "id": "2026-12-10-banks-c1",
+          "q": "A DDoS attack floods a bank's systems with junk traffic. Why could NAB say no data was compromised and yet customers were still harmed?",
+          "options": [
+            "The attack blocks access to the app and website rather than breaking into accounts, so customers cannot pay or check balances",
+            "Bank data is encrypted, so an attack on the website cannot cause any harm",
+            "NAB froze all accounts as a precaution once the attack started",
+            "The outage only affected NAB's staff systems, not customers"
           ],
-          "whyBank": "Customers choose and keep a bank on trust, and regulators are asking about scams and resilience, so a consistent explanation protects the franchise.",
-          "risk": "A script can sound defensive or hide detail; the response is to use only confirmed facts, name what is unknown, and let the incident team own the technical message.",
-          "ask": "Can I draft a one-page 'what to say' guide for graduates and have it checked by someone in the incident or communications team?"
+          "answer": 0,
+          "explain": "Flood of traffic → real customers cannot get through → payments and balances unavailable, while the accounts themselves are untouched. Equating an outage with a breach is the mistake the story warns against."
+        },
+        {
+          "id": "2026-12-10-banks-c2",
+          "q": "NAB plans to cut up to 2,500 roles while interest rates stay high. Which mechanism best explains why banks focus on costs now?",
+          "options": [
+            "Higher interest rates directly raise staff wages, forcing cuts",
+            "Regulators require job cuts when the cash rate is above 4%",
+            "When rates stop rising, it is hard to widen the gap between loan and deposit rates, so costs are the lever left",
+            "Cutting jobs raises the lending margin immediately"
+          ],
+          "answer": 2,
+          "explain": "Flat rates + competition for borrowers → limited room to widen the margin → banks cut costs to lower the cost-to-income ratio. Cuts improve profit through costs, not by raising the lending margin."
+        },
+        {
+          "id": "2026-12-10-banks-c3",
+          "q": "If banks keep cutting back-office costs to improve their cost-to-income ratio, what risk does the NAB outage highlight?",
+          "options": [
+            "Lower costs make cyber attacks impossible, so the risk disappears",
+            "Savings that thin out resilience and fallback capacity raise the chance of outages and invite regulator scrutiny",
+            "A lower cost-to-income ratio means costs rise relative to income",
+            "Regulators only care about data breaches, never about outages"
+          ],
+          "answer": 1,
+          "explain": "Cost cuts → less spare capacity or fallback → greater vulnerability when attacked → regulators ask whether controls work (APRA's operational risk standard). Cutting costs lowers the ratio, so the 'costs rise' option has the direction wrong."
         }
-      },
-      "minutes": 8
+      ]
     },
     {
       "id": "regulation",
@@ -402,56 +376,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "The 17 December jobs number decides how credible 'done hiking' looks, so make a written prediction now and score it afterwards.",
-        "actions": [
-          {
-            "id": "2026-12-10-regulation-1",
-            "kind": "work",
-            "title": "Write a dated prediction for the 17 December unemployment rate and score it afterwards",
-            "steps": [
-              "Write your call for the November unemployment rate (for example 4.9% or 5.0%) and two reasons, using the ABS October figure of 4.9%.",
-              "State what a 5.0% or higher reading would mean for the February RBA meeting, and what 4.7% would mean.",
-              "Send it to a colleague before the release so it is time-stamped.",
-              "After 17 December, record the actual number and what you got wrong."
-            ],
-            "when": "Before 17 December"
-          },
-          {
-            "id": "2026-12-10-regulation-2",
-            "kind": "work",
-            "title": "Read ASIC's supervisory letter to banks and list three questions it raises for your division",
-            "steps": [
-              "Open the ASIC letter of 30 September 2026 and highlight the scams, offset account and AI sections.",
-              "For each, write one question a client or manager might ask you.",
-              "Bring the shortest of the three to a team meeting."
-            ],
-            "when": "Next week"
-          }
-        ],
-        "pitch": {
-          "answer": "I should make a written, scored prediction for each major Australian data release, starting with the 17 December jobs report, to build the habit of forecasting before the numbers arrive.",
-          "reasons": [
-            {
-              "point": "The data is a decision point",
-              "evidence": "October unemployment was 4.9%, the highest since October 2021, and the ABS lists the November report for 17 December, ahead of the RBA's February meeting."
-            },
-            {
-              "point": "Westpac has a stated view to test",
-              "evidence": "Westpac's economists expect unemployment to peak above 5% and said a December hike would be unlikely and undesirable."
-            },
-            {
-              "point": "Regulators are telling banks what they will test",
-              "evidence": "ASIC's 30 September supervisory letter lists scams and offset accounts as priorities and a review of AI use is planned, per an Allens update."
-            }
+      "minutes": 9,
+      "check": [
+        {
+          "id": "2026-12-10-regulation-c1",
+          "q": "Because unemployment hit 4.9% in October, why would a reading of 5.0% or more on 17 December support the case that the RBA is done hiking?",
+          "options": [
+            "Higher unemployment pushes wages and inflation up, so the RBA can stop",
+            "Unemployment is a lagging number the RBA ignores",
+            "Higher unemployment strengthens the AUD, which lowers inflation",
+            "Higher unemployment cuts household income and spending, easing demand-driven inflation, so less tightening is needed"
           ],
-          "whyBank": "A graduate who forecasts and scores their own calls learns faster and can give clients calibrated, honest views on rates.",
-          "risk": "Predictions can look foolish when wrong; the response is that the scoring sheet is private and the point is the reasoning, not the call.",
-          "ask": "Can I share my prediction and score with my buddy or a team economist, and get ten minutes of feedback after the release?"
+          "answer": 3,
+          "explain": "More unemployment → weaker income and demand → less inflation pressure → less need to raise rates. Wages do not rise when slack grows, so the 'wages up' option has the cause reversed."
+        },
+        {
+          "id": "2026-12-10-regulation-c2",
+          "q": "Suppose the Fed's hikes push the AUD lower. Why would that make it harder for the RBA to cut rates?",
+          "options": [
+            "A weaker AUD makes imports dearer, which can push inflation up even as the economy slows",
+            "A weaker AUD slows exports, which raises unemployment",
+            "A weaker AUD forces Westpac to raise its deposit rates",
+            "A weaker AUD reduces the RBA's room to hold the cash rate"
+          ],
+          "answer": 0,
+          "explain": "Fed hikes → weaker AUD → dearer imports → inflation stays high → argues against cutting. The 'exports slow' option gets the direction wrong, because a weaker AUD usually helps exporters."
+        },
+        {
+          "id": "2026-12-10-regulation-c3",
+          "q": "APRA is consulting on lower credit-risk capital settings while unemployment is rising. What is the most likely trade-off for a bank like Westpac?",
+          "options": [
+            "It must lend less, because lower capital rules mean tighter lending",
+            "Its loans become safer, because less capital means fewer risky borrowers",
+            "It can lend more per dollar of equity and lift return on equity, but the cushion against loan losses is thinner",
+            "Its return on equity falls, because it holds less capital"
+          ],
+          "answer": 2,
+          "explain": "Lower required capital → more lending per dollar of equity → higher ROE, but less buffer if rising unemployment lifts bad loans. Less capital makes the bank riskier, not the loans safer."
         }
-      },
-      "minutes": 9
+      ]
     },
     {
       "id": "wealth",
@@ -535,57 +498,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "Super rules are tightening around fees, performance and advice, so know your own fund's numbers before you try to explain anyone else's.",
-        "actions": [
-          {
-            "id": "2026-12-10-wealth-1",
-            "kind": "personal",
-            "title": "Look up your own super fund's performance-test result and fees",
-            "steps": [
-              "Log in or find your latest annual statement and write down your investment option, its fee and its 5-year return.",
-              "Search APRA's 2026 performance test list for your fund and note whether it passed.",
-              "Write one sentence on whether you understand why your option is cash-like, balanced or growth.",
-              "This is general education, not product advice."
-            ],
-            "area": "super",
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-wealth-2",
-            "kind": "work",
-            "title": "Write a one-page 'what the performance test means for a client' note",
-            "steps": [
-              "Summarise how the test works in three bullets and cite APRA's 2026 results (547 products, 12 failed).",
-              "Add one bullet on the proposed extension to externally directed products and the 2028-29 benchmark.",
-              "Show it to a colleague in wealth and ask what a client would ask next."
-            ],
-            "when": "Next week"
-          }
-        ],
-        "pitch": {
-          "answer": "I should learn the performance test well enough to explain it to a client in two minutes, because it is about to cover more of the products an adviser might recommend.",
-          "reasons": [
-            {
-              "point": "The test is expanding",
-              "evidence": "Treasury's November document says it will extend to externally directed accumulation products, with a new benchmark for the 2028-29 test."
-            },
-            {
-              "point": "Failures are real",
-              "evidence": "APRA's 2026 results had 12 of 547 products fail, mostly platform products, and one of 50 MySuper products fail for the first time."
-            },
-            {
-              "point": "The advice rules are shifting",
-              "evidence": "The government proposes ASIC powers to order remediation and an ATO block on rollovers to new SMSFs under investigation, per Treasury's fact sheet."
-            }
+      "minutes": 7,
+      "check": [
+        {
+          "id": "2026-12-10-wealth-c1",
+          "q": "The super performance test compares returns after fees and taxes with a benchmark. Which mechanism best explains why a high-fee platform product is more likely to fail?",
+          "options": [
+            "The test compares gross returns, so fees do not matter",
+            "Fees come out of returns before the comparison, so two similar portfolios end up further apart the more one charges",
+            "A higher fee raises the benchmark the product must beat",
+            "Large platform products are failed automatically for their size"
           ],
-          "whyBank": "Wealth clients trust a bank that can explain super outcomes and fees plainly, and the rules are moving towards more disclosure and comparison.",
-          "risk": "The extension could be delayed or changed, and a note might date; the response is to date it and mark what is a proposal versus law.",
-          "ask": "Could I join one client-facing wealth meeting as an observer to hear how the test comes up in practice?"
+          "answer": 1,
+          "explain": "Higher fees → lower net return → bigger shortfall against the benchmark → higher chance of failure. Using gross returns would hide exactly the cost the test is meant to expose."
+        },
+        {
+          "id": "2026-12-10-wealth-c2",
+          "q": "If the test is extended to advised accumulation products, what is the most likely effect on advisers and platforms?",
+          "options": [
+            "Advisers must justify performance against the benchmark, favouring simple low-cost options and pressuring platform prices",
+            "Advisers will face no change because advice is exempt from fees",
+            "Clients will move to higher-fee products with more features",
+            "Platforms will raise fees to cover the cost of being tested"
+          ],
+          "answer": 0,
+          "explain": "Public pass or fail → clients and advisers compare performance with the benchmark → demand for cheaper, clearly benchmarked products → pricing pressure on platforms. Raising fees would make failure more likely, not less."
+        },
+        {
+          "id": "2026-12-10-wealth-c3",
+          "q": "The advice industry warns that a levy on advisers would make advice dearer. If it does, what is the most likely outcome?",
+          "options": [
+            "More people receive advice, because dearer advice is seen as higher quality",
+            "Advisers absorb the cost entirely, so clients see no change",
+            "More people go without advice, because the cost lands on clients and fewer can afford it",
+            "Fewer super collapses occur, because advice becomes cheaper"
+          ],
+          "answer": 2,
+          "explain": "Levy → higher cost for advisers → passed on in fees → fewer clients willing or able to pay → more unadvised people. Cost absorption is unlikely when margins are thin."
         }
-      },
-      "minutes": 7
+      ]
     },
     {
       "id": "business",
@@ -661,55 +612,45 @@
           "mention": "Ask: 'Do many of our importer clients hedge, or do they just absorb the move?'"
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "A business banker earns trust by asking the continuity and currency questions before the client has a problem.",
-        "actions": [
-          {
-            "id": "2026-12-10-business-1",
-            "kind": "work",
-            "title": "Turn the five-question continuity checklist into a one-page client conversation guide",
-            "steps": [
-              "Write the five questions (second bank, two approvers, phone numbers, card acceptance, cash buffer) with one-line reasons.",
-              "Add the NAB outage as an example, citing the ABC article.",
-              "Ask a business banker which question clients find hardest to answer and adjust."
-            ],
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-business-2",
-            "kind": "work",
-            "title": "Build a three-row table: importer cost in AUD at three AUD levels",
-            "steps": [
-              "Take a US$10,000 import invoice and compute the AUD cost at 0.65, 0.67 and 0.70 (check each result).",
-              "Add one line on China's PPI (+5.3% on the year, -0.3% on the month) and what it implies for the next price list.",
-              "Use it to practise explaining hedging in plain words to a non-specialist."
-            ],
-            "when": "Next week"
-          }
-        ],
-        "pitch": {
-          "answer": "I should prepare two simple client tools, a continuity checklist and a currency cost table, so small business conversations start with useful questions.",
-          "reasons": [
-            {
-              "point": "Outages are happening",
-              "evidence": "NAB's internet banking and app were down for hours from about 4:45pm on 9 December after a DDoS attack, per the ABC."
-            },
-            {
-              "point": "Small businesses are under strain",
-              "evidence": "The RBA's November Bulletin and earlier coverage describe weakening small business conditions and rising stress."
-            },
-            {
-              "point": "Input costs are moving",
-              "evidence": "China's PPI was +5.3% on the year but -0.3% on the month in November, and the AUD was near 65.7 US cents before the Fed decision."
-            }
+      "minutes": 7,
+      "check": [
+        {
+          "id": "2026-12-10-business-c1",
+          "q": "A small business pays staff and suppliers through one bank's app, and that bank goes offline for hours on pay day. Which step would most reduce the damage, and why?",
+          "options": [
+            "Switching to a bigger bank, because bigger banks never go offline",
+            "Delaying all payments to the next week, because delays are free",
+            "Asking customers to pay faster, because that fixes the outage",
+            "Holding a second account at a different bank, because one failure then cannot stop all payments"
           ],
-          "whyBank": "Business customers stay with a bank that helps them avoid problems, and a proactive conversation is cheaper than a distressed one.",
-          "risk": "A checklist can feel like homework for a busy owner; the response is to keep it to five questions and ask them in conversation.",
-          "ask": "Can I sit in on two business banking client calls and test the checklist with the banker afterwards?"
+          "answer": 3,
+          "explain": "One bank, one app → single point of failure → an outage freezes payroll and supplier payments; a second bank removes that dependency. Size does not prevent attacks, as the DDoS shows."
+        },
+        {
+          "id": "2026-12-10-business-c2",
+          "q": "China's factory prices rose 5.3% on the year but fell 0.3% on the month. What should an Australian importer expect?",
+          "options": [
+            "Newly priced orders may get cheaper, but contracts already signed keep their higher prices until they are repriced",
+            "Costs will fall immediately by 5.3% on all orders",
+            "Costs will keep rising at the same pace, because the annual figure is positive",
+            "Costs are unaffected, because Chinese prices never reach Australia"
+          ],
+          "answer": 0,
+          "explain": "Monthly fall → new factory quotes ease → lower costs only when the importer reprices; existing contracts still reflect last year's rise. The annual figure is backward-looking, so it does not predict next month's price."
+        },
+        {
+          "id": "2026-12-10-business-c3",
+          "q": "The AUD falls after the Fed hike. What happens to an importer with unhedged US dollar invoices from China, even if Chinese prices do not change?",
+          "options": [
+            "Its cost falls, because a weaker AUD makes US dollars cheaper",
+            "Its cost is unchanged, because the invoice amount is fixed",
+            "Its cost in Australian dollars rises, which squeezes its margin unless it can raise its own prices",
+            "Its cost falls, because lower Chinese factory prices outweigh any currency move"
+          ],
+          "answer": 2,
+          "explain": "AUD falls → each US dollar costs more AUD → higher landed cost → squeezed margin unless priced through. A fixed invoice in US dollars is not fixed in AUD, which is why bankers ask about hedging."
         }
-      },
-      "minutes": 7
+      ]
     },
     {
       "id": "china",
@@ -793,58 +734,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "Chinese prices and policy matter to Australia through exporters and the AUD, so learn to read the signals, not just the headline growth number.",
-        "actions": [
-          {
-            "id": "2026-12-10-china-1",
-            "kind": "work",
-            "title": "Write a five-line note on China's November prices with the CPI/PPI split and one Australian implication",
-            "steps": [
-              "Line 1: CPI +0.6% and PPI +5.3% on the year, with the NBS as source.",
-              "Line 2: the monthly PPI fall of 0.3% and what the bureau blamed (oil and metals).",
-              "Line 3: the base effect from last year's -2.2%; lines 4 and 5: one implication for an exporter and one for an importer.",
-              "Mark what you could not verify (the AUD/CNY level) and send it to a colleague."
-            ],
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-china-2",
-            "kind": "personal",
-            "title": "Build a three-scenario table for your yuan budget at three AUD/CNY levels",
-            "steps": [
-              "Look up today's AUD/CNY in your bank app or a live feed and write it down.",
-              "List your monthly yuan spending in three groups (rent, food, travel).",
-              "Compute the AUD cost at today's rate, 3% lower and 3% higher.",
-              "Decide the one spending line you could trim if the AUD fell further. General education, not advice."
-            ],
-            "area": "everyday",
-            "when": "This weekend"
-          }
-        ],
-        "pitch": {
-          "answer": "I should track Chinese price and policy signals each month and tie them to an Australian client implication, starting with today's CPI and PPI data.",
-          "reasons": [
-            {
-              "point": "The data diverge",
-              "evidence": "China's CPI was +0.6% on the year while PPI was +5.3%, and PPI fell 0.3% on the month, the first monthly fall since July."
-            },
-            {
-              "point": "Policy is the next catalyst",
-              "evidence": "The CEWC usually sets the next year's tone in December, and last year's pledged more proactive fiscal and moderately loose monetary policy."
-            },
-            {
-              "point": "Forecasters differ on the mix",
-              "evidence": "Goldman Sachs expects 4.5% growth for 2027, and DBS sees AI exports and manufacturing as drivers, which does not mean more iron ore demand."
-            }
+      "minutes": 7,
+      "check": [
+        {
+          "id": "2026-12-10-china-c1",
+          "q": "China's factory prices are up 5.3% on the year but consumer prices only 0.6%. Which mechanism best explains the gap?",
+          "options": [
+            "Consumer prices are measured in a different currency",
+            "Weak household demand stops factories passing cost rises to shoppers, so margins absorb the squeeze",
+            "Shops raise prices faster than factories, which lifts CPI",
+            "Factory prices are driven by food, which is falling in shops"
           ],
-          "whyBank": "Westpac's business and institutional clients in resources and agriculture depend on Chinese demand, and a graduate who can read the signals is a useful early contributor.",
-          "risk": "Chinese statistics are revised and read differently by analysts; the response is to state the source, date and base effect every time.",
-          "ask": "Can I send a short monthly China note to one or two colleagues on the business banking team and ask what they would add?"
+          "answer": 1,
+          "explain": "Energy and metals lift factory costs → weak demand limits price rises in shops → CPI stays low. A bigger PPI than CPI means costs are not being passed on, not that shops are marking up."
+        },
+        {
+          "id": "2026-12-10-china-c2",
+          "q": "Producer prices fell 0.3% in November, yet the annual rate is still 5.3%. Why can both be true?",
+          "options": [
+            "The monthly figure is wrong because annual data is more reliable",
+            "Prices fell in November but rose in every other month this year",
+            "A year earlier prices were falling about 2.2%, so the annual figure compares with an unusually low base",
+            "Annual figures include food, which monthly figures leave out"
+          ],
+          "answer": 2,
+          "explain": "Low base a year ago → a given level looks high on an annual basis, even if this month's price edged down. A high annual number does not mean prices are still rising."
+        },
+        {
+          "id": "2026-12-10-china-c3",
+          "q": "If China's growth shifts towards technology exports and away from property and infrastructure, what is the likely effect on Australian iron ore demand?",
+          "options": [
+            "It would be weaker or flat, because steel needs property and infrastructure, not electronics",
+            "It would rise, because any Chinese growth lifts iron ore equally",
+            "It would rise, because the AUD strengthens whenever Chinese tech exports grow",
+            "It would be unaffected, because iron ore is priced in yuan"
+          ],
+          "answer": 0,
+          "explain": "Growth mix tilts to tech → less steel-intensive building → less iron ore demand, even with higher headline GDP. This is why the AUD does not always follow Chinese growth."
         }
-      },
-      "minutes": 7
+      ]
     },
     {
       "id": "hk",
@@ -928,45 +856,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "watch",
-        "takeaway": "If the HKMA matches the Fed on Thursday, Hong Kong borrowers and banks feel it through HIBOR, so watch that number, not only the base rate.",
-        "actions": [
-          {
-            "id": "2026-12-10-hk-1",
-            "kind": "work",
-            "title": "Draft a 90-second answer to 'Why does the Fed set Hong Kong's interest rates?' and check it after the HKMA announcement",
-            "steps": [
-              "Write the formula in one sentence: the bottom of the Fed range plus 0.50 points, or HIBOR if higher.",
-              "Add what the HKMA actually announces on Thursday and the date, once you have seen it.",
-              "Add one example of how a Hong Kong bank's margin could change when US rates rise.",
-              "Say it aloud twice and ask a friend to stop you at any jargon."
-            ],
-            "when": "Thursday, after the HKMA announcement"
-          }
-        ],
-        "pitch": {
-          "answer": "If the HKMA moves to 4.50% on Thursday and HIBOR follows, I should add a short Hong Kong rates comparison to my notes on how the RBA and the Fed affect Westpac.",
-          "reasons": [
-            {
-              "point": "The mechanism is formulaic",
-              "evidence": "The HKMA set 4.25% on 17 September after the Fed's range went to 3.75%-4.00%, a 0.50 point margin, per its release."
-            },
-            {
-              "point": "The input has moved",
-              "evidence": "The Fed's range is now 4.00%-4.25%, which implies 4.50% if the formula binds."
-            },
-            {
-              "point": "Equities are showing stress",
-              "evidence": "The Hang Seng closed at 22,351.86 on 7 December, about 9.6% below its 16 September close of 24,713."
-            }
+      "minutes": 7,
+      "check": [
+        {
+          "id": "2026-12-10-hk-c1",
+          "q": "Hong Kong's currency is pegged to the US dollar. Why does a Fed hike push the HKMA's base rate up too?",
+          "options": [
+            "To hold the peg, Hong Kong's rates follow the US, and the formula sets the base rate 0.50 points above the Fed's lower bound",
+            "Hong Kong's economy is overheating and needs tighter policy",
+            "Chinese authorities order banks to match the Fed",
+            "Hong Kong banks vote on the base rate after each Fed meeting"
           ],
-          "whyBank": "Westpac's institutional and trade clients with Asian exposure care about funding costs in Hong Kong, and my interest in Hong Kong roles gives me a reason to learn it early.",
-          "risk": "I have not confirmed the announcement; the response is to treat 4.50% as the formula's implication until the HKMA release is seen.",
-          "ask": "Could I have a 15-minute chat with someone in Westpac's Asia or institutional team about how Hong Kong rates affect trade clients?"
+          "answer": 0,
+          "explain": "Peg → Hong Kong cannot set rates independently → base rate follows the Fed's range by a formula → 4.50% implied. Home-grown overheating is the tempting but wrong explanation."
+        },
+        {
+          "id": "2026-12-10-hk-c2",
+          "q": "Hong Kong's base rate rises, but HSBC leaves its best lending rate unchanged. Why might borrowers still pay more?",
+          "options": [
+            "Mortgages are priced directly off the Fed funds rate",
+            "Most mortgages are priced off HIBOR plus a margin, and HIBOR can rise independently of banks' prime rates",
+            "Banks quietly raise prime rates after announcing no change",
+            "The base rate applies directly to every mortgage"
+          ],
+          "answer": 1,
+          "explain": "US rates up → funding and HIBOR rise → floating mortgage costs rise whatever the prime rate says. The base rate only applies to the HKMA's discount window, not to mortgages."
+        },
+        {
+          "id": "2026-12-10-hk-c3",
+          "q": "The Hang Seng has fallen about 10% since September while US rates rose. Which mechanism best links the two?",
+          "options": [
+            "Higher US rates raise Hong Kong company profits, which investors then sell",
+            "Higher US rates reduce the HKD's value against the US dollar",
+            "Higher US rates cut Hong Kong's IPO listings, which raises share prices",
+            "Higher US rates raise the discount rate on future profits, hurting growth and tech shares, and a stronger US dollar pulls money from Asia"
+          ],
+          "answer": 3,
+          "explain": "Higher US rates → higher discount rate and stronger USD → less appetite for long-dated growth shares. Correlation is not enough: the discount-rate mechanism explains why growth stocks are hit hardest."
         }
-      },
-      "minutes": 7
+      ]
     },
     {
       "id": "citi",
@@ -1054,56 +982,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "Forecast logs and competitor maps are cheap habits that make you sound informed in your first month.",
-        "actions": [
-          {
-            "id": "2026-12-10-citi-1",
-            "kind": "work",
-            "title": "Start a three-row forecast log: Fed (9 Dec), Citi, Westpac economists, with dates and sources",
-            "steps": [
-              "Row 1: Fed median 4.6% for end-2027 and 2.7% core PCE for 2027 (Reuters, InvestingLive).",
-              "Row 2: Citi as last reported, marked 'unconfirmed after the decision'.",
-              "Row 3: Westpac economists: peak at 4.85%, unemployment to peak above 5%.",
-              "Add a date to check each (for example the 17 December jobs report) and score it then."
-            ],
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-citi-2",
-            "kind": "work",
-            "title": "Make a one-page map of who serves a big super fund: custodian, administrator, investment managers",
-            "steps": [
-              "Use Citi's Hostplus custody release as the example.",
-              "Add one line on what each role does and where a bank earns fees.",
-              "Ask a colleague in wealth or institutional which part Westpac competes in."
-            ],
-            "when": "Next week"
-          }
-        ],
-        "pitch": {
-          "answer": "I should keep a public-source forecast log comparing the Fed, global banks and Westpac's economists, and a simple map of competitors' institutional services.",
-          "reasons": [
-            {
-              "point": "Forecasts diverge from the Fed",
-              "evidence": "The Fed's median shows 4.6% at the end of 2027, while Citi's earlier path, as reported this week, had cuts from June 2027."
-            },
-            {
-              "point": "Competitors are building",
-              "evidence": "Citi extended its Hostplus custody partnership in April and lined up a new equity capital markets head for 2027, per Citi and Finimize."
-            },
-            {
-              "point": "A track record helps",
-              "evidence": "Warsh said the dot plot will change in the new year, so comparing forecasts will need a log that does not rely on it."
-            }
+      "minutes": 7,
+      "check": [
+        {
+          "id": "2026-12-10-citi-c1",
+          "q": "Citi expected rate cuts from mid-2027, but the Fed's median shows no cuts. If US inflation comes in hotter than expected, what is the most likely effect?",
+          "options": [
+            "The Fed becomes more likely to cut, supporting Citi's call",
+            "The Fed becomes less likely to cut, so Citi's call looks more wrong and markets price a higher rate path",
+            "Citi's forecast has no effect on markets, so nothing changes",
+            "Hotter inflation raises growth, so the Fed will cut sooner"
           ],
-          "whyBank": "Understanding peers and tracking calls helps Westpac's graduates ask better questions of clients and of senior people.",
-          "risk": "Public information is incomplete and a log can look like gossip; the response is to keep it factual, dated and sourced, and share only internally.",
-          "ask": "Can I show my forecast log to a market economist and ask what they would add?"
+          "answer": 1,
+          "explain": "Hotter inflation → the Fed holds or hikes to bring it down → cuts are pushed out → the Citi view is shown to be too dovish. Hot inflation never makes cuts more likely."
+        },
+        {
+          "id": "2026-12-10-citi-c2",
+          "q": "Why is custody work for a super fund such as Hostplus described as steady revenue for Citi?",
+          "options": [
+            "Custody fees rise automatically with the Fed's cash rate",
+            "Custody is regulated so only one bank can offer it",
+            "Switching custodians is a big, risky project, so clients stay and fees keep flowing whatever markets do",
+            "Custody income depends mainly on new IPOs each year"
+          ],
+          "answer": 2,
+          "explain": "High switching cost → sticky clients → recurring volume-based fees. The IPO option confuses custody with deal-driven income."
+        },
+        {
+          "id": "2026-12-10-citi-c3",
+          "q": "Citi hired a head of equity capital markets for 2027, betting on active deals. Which factor would most weaken that bet?",
+          "options": [
+            "A sustained fall in share prices that makes companies postpone listings and share sales",
+            "A rise in Citi's custody revenue",
+            "Citi celebrating its centenary in Australia",
+            "A lower fee for custody services"
+          ],
+          "answer": 0,
+          "explain": "Falling shares → fewer IPOs and block trades → less fee income for the ECM team. Custody and centenary events are unrelated to deal volumes."
         }
-      },
-      "minutes": 7
+      ]
     },
     {
       "id": "global",
@@ -1246,58 +1163,45 @@
           ]
         }
       ],
-      "soWhat": {
-        "verdict": "act",
-        "takeaway": "The Fed day showed that the first move, the close and the message can all disagree, and a market-literate graduate learns to check all three.",
-        "actions": [
-          {
-            "id": "2026-12-10-global-1",
-            "kind": "work",
-            "title": "Read the Fed's projections table yourself and write a five-line summary with the numbers that changed",
-            "steps": [
-              "Open the Fed's 9 December projections table and note the 2026 and 2027 rows for GDP, unemployment, PCE and the policy rate.",
-              "Write which numbers moved from September (GDP 2.3% to 2.9%, the 2027 rate path).",
-              "Add one sentence on what it implies for the AUD and one for Westpac's funding.",
-              "Compare your summary with a news article and note anything the article got wrong or left out."
-            ],
-            "when": "This week"
-          },
-          {
-            "id": "2026-12-10-global-2",
-            "kind": "personal",
-            "title": "Compare a cash or bond ETF's yield and duration with inflation, as a learning exercise",
-            "steps": [
-              "Pick one cash or short-term bond ETF and one longer-term bond ETF listed in Australia and find each fund's yield and duration (both appear in the factsheet).",
-              "Write what a one-point rise in yields would do to each, using duration as a rough guide.",
-              "Write what the US 10-year at about 4.95% means for the longer fund.",
-              "This is general education, not a recommendation, and does not involve any individual bank's shares."
-            ],
-            "area": "investing",
-            "when": "This weekend"
-          }
-        ],
-        "pitch": {
-          "answer": "I should build a one-page Fed summary I can update after each meeting, so I can explain rate moves to clients with the actual numbers.",
-          "reasons": [
-            {
-              "point": "The hike was unanimous and expected, but the path was new",
-              "evidence": "The Fed raised to 4%-4.25% in a 12-0 vote, and the median 2027 rate of 4.6% implies about two more hikes."
-            },
-            {
-              "point": "The numbers are strong",
-              "evidence": "The Fed lifted 2026 growth to 2.9% from 2.3% and has headline PCE inflation at 3.7% for 2026."
-            },
-            {
-              "point": "The market message was mixed",
-              "evidence": "The S&P 500 closed up 0.01% after a 1.4% intraday fall, and the 10-year yield eased about 6 basis points to 4.95%, per Reuters-based reports."
-            }
+      "minutes": 11,
+      "check": [
+        {
+          "id": "2026-12-10-global-c1",
+          "q": "The Fed's hike was about 95% priced in, yet stocks swung 1.4% intraday. Which mechanism best explains why the path mattered more than the move?",
+          "options": [
+            "Markets only react to the size of the hike, not the direction",
+            "The hike was unexpected and so caused the swings",
+            "An expected move is already in prices, so new information in the projections about future hikes drives the reaction",
+            "Investors ignore projections and trade on the statement alone"
           ],
-          "whyBank": "Westpac's clients ask what the Fed means for their loans, super and currency, and a clear, numbers-first answer builds credibility.",
-          "risk": "The Fed's views can change quickly with data, so a summary can date; the response is to date it and list the data (US inflation, jobs) that would change it.",
-          "ask": "Can I share a one-page Fed summary with the team before the next meeting and ask for corrections?"
+          "answer": 2,
+          "explain": "Hike expected → priced in → surprise comes from the dots (two more hikes) → shifting the expected rate path → volatility. A priced-in move cannot be a surprise."
+        },
+        {
+          "id": "2026-12-10-global-c2",
+          "q": "The Fed lifted 2026 growth to 2.9% and projects core inflation of 2.7% for 2027. Why does that make cuts in 2027 less likely?",
+          "options": [
+            "Strong growth always leads the Fed to cut to stop overheating",
+            "Higher inflation forces the Fed to cut to protect borrowers",
+            "Growth and inflation are irrelevant to the Fed's decisions",
+            "Strong growth and sticky inflation reduce the need to ease, so rates stay high or rise"
+          ],
+          "answer": 3,
+          "explain": "Strong activity + slow inflation progress → the Fed keeps policy tight → no cuts in 2027 (median 4.6%). Cutting into sticky inflation would risk entrenching it."
+        },
+        {
+          "id": "2026-12-10-global-c3",
+          "q": "If the Fed's higher-for-longer path keeps global bond yields high, what is the likely effect on Westpac?",
+          "options": [
+            "Offshore funding stays dear, which pressures margins unless Westpac passes the cost on to borrowers",
+            "Funding costs fall, because Westpac borrows only from deposits",
+            "Margins rise automatically, because higher yields raise loan income",
+            "The RBA's cash rate falls to offset the change"
+          ],
+          "answer": 0,
+          "explain": "Higher global yields → dearer wholesale funding → lower margin or higher loan pricing. The 'deposits only' option is wrong because the bank also borrows in wholesale markets."
         }
-      },
-      "minutes": 11
+      ]
     }
   ],
   "primer": [

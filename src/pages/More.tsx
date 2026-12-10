@@ -42,7 +42,9 @@ export default function More() {
       ) : null}
 
       <div className="list" style={{ marginTop: 24 }}>
-        <Row href="#/more/actions" title="Actions" sub={laterCount ? `${laterCount} saved for later` : 'What you did with each “So what”'} />
+        {Object.keys(log.actions).length ? (
+          <Row href="#/more/actions" title="Actions" sub={laterCount ? `${laterCount} saved for later` : 'From the earlier So what boxes'} />
+        ) : null}
         <Row href="#/more/progress" title="Progress" sub="Streak, quiz accuracy, you vs Claude" />
         <Row href="#/more/week" title="This week" sub="Friday digest of the week" />
         <Row href="#/more/careers" title="Careers" sub="Grad programs and deadlines" />

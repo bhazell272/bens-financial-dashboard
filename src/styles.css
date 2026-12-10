@@ -350,3 +350,17 @@ textarea.answer { width: 100%; min-height: 160px; font: inherit; font-size: 16px
 .reasons { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
 .reasons b { color: var(--ink); font-weight: 600; }
 .headlines-only .sowhat .action, .headlines-only .sowhat .pitch, .headlines-only .sowhat .why-none { display: none; }
+
+/* ---------- Check yourself (section questions) ---------- */
+.check { margin-top: 18px; padding: 18px 18px 8px; border-radius: 18px; background: var(--surface); border: 1.5px solid var(--accent); display: flex; flex-direction: column; }
+.check-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 4px; }
+.check-head h3 { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
+.check-score { font-size: 13px; font-weight: 600; color: var(--accent-soft-ink); background: var(--accent-soft); padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.check-q { padding: 14px 0; display: flex; flex-direction: column; gap: 10px; }
+.check-q + .check-q { border-top: 1px solid var(--hair); }
+.check-stem { margin: 0; font-size: 16px; line-height: 1.45; font-weight: 600; display: flex; gap: 10px; text-wrap: pretty; }
+.check-n { color: var(--accent); font-weight: 700; flex: none; width: 12px; }
+.option.small { font-size: 15px; padding: 12px 14px; min-height: 48px; border-radius: 12px; }
+.option.dim { opacity: 0.55; }
+.check-explain { font-size: 15px; }
+.headlines-only .check { display: none; }

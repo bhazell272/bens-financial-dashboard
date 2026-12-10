@@ -31,7 +31,18 @@ export interface Section {
   minutes: number; // full read time for the section, deep dives included
   items: Story[];
   background?: { h: string; d: string }; // used on quiet days instead of items
-  soWhat?: SoWhat; // what to actually do with this section
+  soWhat?: SoWhat; // older briefings (7–10 Dec 2026): what to do with this section
+  check?: CheckQuestion[]; // from 11 Dec 2026: 3 cause-and-effect questions on this section
+}
+
+// A multiple-choice question asked straight after a section. Causal, not
+// recall: "because X, what happens to Y", "which mechanism explains…".
+export interface CheckQuestion {
+  id: string; // `${date}-${sectionId}-c${n}`
+  q: string;
+  options: string[]; // 4
+  answer: number; // index into options
+  explain: string; // the cause-and-effect chain, 1–3 sentences
 }
 
 // "So what": turning a section into action, and into an argument for a meeting.
