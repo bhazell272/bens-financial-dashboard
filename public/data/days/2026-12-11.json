@@ -1,0 +1,1317 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T22:45:00Z",
+  "readMinutes": 13,
+  "top": [
+    {
+      "h": "Wall Street falls almost 3% as the Fed's hike, US inflation of 3.7% and AI financing worries collide; the Aussie dollar drops to about 65.1 US cents and ASX futures point 1.3% lower",
+      "d": "Reuters and others report the Dow down 3.13%, the S&P 500 down 2.91% and the Nasdaq down 3.03% on Thursday, with Nvidia warning that data-centre partners are struggling to raise capital and AP noting 94% of S&P 500 stocks fell. ABC's Friday blog had futures down about 1.3% and the AUD down 1.4% to 65.12 US cents; I found no Westpac-specific news or Friday closes."
+    },
+    {
+      "h": "MYEFO today: a 2026-27 deficit of about $25bn on $13.2bn of savings, but unemployment forecast at 5.25% next year and the deficit peaking at $46.6bn in 2028-29",
+      "d": "Crikey, ByteWire and others report the Treasurer's mid-year update cutting this year's deficit from $31bn while weakening growth and jobs forecasts; CommBank's economists had expected it to 'do no harm' to the RBA. I read press coverage, not the Treasury document, and outlets differ slightly on some figures."
+    },
+    {
+      "h": "Regulators call banks, super funds and insurers to an emergency cyber briefing after NAB's five-hour DDoS outage, while Hong Kong's base rate rises to 4.50% by formula",
+      "d": "ABC reported that ASIC, APRA and the ASD called hundreds of firms in after NAB's outage; no group has claimed it and I found no outcome from the briefing. Separately, several reports say the HKMA lifted its base rate to 4.50% after the Fed's hike, but I did not find the HKMA's own release."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Wall Street's 3% fall and an Aussie dollar near 65.1 US cents: what the overnight rout means for Westpac",
+          "d": "US shares fell almost 3% on Thursday in New York after the Fed's hike, a still-high US inflation reading and fresh worries about AI financing. ABC's Friday morning blog had ASX futures pointing about 1.3% lower and the Australian dollar down 1.4% to 65.12 US cents. What is new since yesterday: Wednesday was the Fed's decision, Thursday was the market's verdict, and the AUD is now under the roughly 65.5 US cent one-year low reported on Tuesday. I found no Westpac share price or Westpac statement on the move.",
+          "why": "Westpac's borrowers feel the RBA, but the bank's funding costs, wealth earnings and the Aussie dollar all follow global markets.",
+          "sources": [
+            {
+              "title": "ABC News: Markets live updates, Friday 11 December (ASX to drop, Aussie dollar drops)",
+              "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+            },
+            {
+              "title": "ABC News: Markets blog, Thursday 10 December",
+              "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+            },
+            {
+              "title": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen",
+              "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+            },
+            {
+              "title": "Westpac IQ: RBA decision, 8 December 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/rba-decision-8-december-2026/"
+            }
+          ],
+          "when": "Wall Street Thu 10 Dec New York; ASX and AUD snapshot Fri 11 Dec morning Sydney",
+          "more": [
+            {
+              "h": "What happened overnight",
+              "p": "On Thursday in New York the main US share indexes dropped by about 3%. One market report had the Dow down 3.13%, the S&P 500 down 2.91% and the Nasdaq down 3.03% at the close, and Reuters described a sell-off in AI-related shares that gathered momentum over renewed financing worries (the detail is in the Global section). It came a day after the Fed lifted its target range to 4.00%-4.25% and signalled more hikes in 2027.\n\nABC's Friday blog, written around 7:30am Sydney time, had ASX 200 futures down about 1.3% at 9,006 and the Australian dollar down 1.4% at 65.12 US cents. Analyst Kyle Rodda of capital.com called the overnight moves a bloodbath. These are early-morning snapshots and will have moved since."
+            },
+            {
+              "h": "Three ways it reaches Westpac",
+              "p": "First, the dollar and inflation. When the AUD falls, imported goods cost more in Australian dollars, which adds to inflation. RBA Governor Michele Bullock said on Tuesday that the job is not yet done, so a weaker dollar makes the case for cuts harder. Westpac's economists, in their note on the 8 December decision, still expect the first cut in August 2027, so a persistently weak AUD is a risk to that call.\n\nSecond, funding. Big banks borrow part of their money in global wholesale markets, and in a sell-off investors usually demand more compensation to lend, which raises the bank's cost of funds. I did not find credit-spread data for this episode, so treat that as the usual mechanism, not a measured effect.\n\nThird, wealth. Fees on managed funds and platforms are usually a percentage of the balance, so lower share prices mean lower fee income and, for customers, smaller super and investment balances. I found no Westpac-specific figure."
+            },
+            {
+              "h": "Is this a one-day shock or a regime change?",
+              "p": "Reuters-based coverage pointed to year-end tax-loss selling as one contributor, which would fade. Others stressed that the fall was broad: AP reported that 94% of S&P 500 stocks declined, which points to rates and the economy rather than a single AI wobble. Reports of the ASX's own Thursday close differ slightly, but they put it near 9,100, up about 0.1%, so Australian shares had not yet felt the US fall.\n\nThe honest answer is that nobody knows yet. Which view is right shapes whether the Aussie dollar keeps drifting lower."
+            },
+            {
+              "h": "What to watch",
+              "p": "Westpac's annual general meeting is on Tuesday 16 December and the final dividend is due on 21 December, according to a Kalkine report on its dividend notice. CommBank's economists say the RBA next meets on 8 and 9 February 2027. Before then, watch whether the AUD stays near 65 US cents and whether the Friday open in Sydney matches the 1.3% fall signalled by futures."
+            }
+          ],
+          "mention": "Ask: 'If the AUD stays near 65 cents, does that change how our economists think about the first cut in August?'"
+        },
+        {
+          "h": "Background: Westpac's 12.5% capital ratio and 6% deposit growth are the cushion on a day like this",
+          "d": "This is background, not new news. Westpac's FY26 result on 2 November showed $6.8bn of statutory profit, down 1%, a common equity tier 1 (CET1) capital ratio of 12.5% against a 11.25% target, lending up 5% and deposits up 6%. What is new today is the way it is useful: a global sell-off is exactly when a bank's buffers get tested, and this is what Westpac brings to it.",
+          "why": "Capital and deposits are what let a bank keep lending and paying dividends when markets are shaking.",
+          "sources": [
+            {
+              "title": "Westpac: media release, 2 November 2026",
+              "url": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/2-november/"
+            },
+            {
+              "title": "Westpac: Customers navigate higher rates as Westpac backs housing and growth",
+              "url": "https://www.westpac.com.au/news/making-news/2026/11/customers-navigate-higher-rates-as-westpac-backs-housing-and-growth/amp/"
+            },
+            {
+              "title": "The Nightly: Big four bank records profit fall as jobs cut",
+              "url": "https://thenightly.com.au/australia/big-four-bank-records-profit-fall-as-jobs-cut-c-23101621"
+            },
+            {
+              "title": "StockwireX: Westpac lifts dividend to 154c as statutory profit slips to $6.8bn",
+              "url": "https://stockwirex.com/asx-stock-news/financials/wbc-westpac-banking-corporation-fy26-full-year-result-november-2026/"
+            }
+          ],
+          "when": "Result released 2 Nov 2026 (background)",
+          "more": [
+            {
+              "h": "Why capital is the shock absorber",
+              "p": "A bank lends out other people's money, mostly deposits, and keeps a slice of shareholders' money as a buffer against losses. Regulators measure that buffer against the bank's risk-weighted assets: loans and other holdings scaled by how risky they are. The ratio is called CET1, and the higher it is, the more losses the bank can take before it threatens depositors.\n\nA bank also sets its own target above the regulatory minimum, so it is not forced to cut lending or dividends the moment markets turn."
+            },
+            {
+              "h": "The numbers",
+              "p": "According to Westpac's results coverage, statutory net profit for FY26 was about $6.8bn, down 1% on FY25, and profit excluding notable items was $7.0bn, flat. The CET1 ratio was 12.5% against a target of 11.25% in normal conditions, which StockwireX put at about $2.9bn of surplus capital after the final dividend. The final dividend was 77 cents a share, fully franked, and the full-year total was reported as 154 cents.\n\nIn Westpac's own commentary, lending grew 5% and deposits 6%, expenses fell 1% and profit before provisions rose 4%. The Nightly reported net interest income up about 1% to $19.7bn. I could not find a verified FY26 net interest margin in the sources I saw; yesterday's brief on 8 December quoted 1.87%, which I did not re-check."
+            },
+            {
+              "h": "How to read them on a sell-off day",
+              "p": "Deposits growing faster than lending (6% against 5%) means the bank is funding more of its loans from customers rather than from jumpy wholesale markets, which makes a global rout less painful. A 1.25 percentage point gap between the 12.5% ratio and the 11.25% target is the room to absorb bad loans or a fall in the value of its holdings before it has to act.\n\nThe counterpoint is that a capital ratio is only a snapshot. Profit was slightly down, and if unemployment rises as the Treasury now forecasts (see the Regulation section), loan losses could rise too. What to watch: the AGM on 16 December and the dividend payment on 21 December."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-westpac-c1",
+          "q": "Because US shares fell almost 3% and the Australian dollar slid to about 65 US cents, which pathway most plausibly makes it harder for the RBA to cut rates?",
+          "options": [
+            "Lower share prices make Australian households richer, so they spend more and inflation falls",
+            "A weaker AUD makes imports dearer, adding to inflation and weakening the case for cuts",
+            "A weaker AUD makes Australian exports cheaper, which lowers domestic inflation",
+            "Falling US shares force the Fed to cut, which pulls the RBA's cash rate down"
+          ],
+          "answer": 1,
+          "explain": "AUD falls → imported goods cost more in Australian dollars → inflation stays higher → the RBA, which says its job is not done, has less reason to cut. The export option is tempting but cheaper exports do not reduce the prices Australians pay at the shops."
+        },
+        {
+          "id": "2026-12-11-westpac-c2",
+          "q": "Why can a global sell-off cut Westpac's wealth earnings even if no borrower misses a repayment?",
+          "options": [
+            "Falling markets automatically raise the RBA's cash rate",
+            "Wealth customers have to repay platform fees to the bank when markets fall",
+            "A bank's capital ratio is calculated from its own share price",
+            "Fees on funds and platforms are usually a percentage of balances, so lower asset values mean lower fee income"
+          ],
+          "answer": 3,
+          "explain": "Share prices fall → client balances fall → percentage-based fees fall → wealth revenue drops. The capital-ratio option is wrong because CET1 is measured against risk-weighted assets, not the share price."
+        },
+        {
+          "id": "2026-12-11-westpac-c3",
+          "q": "Westpac's CET1 ratio is 12.5% against a target of 11.25%. What does that gap most directly give the bank in a volatile month?",
+          "options": [
+            "Room to absorb losses and keep lending and paying dividends without scrambling to raise capital",
+            "A formal guarantee from the RBA that its funding will be available",
+            "Immunity from market falls because the capital is held in cash",
+            "Permission to ignore regulatory limits on lending"
+          ],
+          "answer": 0,
+          "explain": "Capital above target → losses or growth in risk-weighted assets can be absorbed → no forced cut to lending or dividends. The guarantee option confuses a capital buffer with central bank support, which is a different tool."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Regulators call banks, super funds and insurers to an emergency cyber briefing after NAB's DDoS outage",
+          "d": "ASIC and APRA, with support from the Australian Signals Directorate, called hundreds of financial organisations to an emergency briefing on Thursday, ABC reported, after NAB's internet banking and app were down for about five hours on Wednesday. NAB says it has no evidence that accounts or customer data were compromised, and two other big banks fended off attacks without disruption. What is new since yesterday: the regulators' response and a reported ASD warning about an actively exploited Microsoft .NET flaw; no group has been named and I found no outcome from the briefing.",
+          "why": "An outage that lasts hours is a resilience test regulators grade banks on, whether or not any data is stolen.",
+          "sources": [
+            {
+              "title": "ABC News: Banks, super funds and insurers called to emergency briefing on cyber attacks",
+              "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090"
+            },
+            {
+              "title": "ABC News: Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            },
+            {
+              "title": "News24: Major banks called into emergency meeting with Signals Directorate, APRA and ASIC",
+              "url": "https://www.news24.com.au/news/australia/major-banks-and-financial-institutions-called-into-emergency-meeting-with-signals-directorate-apra-and-asic/news-story/7dd77cec04e8532d891ea3472f29ff25?nk=edce8840f00df84e6b89bc49433d8578-1796890141"
+            },
+            {
+              "title": "ABC News: Banks, corporations called to briefing with ASD, several companies report hacks (blog)",
+              "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+            }
+          ],
+          "when": "Outage Wed 9 Dec; briefing called Thu 10 Dec",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "NAB's internet banking and app went offline on Wednesday for about five hours. NAB attributed it to a distributed denial-of-service attack, which floods a service with automated traffic so that real customers cannot get in, and said it has no evidence that accounts or customer data were compromised. ABC reported that two other major banks also fended off attacks the same day with no apparent disruption; none of CommBank, Westpac or ANZ has publicly confirmed being targeted.\n\nOn Thursday, ABC reported that APRA and ASIC organised an emergency briefing, with ASD support, for hundreds of banks, super funds and insurers. Woolworths and Australia Post were among other organisations reporting incidents this week, and a summary of ABC reporting said ASD had flagged an actively exploited Microsoft .NET flaw. I could not confirm that the flaw is linked to the attacks on the banks."
+            },
+            {
+              "h": "Why the regulators care",
+              "p": "Banks are expected to keep critical services, such as payments and account access, running within set limits even when something goes wrong. APRA's standard on operational risk management (CPS 230) is the rulebook for that. An outage that lasts hours tests whether a bank detected the problem quickly, switched to backup protections and told customers clearly.\n\nThe interesting point for a graduate is that 'no data was stolen' is a statement about confidentiality, while a customer who cannot pay a supplier is experiencing a failure of availability. Regulators treat both as harms."
+            },
+            {
+              "h": "Different views",
+              "p": "One view is that this is a nuisance, not a catastrophe: denial-of-service attacks usually block access rather than breach systems, NAB was restored the same day, and two other banks held up. The other is that the sheer number of incidents in one week, across a supermarket, the postal service and banks, suggests attackers are testing the whole economy, and that the next attack may not be as benign. ABC reported that no group has claimed responsibility, so any link between the attacks is unproven."
+            },
+            {
+              "h": "What to watch",
+              "p": "Any statement from APRA or ASIC after the briefing, whether the other two big banks confirm they were targeted, and whether NAB or the regulators say what failed on Wednesday. For Westpac, the readiness question is how it would have fared: it has said nothing publicly in the coverage I saw."
+            }
+          ],
+          "mention": "Ask: 'When a bank says no data was compromised, which resilience measures do the regulators still look at?'"
+        },
+        {
+          "h": "Background: how a bank blocks a DDoS attack, and why 'no data stolen' is not the same as 'no harm'",
+          "d": "This is background to this week's NAB outage, not new news. Security people use three tests: is the information kept private (confidentiality), accurate (integrity) and reachable when needed (availability)? A denial-of-service attack targets availability, which is why NAB could say no data was compromised and still apologise to customers.",
+          "why": "Understanding which of the three a bank failed on explains how regulators, customers and investors judge an incident.",
+          "sources": [
+            {
+              "title": "ABC News: Cyber attack behind NAB online banking outage",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            },
+            {
+              "title": "APRA Explains: cyber security",
+              "url": "https://www.apra.gov.au/cyber-security"
+            },
+            {
+              "title": "Information Age (ACS): Expect more bank outages from cyber-attacks (2024)",
+              "url": "https://ia.acs.org.au/article/2024/expect-more-bank-outages-from-cyber-attacks.html"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "Three tests of security",
+              "p": "Confidentiality means only the right people can see information, which is what a data breach violates. Integrity means the information is accurate, which is violated if someone alters a balance or payment instruction. Availability means a customer can actually use the service, which is what a denial-of-service attack targets.\n\nBank defences are usually built around all three, but a bank's public statements after an incident tend to emphasise the first two because they are what customers fear most."
+            },
+            {
+              "h": "How a bank blocks a flood",
+              "p": "A denial-of-service attack sends more requests than a service can handle, often from thousands of hijacked devices, so the attacker needs no access to the bank's systems. Common defences are general rather than secret: buying capacity so spikes do not overwhelm the service, filtering suspicious traffic before it reaches the bank, and being able to switch to backup routes. ABC described this week's attacks on two other big banks as fended off, which fits the idea that preparation can neutralise a flood.\n\nThe weakness is that defence is a race: attackers can change tactics, and a bank has to be ready every time."
+            },
+            {
+              "h": "How regulators judge the response",
+              "p": "The Australian Computer Society's Information Age wrote in 2024 that outages from cyber-attacks should be expected more often, and in that article it noted that Westpac had not publicly answered the Treasurer's suggestion that a cyber-attack might have been behind its own outage then. The lesson for a bank is that silence is judged as well as the outage.\n\nAPRA's guidance asks banks to know their critical operations, set tolerances for how long they can be down, and test whether they can recover within them. In practice, five hours of lost internet banking is measured against that tolerance, and so is how quickly customers were told."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-banks-c1",
+          "q": "A DDoS attack knocked NAB's app offline for hours but NAB says no customer data was compromised. Which statement best explains why regulators still treat it as serious?",
+          "options": [
+            "DDoS attacks always lead to stolen data later, so the claim of no compromise cannot be trusted",
+            "Regulators only act on incidents that change the cash rate",
+            "Banks are expected to keep critical services like payments available, so a loss of access harms customers even when nothing is stolen",
+            "An outage proves that customers' deposits have been lost"
+          ],
+          "answer": 2,
+          "explain": "DDoS → service unavailable for hours → customers cannot pay or check accounts → harm to availability even with confidentiality intact. The 'always leads to theft' option is wrong: a flood of traffic usually blocks access rather than breaching systems."
+        },
+        {
+          "id": "2026-12-11-banks-c2",
+          "q": "Two other big banks fended off attacks with no apparent disruption. Which fact would most strengthen the conclusion that their defences, not luck, explained this?",
+          "options": [
+            "Their attacks were of similar size and type to the one that took NAB down, yet their services stayed up",
+            "Their branches are more numerous than NAB's",
+            "Their share prices rose the following day",
+            "No group has claimed responsibility for the attacks"
+          ],
+          "answer": 0,
+          "explain": "Same kind of attack → different result → the difference is more likely the defences than the attack. A rising share price or an unclaimed attack says nothing about how the defences worked."
+        },
+        {
+          "id": "2026-12-11-banks-c3",
+          "q": "If cyber incidents against Australian financial firms keep rising, what is the most likely second-order effect on a big bank?",
+          "options": [
+            "Lower operating costs, because security tools are cheap and replace staff",
+            "A higher cash rate set by the RBA to deter attackers",
+            "Higher interest margins because customers pay a premium for safety",
+            "More spending on resilience and more regulatory scrutiny of recovery times, weighing on costs and management attention"
+          ],
+          "answer": 3,
+          "explain": "More attacks → regulators and boards demand stronger defences and testing → higher spending and attention on resilience → pressure on costs. The RBA option confuses monetary policy with cyber policy: the cash rate does not respond to attacks."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Hong Kong's base rate rises to 4.50% hours after the Fed, by formula: why a mortgage may not move one for one",
+          "d": "The HKMA raised its base rate by 25 basis points to 4.50% on Thursday, several reports said, following the Fed's hike to 4.00%-4.25%. The base rate is set by formula (50 basis points above the bottom of the Fed's range, unless interbank rates are higher), so the move was mechanical, and Hong Kong banks set their own prime and mortgage rates. What is new since yesterday: yesterday's brief said this was expected; it is now confirmed by several reports, but I did not find the HKMA's own December 2026 release.",
+          "why": "Hong Kong imports US interest rates through its currency link, which is a clean example of how a central bank's rate can be set by someone else's decision.",
+          "sources": [
+            {
+              "title": "IUX24: HKMA raises base rate to 4.50 percent after Fed hike (10 Dec 2026)",
+              "url": "https://www.iux24.com/news/hong-kong-monetary-authority-raises-base-interest-rate-by-25-basis-points-to-4-50-percent-following-us-federal-reserve-action-20261210/"
+            },
+            {
+              "title": "MLQ: Hong Kong raises its base rate to 4.5% hours after the Fed's hike",
+              "url": "https://mlq.ai/news/hong-kong-raises-its-base-rate-to-45-hours-after-the-feds-hike/"
+            },
+            {
+              "title": "Economy.com.pk: Hong Kong raises its base rate to 4.5%, but HIBOR is a separate signal",
+              "url": "https://economy.com.pk/hong-kong-hkma-base-rate-4-5-hibor-december-2026/"
+            },
+            {
+              "title": "HKMA: Adjustment of Base Rate (December 2025 release, formula)",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/12/20251211-3/"
+            },
+            {
+              "title": "HKMA: Adjustment of Base Rate, 17 September 2026",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260917-3/"
+            }
+          ],
+          "when": "Thu 10 Dec, Hong Kong time",
+          "more": [
+            {
+              "h": "How the base rate is set",
+              "p": "Hong Kong's currency is tied to the US dollar within a narrow band, the linked exchange rate. To keep it there, the city cannot run its own interest rate policy: if Hong Kong rates fell far below US rates, money would flow out to earn more in US dollars and push the Hong Kong dollar down.\n\nThe HKMA's base rate, the rate it charges banks that borrow from it through the discount window, is set by a pre-set formula. According to the HKMA's December 2025 release, it is either 50 basis points above the lower end of the Fed's target range or the average of two Hong Kong interbank-rate measures, whichever is higher. A basis point is one hundredth of a percentage point."
+            },
+            {
+              "h": "The numbers",
+              "p": "The Fed's new range is 4.00%-4.25%, so the US-linked figure is 4.50%. One report said the interbank-based figure was only 3.14%, so the US-linked figure was the binding one. The previous base rate was 4.25%, set after the Fed's September hike; the HKMA's release of 17 September 2026 shows that earlier move, which was Hong Kong's first increase since 2023.\n\nThe formula means there is no suspense: once the Fed moved, the HKMA's rate was decided. The only judgement is how quickly it announces, and reports put it within hours."
+            },
+            {
+              "h": "What it means for banks and borrowers",
+              "p": "The base rate does not directly set the price of a Hong Kong mortgage. Banks choose their own prime rates, and many mortgages are priced off HIBOR, the Hong Kong interbank offered rate. Economy.com.pk's explainer said HIBOR is a separate signal from the base rate, and an EBC article from September noted one-month HIBOR was far below the base rate at that time, around 2.87%. If HIBOR stays low, a HIBOR-linked mortgage may not rise anything like 25 basis points, while a prime-linked mortgage depends on whether a bank decides to lift prime.\n\nThat is the practical lesson: the policy rate, the market rate and the customer's rate are three different things. The same is true in Sydney, where the RBA's cash rate, banks' funding costs and mortgage rates move together but not one for one."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether HSBC and other Hong Kong banks raise their prime rates, which I did not find confirmed, and whether HIBOR rises toward the base rate. A sharply higher HIBOR would show that cash in the banking system is getting tighter, which would matter more to borrowers than the base rate headline."
+            }
+          ],
+          "mention": "Ask: 'In Hong Kong the policy rate is imported. How does that change how a bank there thinks about margins compared with Sydney?'"
+        },
+        {
+          "h": "The Hang Seng ends Thursday almost flat at 22,424, before US inflation data and Wall Street's 3% fall: Friday's open is the test",
+          "d": "The Hang Seng closed down 0.08% at 22,424.43 on Thursday on turnover of about HK$181.7 billion, with the tech index up 0.74% to 3,549, according to Longbridge. The US inflation data came out at 9:30pm Hong Kong time, after the close, and Wall Street then fell about 3%. What is new since yesterday: the index held up on a day when its closing bell came before the bad news; I found no Friday close.",
+          "why": "Markets that close before news arrives reprice at the next open, so a flat close can hide a coming move.",
+          "sources": [
+            {
+              "title": "Longbridge: HK stocks close (Dec 10)",
+              "url": "https://longbridge.com/en/news/308315859"
+            },
+            {
+              "title": "Longbridge: Market close, Hang Seng Index closes down 18 points at 22,424",
+              "url": "https://longbridge.com/en/news/308313818"
+            },
+            {
+              "title": "The Library: Hong Kong markets closing report, Hang Seng edges lower as AIA drags (Dec 10, 2026)",
+              "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-edges-lower-as-aia-drags-dec-10-2026/"
+            },
+            {
+              "title": "Business Today Malaysia: Hang Seng suffers four-day losing streak as AI concerns rattle investors",
+              "url": "https://www.businesstoday.com.my/2026/11/22/hang-seng-suffers-four-day-losing-streak-with-ai-concerns-rattle-investors/"
+            }
+          ],
+          "when": "Close Thu 10 Dec Hong Kong time",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Longbridge's close report had the Hang Seng Index down 0.08%, or about 18 points, at 22,424.43, after touching about 22,550 in the morning and drifting lower through the afternoon. The Hang Seng Tech Index closed up 0.74% at 3,549 and the China Enterprises Index up about 0.3% at 7,541. One outlier report put the close at 22,470.06; I have used the figure most sources agree on. The Library's report said the insurer AIA dragged on the index.\n\nThe report also noted that traders were waiting for US November consumer prices, due at 9:30pm Hong Kong time, well after the close."
+            },
+            {
+              "h": "Why the clock matters",
+              "p": "Hong Kong shares trade from 9:30am to 4pm local time. The US inflation report, the afternoon's Fed commentary and Wall Street's slide of almost 3% all came after that bell. Prices then catch up at the next open, so Thursday's calm says little about how Friday starts. This time-zone lag is a core idea in global markets: when New York falls sharply overnight, Asian markets tend to open lower unless local news offsets it.\n\nThe lag also explains why the earlier part of this week looked less dramatic than it was. On Friday 4 December the index closed at 22,272.52, a fourth straight loss according to an earlier brief, and a November report said the index had been 20% below its January peak, which is bear-market territory."
+            },
+            {
+              "h": "Different views",
+              "p": "The bear case is that US rates are rising and AI financing worries are spreading, which hits the AI-hardware names that have driven Hong Kong's tech index. The bull case is that Hong Kong has been weak for weeks, China's Politburo promised policy support on 7 December, and the tech index rose on Thursday even as the broad index slipped. A single report cannot settle which is right."
+            },
+            {
+              "h": "What to watch",
+              "p": "The Hang Seng's Friday open and close, which I could not find; whether AI-linked names such as chipmakers fall hardest; and the next batch of China data and policy signals. For a graduate who might later apply in Hong Kong, a good habit is to check what time a market closed before explaining why it moved."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-hk-c1",
+          "q": "Why did the HKMA raise its base rate to 4.50% within hours of the Fed's hike, even though Hong Kong's own economy did not require it?",
+          "options": [
+            "The linked exchange rate means Hong Kong's rates must follow US rates, and the base rate formula adds 50 basis points to the bottom of the Fed's range",
+            "Hong Kong inflation had jumped above its target",
+            "China's central bank instructed the HKMA to match the Fed",
+            "Hong Kong banks asked for higher deposit rates to attract mainland savers"
+          ],
+          "answer": 0,
+          "explain": "Fed hike → higher US-linked formula result → HKMA base rate follows automatically → the Hong Kong dollar stays near its peg. The inflation option is wrong because the formula does not look at local inflation."
+        },
+        {
+          "id": "2026-12-11-hk-c2",
+          "q": "The base rate rose to 4.50%, but one report said the interbank-based formula figure was only 3.14%. What is the best reading for a borrower with a HIBOR-linked mortgage?",
+          "options": [
+            "Their rate must rise by exactly 25 basis points today",
+            "Their rate is set by HSBC's prime rate, which always follows the base rate",
+            "Their rate follows interbank rates, which can move differently from the base rate and the Fed",
+            "Their rate cannot change because of the currency peg"
+          ],
+          "answer": 2,
+          "explain": "Base rate set by US-linked formula → HIBOR set by the supply of cash among Hong Kong banks → a HIBOR-linked loan follows HIBOR, which can sit well below the base rate. The prime-rate option fails because prime is set by each bank, not by formula."
+        },
+        {
+          "id": "2026-12-11-hk-c3",
+          "q": "The Hang Seng closed almost flat on Thursday, hours before Wall Street fell about 3%. What is the most likely effect on Friday's open, and why?",
+          "options": [
+            "No effect, because Hong Kong shares are unrelated to US shares",
+            "Likely pressure lower, because news that arrived after Hong Kong's close has not been priced yet, especially for tech and AI names",
+            "A rise, because a flat close shows that Hong Kong investors were calm",
+            "A rise, because investors move money from New York to Hong Kong overnight"
+          ],
+          "answer": 1,
+          "explain": "Bad news after the close → prices adjust at the next open → pressure at Friday's open, with tech most exposed. A calm close is tempting evidence but it describes the day before the news, not after it."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Citi's Fed call meets the dot plot: hike, hike, then cuts, against a Fed median that points to more hikes",
+          "d": "Citi economists Andrew Hollenhorst and Veronica Clark forecast a 25 basis point hike in December, another in January 2027 and cuts in June, September and November, ending 2027 in a 3.50%-3.75% range, according to reports from the past few weeks. The Fed hiked on Wednesday as Citi expected, but its median projection of 4.6% for end-2027 is roughly a full percentage point above Citi's path. What is new since yesterday: the outcome of the meeting, and Thursday's AI financing scare is the kind of test Citi has warned about; I found no Citi update after the decision.",
+          "why": "Citi is a major bank in Australia and Asia, so how its economists read the Fed shapes what its clients are told.",
+          "sources": [
+            {
+              "title": "TechFlow: Citi research, December 2026 hike, cuts in 2027",
+              "url": "https://www.techflowpost.com/en-US/article/35611/citi-dec-2026-25bp-hike-fed-3-cuts-2027"
+            },
+            {
+              "title": "InvestingLive: Citi now expects a December Fed hike after hotter September inflation",
+              "url": "https://investinglive.com/central-banks/icymi-citi-now-expects-a-december-fed-rate-hike-after-hotter-september-us-inflation/"
+            },
+            {
+              "title": "Stocktwits: Citi's Nathan Sheets warns markets could misread the Fed",
+              "url": "https://stocktwits.com/news-articles/markets/equity/citi-s-nathan-sheets-warns-markets-could-misread-the-fed-sees-fiscal-ai-financing-worries-pushing-up-treasury-yields/cZxqU0dRBuU"
+            },
+            {
+              "title": "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+              "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            }
+          ],
+          "when": "Citi forecasts reported late Nov to early Dec; Fed Wed 9 Dec",
+          "more": [
+            {
+              "h": "Citi's path in numbers",
+              "p": "Reports say Citi's economists expect 25 basis points in December, another 25 in January 2027, then three cuts of the same size in June, September and November. The arithmetic is consistent with the 3.50%-3.75% year-end range quoted: 4.00%-4.25% plus the January hike gives 4.25%-4.50%, and three quarter-point cuts bring it to 3.50%-3.75%. Citi reportedly described recent US data as leaning hawkish, which is why it added the January hike to an earlier view that December would be the last.\n\nThe midpoint of Citi's year-end range is about 3.6%. The Fed's median projection is 4.6%, about a full percentage point higher, and nine of the 18 officials had 4.625%."
+            },
+            {
+              "h": "Why the two could both be reasonable",
+              "p": "The Fed's projections are each official's best guess if the economy does what they expect. Citi's call that cuts come in mid-2027 rests on inflation easing and growth cooling, helped by higher borrowing costs. Citi's global chief economist Nathan Sheets, according to a Stocktwits report, has also warned that markets could misread the Fed under Chair Kevin Warsh and that fiscal and AI-financing worries are pushing up long-term Treasury yields. I did not find the date of that remark.\n\nThursday's news fits Citi's scenario in one respect: Nscale paused work on a West Virginia data centre and Nvidia warned that partners were struggling to raise capital (see Global). If funding for AI investment tightens, growth could slow and the case for cuts could strengthen."
+            },
+            {
+              "h": "What would change Citi's mind",
+              "p": "The opposite risk is that inflation stays high. The Fed chair said inflation is too high, and November's US consumer prices were still 3.7% on a year earlier, with core inflation at 2.9% (see Global). If that persists, a Fed that keeps hiking would push the end-2027 rate towards the Fed's median instead of Citi's cuts.\n\nFor Australians, Citi's Fed call matters because a lower US rate path would ease pressure on the AUD, while the Fed's own median keeps it under pressure. What to watch: the January Fed meeting (I did not check the date), US retail sales on Friday and any Citi update after the decision."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi names 277 new managing directors, five of them in Asia wealth, as its Asia-Pacific wealth revenue is reported up about 12%",
+          "d": "This is background from earlier this week, not a 24-hour story. Citi's global promotion round named 277 managing directors, and Wealth Briefing Asia and SCMP report that five of them are Asia wealth leaders, including two in Hong Kong. SCMP also said Citi's Asia-Pacific wealth revenue rose 12% to US$2.58 billion in the first nine months of the year; I could not check that figure against a filing.",
+          "why": "Wealth is where Citi is investing in Asia, and it is the same business line as Westpac's wealth work seen from Hong Kong.",
+          "sources": [
+            {
+              "title": "Citi: Congratulations to our new managing directors (3 Dec 2026)",
+              "url": "https://www.citigroup.com/global/news/perspectives/2026/congratulations-new-managing-directors"
+            },
+            {
+              "title": "Wealth Briefing Asia: Citi promotes five senior leaders in Asia",
+              "url": "https://wealthbriefingasia.com/article.php/Who%27s-Moving-Where-In-Wealth-Management%3F-%E2%80%93-Citi-Promotes-Five-Senior-Leaders-In-Asia?id=209605"
+            },
+            {
+              "title": "SCMP: Wealth hub bet, Citi bolsters team as Hong Kong, mainland China rich ranks grow",
+              "url": "https://scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow"
+            },
+            {
+              "title": "Banking Dive: Citi promotes 277 to managing director",
+              "url": "https://www.bankingdive.com/news/citi-promotes-277-to-managing-director/876448/"
+            }
+          ],
+          "when": "Early December 2026 (background)",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "Citi's promotion class of 277 managing directors, the bank's most senior non-executive rank, was reported by Banking Dive and SCMP. Wealth Briefing Asia lists five Asia wealth promotions, including Dana Chen of Citi Private Bank in Asia-Pacific and Voon Hsien Lee, a senior equity adviser, both reported by SCMP as based in Hong Kong, with the other three in Singapore. The two outlets spell Lee's first name differently, and the dates reported for the announcement vary between 3 and 9 December, so the exact timing is unclear.\n\nThe numbers, per those reports, are that the 2025 class was 276, so the 2026 class is similar in size."
+            },
+            {
+              "h": "Why Asia wealth",
+              "p": "Wealth management means advising rich clients and managing their money, and banks earn fees on the assets they manage plus lending to those clients. Asia, and Hong Kong in particular, is a growing market because of new wealth in mainland China and the region. SCMP's report said Citi is bolstering its team as Hong Kong and mainland Chinese rich ranks grow, and reported the 12% revenue rise to US$2.58 billion for nine months, which I treat as unverified.\n\nA wealth business also behaves differently from trading: fees depend on asset values, so a market fall like Thursday's can reduce income even when clients are active, as the Westpac section describes."
+            },
+            {
+              "h": "What it means for you",
+              "p": "For a graduate joining Westpac's wealth and business program who might later look at Hong Kong, this is a signal of where regional demand for wealth skills is. Hong Kong private banks hire people who understand both Chinese clients and global markets, so studying Chinese in Shanghai has a direct career link.\n\nThe counterpoint is that wealth is cyclical: if Asian markets keep falling, the fee growth in this reported number could reverse. What to watch: Citi's next quarterly results, in the new year, for an updated wealth figure."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-citi-c1",
+          "q": "Citi expects a January hike and then cuts in 2027, while the Fed's median points to more hikes. If tighter AI-financing conditions slow US investment and growth, which effect would move the Fed's path toward Citi's?",
+          "options": [
+            "More inflation from extra data-centre construction, so more hikes",
+            "Higher prices because slower growth always raises costs",
+            "No change, because the Fed ignores credit and financing conditions",
+            "Less demand pressure, which weakens the case for further hikes and strengthens the case for cuts"
+          ],
+          "answer": 3,
+          "explain": "Tighter financing → less AI investment and slower growth → less demand-driven inflation pressure → more room for cuts. The 'more hikes' option runs the mechanism the wrong way: slower investment reduces, not adds to, demand."
+        },
+        {
+          "id": "2026-12-11-citi-c2",
+          "q": "Citi's call of cuts from June 2027 depends on inflation easing. Which development would most undermine that call?",
+          "options": [
+            "A fall in petrol prices of 8.6% in a month",
+            "Inflation re-accelerating on firm demand and energy prices, forcing the Fed to hold or hike instead",
+            "A small rise in US unemployment",
+            "A weaker Australian dollar against the US dollar"
+          ],
+          "answer": 1,
+          "explain": "Cuts need inflation to ease → if inflation re-accelerates, the Fed cannot cut and may hike → Citi's path breaks. A petrol fall helps Citi's case, which is why it is the tempting but wrong option."
+        },
+        {
+          "id": "2026-12-11-citi-c3",
+          "q": "Why can a market fall like Thursday's reduce earnings in a bank's wealth business even if clients stay active?",
+          "options": [
+            "Because advice is banned during market falls",
+            "Because wealth revenue comes only from loans, which are repaid early in a rout",
+            "Because many fees are a percentage of client assets, so lower asset values reduce fees, which can outweigh extra trading or advice activity",
+            "Because higher interest rates force wealth clients to withdraw their money"
+          ],
+          "answer": 2,
+          "explain": "Markets fall → client assets fall → percentage-based fees fall → revenue can drop despite activity. The loans option is wrong because most wealth revenue is fees on assets, not repayments."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "MYEFO today: Chalmers finds $13.2bn of savings and a 2026-27 deficit of about $25bn, but forecasts weaker growth, 5.25% unemployment and bigger deficits later",
+          "d": "The Treasurer's mid-year budget update, due today in Canberra, cuts the 2026-27 deficit to about $25bn from $31bn in May, according to Crikey and other outlets, on $13.2bn of savings over four years, including cancelled infrastructure projects and NDIS pricing changes. Reports have unemployment at 5% this year and 5.25% next, inflation at 3.5% falling to 2.5% by 2027-28, and the deficit peaking at $46.6bn in 2028-29. What is new: this is the first fiscal update since the RBA's hold; I read the reports, not the Treasury document, and outlets differ slightly on some figures.",
+          "why": "A government budget that adds demand makes the RBA's inflation fight harder; one that restrains it helps.",
+          "sources": [
+            {
+              "title": "Crikey: MYEFO 2026, Chalmers struggles to get spending under control",
+              "url": "https://www.crikey.com.au/2026/12/11/myefo-2026-mid-year-update-jim-chalmers-analysis-budget/"
+            },
+            {
+              "title": "Capital Brief: Chalmers' MYEFO cuts deep",
+              "url": "https://www.capitalbrief.com/article/chalmers-myefo-cuts-deep-871e6b94-00f1-4e03-85ac-b94de64e3180/",
+              "paywalled": true
+            },
+            {
+              "title": "ByteWire: Chalmers unveils $13.2bn MYEFO savings but deficits rise $13.4bn as economy slows",
+              "url": "https://bytewire.news/chalmers-unveils-13-2bn-myefo-savings-but-deficits-rise-13-4bn-as-economy-slows/"
+            },
+            {
+              "title": "The Brief: Budget deficit still expected to be worse despite $13.2bn in MYEFO savings",
+              "url": "https://www.thebrief.news/en/standard/article/52527/budget-deficit-still-expected-to-be-worse-despite-132bn-in-myefo-savings"
+            },
+            {
+              "title": "CommBank: 'Do no harm', MYEFO to avoid adding to the RBA's challenge",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html"
+            }
+          ],
+          "when": "Fri 11 Dec (Sydney)",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "MYEFO stands for the Mid-Year Economic and Fiscal Outlook, the Treasury's update of the May budget's numbers. Crikey reported that the 2026-27 deficit is now about $25 billion, down from $31 billion in May, while ByteWire and The Brief gave $25.1 billion, a $6.4 billion improvement. Chalmers said the package delivers $13.2 billion of savings over four years, with reports including $9.3 billion from cancelling projects and reshuffling road and rail plans and cuts to NDIS pricing and home battery subsidies.\n\nThe bad news is further out: the same outlets say the deficit now peaks at $46.6 billion in 2028-29, around $12 billion worse than in May, and that the forward estimates are about $13.5 billion worse in total. Outlets differ slightly on that last figure ($13.4 billion in ByteWire's headline)."
+            },
+            {
+              "h": "The economic forecasts",
+              "p": "Reports said unemployment is forecast at 5% this financial year and 5.25% next year, inflation at 3.5% this year before easing to 2.5% in 2027-28, and a pre-release report said growth for 2027-28 was cut to 1.75% from 2.25%. That last figure is from before the release and I could not confirm it in the final document.\n\nSpending is not falling: Crikey's headline was that Chalmers struggles to get it under control, and one report said spending across the forward estimates is about $9 billion higher than in May, partly from health. Savings are largely offset by a softer economy that collects less tax and a rising bill for interest on the debt."
+            },
+            {
+              "h": "Why the RBA and the banks care",
+              "p": "The RBA holds the cash rate at 4.85% and says inflation will stay above 3% through most of 2027. If the government were adding to demand, the RBA would have to keep rates high for longer. CommBank economist Luke Yeaman had called MYEFO a litmus test of whether the government works with the RBA or against it, and expected it to 'do no harm'. Cutting some spending and raising unemployment forecasts is consistent with that.\n\nFor banks, the unemployment path matters most: higher unemployment means more borrowers in difficulty. What to watch: the RBA's next meeting on 8 and 9 February 2027 and the 17 December jobs report (which I have not independently checked)."
+            }
+          ],
+          "mention": "Ask: 'MYEFO now has unemployment at 5.25%. How does that sit with our own economists' view that unemployment peaks above 5%?'"
+        },
+        {
+          "h": "Background: APRA and ASIC's AI roundtables, with 380-plus firms, and their warning that 'awareness must turn to action', now sit alongside the cyber briefing",
+          "d": "This is background to Thursday's emergency cyber briefing, not a new announcement. ASIC's media release 26-201MR says APRA and ASIC ran nine roundtables in June and July 2026 on frontier AI risks, covering over 380 entities and 600 attendees, supported by the Australian Signals Directorate. Capital Brief reported that APRA told banks, super funds and insurers their defences were not up to scratch.",
+          "why": "It shows regulators had been warning for months that AI makes cyber attacks faster, which is the backdrop to this week's briefing.",
+          "sources": [
+            {
+              "title": "ASIC: 26-201MR ASIC and APRA warn frontier AI awareness must turn to action",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-201mr-asic-and-apra-warn-frontier-ai-awareness-must-turn-to-action/"
+            },
+            {
+              "title": "Capital Brief: Regulators and security agencies sound alarm on frontier AI threat",
+              "url": "https://www.capitalbrief.com/briefing/regulators-and-security-agencies-sound-alarm-on-frontier-ai-threat-c706a578-23f9-4271-b3e9-e3e66f750701/",
+              "paywalled": true
+            },
+            {
+              "title": "ASIC: 26-092MR ASIC calls for urgent cyber uplift as AI accelerates cyber threats",
+              "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-092mr-asic-calls-for-urgent-cyber-uplift-as-ai-accelerates-cyber-threats/"
+            }
+          ],
+          "when": "Background, from June to August 2026",
+          "more": [
+            {
+              "h": "How we got here",
+              "p": "Frontier AI refers to the most capable AI systems, which can speed up finding software weaknesses and writing attacks. APRA, which supervises banks, super funds and insurers, and ASIC, which polices markets and conduct, ran nine roundtables in June and July 2026 to see how firms were preparing. According to the summary of ASIC's release, over 380 entities and 600 attendees took part, with ASD supporting and the RBA, Treasury and the ACCC joining.\n\nTheir joint message in release 26-201MR was that awareness must turn into action. An earlier ASIC release, 26-092MR, called for an urgent uplift in cyber defences as AI accelerates the threat."
+            },
+            {
+              "h": "The pressure on firms",
+              "p": "Capital Brief, which is paywalled and which I have only seen in summary, reported that the Council of Financial Regulators brought in Home Affairs and ASD for briefings, and that APRA had written to firms saying their defences were not up to scratch. That is consistent with this week's emergency briefing being a bigger version of the same conversation.\n\nThe tension is that cyber standards cost money. Regulators have also been asked, through Treasury's July statements of expectations covered earlier, to weigh growth alongside safety, so firms and regulators are debating how much resilience spending is enough."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether APRA or ASIC publish anything after Thursday's briefing, and whether firms start to disclose more about their incident response. For a graduate, the practical point is that cyber resilience is now a standing topic in every conversation with a regulator, not a specialist side issue."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-regulation-c1",
+          "q": "MYEFO finds $13.2bn of savings over four years, yet the deficit in later years is forecast to be larger than in May. Which mechanism best explains this?",
+          "options": [
+            "Savings are always spent in the same year they are found",
+            "Slower growth and higher unemployment reduce tax revenue and raise payments, and the interest bill on debt keeps climbing, outweighing the savings",
+            "The RBA cut the cash rate, which raised the government's interest bill",
+            "Strong super returns reduced the government's tax collections"
+          ],
+          "answer": 1,
+          "explain": "Weaker growth → less tax collected and more payments → plus a rising interest bill → bigger deficits despite savings. The RBA option is wrong because the RBA held the cash rate at 4.85% rather than cutting it."
+        },
+        {
+          "id": "2026-12-11-regulation-c2",
+          "q": "APRA and ASIC told firms to move from awareness of frontier AI risk to action. Why does that message matter more after NAB's outage?",
+          "options": [
+            "It shows the threats are getting faster and larger, so regulators expect firms to test defences and recovery before incidents, and an outage is the test of that preparation",
+            "Because AI caused NAB's outage",
+            "Because the roundtables changed the cash rate",
+            "Because regulators will pay for banks' security upgrades"
+          ],
+          "answer": 0,
+          "explain": "Faster, AI-assisted attacks → regulators demand tested defences and recovery plans → a real outage shows whether the preparation worked. The 'AI caused the outage' option is unsupported: NAB attributed it to a DDoS attack."
+        },
+        {
+          "id": "2026-12-11-regulation-c3",
+          "q": "If the Treasurer had announced large new spending in MYEFO while the RBA says inflation will stay above 3% through most of 2027, what is the most likely consequence?",
+          "options": [
+            "The RBA would be more likely to cut",
+            "No effect on interest rates, because fiscal policy is separate from the RBA",
+            "Extra demand would add to inflation pressure, making an RBA cut later, or a hike, more likely",
+            "The Australian dollar would automatically rise because spending is positive"
+          ],
+          "answer": 2,
+          "explain": "More government spending → more demand in an economy with inflation above target → the RBA has to hold rates higher for longer. The 'separate policies' option is tempting but ignores that the RBA sets rates based on total demand, including the government's."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "ASIC warns that AI bots are cold-calling Australians about their super, and names two firms using AI-generated calls",
+          "d": "ASIC says some lead generators are using AI voice bots to call people offering free super reviews or health checks, then referring them to advisers who push them to switch funds (media release 26-297MR). The bots sound human and only admit to being AI when asked, and a second release (26-299MR) names Super Support Australia and National Super Support. What is new: SBS and other outlets picked it up this week, and it lands in the same week regulators are warning about AI-driven cyber threats; the release dates themselves I could not confirm.",
+          "why": "Switching funds on the strength of a cold call can cost a member their insurance, fees and returns, and it is the type of conduct advisers and banks must avoid.",
+          "sources": [
+            {
+              "title": "ASIC: 26-297MR ASIC warns Australians about AI bots calling to talk about superannuation",
+              "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-297mr-asic-warns-australians-about-ai-bots-calling-to-talk-about-superannuation"
+            },
+            {
+              "title": "ASIC: 26-299MR ASIC warns consumers about AI-generated cold calls from Super Support Australia and National Super Support",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-299mr-asic-warns-consumers-about-ai-generated-cold-calls-from-super-support-australia-and-national-super-support/"
+            },
+            {
+              "title": "SBS News: AI phone call super",
+              "url": "https://www.sbs.com.au/news/article/ai-phone-call-super/1q9oyrc3d"
+            },
+            {
+              "title": "Insurance Business: AI bots now cold-calling Australians about their super, ASIC warns",
+              "url": "https://www.insurancebusinessmag.com/au/news/technology/ai-bots-now-coldcalling-australians-about-their-super-asic-warns-599742.aspx"
+            }
+          ],
+          "when": "ASIC releases 26-297MR and 26-299MR (exact dates not confirmed); coverage this week",
+          "more": [
+            {
+              "h": "What ASIC found",
+              "p": "ASIC said it made calls itself to a flagged number and released recordings. In them the bot sounds like a friendly human, and it only admits to being AI when asked directly. The calls offer a free 'super health check' or review, and the caller's real purpose, ASIC says, is to collect personal information, including the fund name or balance, which can then be sold on as a sales lead.\n\nA second release, 26-299MR, names two operators, Super Support Australia and National Super Support, as using AI-generated cold calls. ASIC's advice is to hang up, never give super details to an unsolicited caller, and to contact your fund using the number on its website or statement."
+            },
+            {
+              "h": "How the business model works",
+              "p": "A lead generator is a company paid for passing on the contact details of people who might buy something. In this case the buyer is often a financial adviser who earns advice fees if the person moves their super to a new product. Insurance Business reported one claim, attributed to APRA, that lead generators can keep 80 to 100 per cent of a client's first-year advice fees; I could not verify that against APRA.\n\nThe incentive problem is the point. If the lead generator and adviser are only paid when someone switches, the pressure is to recommend a switch even where staying put is better. That is what regulators call a conflict of interest, and it connects to the collapses of Shield and First Guardian, which earlier briefs covered."
+            },
+            {
+              "h": "Why this matters beyond the scam",
+              "p": "Switching super can mean losing default insurance cover, paying higher fees or being moved into riskier investments. Most Australians never look at their super, which makes them easy targets, and a call that sounds like a helpful human lowers their guard.\n\nFor a Westpac graduate in wealth, the lesson is about trust: advice is a regulated service because clients cannot easily judge it, and AI makes cheap, convincing outreach available to bad actors. What to watch: whether ASIC takes action against the named firms and whether telcos or banks are asked to block the numbers."
+            }
+          ],
+          "mention": "Ask: 'With AI callers pretending to be human, how should we tell clients to check that a call about their super is real?'"
+        },
+        {
+          "h": "A broad rout, not a tech wobble: why diversification across US shares helped less on Thursday, and how the Aussie dollar softened the fall",
+          "d": "AP reported that 94% of S&P 500 stocks fell on Thursday, and the index closed about 9.6% below its record, unlike the narrower AI-led sell-off covered on 7 December when most US stocks rose. A falling Australian dollar, now about 65.1 US cents, cushions unhedged US holdings, because US assets are worth more in Australian dollars when the AUD drops. What is new since 7 December: the fall was wide, not concentrated, so spreading money across many US shares protected less.",
+          "why": "It tests the idea that holding lots of shares is the same as being diversified.",
+          "sources": [
+            {
+              "title": "GV Wire (AP): Wall Street tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+            },
+            {
+              "title": "Nikkei Asia: US stocks tumble 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://asia.nikkei.com/business/markets/us-stocks-tumble-3-as-ai-fears-jolt-tech-more-rate-hikes-seen"
+            },
+            {
+              "title": "ABC News: Markets live updates, Friday 11 December",
+              "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+            }
+          ],
+          "when": "Thu 10 Dec New York; AUD Fri 11 Dec Sydney",
+          "more": [
+            {
+              "h": "Narrow versus broad",
+              "p": "On Friday 4 December, the S&P 500 fell on an OpenAI-related report, but, as the 7 December brief explained, most US stocks rose that day, so the damage was concentrated in a few giant AI companies. Diversification worked: a fund holding hundreds of shares was cushioned by the ones that did not fall.\n\nThursday was different. AP reported that 94% of S&P 500 stocks fell and one report said the Dow dropped 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%. When almost everything falls together, owning more shares does not help much, because the cause is shared by all of them."
+            },
+            {
+              "h": "The shared cause",
+              "p": "The common driver was interest rates and the economy as well as AI. The Fed hiked on Wednesday and its median projection points to about two more hikes in 2027. Higher rates make future profits worth less today, because investors can earn more safely elsewhere, and they raise the cost of borrowing for companies. The WSJ, as cited by one report, said this makes the fall look linked to the economy and Fed policy and not just technology.\n\nThat is why spreading money across asset types, such as bonds, cash and property alongside shares, protects better than spreading across more shares. Even that is imperfect when bonds fall with shares, which happened in some past years."
+            },
+            {
+              "h": "The Aussie dollar's cushion",
+              "p": "Australian super funds hold many US shares, and some of those holdings are unhedged, meaning the fund does not protect against exchange-rate moves. If US shares fall 3% but the AUD falls 1.4% against the US dollar, the loss in Australian dollars is smaller, because the US assets are worth more Australian dollars each. ABC's Friday blog had the AUD down 1.4% at 65.12 US cents.\n\nThe cushion cuts both ways: if the AUD rises, unhedged US shares lose value in Australian dollars. Super funds choose how much to hedge, and the choice is why funds with the same US shares can report different returns. I did not find how much of any particular fund is hedged. What to watch: whether Friday's ASX open follows the 1.3% fall signalled by futures."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-wealth-c1",
+          "q": "ASIC warns that lead generators use AI cold calls to offer a 'free super health check'. Why can this harm people even when the caller never takes money directly?",
+          "options": [
+            "The calls drain money from the person's bank account",
+            "ASIC itself runs the calls, so participants are charged",
+            "The lead generator and adviser are paid when people switch funds or buy advice, so the incentive is to push a switch whether or not it helps",
+            "Super funds charge a fee to anyone who receives a call"
+          ],
+          "answer": 2,
+          "explain": "Cold call → personal details sold as a lead → adviser paid when the member switches → pressure to switch even when staying is better. The 'drains the bank account' option is wrong: the harm here is a conflicted sales process, not direct theft."
+        },
+        {
+          "id": "2026-12-11-wealth-c2",
+          "q": "On Thursday 94% of S&P 500 stocks fell, whereas on 4 December most rose while a few AI giants fell. What does this imply for a fund that spreads money across many US shares?",
+          "options": [
+            "Diversification works better in a broad fall because there are more shares to choose from",
+            "Fund managers can avoid the loss by switching to the best shares quickly",
+            "Owning more tech shares is the best protection in a broad fall",
+            "Spreading across many US shares helps less when the drop is broad and driven by a shared cause such as higher rates, so mixing asset types matters more"
+          ],
+          "answer": 3,
+          "explain": "Broad fall → common driver (higher rates and economic worries) → most shares fall together → diversification within US shares protects little. The 'works better' option is tempting but ignores that diversification only helps when the holdings do not all react to the same cause."
+        },
+        {
+          "id": "2026-12-11-wealth-c3",
+          "q": "A fund holds unhedged US shares. The shares fall 3% in US dollars and the Australian dollar falls 1.4% against the US dollar. Why is the loss smaller in Australian dollars?",
+          "options": [
+            "US shares are priced in Australian dollars for Australian investors",
+            "US assets are worth more Australian dollars each when the AUD falls, offsetting part of the US fall",
+            "The fall in the AUD lowers the tax on super earnings",
+            "The RBA buys shares when the dollar falls"
+          ],
+          "answer": 1,
+          "explain": "AUD falls → each US dollar converts to more Australian dollars → the Australian-dollar loss is smaller than the US-dollar loss. The cushion reverses if the AUD rises, which is why hedging decisions matter."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "MYEFO for small business: weaker demand, 5.25% unemployment and cancelled projects, with the RBA's rate cuts still far off",
+          "d": "Reports on today's budget update have unemployment rising to 5.25% next year, inflation at 3.5% this year, and $13.2bn of savings that include cancelled infrastructure projects, NDIS pricing changes and cuts to home battery subsidies. For a small business that means softer customer demand and costs that stay high, and no promise of lower interest rates before the RBA's February meeting. What is new since yesterday: unemployment and savings forecasts now come from the government itself; I read reports, not the Treasury document.",
+          "why": "Small firms feel slower household spending and high borrowing costs at the same time, and government project cuts hit suppliers directly.",
+          "sources": [
+            {
+              "title": "Crikey: MYEFO 2026, Chalmers struggles to get spending under control",
+              "url": "https://www.crikey.com.au/2026/12/11/myefo-2026-mid-year-update-jim-chalmers-analysis-budget/"
+            },
+            {
+              "title": "ByteWire: Chalmers unveils $13.2bn MYEFO savings",
+              "url": "https://bytewire.news/chalmers-unveils-13-2bn-myefo-savings-but-deficits-rise-13-4bn-as-economy-slows/"
+            },
+            {
+              "title": "CommBank: MYEFO preview, 'do no harm'",
+              "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html"
+            },
+            {
+              "title": "Australian Small Business: Business loans Australia 2026 (rates, October)",
+              "url": "https://australiansmallbusiness.com.au/finance/business-loans-guide"
+            }
+          ],
+          "when": "Fri 11 Dec (Sydney)",
+          "more": [
+            {
+              "h": "What the update says about the economy",
+              "p": "According to the reports, the Treasury now forecasts unemployment of 5% this financial year and 5.25% next year, inflation of 3.5% this year easing to 2.5% in 2027-28, and a pre-release report put 2027-28 growth at 1.75%, down from 2.25%. For a small retailer or café, higher unemployment tends to mean customers spend less, and inflation above 3% means supplier costs, wages and rents keep rising. The squeeze is on margins: owners cannot always pass higher costs on to customers who are cutting back.\n\nThe RBA's cash rate is 4.85% and the CommBank economists expect no change from the MYEFO, with the next RBA meeting on 8 and 9 February 2027."
+            },
+            {
+              "h": "The savings and who feels them",
+              "p": "Reports on the $13.2 billion of savings include $9.3 billion from cancelling or reshuffling projects, cuts to NDIS pricing and trimmed home battery subsidies. A café's sales depend on household spending, so the effect is indirect. A civil contractor, a supplier of materials to those projects, an NDIS provider or a battery installer depends on those programs directly, so a cancelled contract can mean immediate lost revenue.\n\nI could not confirm from the sources which projects were cut, so a business should check the Treasury papers for its own sector rather than rely on these headline totals."
+            },
+            {
+              "h": "What it costs to borrow",
+              "p": "A guide to small business loans listed unsecured fixed-rate loans from NAB (QuickBiz) and ANZ (GoBiz) at 12.99% a year as of October, and variable rates from CommBank from 13.09%, with secured loans much cheaper, from about 7.5%. These are published rates from a comparison guide, not an offer, and they show why a firm's cost of credit depends on security far more than on one RBA decision.\n\nThe practical advice that follows is general: cash-flow planning matters more when demand is soft and credit is expensive, and a business whose customers include government projects should look at its pipeline now. What to watch: the 17 December jobs report, which I did not independently check, and the RBA in February."
+            }
+          ]
+        },
+        {
+          "h": "This week's cyber wave is a small business problem too: what to do when a bank, a supermarket or a courier is knocked offline",
+          "d": "ABC reported that NAB, Woolworths and Australia Post are among the organisations that reported cyber incidents this week, and that regulators called hundreds of financial firms to an emergency briefing on Thursday. For a small business, the risk is not only being hacked but depending on a bank or supplier that goes down for hours. What is new since 10 December's story on the NAB outage: the incidents now look like a pattern, and the government has called an emergency briefing; I found no outcome from it.",
+          "why": "A few hours without payments or deliveries is a cash-flow problem for a small business even if its own systems are fine.",
+          "sources": [
+            {
+              "title": "ABC News: Banks, super funds and insurers called to emergency briefing on cyber attacks",
+              "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090"
+            },
+            {
+              "title": "ABC News: Banks, corporations called to briefing with ASD, several companies report hacks (blog)",
+              "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+            },
+            {
+              "title": "ABC News: Cyber attack behind NAB online banking outage",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            }
+          ],
+          "when": "Wed 9 to Thu 10 Dec",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "NAB's internet banking and app were out for about five hours on Wednesday after a DDoS attack, according to ABC, which also reported two other big banks fending off attacks. On Thursday ABC reported that Woolworths, Australia Post and other companies had reported incidents and that APRA and ASIC, with ASD, called hundreds of financial organisations to a briefing. A summary of ABC reporting said ASD had flagged an actively exploited Microsoft .NET flaw.\n\nNo group has claimed responsibility, and I could not confirm that the incidents are connected."
+            },
+            {
+              "h": "How it reaches a small business",
+              "p": "A business can be hit in three ways. First, its own systems can be attacked, for example through unpatched software. Second, a supplier or service it depends on can go down, such as a bank, a payments provider or a courier. Third, customers can be hit by a scam wave after a breach, which hurts trust in the brand.\n\nThe second is the one the NAB outage shows. If a business's only bank is offline during payday or supplier day, it cannot pay staff or suppliers. A few hours may be fine; a day is not."
+            },
+            {
+              "h": "Practical steps",
+              "p": "These are general good practice, not from the sources. Keep a second payment option, such as an account at a different bank or a card, for emergencies. Keep a little cash buffer so a short outage does not stop payroll. Apply software updates promptly, especially when a government agency flags an actively exploited flaw, and back up important files offline. And have a plan to tell customers quickly what is happening.\n\nThe counterpoint is cost: many small businesses cannot afford a second bank or a dedicated IT person. Industry groups and the banks' own business pages are the better place to find simple checklists. What to watch: any guidance from the regulators or the ASD after Thursday's briefing."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-business-c1",
+          "q": "MYEFO has unemployment rising to 5.25% next year while inflation is forecast at 3.5% this year. What is the most direct consequence for a small retailer?",
+          "options": [
+            "Softer customer demand while costs stay high, squeezing margins because the retailer cannot easily pass on higher prices",
+            "Higher sales, because high inflation always raises revenue",
+            "Cheaper loans, because the RBA will cut rates immediately",
+            "Lower wages, because rising unemployment cuts what staff cost"
+          ],
+          "answer": 0,
+          "explain": "Higher unemployment → less household spending → fewer customers; inflation → higher costs → squeezed margins. The 'cheaper loans' option is wrong because the RBA says inflation stays above 3% for most of 2027 and its next meeting is in February."
+        },
+        {
+          "id": "2026-12-11-business-c2",
+          "q": "A DDoS attack on a bank leaves a small business's own computers untouched. Why can it still hurt the business?",
+          "options": [
+            "The attack installs malware on the customer's computers",
+            "It can cut off access to payments and payroll for hours, because the business depends on the bank being available",
+            "The bank deletes accounts that were online during the attack",
+            "The tax office fines businesses for bank outages"
+          ],
+          "answer": 1,
+          "explain": "Bank service unavailable → the business cannot pay staff or suppliers or take online payments → cash-flow strain. The malware option is wrong because a DDoS floods the bank's service and does not target customers' computers."
+        },
+        {
+          "id": "2026-12-11-business-c3",
+          "q": "Why do cancelled infrastructure projects matter more for a regional civil contractor than for a café?",
+          "options": [
+            "Cafés pay more tax on their revenue",
+            "Contractors' costs are fixed while a café's costs vary",
+            "Government savings automatically raise the cash rate for contractors",
+            "A contractor's orders come directly from those projects, while the café depends on household spending that is only indirectly affected"
+          ],
+          "answer": 3,
+          "explain": "Project cancelled → the contractor loses contracts directly → immediate revenue loss; the café feels it only if household incomes fall. The cash-rate option is wrong: the RBA's rate does not move with individual savings measures."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "China's Politburo sets 2027 priorities: domestic demand and jobs side by side for the first time, a more 'proactive' fiscal stance, and a US trade truce that expires on 10 January",
+          "d": "China's Politburo met on 7 December and said 2027 policy will be steady, with a more proactive and effective fiscal policy and a moderately loose monetary policy (Dow Jones), and it put expanding domestic demand and employment side by side for the first time, per Yicai. Reuters said it also promised to modernise industry and lead a technological revolution while the US trade truce nears its 10 January expiry. What is new: earlier briefs covered the truce and the coming Central Economic Work Conference, but not this readout; the conference outcome is not out yet.",
+          "why": "Beijing's choice between exports and domestic spending shapes demand for Australian iron ore, education and tourism, and the Aussie dollar.",
+          "sources": [
+            {
+              "title": "Morningstar (Dow Jones): China vows to maintain policy support in 2027",
+              "url": "https://www.morningstar.com/news/dow-jones/20261207563/china-vows-to-maintain-policy-support-in-2027"
+            },
+            {
+              "title": "Yicai Global: China puts emphasis on domestic demand and employment in 2027 economic agenda",
+              "url": "https://www.yicaiglobal.com/news/china-puts-emphasis-on-domestic-demand-and-employment-in-2027-economic-agenda"
+            },
+            {
+              "title": "SupplyChainBrain (Reuters): China pledges to modernize factories as US trade truce nears expiry",
+              "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580496/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry"
+            },
+            {
+              "title": "CGTN: Xi chairs CPC leadership meeting on 2027 economic work",
+              "url": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html"
+            }
+          ],
+          "when": "Politburo meeting Mon 7 Dec; coverage through this week",
+          "more": [
+            {
+              "h": "What the Politburo said",
+              "p": "The Politburo is the Communist Party's top decision-making group, and its December meeting sets the tone for the next year's economic plan. According to Dow Jones, chaired by Xi Jinping, it pledged a 'more proactive and effective' fiscal policy and a 'moderately loose' monetary policy in 2027, meaning the government will keep spending and keep money easy to borrow.\n\nYicai reported that the meeting put expanding domestic demand and an employment-first approach on the list of priorities together for the first time in an annual economic agenda, and that the wording on demand shifted from 'effectively expanding domestic demand' to 'cultivating and stimulating domestic demand potential'. Reuters said the meeting also promised to modernise industry and lead a technological revolution, and to stabilise the property sector and capital markets."
+            },
+            {
+              "h": "Why jobs and demand now sit together",
+              "p": "China has relied on exports and factory investment for growth. Its exports rose 30.2% in November, but a US trade truce is due to expire on 10 January, and Xi and Trump are reported to be set to meet in Miami before then. If tariffs rise again, exports could slow. Putting jobs and household demand up front can be read as a hedge: if foreign buyers weaken, households have to carry more of the growth, and jobs are what produce spending.\n\nEurasia Group's Dan Wang said the Politburo signalled growth would rely mainly on exports and import substitution, which upsets trading partners, though she expected the truce to be extended. Macquarie's Larry Hu was reported as expecting policymakers to do just enough to hit the growth target and no more."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Australian iron ore sales depend on Chinese steel demand, which depends on property and infrastructure. A policy mix that favours advanced manufacturing and exports is not the same as one that favours construction, so Beijing's growth can be steady while demand for Australian resources is not. A stronger household sector could help Australian tourism, education and food exports.\n\nWhat to watch: the Central Economic Work Conference, whose outcome I did not find, though the formal 2027 growth target is typically published only in March at the annual parliament session; the 10 January truce expiry; and December data on consumption."
+            }
+          ],
+          "mention": "Ask: 'China has put jobs next to domestic demand for the first time. Which Australian exports gain if consumers, not factories, carry growth?'"
+        },
+        {
+          "h": "Background: why China's trade boom and an Aussie dollar near a one-year low can happen in the same week",
+          "d": "This is background to a puzzle in this week's data. China's November imports jumped 41.8% and exports rose 30.2% (covered on 9 December), yet the Australian dollar hit a one-year low around 65.5 US cents on Tuesday and was near 65.1 on Friday morning. An economist quoted in coverage of the trade data attributed much of the import jump to higher prices, not stronger demand, and the AUD has been driven this week by the RBA-Fed rate gap. Iron ore was about US$91.46 a tonne on 9 December per Trading Economics.",
+          "why": "It shows that Australian-dollar moves follow interest rates and the US dollar at least as much as Chinese data.",
+          "sources": [
+            {
+              "title": "AP via AJC: China's trade surplus is on track for a record year as November exports soar",
+              "url": "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/"
+            },
+            {
+              "title": "Trading Economics: Iron ore",
+              "url": "https://tradingeconomics.com/commodity/iron-ore"
+            },
+            {
+              "title": "Finimize: Aussie dollar slipped after the RBA hit pause",
+              "url": "https://finimize.com/content/aussie-dollar-slipped-after-the-rba-hit-pause"
+            },
+            {
+              "title": "ABC News: Markets live updates, Friday 11 December",
+              "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+            }
+          ],
+          "when": "Data from 9 to 11 Dec (background)",
+          "more": [
+            {
+              "h": "The puzzle",
+              "p": "Australians often assume the dollar rises when China booms, because China buys iron ore, coal, gas and food. This week looked like a good test. China's November exports rose 30.2% and imports 41.8%, the fastest import growth in over five years, according to coverage of the customs data, and the trade surplus was reported at US$117.5 billion. Yet the Australian dollar fell to about 65.5 US cents on Tuesday, a one-year low, and ABC had it at 65.12 on Friday.\n\nThe answer is that the two numbers measure different things."
+            },
+            {
+              "h": "Price versus volume, and rates versus commodities",
+              "p": "One economist quoted in coverage attributed much of the import surge to higher import prices rather than materially stronger domestic demand. A higher price on the same tonnage inflates the dollar value of trade without more physical steel being made. Iron ore is a better gauge: Trading Economics had it at US$91.46 a tonne on 9 December, and its listing for the Dalian contract was 648 yuan on 10 December, down 3 yuan on the day, which is not a boom.\n\nMeanwhile, the AUD this week was moved by interest rates. The RBA held at 4.85% on Tuesday and said 2027 would be difficult, which lowered the expected path of Australian rates, while the Fed hiked on Wednesday and signalled more. When the gap between Australian and US rates narrows from the Australian side as well, investors have less reason to hold Australian dollars."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "The bull case for the AUD is that China's policy support for 2027 (see the previous story) could lift iron ore later. The bear case is that growth tilting to exports and tech does not need much steel. A currency also reacts to risk appetite: in a global sell-off such as Thursday's, the AUD, which is seen as a risk-sensitive currency, tends to fall.\n\nI did not find a current AUD/CNY rate, so I have not quoted one. What to watch: the iron ore price, the next China activity data, and whether the AUD holds above or breaks below the 65 cent area."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-china-c1",
+          "q": "The Politburo put domestic demand and jobs first at a time when a US trade truce expires on 10 January. Why would Beijing worry about relying mainly on exports?",
+          "options": [
+            "Exports always reduce employment at home",
+            "A strong export sector pushes the yuan down, which hurts households",
+            "A bigger trade surplus makes Australian exports cheaper",
+            "If the truce ends and tariffs rise, foreign demand could fall, so households would need to carry more of the growth"
+          ],
+          "answer": 3,
+          "explain": "Truce ends → tariffs rise → export orders fall → growth must come from household spending, which depends on jobs and incomes. The 'exports reduce employment' option is wrong: exports normally support factory jobs, which is why their loss is a risk."
+        },
+        {
+          "id": "2026-12-11-china-c2",
+          "q": "China's November imports jumped 41.8%, yet the Australian dollar stayed near a one-year low. Which explanation fits best?",
+          "options": [
+            "China's customs data are the main driver of the AUD, so the AUD should have risen",
+            "The RBA cut the cash rate, which lowered the AUD",
+            "Much of the import rise was higher prices rather than more volume, and this week the AUD followed the narrowing interest-rate gap with the US more than Chinese data",
+            "Australia does not sell anything to China, so import data are irrelevant"
+          ],
+          "answer": 2,
+          "explain": "Higher import prices inflate trade values → little extra physical demand for Australian resources; meanwhile the Fed hike and RBA hold shrink Australia's rate advantage → pressure on the AUD. The 'RBA cut' option is wrong because it held at 4.85%."
+        },
+        {
+          "id": "2026-12-11-china-c3",
+          "q": "If Beijing meets its growth target mostly through advanced manufacturing and exports instead of a property-led stimulus, what is the likely effect on demand for Australian iron ore?",
+          "options": [
+            "A weaker boost, because iron ore demand depends mainly on property and infrastructure steel rather than electronics exports",
+            "A stronger boost, because any growth in China increases iron ore demand equally",
+            "No difference, because iron ore is priced in US dollars",
+            "A stronger boost, because computer chips are made from iron ore"
+          ],
+          "answer": 0,
+          "explain": "Growth through tech and exports → less new construction → less steel and less iron ore → a smaller lift for Australia. The 'any growth' option is tempting but ignores that different kinds of growth use different amounts of steel."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 9,
+      "items": [
+        {
+          "h": "Wall Street's worst day since early November: Dow down 3.13%, S&P 500 down 2.91% and Nasdaq down 3.03% as Nvidia's financing warning and the Fed hit stocks",
+          "d": "Reuters said Wall Street's main indexes fell about 3% on Thursday as a sell-off in AI-linked shares gathered momentum on renewed financing worries; one market report put the Dow down 3.13%, the S&P 500 down 2.91% and the Nasdaq down 3.03%, with the VIX volatility index up 26.5% to 26.23. Nvidia fell about 4% to 5% depending on the report after a delayed filing warned that data-centre partners were struggling to raise capital, and Nscale paused a West Virginia project. What is new since yesterday: Wednesday was a flat close after the Fed; Thursday was the sell-off.",
+          "why": "It is the first test of how markets handle a Fed that is still hiking while the AI investment boom depends on cheap financing.",
+          "sources": [
+            {
+              "title": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen",
+              "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+            },
+            {
+              "title": "Nikkei Asia: US stocks tumble 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://asia.nikkei.com/business/markets/us-stocks-tumble-3-as-ai-fears-jolt-tech-more-rate-hikes-seen"
+            },
+            {
+              "title": "GV Wire (AP): Wall Street tumbles almost 3% as AI fears jolt tech",
+              "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+            },
+            {
+              "title": "CNBC: Dow drops 1,500 points for worst day since early November",
+              "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Bloomingbit: New York stocks tumble on rate-hike outlook, AI investment fears; Nasdaq drops 3.03%",
+              "url": "https://en.bloomingbit.io/feed/news/126371"
+            }
+          ],
+          "when": "Thu 10 Dec New York (Fri 11 Dec Sydney morning)",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Reuters reported that Wall Street's main indexes sank about 3% on Thursday as an AI-led sell-off gathered momentum. One report put the closing moves at a 3.13% fall for the Dow, 2.91% for the S&P 500 and 3.03% for the Nasdaq, and said the VIX, a measure of expected volatility often called the fear gauge, rose 26.5% to 26.23. CNBC's headline described a fall of about 1,500 points for the Dow, its worst day since early November. AP reported that 94% of S&P 500 stocks fell, and that the index closed about 9.6% below its all-time high.\n\nBroadcom was the exception: its shares rose after it raised its fiscal 2027 forecast for AI chip revenue, according to Reuters."
+            },
+            {
+              "h": "The triggers",
+              "p": "There were several, and sources emphasise different ones. The Fed hiked on Wednesday and the median projection points to about two more hikes in 2027. Reuters-based coverage said Nvidia warned for the first time in a delayed quarterly filing that partners were struggling to raise capital and secure land and power, and Nscale, a Nvidia-backed data-centre builder, paused its West Virginia project while it sought financing. Reuters also noted year-end tax-loss selling, where investors sell losers to reduce tax bills.\n\nOne caution: an invezz summary linked part of Nvidia's fall to its regulatory and legal disclosures about export compliance, not only the financing warning, so the cause of the share move is mixed."
+            },
+            {
+              "h": "Different views",
+              "p": "The pessimistic reading is that higher rates and AI financing stress compound each other, so the sell-off could continue. The optimistic one is that Thursday's moves reflect year-end positioning and a one-off scare, and that Broadcom's forecast shows demand for AI chips is still strong. Because the fall was broad, some strategists read it as a story about the economy and rates, not only technology.\n\nFor Australia, the AUD fell about 1.4% to 65.12 US cents and ASX futures pointed 1.3% lower on Friday, according to ABC."
+            },
+            {
+              "h": "What to watch",
+              "p": "Friday's US retail sales, which the 7 December brief listed for this week, whether the sell-off continues on Friday, Nvidia's next disclosures about its guarantees, and any further project pauses by data-centre builders."
+            }
+          ]
+        },
+        {
+          "h": "US inflation cools to 3.7% as petrol falls, but core is 2.9% and short-term yields rose: markets did not read it as the end of hikes",
+          "d": "AP-based reports said US consumer prices fell 0.1% in November from October, and the annual rate eased to 3.7% from about 4%, mostly because petrol fell 8.6% on the month, although it is still 22.2% above a year earlier. Core inflation, which strips out food and energy, was 2.9% on the year, and one report had the 2-year Treasury yield up 3 to 6 basis points to about 4.82% to 4.84% after the data. What is new since yesterday: this was Thursday's key data release and Chair Warsh's line that inflation is too high was repeated in the coverage.",
+          "why": "A single month's fall in headline inflation is not enough to stop a Fed that wants to see underlying inflation come down.",
+          "sources": [
+            {
+              "title": "Fox Business: November CPI, consumer prices ease but remain elevated",
+              "url": "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
+            },
+            {
+              "title": "Axios: U.S. inflation cools sharply as gasoline prices drop",
+              "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+            },
+            {
+              "title": "U.S. News (AP): Inflation remained high last month even as gas prices fell",
+              "url": "https://www.usnews.com/news/us/articles/2026-12-10/inflation-likely-stayed-high-last-month-even-as-gas-prices-fell"
+            },
+            {
+              "title": "KuCoin News: US CPI decline fails to dampen rate hike expectations; short-term Treasury yields rise",
+              "url": "https://www.kucoin.com/news/flash/u-s-cpi-decline-fails-to-deter-rate-hike-expectations-short-term-treasury-yields-rise"
+            }
+          ],
+          "when": "Released Thu 10 Dec, 8:30am New York",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "According to the AP-based coverage, the US consumer price index fell 0.1% in November after rising 0.4% in October. The annual rate eased to 3.7% from about 4% in October. Petrol prices dropped 8.6% on the month but were still 22.2% higher than a year earlier, which tells you how large the earlier energy spike was. Grocery prices rose 0.6% in November, with bread, beef and fresh produce all dearer. Core inflation was 2.9% over 12 months.\n\nThe difference between the 3.7% headline and the 2.9% core is the energy and food that the core measure leaves out: energy is still pushing the headline up on a year earlier."
+            },
+            {
+              "h": "Why the markets did not cheer",
+              "p": "A fall in headline inflation sounds like relief, but most of the November drop was petrol, which is volatile and can jump back. The Fed watches underlying inflation and the breadth of price rises. Coverage said some policymakers are wary that inflation is becoming more widespread because of solid demand. A day earlier the median projection pointed to about two more hikes in 2027, and Warsh said inflation is too high and the job is to get it down.\n\nKuCoin's report said short-term Treasury yields rose after the data and the dollar gained, which fits that reading; another report put the 2-year at about 4.82% and the dollar index up 0.5%. The sources differ on the exact moves."
+            },
+            {
+              "h": "Different views and the Australian angle",
+              "p": "The optimistic reading is that petrol will keep falling and headline inflation will follow it down, giving the Fed room to stop. The cautious one is that core inflation of 2.9% is still above the Fed's 2% goal and demand is strong. Reports also noted President Trump has pushed for lower rates, which sets up a political fight over the Fed's independence.\n\nFor Australia, a Fed that keeps hiking supports the US dollar and pressures the AUD, as discussed in the Westpac section. What to watch: next month's US inflation report, the Fed's January meeting (date not checked) and retail sales on Friday."
+            }
+          ]
+        },
+        {
+          "h": "Background: Nvidia's $118bn of guarantees and why a data-centre financing scare is also a lender's problem",
+          "d": "This is background to Thursday's sell-off. Reuters said Nvidia's filing raised its maximum exposure under guarantees for partners by $9.5 billion to $118 billion, and TechCrunch reported that Nscale paused its Anthropic-linked West Virginia project until financing closes, which Nscale expects in the first quarter of 2027. The point is how a supplier's guarantees can turn a customer's funding problem into a risk for the supplier and the lenders.",
+          "why": "It connects the AI boom to credit markets and to banks, including those in Asia that have been tightening checks on data-centre borrowers.",
+          "sources": [
+            {
+              "title": "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+              "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            },
+            {
+              "title": "Reuters via Investing.com: Nvidia filing calms investor fears over restatement, but worries linger",
+              "url": "https://www.investing.com/news/stock-market-news/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger-5079962"
+            },
+            {
+              "title": "Invezz: Evening digest, Nvidia falls, US inflation fuels Fed bets",
+              "url": "https://invezz.com/au/news/2026/12/10/evening-digest-nvidia-falls-us-inflation-fuels-fed-bets/"
+            }
+          ],
+          "when": "Filing and pause reported Thu 10 Dec (background)",
+          "more": [
+            {
+              "h": "How the financing chain works",
+              "p": "A data centre is expensive to build and is usually financed with debt. The builder, here a neocloud (a newer company that rents out AI computing power), borrows from lenders to buy chips and build the site, then repays from customers' contracts. The chip seller can help by guaranteeing part of the debt, which makes lenders more willing to lend.\n\nThat guarantee is a promise: if the builder cannot repay, the guarantor pays. Reuters reported that Nvidia's maximum exposure under guarantees rose by $9.5 billion to $118 billion, and that its filing warned partners were struggling to raise capital and secure land and power."
+            },
+            {
+              "h": "What happened at Nscale",
+              "p": "TechCrunch reported that Nscale paused work on its West Virginia campus, called Monarch, while it seeks financing, and that Anthropic's contract covers the first 460-megawatt building. Nscale said construction would resume and accelerate once financing closes, which it expects in the first quarter of 2027. Sources differ on the size of the whole campus, so I have not quoted it.\n\nThe lesson is that a pause is not a cancellation, but it shows lenders and equity investors are being more selective. That makes the other partners' financing harder too."
+            },
+            {
+              "h": "Why banks care",
+              "p": "Lenders to data centres hold the credit risk. The 8 December brief reported that Citi and other Asian banks were tightening checks on data-centre borrowers after new US chip export rules. If financing for AI builders tightens further, banks that lent to them face a rise in risk, and companies depending on AI spending, from chipmakers to power suppliers, see weaker orders.\n\nThe counterpoint is that Broadcom raised its AI chip forecast on the same day, and demand for AI services may still be strong. What to watch: Nscale's financing in the first quarter of 2027, further pauses by other builders and Nvidia's next filing."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-11-global-c1",
+          "q": "Nvidia warned that data-centre partners were struggling to raise capital while the Fed signalled more hikes. Why might both together hit AI shares harder than either alone?",
+          "options": [
+            "Both raise Nvidia's sales, which makes the shares more expensive",
+            "Higher rates raise financing costs and cut the present value of far-off profits, while funding stress threatens the orders those profits depend on",
+            "Fed hikes cut chip demand directly because chips are priced in Fed funds",
+            "Nvidia has to pay interest to the Fed on its guarantees"
+          ],
+          "answer": 1,
+          "explain": "Higher rates → dearer financing and lower value of future profits; partner funding stress → fewer data-centre orders → lower expected profits. The 'both raise sales' option is wrong because financing stress threatens, rather than adds to, orders."
+        },
+        {
+          "id": "2026-12-11-global-c2",
+          "q": "US consumer prices fell 0.1% in November and the annual rate eased to 3.7%, yet short-term yields rose and stocks fell. Which explanation fits best?",
+          "options": [
+            "Falling petrol prices proved the economy was entering recession, so hikes were cancelled",
+            "The consumer price index is not used by the Fed",
+            "Most of the fall was volatile petrol, while core inflation was still 2.9% on the year and the Fed signalled more hikes, so markets did not read it as the end of tightening",
+            "Yields rise whenever inflation falls"
+          ],
+          "answer": 2,
+          "explain": "Petrol fell sharply → headline eased, but core stayed above target and the Fed's path was hawkish → traders still expected hikes → short-term yields rose. The recession option is wrong because the Fed raised its 2026 growth forecast to 2.9% a day earlier."
+        },
+        {
+          "id": "2026-12-11-global-c3",
+          "q": "Nvidia's maximum exposure under guarantees rose by $9.5bn to $118bn. How can this turn a partner's financing problem into a wider problem?",
+          "options": [
+            "Guarantees mean Nvidia owns and operates the data centres",
+            "Guarantees cancel the partners' loans automatically",
+            "They stop lenders from caring whether the builder can repay",
+            "If a partner cannot repay, Nvidia may have to pay, so a partner's funding stress can pass to Nvidia and to lenders, who then become more cautious"
+          ],
+          "answer": 3,
+          "explain": "Partner cannot raise or repay funds → guarantee may be called → cost lands on Nvidia and lenders → lenders tighten credit → more projects are paused. The 'lenders stop caring' option reverses the logic: guarantees are used to reassure lenders, not to make them indifferent."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Underlying cash balance (the budget deficit)",
+      "text": "The headline budget number: the government's cash receipts minus its cash payments, leaving out some one-off financing items. MYEFO has the 2026-27 deficit at about $25 billion. A smaller deficit is not the same as a healthy one: weaker growth can cut tax collected and push the later years back up."
+    },
+    {
+      "term": "VIX (volatility index)",
+      "text": "A gauge of how much the market expects the S&P 500 to swing over the next month, often called the fear gauge. It rose 26.5% to 26.23 on Thursday, according to one report. It tends to jump when shares fall quickly because investors pay more for protection."
+    },
+    {
+      "term": "Core inflation",
+      "text": "Consumer price inflation excluding food and energy, which swing a lot. US headline inflation was 3.7% in November while core was 2.9%. Central banks watch core to judge whether price rises are spreading through the economy or coming from a few volatile items."
+    },
+    {
+      "term": "Linked exchange rate and the HKMA base rate",
+      "text": "Hong Kong keeps its dollar within a narrow band against the US dollar, so its rates must follow US rates. The HKMA's base rate is set by formula, 50 basis points above the bottom of the Fed's target range unless interbank rates are higher, which put it at 4.50% after the Fed's hike."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-11-q1",
+      "type": "written",
+      "q": "US shares fell almost 3% on Thursday after the Fed's hike, US inflation of 3.7% and AI financing worries, and the Australian dollar slid to about 65.1 US cents. In 100 to 150 words, explain how a weaker AUD could affect the RBA's inflation fight and an Australian super balance holding unhedged US shares, and name one data release or event that could change the picture.",
+      "topic": "global"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十二月七日，"
+      },
+      {
+        "t": "中央",
+        "py": "zhōngyāng"
+      },
+      {
+        "t": "开会了。他们说，明年的"
+      },
+      {
+        "t": "政策",
+        "py": "zhèngcè"
+      },
+      {
+        "t": "要继续支持经济。"
+      },
+      {
+        "t": "就业",
+        "py": "jiùyè"
+      },
+      {
+        "t": "和"
+      },
+      {
+        "t": "需求",
+        "py": "xūqiú"
+      },
+      {
+        "t": "都很重要。"
+      }
+    ],
+    "english": "On 7 December, the central leadership held a meeting. They said next year's policy should keep supporting the economy. Jobs and demand are both important.",
+    "original": {
+      "title": "政治局会议定调明年经济工作，内需与就业同列突出位置 (新浪财经)",
+      "url": "https://cj.sina.com.cn/articles/view/1733360754/6750fc7202001m1ez"
+    },
+    "words": [
+      {
+        "hz": "中央",
+        "py": "zhōngyāng",
+        "en": "central authorities; the centre"
+      },
+      {
+        "hz": "政策",
+        "py": "zhèngcè",
+        "en": "policy"
+      },
+      {
+        "hz": "就业",
+        "py": "jiùyè",
+        "en": "employment; jobs"
+      },
+      {
+        "hz": "需求",
+        "py": "xūqiú",
+        "en": "demand"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Wall Street on Thursday the Dow fell 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%, with the VIX up 26.5% to 26.23, according to one market report; AP said 94% of S&P 500 stocks fell. The Hang Seng closed down 0.08% at 22,424.43 before the US data and sell-off (Longbridge). ABC's Friday blog had ASX 200 futures down about 1.3% at 9,006 and the AUD down 1.4% to 65.12 US cents; ASX 200 closed Thursday near 9,100, up about 0.1% (reports differ). US November CPI was 3.7% on the year and core 2.9%. I did not find index levels for Wall Street, the Hang Seng's Friday move, an Australian 10-year yield or an AUD/CNY rate, so none are given.",
+    "forWestpac": "A broad global sell-off, a Fed that is still hiking and a weaker Aussie dollar make funding markets and wealth fees the things to watch for Westpac, while the RBA is on hold at 4.85% and Westpac's economists still expect the first cut in August 2027. Westpac's capital ratio of 12.5% against a target of 11.25% is the buffer; the AGM is on 16 December. I found no Westpac-specific news or share price move.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec at 4.85%, unanimous; Westpac IQ still expects first cut in Aug 2027 (market-implied next move not found)",
+        "value": "4.85%"
+      },
+      {
+        "name": "US federal funds target",
+        "sub": "Raised 9 Dec, unanimous; median end-2027 dot 4.6% (Fed, Reuters)",
+        "value": "4.00%-4.25%"
+      },
+      {
+        "name": "HKMA base rate",
+        "sub": "Raised 10 Dec by formula after the Fed (several reports; HKMA release not found)",
+        "value": "4.50%",
+        "change": "+25bp"
+      },
+      {
+        "name": "US consumer prices, November",
+        "sub": "Annual rate; core 2.9%; -0.1% on the month (AP-based reports)",
+        "value": "3.7%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Thu 10 Dec close, index level not found",
+        "value": "-2.91%"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "sub": "Thu 10 Dec close, index level not found",
+        "value": "-3.03%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Thu 10 Dec close, before US CPI and the Wall Street fall (Longbridge)",
+        "value": "22,424.43",
+        "change": "-0.08%"
+      },
+      {
+        "name": "ASX 200 futures",
+        "sub": "Fri 11 Dec early snapshot, ABC",
+        "value": "about 9,006",
+        "change": "-1.3%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "Fri 11 Dec early snapshot, ABC; one-year low about 65.5 cents on Tue",
+        "value": "0.6512",
+        "change": "-1.4%"
+      },
+      {
+        "name": "Iron ore",
+        "sub": "Trading Economics, 9 Dec benchmark",
+        "value": "US$91.46/t"
+      }
+    ]
+  },
+  "fullMinutes": 73
+}

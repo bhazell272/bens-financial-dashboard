@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7063,6 +7063,34 @@
       "hz": "工业",
       "py": "gōngyè",
       "en": "industry; industrial",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-11-1",
+      "hz": "中央",
+      "py": "zhōngyāng",
+      "en": "central authorities; the centre",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-11-2",
+      "hz": "政策",
+      "py": "zhèngcè",
+      "en": "policy",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-11-3",
+      "hz": "就业",
+      "py": "jiùyè",
+      "en": "employment; jobs",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-11-4",
+      "hz": "需求",
+      "py": "xūqiú",
+      "en": "demand",
       "deck": "Finance words"
     }
   ]
