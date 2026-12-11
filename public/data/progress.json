@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-11",
-  "summary": "Two weeks scored: Claude called AUD/USD below 0.67 and the ASX 200 higher, and was right both times (reasoning 5/9, then 7/9). Your calls weren't recorded, so nothing is counted for you yet.",
+  "summary": "Three weeks scored: Claude called AUD/USD below 0.67, the ASX 200 higher and the Hang Seng lower, and was right all three times (reasoning 5/9, 7/9, then 7/9). Your calls weren't recorded, so nothing is counted for you yet.",
   "streak": 0,
   "opened30": 0,
   "quizAccuracy": null,
   "writtenAvg": null,
   "predictions": {
     "you": 0,
-    "claude": 2
+    "claude": 3
   },
   "wordsKnown": 0,
   "reasoning": [
@@ -18,6 +18,11 @@
     },
     {
       "week": "2026-11-30",
+      "you": null,
+      "claude": 7
+    },
+    {
+      "week": "2026-12-07",
       "you": null,
       "claude": 7
     }
