@@ -1,0 +1,11 @@
+{
+  "week": "2026-12-14",
+  "question": "Will Westpac (ASX: WBC) shares close on Friday 18 December above their Friday 11 December close of A$35.59?",
+  "options": [
+    "Higher",
+    "Lower or unchanged"
+  ],
+  "now": "Westpac closed Fri 11 Dec at A$35.59, down 3.16% from A$36.75, per Yahoo Finance and Morningstar price pages as returned in search (Kalkine quoted an intraday A$35.84, down 2.48%). The ASX 200 closed down 2.44% at 8,874.80.",
+  "closesAt": "2026-12-14T15:00:00Z",
+  "claude": "eyJjYWxsIjogMCwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIEhpZ2hlci4gV2VzdHBhYyBjbG9zZWQgRnJpZGF5IGF0IEEkMzUuNTkgYWZ0ZXIgYSAzLjE2JSBmYWxsIGluIGEgZ2xvYmFsIHNlbGwtb2ZmIHRoYXQgdG9vayB0aGUgQVNYIDIwMCBkb3duIDIuNDQlLCBhbmQgV2FsbCBTdHJlZXQgc3RlYWRpZWQgdGhhdCBuaWdodCAoTmFzZGFxICsxLjA5JSkgd2hpbGUgQnJlbnQgZmVsbCBhYm91dCA2JSwgd2hpY2ggZWFzZXMgdGhlIGluZmxhdGlvbiB3b3JyeSBiZWhpbmQgdGhlIHJhdGUtaGlrZSBmZWFycy4gVGhlIG1lY2hhbmlzbSBpcyB0aGF0IGEgZmFsbCBkcml2ZW4gYnkgZ2xvYmFsIHJpc2sgYXBwZXRpdGUsIG5vdCBieSBuZXcgbmV3cyBvbiBXZXN0cGFjJ3Mgb3duIGVhcm5pbmdzLCB0ZW5kcyB0byBiZSBwYXJ0bHkgcmV0cmFjZWQgb25jZSB0aGUgc2VsbGluZyBlYXNlcywgYW5kIHRoZSA3NyBjZW50IGRpdmlkZW5kIGR1ZSBvbiAyMSBEZWNlbWJlciwgYWJvdXQgMi4yJSBvZiB0aGUgcHJpY2UsIGdpdmVzIHZhbHVlIGJ1eWVycyBhIHJlYXNvbiB0byBzdGVwIGluLiBUcnVtcCdzIHN0YXRlbWVudCB0aGF0IHRoZSBVUy1DaGluYSB0cnVjZSB3aWxsIGJlIGV4dGVuZGVkIGFuZCBXZWRuZXNkYXkncyBBR00gYXJlIHRoZSBtYWluIGNoYW5jZXMgb2YgYSBiZXR0ZXIgdG9uZS4gVGhlIG1haW4gcmlzayBpcyB0aGF0IFRodXJzZGF5J3Mgam9icyByZXBvcnQgcmV2aXZlcyB0YWxrIG9mIGFuIFJCQSByaXNlLCB0aGF0IGhpa2VzIGJ5IHRoZSBFQ0IsIEJhbmsgb2YgRW5nbGFuZCBhbmQgQmFuayBvZiBKYXBhbiBsaWZ0IGdsb2JhbCB5aWVsZHMsIG9yIHRoYXQgQUktZmluYW5jaW5nIHdvcnJpZXMgcmV0dXJuLCBhbmQgdGhlIEFHTSBjb3VsZCBhbHNvIGJyaW5nIGhhcmQgcXVlc3Rpb25zIG9uIGFycmVhcnMgYW5kIHRoZSByZXBvcnRlZCBBUFJBIGFncmVlbWVudCBvbiBTTUUgbGVuZGluZy4ifQ=="
+}

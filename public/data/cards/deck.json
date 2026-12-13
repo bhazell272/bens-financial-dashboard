@@ -7092,6 +7092,34 @@
       "py": "xūqiú",
       "en": "demand",
       "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-14-1",
+      "hz": "恒生",
+      "py": "héngshēng",
+      "en": "Hang Seng (as in the Hang Seng Index)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-14-2",
+      "hz": "活跃",
+      "py": "huóyuè",
+      "en": "active; lively",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-14-3",
+      "hz": "航运",
+      "py": "hángyùn",
+      "en": "shipping",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-14-4",
+      "hz": "石油",
+      "py": "shíyóu",
+      "en": "oil; petroleum",
+      "deck": "Finance words"
     }
   ]
 }
