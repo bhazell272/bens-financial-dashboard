@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7119,6 +7119,34 @@
       "hz": "石油",
       "py": "shíyóu",
       "en": "oil; petroleum",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-15-1",
+      "hz": "统计局",
+      "py": "tǒngjìjú",
+      "en": "statistics bureau",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-15-2",
+      "hz": "增加",
+      "py": "zēngjiā",
+      "en": "to increase; to add",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-15-3",
+      "hz": "零售",
+      "py": "língshòu",
+      "en": "retail",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-15-4",
+      "hz": "投资",
+      "py": "tóuzī",
+      "en": "investment; to invest",
       "deck": "Finance words"
     }
   ]

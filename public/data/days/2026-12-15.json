@@ -1,0 +1,1344 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T22:45:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 73,
+  "top": [
+    {
+      "h": "Woolworths says its cyber attack has cost about $180 million in lost sales so far and its shares fall almost 5%, while the ASX 200 closes flat (down 0.10% to 8,865.70) and regulators press banks, super funds and insurers on cyber defences",
+      "d": "The attack on 8 December has cost Woolworths about $180 million in group sales by 13 December, its online shopping is still shut and up to 14 million customer records are reported affected. NAB lost internet banking for about five hours to a separate DDoS attack but said no accounts or data were compromised, and one report says financial firms have three weeks to show plans against AI-powered hacking (single source, unconfirmed)."
+    },
+    {
+      "h": "US shares fall again on Monday (a CNBC live page showed the Dow down 1.01%, the S&P 500 down 1.15%) as the Fed points to two or three more hikes in 2027; the Hang Seng rebounds 0.47% to 22,332",
+      "d": "The US figures come from a page with inconsistent timestamps, so I treat them as unconfirmed closes, though the Dow figure reconciles with Friday's close. Hong Kong's rebound was led by carmakers Geely and BYD after two down days."
+    },
+    {
+      "h": "Westpac's AGM is on Wednesday and Australia's November jobs report on Thursday, with unemployment already 4.9% and Westpac IQ forecasting a 5.4% peak in 2027; China's November data was not out on Monday and Trump hosts Xi for dinner on Tuesday",
+      "d": "I found no release of China's November industrial output or retail sales on Monday and could not confirm whether it is due on Tuesday. The White House says no major announcements are expected from the dinner, and the US-China truce expires on 10 January."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 9,
+      "items": [
+        {
+          "h": "Westpac's AGM is on Wednesday: with the market flat and a cyber wave under way, what shareholders can and cannot change on the day",
+          "d": "Westpac's annual general meeting starts at 10am Sydney time on Wednesday 16 December at the Western Sydney Convention Centre in Penrith. What is new since Friday's brief: shareholder questions closed on 9 December, I found no 2026 voting recommendation from the Australian Shareholders' Association or the proxy advisers, and the bank sits in a week when the ASX 200 was flat on Monday (down 0.10% to 8,865.70) after last week's 3.13% fall.",
+          "why": "The pay vote is advisory, so the real information is the size of any protest vote and which questions the chair has to answer in public.",
+          "sources": [
+            {
+              "title": "Westpac: 2026 Annual General Meeting page",
+              "url": "https://www.westpac.com.au/about-westpac/investor-centre/events-and-presentations/latest-agm"
+            },
+            {
+              "title": "Westpac: 2026 notice of annual general meeting (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            },
+            {
+              "title": "Australian Shareholders' Association: Westpac 2025 AGM report (last year's comparison)",
+              "url": "https://www.australianshareholders.com.au/wp-content/uploads/2025/12/WBC-AGM-Report-2025.pdf"
+            },
+            {
+              "title": "AD-HOC-NEWS: S&P/ASX 200 closes 0.10% lower as energy stocks slide",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-10-prozent-lower-as-energy-stocks-slide/70670866"
+            }
+          ],
+          "when": "AGM Wed 16 Dec, 10am Sydney; ASX close Mon 14 Dec",
+          "more": [
+            {
+              "h": "What is new since Friday",
+              "p": "Friday's brief explained the two-strikes rule and the 77 cent final dividend. Three things have changed. First, the notice of meeting shows that shareholders had to submit written questions by 5pm on 9 December and register to attend by 11 December, so the questions the chair will answer are already in the pile. Westpac says questions sent in advance are not read out, but it tries to answer them afterwards.\n\nSecond, I searched for the Australian Shareholders' Association's voting intentions and for proxy-adviser views on the 2026 remuneration report and found neither. The ASA did publish a report last year, when it said it intended to vote undirected proxies in favour of the resolutions and also complained that the meeting would be a webcast without live voting. That is last year's position, not this year's, so treat the 2026 vote as an open question.\n\nThird, the market backdrop: after Friday's 2.44% fall the ASX 200 closed down only 0.10% on Monday at 8,865.70, with energy shares weak and Woolworths down almost 5% on its cyber attack. One mid-session report had banks down about 0.5%, and one afternoon summary had financials down 0.29%. I did not find Westpac's own Monday close, so I do not give one."
+            },
+            {
+              "h": "How an AGM actually works",
+              "p": "An AGM is the one day a year when owners of the company can question the board in public and vote on a short list of items: receiving the financial report, re-electing or electing directors, and the remuneration report. The remuneration vote is advisory, which means that a defeat does not change anyone's pay by itself. Its power comes from the two-strikes rule: if 25% or more vote against the report in two years in a row, shareholders can vote on spilling the board.\n\nProxy votes, which are instructions lodged before the meeting by shareholders who do not attend, are counted into the result. Large institutional investors (super funds and fund managers) usually decide how to vote with advice from the proxy advisers and their own governance teams, so the final percentage often reflects a few dozen big decisions made days earlier rather than the debate in the room."
+            },
+            {
+              "h": "What to listen for",
+              "p": "Westpac's CEO, Anthony Miller, started in December 2024, so this is his second AGM in the role. The chair's and CEO's addresses are normally released to the ASX on the morning, so you can read them within minutes. Questions likely to be asked, based on this week's news rather than on anything announced: how Westpac is protecting customers after the run of Australian cyber attacks, how it expects bad debts to behave while unemployment rises, and what remains of the small-business lending issue that the AFR said had been agreed with APRA. That AFR story is paywalled and I could not read it, so I treat it as unconfirmed.\n\nOne item I could not verify: a German aggregator described a CEO equity proposal on the 2026 agenda. I did not find it in the official snippets, so check the notice of meeting itself before relying on it."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The result of each vote is released to the ASX shortly after the meeting, usually on the same day. For a graduate the useful habit is to compare the remuneration 'against' percentage with the 25% line, and to note which questions get long answers. The 77 cent final dividend is due on 21 December, as reported on Friday."
+            }
+          ]
+        },
+        {
+          "h": "Thursday's jobs report: Westpac's economists already see unemployment peaking at 5.4% in 2027, which is why a bank cares about a labour force number",
+          "d": "The ABS releases November's labour force figures on Thursday 17 December. October's report showed unemployment up to 4.9% from 4.7%, the highest since October 2021, with employment down about 44,000. Westpac IQ has since lifted its forecast for the peak from 5.2% in mid-2027 to 5.4% in 2027 after what it called a broad-based decline in jobs in the September quarter.",
+          "why": "Rising unemployment is the main route by which a higher interest rate becomes unpaid loans, so it matters more to a lender's profit than most data releases.",
+          "sources": [
+            {
+              "title": "ABS: Unemployment rate rises to 4.9%",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+            },
+            {
+              "title": "Westpac IQ: October Labour Force, no longer 'a little tight'",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/labour-force-october-2026"
+            },
+            {
+              "title": "Westpac IQ: Q3 Labour Account, broad-based decline in jobs",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/labour-account-Q3-2026"
+            },
+            {
+              "title": "FNArena: The Monday Report, 14 December 2026",
+              "url": "https://fnarena.com/2026/12/14/the-monday-report-14-december-2026/"
+            }
+          ],
+          "when": "ABS release Thu 17 Dec; October data released Nov 2026",
+          "more": [
+            {
+              "h": "The October baseline",
+              "p": "The ABS said the seasonally adjusted unemployment rate rose to 4.9% in October from 4.7% in September, the highest since October 2021, with about 44,000 fewer people employed and 18,000 more unemployed. Westpac IQ's note puts the fall in jobs at 43.5 thousand and says the participation rate fell 0.2 percentage points to 66.6%, so some of the fall was people leaving the labour force rather than joining the unemployed. The youth unemployment rate rose to 11.3%, also the highest since October 2021.\n\nThe unemployment rate is the share of people in the labour force who are looking for work and available to start. It moves up either when jobs are lost or when more people start looking, which is why economists watch employment, participation and hours worked alongside the headline."
+            },
+            {
+              "h": "What Westpac's economists think",
+              "p": "Westpac IQ, the bank's economics team, lifted its forecast for the peak unemployment rate twice in a few weeks: from 4.8% to 5.2% by mid-2027 after the October data, and then to 5.4% in 2027 after the September quarter labour account, which showed job losses across most industries. CBA's economists have a forecast of 5.1% by the end of 2027, so the big banks' economists disagree on how far it goes, though both see it rising from today.\n\nThis is a bank's own economists' view, not the bank's guidance to investors, and forecasts of this kind are often revised. The point for a reader is the direction: the RBA has raised its cash rate five times this year to 4.85% and says conditions will stay restrictive, and the labour market is now responding."
+            },
+            {
+              "h": "Why a lender cares",
+              "p": "A home loan or business loan goes bad when the borrower loses income and cannot cover repayments. Rising unemployment therefore flows into arrears (loans behind on payments), and later into the provisions a bank sets aside for expected losses, which reduce profit. Friday's brief reported Westpac's CEO saying 90-day mortgage arrears could rise from 0.67% towards 0.79%-0.91%; the labour data is the leading indicator of whether that path is right.\n\nThere is a second-order effect. If jobs weaken enough, the RBA may eventually have less reason to hold rates high, which would help borrowers but also compress what banks earn on the gap between loan and deposit rates. A weak jobs number can therefore be good news for borrowers and mixed news for bank profits."
+            },
+            {
+              "h": "What to watch on Thursday",
+              "p": "The release is due at 11:30am Sydney time on Thursday 17 December. FNArena's preview flagged that the numbers could be affected by the Victorian election, which I take to mean through temporary election-day work, though I did not see the detail. Look at three things: the unemployment rate against 4.9%, the change in employment, and the participation rate. A rate above 5% would be a clear break from the recent range; a fall would be read as a bounce after a bad month."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-westpac-c1",
+          "q": "Westpac's remuneration vote at the AGM is only advisory. Why do boards still treat a large 'against' vote seriously?",
+          "options": [
+            "The RBA can then lower the bank's capital requirement",
+            "Two years in a row with 25% or more against lets shareholders vote on spilling the board, so a protest vote raises the cost of ignoring it",
+            "A defeated vote automatically cuts executives' pay",
+            "The ASX suspends trading in the shares after a protest vote"
+          ],
+          "answer": 1,
+          "explain": "25% against in year one is a first strike -> a second strike the next year opens a spill vote on the board -> directors must take the first protest seriously even though the vote itself does not change pay. The vote does not cut pay directly, so an automatic pay cut is the tempting but wrong answer."
+        },
+        {
+          "id": "2026-12-15-westpac-c2",
+          "q": "October's unemployment rate rose to 4.9% and Westpac IQ now sees a peak of 5.4% in 2027. Which mechanism best explains why this matters to a lender?",
+          "options": [
+            "Fewer workers means banks pay less tax, which raises their profit",
+            "Higher unemployment raises the cash rate, which widens every bank's margin",
+            "Job losses reduce borrowers' income, which raises arrears and the provisions the bank must set aside, lowering profit",
+            "Unemployment only affects government finances, not private loans"
+          ],
+          "answer": 2,
+          "explain": "Job losses -> less income for borrowers -> more missed repayments -> higher expected losses and provisions -> lower profit. Unemployment pushes the RBA towards less tightening, not a higher cash rate, so the idea that unemployment widens margins reverses the link."
+        },
+        {
+          "id": "2026-12-15-westpac-c3",
+          "q": "Participation fell to 66.6% in October as employment fell about 44,000. What would most weaken the idea that the labour market is deteriorating sharply?",
+          "options": [
+            "Evidence that most of the fall in jobs came from temporary election-related work and was reversed in November",
+            "Evidence that Westpac's economists revised their forecast upwards",
+            "Evidence that the RBA has raised its cash rate five times this year",
+            "Evidence that youth unemployment is higher than the national rate"
+          ],
+          "answer": 0,
+          "explain": "If a one-off factor (such as temporary election work) explains the October fall, a rebound would remove the signal of underlying weakness. The other options either support the weakness story or say nothing about whether the October fall was temporary."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Cyber attacks reach the banking system: NAB lost internet banking for about five hours to a DDoS attack, two other big banks fended off similar attacks, and regulators pulled hundreds of finance firms into a briefing",
+          "d": "More than 25 Australian companies, health providers and agencies confirmed cyber attacks in about ten days, including Woolworths, Australia Post and NAB. NAB said no accounts or data were compromised. What is new since Friday: Woolworths put a $180 million figure on its lost sales, and the Treasurer called the wave a significant economic vulnerability.",
+          "why": "For a bank, being offline is a different problem from being robbed, and customers' trust in both determines how regulators and boards respond.",
+          "sources": [
+            {
+              "title": "Insurance Business: Chalmers names cyber attacks a significant economic vulnerability",
+              "url": "https://www.insurancebusinessmag.com/au/news/cyber/chalmers-names-cyberattacks-a-significant-economic-vulnerability-600726.aspx"
+            },
+            {
+              "title": "MPA: Banks called into emergency meeting as cyberattacks wreak havoc",
+              "url": "https://www.mpamag.com/au/news/general/banks-called-into-emergency-meeting-as-cyberattacks-wreak-havoc/600558"
+            },
+            {
+              "title": "The Nightly: Cyber alarm, hundreds of finance businesses called into urgent talks",
+              "url": "https://thenightly.com.au/business/cyber-alarm-hundreds-of-finance-businesses-called-into-urgent-talks-after-attacks-hit-everyday-services-c-23279391"
+            },
+            {
+              "title": "The Nightly: Food and Grocery Council bracing for cash use to spike after cyber attacks on NAB, Woolworths",
+              "url": "https://thenightly.com.au/australia/australian-food-and-grocery-council-bracing-for-cash-use-to-spike-following-cyber-attacks-on-nab-woolworths-c-23279734"
+            }
+          ],
+          "when": "Attacks and briefing 8 to 10 Dec; Woolworths update Mon 14 Dec",
+          "more": [
+            {
+              "h": "What happened to the banks",
+              "p": "A DDoS (distributed denial of service) attack floods a website or app with so much traffic that real customers cannot get through. NAB's customers lost internet banking for around five hours. NAB said no accounts or customer data were compromised, and a report said two other big-four banks fended off similar attacks, though I did not see which banks. The Council of Financial Regulators, the group of the RBA, APRA, ASIC and Treasury, met on the night of the NAB outage, according to one report quoting the Treasurer.\n\nThe wider wave is larger than banking: coverage said more than 25 companies, health providers and agencies confirmed attacks in ten days. It is not clear whether the incidents are connected, and no perpetrators have been publicly identified."
+            },
+            {
+              "h": "Availability versus confidentiality",
+              "p": "Security people describe two different failures. Availability is whether a service works when customers need it; a DDoS attack hits availability. Confidentiality is whether private data stays private; a data breach hits confidentiality. NAB's incident was the first kind, and Woolworths' was reported as the second (a customer database with up to 14 million records) as well as a shutdown of online shopping.\n\nThe difference matters for a bank because the costs differ. An outage costs lost transactions, complaints and some reputational damage, and it is over when the traffic stops. A breach can create identity fraud and scams for years and is much harder to repair. Regulators reportedly told firms to put system security ahead of system availability, meaning it is better to switch something off than to leave it open to an attacker."
+            },
+            {
+              "h": "A second-order effect: cash",
+              "p": "The Australian Food and Grocery Council said it was bracing for a spike in cash use after the attacks on NAB and Woolworths. That is a real pattern: when digital payments are unreliable, people carry more cash, and merchants and ATM networks need to plan for it. For banks it is a reminder that resilience is partly about the customer's fall-back option. A bank branch or cash withdrawal that is quiet in normal times becomes the back-up when apps fail.\n\nFor Westpac the question will be asked in public at Wednesday's AGM, whether or not Westpac was targeted. I did not find a report of an attack on Westpac."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for the three-week deadline reported for banks, super funds and insurers to show plans against AI-powered hacking (a single-source report, covered in the Regulation section), for any APRA statement on the NAB outage, and for whether bank customers report out-of-pocket losses. One report said the bank insisted no customer money was stolen even though some customers claimed to be out of pocket; I could not verify either claim."
+            }
+          ]
+        },
+        {
+          "h": "A quiet Monday for banks after the rout: financials down about 0.3% while Woolworths fell almost 5%",
+          "d": "The ASX 200 closed down 9.10 points, or 0.10%, at 8,865.70 on Monday, recovering from an early dip but still held back by energy shares and Woolworths. ABC's midday blog had banks down about 0.5%, and one afternoon summary had financials down 0.29%. I could not confirm individual bank closes.",
+          "why": "After a 3.13% fall in a week, a flat day shows whether the sell-off was a one-off shock or the start of a trend, and bank shares are the market's main gauge of that.",
+          "sources": [
+            {
+              "title": "AD-HOC-NEWS: S&P/ASX 200 closes 0.10% lower as energy stocks slide",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-10-prozent-lower-as-energy-stocks-slide/70670866"
+            },
+            {
+              "title": "Swingfolio: ASX 200 -0.10% to 8,865.7 as energy offsets tech",
+              "url": "https://swingfolio.com/daily/2026-12-14/afternoon"
+            },
+            {
+              "title": "ABC News: Woolworths shares down almost 5 per cent as cyber attack fallout continues (live blog)",
+              "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+            },
+            {
+              "title": "FNArena: The Monday Report, 14 December 2026",
+              "url": "https://fnarena.com/2026/12/14/the-monday-report-14-december-2026/"
+            }
+          ],
+          "when": "Mon 14 Dec close (Sydney)",
+          "more": [
+            {
+              "h": "What the day looked like",
+              "p": "Futures had pointed to a positive open on Monday after Friday's 2.44% fall, and the index did open higher. ABC's live blog reported that it lost ground during the session, dragged by banks and Woolworths, and the day ended 9.10 points lower at 8,865.70. Reports differ on the sector detail: one afternoon summary had energy shares weakest as oil fell and technology shares higher, and put financials down 0.29% near the close with CBA among the names that rose.\n\nThe flat close matters because Friday's 2.44% fall had left financials down 4.77% on the week. A steady Monday is consistent with a market pausing, not with the sell-off ending."
+            },
+            {
+              "h": "What drives the price of a bank share",
+              "p": "A bank's share price is the market's estimate of the profit it will earn in future years, discounted for risk. Four things move it. The first is the interest margin, the gap between what the bank earns on loans and pays on deposits and wholesale funding. The second is credit losses, which rise when borrowers struggle. The third is capital, since a bank needs to hold enough equity to absorb losses and still pay dividends. The fourth is the general appetite for risk, which moves all shares together and is why banks fell alongside the market on Friday.\n\nMonday's small fall does not tell you which of these dominated. The honest reading is that no new bank-specific information arrived, so prices drifted with the market and with worries about cyber risk and the labour market."
+            },
+            {
+              "h": "A reading habit for graduates",
+              "p": "When you see a bank down 0.3% in a flat market, compare it with the whole market and with its peers. A fall of 0.3% in an index that moved 0.1% is a modest underperformance; a fall of 3% in a day when the index fell 2.4% is mostly market. Here, I do not have the individual closes, so I would not read much into it.\n\nThe Woolworths fall is a useful contrast: a company-specific shock (its own cyber attack and a $180 million sales hit) produced a fall of almost 5%, roughly 47 times the index move, while the banks' day was close to the market's. Company-specific news moves one share; market-wide news moves all of them."
+            },
+            {
+              "h": "What to watch",
+              "p": "Wednesday's Westpac AGM and Thursday's jobs report are the two scheduled events for bank shares this week. Overseas, a CNBC live page showed US shares falling more than 1% on Monday, which would feed into Tuesday's Australian open if it holds."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-banks-c1",
+          "q": "A DDoS attack knocked out NAB's internet banking for about five hours, but NAB said no accounts or data were compromised. Why is this a different kind of failure from a data breach?",
+          "options": [
+            "It only affects customers of other banks",
+            "It is always more expensive than a breach because the bank must repay stolen deposits",
+            "It means the hackers have copied customers' passwords",
+            "It hits availability (whether customers can use the service) rather than confidentiality (whether private data stays private), so the damage is mostly lost service and trust, not identity theft"
+          ],
+          "answer": 3,
+          "explain": "Flooding a service with traffic -> real customers cannot connect -> an availability failure that ends when the traffic stops, whereas a breach exposes data that criminals can use for years. A DDoS does not itself steal money or passwords, so the idea that a DDoS steals money or passwords is wrong."
+        },
+        {
+          "id": "2026-12-15-banks-c2",
+          "q": "The Food and Grocery Council expects more cash use after the attacks on NAB and Woolworths. Which explanation best fits?",
+          "options": [
+            "People carry cash as a back-up when digital payment systems seem unreliable",
+            "The RBA ordered banks to stop card payments",
+            "Cash is cheaper for merchants to handle than card payments",
+            "Cash use always rises when interest rates fall"
+          ],
+          "answer": 0,
+          "explain": "Outages and breaches -> lower confidence in apps and cards -> households and shops want a fall-back payment method -> more cash. Cash is not cheaper for merchants, and the RBA did not order a halt, so those options do not follow."
+        },
+        {
+          "id": "2026-12-15-banks-c3",
+          "q": "The ASX 200 fell 0.10% on Monday while Woolworths fell almost 5% on its own cyber costs. What does the gap suggest?",
+          "options": [
+            "Market-wide news and company-specific news always move prices by the same amount",
+            "The index must have had a calculation error",
+            "The Woolworths fall was mostly company-specific news, while the index move reflected the broader market",
+            "All Australian shares fell because Woolworths is the largest company"
+          ],
+          "answer": 2,
+          "explain": "A company-specific shock (its own cyber hit and lost sales) -> a big move in that share -> a small effect on the index because Woolworths is only one of 200 members. Woolworths is not the largest company, so the idea that the whole market fell because of it is wrong."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Hang Seng rebounds 0.47% to 22,332 on Monday, led by carmakers Geely and BYD after two down days",
+          "d": "The Hang Seng Index closed up about 104 points, or 0.47%, at 22,332.37 on Monday 14 December, according to Longbridge, capped by its 10-day moving average. The Standard reported the tech index up about 2%, Geely up 7.3% and BYD up 5.8%. The index had fallen on the previous two sessions, so this is a rebound, not a new trend.",
+          "why": "Hong Kong's market is a mix of Chinese tech, carmakers and banks, so a rebound led by carmakers tells you which part of China's story investors were buying that day.",
+          "sources": [
+            {
+              "title": "Longbridge: Hang Seng Index closes up 104 points at 22,332",
+              "url": "https://longbridge.com/en/news/308645425"
+            },
+            {
+              "title": "The Standard: Hong Kong's Hang Seng rises on Monday, tech shares up",
+              "url": "https://www.thestandard.com.hk/finance/article/351336/Hong-Kongs-Hang-Seng-rises-on-Monday-tech-shares-up"
+            },
+            {
+              "title": "Longbridge: HK Stocks Close (Dec 14)",
+              "url": "https://longbridge.com/en/news/308644329"
+            }
+          ],
+          "when": "Mon 14 Dec close, Hong Kong time",
+          "more": [
+            {
+              "h": "The move",
+              "p": "After closing at 22,227.41 on Friday (down 0.88%), the Hang Seng gained 0.47% on Monday to 22,332.37, according to Longbridge. The Standard put the Hang Seng Tech Index up about 2%. Auto stocks led: Geely rose about 7% and BYD about 6% (the Standard had 7.3% and 5.8%), and Longbridge noted a three-day gain of more than 19% for Geely. Internet stocks Alibaba, Tencent and Meituan rose by roughly 1% to 2%.\n\nSources differ on how much money from mainland investors came in through Stock Connect: one report said southbound buying was around HK$3.6 billion and another HK$5 billion, so I give no figure."
+            },
+            {
+              "h": "Why carmakers, and a caution",
+              "p": "The Standard linked the carmakers' rise to China's signal of early economic support for 2027 after last week's Central Economic Work Conference. A separate report noted a UK plan to raise tariffs on Chinese cars, which did not stop the rally. Longbridge said the earlier two-day fall was tied to reports that Tencent and Alibaba were shifting some of their Nvidia chip budgets towards domestic suppliers, which is a reminder that US-China technology limits move Hong Kong prices in both directions.\n\nI cannot confirm any single cause from these sources, and headlines that explain a day's move are usually written after the fact. A rebound after two down days also happens for purely technical reasons, such as short-term traders buying a dip near a support level. Treat the stories as hypotheses."
+            },
+            {
+              "h": "What it means for a graduate",
+              "p": "The Hang Seng's moves show how exposed Hong Kong is to mainland policy and to US-China relations, which is why the Trump-Xi dinner on Tuesday matters to it. For someone considering Hong Kong banking roles, the useful lesson is that the local market is a proxy for sentiment on China: when stimulus hopes or trade hopes rise, Hong Kong tends to react first because it is open to foreign money and trades during the same hours as the mainland.\n\nThe index is still below the 24,000 to 25,000 range it traded in earlier in the year (Eastmoney and RTHK close reports from late August to mid October put it between about 24,200 and 25,600), so the year-to-date picture is of a weaker market."
+            },
+            {
+              "h": "What to watch next",
+              "p": "China's November activity data (industrial output, retail sales and investment) is the next scheduled test; I could not confirm its release date but the usual timing is mid-month, and Tuesday 15 December is likely. The trade truce expires on 10 January."
+            }
+          ]
+        },
+        {
+          "h": "The HKMA lifted its base rate to 4.5% on 10 December, a mechanical echo of the Fed's hike: how a pegged currency imports US interest rates",
+          "d": "The Standard reported that the Hong Kong Monetary Authority raised its base rate to 4.5% from 4.25% on Thursday 10 December, following the Fed's quarter-point hike to 4.00%-4.25%. The HKMA's own site lists an 'Adjustment of Base Rate' notice for that date but its snippet did not show the figure, so the 4.5% rests on one outlet. This is a follow-up to Friday's primer, not a new development.",
+          "why": "Because the Hong Kong dollar is pegged to the US dollar, Hong Kong borrowers and banks get US rate moves whether or not the local economy needs them.",
+          "sources": [
+            {
+              "title": "The Standard: HKMA raises base rate to 4.5 pc following Fed rate hike",
+              "url": "https://www.thestandard.com.hk/finance/article/350958/HKMA-raises-base-rate-to-45-pc-following-Fed-rate-hihke"
+            },
+            {
+              "title": "HKMA: Adjustment of Base Rate, 10 December 2026",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+            },
+            {
+              "title": "Fox Business: Fed officials signal at least 2 more rate hikes in 2027",
+              "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp"
+            }
+          ],
+          "when": "HKMA Thu 10 Dec; background to Mon 14 Dec",
+          "more": [
+            {
+              "h": "The mechanism",
+              "p": "Hong Kong runs a linked exchange rate: the Hong Kong dollar is held in a narrow band against the US dollar. To keep it there, the HKMA cannot run an independent interest rate policy. If Hong Kong rates were lower than US rates, investors would sell Hong Kong dollars to earn more in US dollars, pushing the currency to the weak edge of its band; the HKMA would have to buy Hong Kong dollars, shrinking the money supply and pushing local rates up anyway.\n\nThe base rate is the HKMA's discount-window rate, set by a formula at 50 basis points above the bottom of the Fed's target range, or at a HIBOR-based average if that is higher. With the Fed's range at 4.00%-4.25% after the 9 December hike, 4.50% fits that formula."
+            },
+            {
+              "h": "Who feels it",
+              "p": "Many Hong Kong mortgages are priced off HIBOR (the Hong Kong interbank rate) or the banks' own prime rates, and both follow US rates over time. When the Fed raises rates, borrowers in Hong Kong usually pay more regardless of how local property or jobs are doing. Banks gain on the margin earned from deposits, but face more arrears if borrowers are stretched. One report said the Fed's December projections point to at least two more hikes in 2027, so the pressure may not be over.\n\nTwo caveats: HIBOR can move for local reasons too (a report cited tight liquidity from a record-sized silver bond sale, but its date was unclear), and the base rate itself is rarely the rate a customer pays."
+            },
+            {
+              "h": "What it means for you",
+              "p": "If you apply for roles in Hong Kong, you will find that interviewers expect you to know this link between the peg and US rates, and to explain why Hong Kong banks talk about the Fed more than about their own central bank. The practical test: if the Fed hikes twice in 2027 as projected, expect the HKMA base rate to follow to 5.0% unless HIBOR already sits above the formula.\n\nIt also shows why Westpac's and Hong Kong's borrowers are in different positions: Australian borrowers follow the RBA, which has set its own rate (4.85%), while Hong Kong's borrowers follow a foreign central bank.\n\nThe HKMA also joined other regulators on 2 December in urging the public to guard against scams after data breaches; I saw the headline only, but it fits this week's theme."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-hk-c1",
+          "q": "The HKMA lifted its base rate to 4.5% after the Fed's hike, although Hong Kong's own economy did not require it. Which mechanism explains this?",
+          "options": [
+            "The HKMA is legally part of the US Federal Reserve",
+            "The linked exchange rate: if Hong Kong rates stayed below US rates, money would flow out and push the currency to the weak edge of its band, forcing local rates up anyway",
+            "Hong Kong's inflation always matches America's",
+            "Hong Kong banks are forbidden from lending below US rates"
+          ],
+          "answer": 1,
+          "explain": "A pegged currency -> investors would sell Hong Kong dollars for higher US yields if local rates lagged -> the HKMA must defend the peg and local rates rise. The HKMA is a separate institution; it follows the Fed because of the peg, not because of any legal tie."
+        },
+        {
+          "id": "2026-12-15-hk-c2",
+          "q": "The Hang Seng rose 0.47% on Monday after two down days, with carmakers up sharply. Which reading is best supported?",
+          "options": [
+            "It means the US-China truce has been extended",
+            "It shows that all Hong Kong shares rose",
+            "It proves China's economic data will be strong",
+            "A one-day rebound after falls is weak evidence of a trend, since technical buying and one-off headlines can drive it"
+          ],
+          "answer": 3,
+          "explain": "A rebound after two down sessions can come from short-term buying near a support level or from sector headlines, so one day does not establish a trend. The index rose while the truce and the data were still unknown, so claims about data or the truce go beyond the evidence."
+        },
+        {
+          "id": "2026-12-15-hk-c3",
+          "q": "Why does a rise in the Fed's target range matter more for Hong Kong borrowers than a rise in the RBA's cash rate?",
+          "options": [
+            "Because Hong Kong's currency is linked to the US dollar, so its interest rates follow US policy",
+            "Because US inflation is measured in Hong Kong dollars",
+            "Because the RBA does not influence any interest rates",
+            "Because Hong Kong mortgages are mostly priced off the RBA's cash rate"
+          ],
+          "answer": 0,
+          "explain": "Peg to the US dollar -> Hong Kong interest rates track the Fed -> a Fed hike reaches Hong Kong mortgages. Hong Kong loans are in Hong Kong dollars and follow US rates, so the RBA's decisions are not the main driver."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Banamex, the numbers behind Citi's exit: 49% sold once the last deals close, a price near 0.85 times book value, and an IPO still to come",
+          "d": "Citi said investors had agreed to buy about 24% of Banamex for roughly 43 billion pesos (nearly US$2.5 billion), and a later Citi release says 22.6% has now closed, with the remaining 1.4% expected in the coming months. Together with the 25% sold to Fernando Chico Pardo in December 2025, that takes the sale to 49%. Friday's brief reported the CFO's timing; this is the detail behind it.",
+          "why": "Selling a business below book value shows how a bank weighs freeing capital and cutting complexity against taking a lower price, which is a core trade-off in bank management.",
+          "sources": [
+            {
+              "title": "Citi: agreements to purchase an aggregate 24% equity stake in Banamex",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-announces-agreements-with-investors-for-commitments-to-purchase-an-aggregate-24-equity-stake-in-banamex"
+            },
+            {
+              "title": "Citi: completion of the 22.6% sale of equity stake in Banamex",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-announces-completion-22-6-percent-sale-equity-stake-banamex"
+            },
+            {
+              "title": "Banking Dive: Citi to sell 24% of Banamex",
+              "url": "https://www.bankingdive.com/news/citi-sell-24-percent-banamex-mexico-retail-blackstone-general-atlantic-qatar-btg-pactual/812982/"
+            },
+            {
+              "title": "Journal Arta: Citigroup CFO at the Goldman Sachs conference",
+              "url": "https://journalarta.com/en/2026/12/09/citigroup-goldman-sachs-conference-cfo-2026-guidance/"
+            }
+          ],
+          "when": "Background: deal agreed Feb 2026; 22.6% completed since; CFO comments 8 Dec",
+          "more": [
+            {
+              "h": "Background: why Citi is selling",
+              "p": "Banamex is Citi's consumer and commercial bank in Mexico. Citi has been simplifying itself for several years, selling consumer businesses in many countries to focus on five core businesses, and Banamex was the largest remaining one. A bank can either sell a whole unit to one buyer, list it on the stock market in an IPO (initial public offering), or do both in stages. Citi has chosen stages: sell stakes to private investors first, then deconsolidate (stop including the unit's assets and profit in Citi's own accounts) and list the rest.\n\nCiti said on 14 October that it intends to deconsolidate Banamex and pursue an IPO, subject to market conditions and approvals. Coverage of the earlier agreement said it did not expect more Banamex sales in 2026."
+            },
+            {
+              "h": "The numbers",
+              "p": "Per Citi's release and third-party coverage, about 499 million shares were sold for a fixed price of about 43 billion pesos, nearly US$2.5 billion. At signing the price implied about 0.85 times local book value and about 1.01 times tangible book value. Named buyers included General Atlantic, Afore SURA, BTG Pactual, Chubb, Blackstone-managed funds, Liberty Strategic Capital and the Qatar Investment Authority, with no buyer allowed above 4.9%. A later Citi release said the sale of 22.6% has closed.\n\nBook value is the accounting value of a company's equity. A price below book value means buyers were willing to pay less than the accounting value of the business, often because they doubt the returns the business can earn on that equity. Tangible book strips out goodwill and intangibles."
+            },
+            {
+              "h": "Why this matters to a bank reader",
+              "p": "Banks are required to hold capital against their assets. Selling a unit frees some of that capital, which can then be used for buybacks or dividends, or to support growth elsewhere. That is why the Citi CFO's comments at the Goldman Sachs conference on 8 December, as reported, tied the Banamex separation and buybacks to expected improvement in 2027. A low sale price is the cost of getting there faster.\n\nCompare Westpac: Investors generally reward a bank that shrinks to the businesses it can run well, though the price paid on the way out can be disappointing."
+            },
+            {
+              "h": "What to watch",
+              "p": "The remaining 1.4% is expected to complete in the coming months, and the IPO date, price range and listing venue are not public in the sources I found. A report said deconsolidation could come in early 2027."
+            }
+          ]
+        },
+        {
+          "h": "The Fed signals at least two more hikes in 2027: what higher-for-longer US rates do to a global bank like Citi",
+          "d": "After raising the US target range by a quarter point to 4.00%-4.25% on 9 December in a unanimous vote, the Fed's projections point to two more increases in 2027, according to Fox Business, which counted nine officials at two and eight at three. Citi's lift of its US base lending rate (announced Wednesday 9 December) was the first step; this is what the later path means.",
+          "why": "Higher rates raise what a bank earns on deposits and loans but also the chance that borrowers fall behind, and Citi's mix of credit cards and global business reacts to both.",
+          "sources": [
+            {
+              "title": "Fox Business: Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
+              "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp"
+            },
+            {
+              "title": "Central Banking: Fed delivers 25bp hike at final meeting of 2026",
+              "url": "https://www.centralbanking.com/node/7978186"
+            },
+            {
+              "title": "Citi: raises base rate (Dec 9)",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citi-raises-base-rate-dec-9-26"
+            },
+            {
+              "title": "CNBC: Stock market news for Dec. 14, 2026",
+              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+            }
+          ],
+          "when": "Fed Wed 9 Dec; CNBC page Mon 14 Dec",
+          "more": [
+            {
+              "h": "What the Fed said",
+              "p": "The Fed raised the federal funds target range by 0.25 percentage points to 4.00%-4.25% at its December meeting, with a unanimous vote, according to coverage. Fox Business reported that nine officials projected two hikes in 2027 and eight projected three, and quoted PCE inflation (the Fed's preferred price gauge) at 3.8%. One analyst, Natixis's Christopher Hodge, was reported as sticking to a view of just one more hike. Chair Kevin Warsh did not scrap the dot plot, the chart of officials' individual rate forecasts, despite expectations.\n\nA CNBC live page showed US stocks sliding on Monday: the Dow down 494.33 points (1.01%) to 48,499.55, the S&P 500 down 1.15% and the Nasdaq down 1.18%, with concerns about stubborn inflation and the Fed's rate projections cited. The page's timestamps were inconsistent, so I could not confirm these are final closes, though the Dow figure fits Friday's close of 48,993.88 less 494.33."
+            },
+            {
+              "h": "How it reaches Citi",
+              "p": "Citi earns from the gap between what it pays depositors and what it earns on loans, bonds and balances held at central banks. When rates rise, deposits become more valuable because the bank can invest them at higher yields, and floating-rate loans reprice upward at once, as Friday's story on Citi's US base lending rate showed. But a bank's credit-card customers face higher interest bills, and rising unemployment would add to missed payments.\n\nCiti also carries risk in markets and trading, where higher rates lower bond prices and can unsettle asset prices, as Monday's US fall suggests. The net effect depends on whether income from the margin rises faster than expected credit losses and trading volatility."
+            },
+            {
+              "h": "A different view",
+              "p": "Some analysts expect fewer hikes than the dot plot suggests, since the dot plot is a forecast and has been wrong before; the reported disagreement between nine and eight officials shows how split the committee is. If inflation falls faster than expected, the Fed could stop sooner, which would ease pressure on borrowers but lower the extra margin banks earn."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next scheduled US inflation reading and the Fed's January meeting are the next tests; I did not verify their dates, so check the Fed's calendar. For Citi itself, the CFO's guidance that 2026 will land at the better end of its range is the base case that rate moves would test."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-citi-c1",
+          "q": "Citi sold part of Banamex at roughly 0.85 times book value. Which is the best reason a bank might accept a price below book value?",
+          "options": [
+            "A price below book value means the unit is worth nothing",
+            "Book value always equals the market price",
+            "Selling frees capital and reduces complexity, and buyers may doubt the returns the unit can earn on its equity",
+            "Banks are legally required to sell units below book value"
+          ],
+          "answer": 2,
+          "explain": "A below-book price reflects buyers' doubts about the returns on the unit's equity -> the seller trades some value for freed capital and a simpler business that can fund buybacks or growth. It is a choice, not a legal requirement."
+        },
+        {
+          "id": "2026-12-15-citi-c2",
+          "q": "The Fed signals two or three more hikes in 2027. Which is the most likely effect on a bank like Citi?",
+          "options": [
+            "Lower income on every loan because loan rates fall when the Fed hikes",
+            "Higher income from lending and deposits, but more risk of missed payments by borrowers and more volatile markets",
+            "Citi's deposits all leave the bank immediately",
+            "No effect, because Citi's profit does not depend on interest rates"
+          ],
+          "answer": 1,
+          "explain": "Higher rates -> floating-rate loans reprice up and deposits can be invested at higher yields -> wider income; but higher rates also strain borrowers (credit cards) and can unsettle trading. Loan rates rise, not fall, with the Fed, so the idea that loan rates fall when the Fed hikes is backwards."
+        },
+        {
+          "id": "2026-12-15-citi-c3",
+          "q": "Citi's CFO linked better 2027 results to completing the Banamex separation and buybacks. What is the causal link?",
+          "options": [
+            "Selling a unit reduces the number of regulations Citi must follow to zero",
+            "Buybacks increase the unit's book value",
+            "Deconsolidation turns Banamex's losses into profit",
+            "Selling the unit frees capital, which can be returned to shareholders through buybacks and lift returns per share"
+          ],
+          "answer": 3,
+          "explain": "Sale -> capital no longer needed to support the unit -> room for buybacks -> fewer shares and potentially higher return per share. Selling does not remove regulation or change the unit's accounts retroactively."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Regulators call hundreds of banks, super funds and insurers to a cyber briefing and, per one report, give them three weeks to show plans against AI-powered hacking",
+          "d": "A briefing convened around 10 December by ASIC and APRA with the Australian Signals Directorate brought in hundreds of financial firms after the run of attacks. The message reported was to put system security ahead of system availability. One outlet (WION) reported that banks, super funds and insurers have three weeks to come up with plans, but I found no official statement of that deadline.",
+          "why": "A regulator that asks firms to accept an outage rather than a breach is telling them which failure it considers worse, and that sets what banks must spend and how they design systems.",
+          "sources": [
+            {
+              "title": "The Nightly: Cyber alarm, hundreds of finance businesses called into urgent talks",
+              "url": "https://thenightly.com.au/business/cyber-alarm-hundreds-of-finance-businesses-called-into-urgent-talks-after-attacks-hit-everyday-services-c-23279391"
+            },
+            {
+              "title": "The Nightly: Australia's major companies urged to put security first",
+              "url": "https://thenightly.com.au/australia/australias-major-companies-urged-to-put-security-first-amid-cyber-attack-crisis--c-23280832"
+            },
+            {
+              "title": "Insurance Business: Aussie insurers called in for emergency cyber briefing from regulators",
+              "url": "https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx"
+            },
+            {
+              "title": "WION: Australia under cyber siege, banks and insurers given three weeks (single source)",
+              "url": "https://wionews.com/world/australia-under-cyber-siege-banks-insurers-given-three-weeks-to-boost-ai-hacking-defences-1796900841273"
+            },
+            {
+              "title": "ASIC: 26-201MR ASIC and APRA warn frontier AI awareness must turn to action",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-201mr-asic-and-apra-warn-frontier-ai-awareness-must-turn-to-action/"
+            }
+          ],
+          "when": "Briefing about Thu 10 Dec; reports to Mon 14 Dec",
+          "more": [
+            {
+              "h": "Background: who regulates what",
+              "p": "Australia splits financial regulation between agencies. APRA (the Australian Prudential Regulation Authority) supervises the safety of banks, insurers and super funds, including their operational resilience. ASIC (the Australian Securities and Investments Commission) polices conduct, disclosure and market integrity. The Australian Signals Directorate is the government's signals-intelligence and cyber agency. When all three appear together, the issue is treated as one that touches both the safety of institutions and the protection of customers.\n\nAPRA's existing prudential standard on information security already requires regulated firms to protect information assets in proportion to the threat. This week's briefing is not a new rule; it is the regulators pressing existing duties in an emergency."
+            },
+            {
+              "h": "What was reported",
+              "p": "Reports differ on who convened the meeting and exactly who attended, with some saying ASIC and APRA called it with ASD support, and others that ASD, APRA and ASIC summoned the institutions. Coverage agrees that hundreds of entities across banking, super and insurance were involved, and that firms were urged to prioritise system security over system availability. That phrase means accept an outage, or switch off a service, rather than leave it open to an attacker.\n\nWION reported that banks, super funds and insurers have three weeks to produce plans to strengthen defences against AI-powered hacking. I could not find the deadline in an official release, and the article did not give a start date, so I treat it as unconfirmed. Earlier this year, APRA and ASIC published a joint warning that awareness of frontier AI risk must turn into action; I saw its title, not its text."
+            },
+            {
+              "h": "Why AI changes the cost-benefit",
+              "p": "The concern regulators describe is that AI tools lower the cost of finding weaknesses in software and of writing convincing scams, so attacks become more frequent and cheaper for attackers. Insurers have an extra worry reported in the coverage: data stolen today could be decrypted later when quantum computers mature, known as 'harvest now, decrypt later'. That matters most for long-lived data such as life and health records.\n\nFor firms the economics are awkward. Security spending is a cost that shows up in no product, and its benefit is an event that does not happen. Regulators intervene because one firm's weak defence can hurt customers of the whole system, which is a classic externality."
+            },
+            {
+              "h": "What to watch",
+              "p": "Look for an official APRA or ASIC statement confirming or correcting the three-week claim, for how Westpac and the other banks describe their readiness on Wednesday and in their next disclosures, and for whether the Treasurer announces anything further. The Council of Financial Regulators is reported to be working with banks on encryption and other defences."
+            }
+          ]
+        },
+        {
+          "h": "Treasurer Chalmers calls cyber attacks a significant economic vulnerability, and APRA is building a stress test for them: how a regulator tests resilience before a crisis, not after",
+          "d": "Jim Chalmers described the attacks as more automated, aggressive and frequent, with financial services a particular concern. Separately, a trade report said APRA is developing a first-of-its-kind stress test to see how banks and super funds cope with AI-powered cyber attacks. That second item is background, not from this week, and I could not date it.",
+          "why": "A stress test turns an abstract threat into a number a board has to answer for, much as capital stress tests already do for credit losses.",
+          "sources": [
+            {
+              "title": "Insurance Business: Chalmers names cyber attacks a significant economic vulnerability",
+              "url": "https://www.insurancebusinessmag.com/au/news/cyber/chalmers-names-cyberattacks-a-significant-economic-vulnerability-600726.aspx"
+            },
+            {
+              "title": "Cyber Daily: APRA developing world-first bank cyber stress test (undated; background)",
+              "url": "https://www.cyberdaily.au/security/14549-apra-developing-world-first-bank-cyber-stress-test"
+            },
+            {
+              "title": "APRA: letter to industry on artificial intelligence (April 2026)",
+              "url": "https://www.apra.gov.au/apra-letter-to-industry-on-artificial-intelligence-ai"
+            }
+          ],
+          "when": "Treasurer comments around 10 to 12 Dec; stress test background",
+          "more": [
+            {
+              "h": "What the Treasurer said",
+              "p": "According to Insurance Business, Chalmers said the attacks were becoming more automated, more aggressive and more frequent, that they risk doing more damage to the economy, and that cyber attacks on banks were becoming more likely and frequent, though he would not make specific predictions. He said the Council of Financial Regulators met on the night of the NAB outage and is working closely with banks on encryption and defences. Woolworths said its sales had taken a hit of about $180 million by 13 December, which is a direct measure of the economic cost.\n\nThe Treasurer's framing, a vulnerability for the whole economy, is one a regulator can act on, since it justifies treating cyber as a prudential matter and not only an IT one."
+            },
+            {
+              "h": "How a stress test works",
+              "p": "A stress test asks what would happen to a firm under a severe but plausible scenario, then checks whether it would still operate and meet its obligations. Banks already run them for credit: for example, what if unemployment reached a high level and house prices fell? The result sets how much capital the bank must hold. A cyber stress test would ask a different question: what if a core payments system were unavailable for days, or customer data were stolen at scale? It would test how long the bank takes to detect, contain and recover.\n\nThe cyber version is hard because there is no long history to calibrate it, and the 'shock' is chosen by an adversary, not by the economy. APRA's April 2026 letter to industry asked banks, insurers and super trustees for a step change in AI-related risk management; the stress test, as reported, would be the way of checking it."
+            },
+            {
+              "h": "What this means for a bank graduate",
+              "p": "Operational risk, the risk of loss from failed processes, people, systems or external events, used to be a smaller topic than credit risk. This week suggests it is rising in importance. Teams in technology risk, resilience and regulatory affairs are likely to grow, and the language of recovery time objectives and critical operations (APRA's proposed reporting standard on outsourced providers and critical operations, mentioned last week) will be part of daily work.\n\nA counterpoint: more regulation is not automatically more security. Rules can produce compliance paperwork without improving defences, so supervisors often prefer tests that show actual capability."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether APRA publishes timing or scenarios for its stress test, whether the government announces a legislative response, and whether the NAB outage leads to any formal inquiry. None of these has been confirmed in the sources I found."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-regulation-c1",
+          "q": "Regulators reportedly told firms to put system security ahead of system availability. What does that imply?",
+          "options": [
+            "Firms should accept an outage or switch a service off rather than leave it open to an attacker",
+            "Firms should prioritise convenience for customers over safety",
+            "Firms should stop reporting incidents",
+            "Firms should never take any system offline"
+          ],
+          "answer": 0,
+          "explain": "A failing defence kept online -> attackers can steal data or money, which is harder to undo than an outage -> the regulator prefers a temporary shutdown. The opposite approach would risk the more damaging failure."
+        },
+        {
+          "id": "2026-12-15-regulation-c2",
+          "q": "Why might an APRA cyber stress test be harder to design than a credit stress test?",
+          "options": [
+            "Credit losses cannot be modelled at all",
+            "Cyber attacks only affect small firms",
+            "There is little long history to calibrate it, and the shock is chosen by an adversary rather than by the economy",
+            "Banks have no computers to test"
+          ],
+          "answer": 2,
+          "explain": "Credit tests use decades of loss data and economic scenarios -> cyber events are rare, changing and deliberately aimed at weak points -> there is no stable history for the model. Credit stress tests do exist, so saying credit losses cannot be modelled is wrong."
+        },
+        {
+          "id": "2026-12-15-regulation-c3",
+          "q": "Why do regulators intervene in cyber security rather than leaving it to each firm?",
+          "options": [
+            "Firms never care about security",
+            "One firm's weak defence can harm customers and the wider system, but the firm bears only part of the cost",
+            "Cyber risk is the same for every firm",
+            "Regulators earn fees from fines"
+          ],
+          "answer": 1,
+          "explain": "A weak firm -> data or services fail -> customers and other firms pay part of the cost -> the firm under-invests relative to what society needs (an externality) -> regulation is used to correct it. Firms do care, but their incentives are incomplete."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Down 3% in a week, flat on Monday, and the US falling again: what a rough fortnight means for your super balance and your own investing habits",
+          "d": "The ASX 200 fell 3.13% last week and closed 0.10% lower on Monday, while a CNBC live page showed the S&P 500 down 1.15% in New York. What is new since Friday's wealth section: the share-price falls are continuing in the US, and the Fed is pointing to two more hikes in 2027.",
+          "why": "Most people hold shares through super, so a market fall is a balance fall unless you understand diversification and time horizon.",
+          "sources": [
+            {
+              "title": "CNBC: Stock market news for Dec. 14, 2026",
+              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Small Caps: Weekly wrap, ASX 200 down 3.13% for the week",
+              "url": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
+            },
+            {
+              "title": "AD-HOC-NEWS: S&P/ASX 200 closes 0.10% lower as energy stocks slide",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-10-prozent-lower-as-energy-stocks-slide/70670866"
+            },
+            {
+              "title": "Fox Business: Fed officials signal at least 2 more rate hikes in 2027",
+              "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp"
+            }
+          ],
+          "when": "Week to Fri 11 Dec; Mon 14 Dec",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The ASX 200 fell 3.13% in the week to Friday 11 December, according to Small Caps, with a 2.44% fall on Friday itself, and was flat on Monday at 8,865.70. A CNBC live page showed the Dow down 494.33 points (1.01%), the S&P 500 down 1.15% and the Nasdaq down 1.18% on Monday in New York, but its timestamps were inconsistent, so check final closes. The S&P 500 had already ended last week about 3.2% lower.\n\nTo put that in your own terms, a 3% fall in an index fund is a $300 loss on every $10,000 invested. It is large compared with a week of earnings, small compared with the long run, and the sort of move that happens several times a decade."
+            },
+            {
+              "h": "What it does to super",
+              "p": "Your super fund holds a mix of assets: Australian and international shares, property, infrastructure, bonds and cash. The default 'balanced' or 'growth' options usually hold well over half in shares, so they fall when shares fall, but less than a share-only portfolio. When the Fed raises rates and share prices fall at the same time, bond holdings can also lose value, because higher yields push existing bond prices down. This is why 2022-style episodes, where shares and bonds fell together, are the main test of diversification.\n\nFor a graduate with 40 years until retirement, a temporary fall is closer to a sale: your regular contributions buy more units at lower prices. A fall is much more serious for someone retiring within a few years, which is why funds shift to lower-risk options as members age."
+            },
+            {
+              "h": "Habits that matter more than predictions",
+              "p": "First, do not judge a fund on one fortnight; compare long-run returns after fees with funds holding a similar mix of assets. Second, resist selling after a fall. Moving to cash after the market has dropped locks in the loss and means you must decide when to buy back in, which is harder than it sounds. Third, check how your super is invested, since many people are in the default option without knowing its share allocation.\n\nA counterview is that rate rises are not finished: the Fed's projections point to two more in 2027 (nine officials) or three (eight), according to Fox Business, so risks may remain. Nobody knows whether prices have fallen enough; the useful question is whether your plan survives either outcome."
+            },
+            {
+              "h": "What to watch",
+              "p": "Thursday's Australian jobs report and the Westpac AGM are the next local events. This is general information, not personal advice; for your own super, read the product disclosure statement or speak to a licensed adviser."
+            }
+          ]
+        },
+        {
+          "h": "A data breach at a big retailer and your money: up to 14 million Woolworths records, and what to do about it",
+          "d": "Woolworths said the attack on 8 December accessed its customer database, which is reported to hold about 14 million records including names, addresses and Everyday Rewards numbers. It has shut online shopping with no restoration timeline. NAB said its separate outage compromised no accounts or data. This is a new story for the wealth section, and the advice is general.",
+          "why": "Stolen personal details are used to trick people into giving up passwords and money, so the practical defence is a few habits you set up before you are targeted.",
+          "sources": [
+            {
+              "title": "ABC News: Woolworths shares tumble as financial fallout of cyber attack mounts",
+              "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+            },
+            {
+              "title": "Forbes Australia: Woolworths cyberattack wipes $180 million from sales in six days",
+              "url": "https://www.forbes.com.au/news/innovation/woolworths-cyberattack-sales-180-million/"
+            },
+            {
+              "title": "The Nightly: Shares and corporate Australia rocked by horror week of hacks",
+              "url": "https://thenightly.com.au/business/australia-data-breach-shares-corporate-australia-rocked-by-horror-week-of-hacks-c-23285458"
+            },
+            {
+              "title": "HKMA: urge public to guard against scams following data breaches (2 Dec; headline only)",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3"
+            }
+          ],
+          "when": "Attack Tue 8 Dec; update Mon 14 Dec",
+          "more": [
+            {
+              "h": "What is known",
+              "p": "Woolworths told the market on Monday that the cyber attack had cost it about $180 million in group sales by 13 December, including about $140 million in Australian Food. The company said online shopping remained fully shut and it could not give a restoration date. Reports say the compromised customer data is believed to affect up to 14 million customers, including personal details such as names, addresses and Everyday Rewards numbers. Woolworths has cyber insurance and has told its insurers.\n\nI did not see reports that payment card numbers were taken, and I do not know whether any have been used for fraud. Details can change as the investigation continues, so rely on Woolworths' own notices for what applies to you."
+            },
+            {
+              "h": "Why details like these are valuable to criminals",
+              "p": "A name, address and loyalty number are not enough to empty a bank account, but they make a scam message convincing. A criminal can write 'we are contacting you about your Everyday Rewards account' and be believable. The usual harms are phishing (messages that trick you into clicking a link or sharing a code), impersonation of a bank or the company, and attempts to reset passwords or open accounts. Hong Kong's financial regulators issued a similar warning on 2 December about scams after data breaches there, which suggests this is a regional pattern.\n\nThe breach and the NAB outage are different problems. NAB said no accounts or data were compromised and the five-hour loss of internet banking was a denial-of-service attack. One report said some customers claimed to be out of pocket, which NAB's statement does not support, and I could not verify either side."
+            },
+            {
+              "h": "Practical habits (general information, not advice)",
+              "p": "Treat unexpected messages as suspect, even when they use your real name or loyalty number: go to the company's app or website yourself rather than clicking a link. Use a different password for each account and turn on multi-factor authentication, preferably an authenticator app rather than SMS. Check your bank statements and set up transaction alerts. Be wary of a call from someone claiming to be your bank: hang up and ring the number printed on your card.\n\nIf you think your details were exposed, you can ask a credit reporting body to place a ban on your credit file, and report scams to Scamwatch. I did not research current availability or process for these services in this run, so check the official pages."
+            },
+            {
+              "h": "What it means for your finances",
+              "p": "This is also a lesson about resilience in investing. Woolworths shares fell almost 5% on Monday and have lost more than 6% over the previous week, a reminder that even a defensive, household-name company can lose value from an operational event. Diversifying across many companies is the answer to that kind of risk, and your super already does it for you."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-wealth-c1",
+          "q": "Your super fund falls 3% in a week of weak shares. If you are 25 and still contributing, what is the most reasonable effect on your long-run outcome?",
+          "options": [
+            "It means you should move everything to cash immediately",
+            "It has no effect on your balance",
+            "It permanently lowers your balance by 3% forever",
+            "Your regular contributions buy more units at lower prices, so a temporary fall can help over decades if you stay invested"
+          ],
+          "answer": 3,
+          "explain": "Lower prices -> each contribution buys more units -> if prices recover, the balance benefits over a long horizon. Selling after a fall locks in the loss, so moving to cash is not supported."
+        },
+        {
+          "id": "2026-12-15-wealth-c2",
+          "q": "Why can bonds and shares both fall when the Fed raises rates faster than expected?",
+          "options": [
+            "Bonds and shares always move in opposite directions",
+            "Higher rates push down existing bond prices and reduce what investors will pay for future profits",
+            "Higher rates make shares more valuable",
+            "The Fed buys shares when it raises rates"
+          ],
+          "answer": 1,
+          "explain": "Higher yields -> existing bonds with lower coupons are worth less; the same rate rise also discounts future profits more heavily -> both fall together. Diversification across shares and bonds works less well in this case."
+        },
+        {
+          "id": "2026-12-15-wealth-c3",
+          "q": "Why does a retailer's data breach raise your scam risk even if no card numbers were taken?",
+          "options": [
+            "Names, addresses and loyalty numbers make scam messages look genuine, so you are more likely to trust them",
+            "A breach means the retailer's shares will rise",
+            "Loyalty numbers can be used as bank passwords",
+            "Scammers cannot use personal details"
+          ],
+          "answer": 0,
+          "explain": "Personal details -> convincing phishing or impersonation -> you may click or share a code. Loyalty numbers are not bank passwords, so treating loyalty numbers as bank passwords is a misconception."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Woolworths' online shutdown tests the whole supply chain: suppliers, cash and cyber insurance after a $180 million sales hit",
+          "d": "Woolworths estimated that the 8 December attack had cost about $180 million in group sales by 13 December and warned of further damage until online systems return. Earlier reports estimated the lost profit at about $4.25 million a day (RBC) and said the grocery council expects more cash use. New since Friday: the sales figure, and Woolworths' statement that it has told its insurers.",
+          "why": "A big customer's outage reaches small suppliers and merchants quickly, and it shows why business lenders ask about cyber resilience and insurance.",
+          "sources": [
+            {
+              "title": "Forbes Australia: Woolworths cyberattack wipes $180 million from sales in six days",
+              "url": "https://www.forbes.com.au/news/innovation/woolworths-cyberattack-sales-180-million/"
+            },
+            {
+              "title": "Insurance Business: Woolworths shares plummet as cyber loss hits A$180 million",
+              "url": "https://www.insurancebusinessmag.com/nz/news/cyber/woolworths-shares-plummet-as-cyber-loss-hits-a180-million-600917.aspx"
+            },
+            {
+              "title": "The Nightly: Woolworths cyber attack, supermarket could lose $4.25m every day",
+              "url": "https://thenightly.com.au/politics/australia/woolworths-cyber-attack-supermarket-could-lose-425m-every-day-after-online-shutdown-c-23272829"
+            },
+            {
+              "title": "The Nightly: Food and Grocery Council bracing for cash use to spike",
+              "url": "https://thenightly.com.au/australia/australian-food-and-grocery-council-bracing-for-cash-use-to-spike-following-cyber-attacks-on-nab-woolworths-c-23279734"
+            }
+          ],
+          "when": "Attack Tue 8 Dec; update Mon 14 Dec",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Woolworths' ASX update said the attack had cost about $180 million in group sales by 13 December, about $140 million of it in Australian Food. It said ecommerce was fully shut, that it could not give a timeline for restoration, and that further sales and earnings damage should be expected until systems return. Earlier in the week, RBC Capital Markets estimated the cost at about $4.25 million a day in Australian food operating earnings, and one outlet put the online business at around $10 billion in annual sales (Forbes Australia).\n\nSales are not profit. A lost online sale may partly shift to a store, so the profit hit is smaller than the sales hit, and analysts' estimates vary because they must guess how many customers went elsewhere."
+            },
+            {
+              "h": "The effect on other businesses",
+              "p": "A supermarket's suppliers deliver to its distribution centres, and when orders change suddenly the supplier's stock, trucks and staff are affected. The Nightly reported that Woolworths' distribution centres were disrupted. Cash is another effect: the Food and Grocery Council said it was bracing for a rise in cash use, which small merchants must plan for through change, banking and security. Nothing in the sources I found counts the suppliers affected, so I do not claim a number.\n\nFor small businesses, the lesson is concentration risk: if one customer, platform or payment system accounts for a large share of income, its outage becomes your outage."
+            },
+            {
+              "h": "What a business banker looks at",
+              "p": "A lender to a business considers whether it can keep earning if a key system fails. Questions likely to come up: does the business have cyber insurance and what does it cover, is there a back-up way to take payments, how quickly can it recover data, and does it rely on one platform? Cyber insurance often covers costs such as investigation and notification and may cover lost income (business interruption) up to a limit, but policies differ in what they exclude, so reading the wording matters.\n\nWoolworths has told its insurers, so the eventual claim, and whether the insurers dispute any part of it, will show how well cover works for a very large loss. That is a test for the insurance market rather than for the banks, but banks hold business loans that depend on it."
+            },
+            {
+              "h": "What to watch",
+              "p": "A restoration date for Woolworths online shopping, any update on the amount of customer data taken, and whether other retailers or suppliers report disruption. Coles shares rose according to some live coverage, but I did not find reliable figures."
+            }
+          ]
+        },
+        {
+          "h": "Australian consumer sentiment sat at 78.2 in November, its lowest since 2022, and unemployment is now 4.9%: what that means for small businesses heading into Christmas",
+          "d": "The Westpac-Melbourne Institute index fell 2.7% in November to 78.2, the lowest since November 2022, as higher living costs and interest rates weighed. October's unemployment rate rose to 4.9%. The December reading is due in mid-December; I could not confirm its date.",
+          "why": "Small businesses depend on household spending, and sentiment and jobs are leading signals of whether December trading will be weak.",
+          "sources": [
+            {
+              "title": "Westpac: Festive drear, consumer mood sinks ahead of the silly season",
+              "url": "https://www.westpac.com.au/news/money-matters/2026/11/festive-drear-consumer-mood-sinks-ahead-of-the-silly-season/amp/"
+            },
+            {
+              "title": "Trading Economics: Australia consumer sentiment sinks to 4-year low",
+              "url": "https://tradingeconomics.com/australia/consumer-confidence-mom/news/599744"
+            },
+            {
+              "title": "ABS: Unemployment rate rises to 4.9%",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+            }
+          ],
+          "when": "November sentiment released Nov 2026; jobs Oct data; December index due mid-Dec",
+          "more": [
+            {
+              "h": "Background: what the index measures",
+              "p": "The Westpac-Melbourne Institute Consumer Sentiment Index is a monthly survey of how households feel about their finances, the economy and whether it is a good time to buy big items. A reading of 100 means optimists and pessimists are equal; below 100 means pessimists dominate. Westpac's own economists publish it, which is why it features in this brief.\n\nThe November reading was 78.2, down 2.7%, the lowest since November 2022, according to the Westpac and Trading Economics write-ups. October had been 80.4 (down 4.7%), and August had jumped 6.0% to 88.9, so sentiment has been falling since the mid-year recovery, as the RBA lifted its cash rate again."
+            },
+            {
+              "h": "How it connects to small business",
+              "p": "For a cafe, retailer or tradie, sales rely on household budgets. When mortgage repayments rise and job security weakens, households cut discretionary spending first, such as eating out, gifts and renovations. Sentiment tends to give an early signal of this, but it is not a perfect forecast: people can say they are gloomy and still spend, especially around holidays.\n\nWhat has changed since last month is the labour market. Unemployment rose to 4.9% in October, and Westpac IQ forecasts a peak of 5.4% in 2027. The combination of weak sentiment and rising unemployment is the pattern that usually leads to weaker retail sales, though I have no December spending figures to confirm it."
+            },
+            {
+              "h": "What it means for a business banker",
+              "p": "A business bank watches for three early warning signs in small customers: slower sales, late payments from their own customers, and increased reliance on overdrafts or the ATO. Friday's brief covered the rise in ATO default listings. A weak Christmas would feed all three in January and February, when many small businesses must pay quarterly tax and wages with less cash.\n\nBanks tend to respond with conversations about repayment timing and working capital before problems appear in arrears. That is the practical meaning of customer-focused credit risk."
+            },
+            {
+              "h": "A different view",
+              "p": "Sentiment is only one measure. Retail data, card spending and Christmas trading updates may show more resilience than surveys, as past episodes have. The December sentiment reading and the ABS retail trade figures will test it; I did not find release dates, so check the calendars."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-business-c1",
+          "q": "Woolworths' online sales were shut for days. Why might the profit hit be smaller than the $180 million sales hit?",
+          "options": [
+            "Because stores cost nothing to run",
+            "Because insurance pays customers",
+            "Some online customers may shift to stores, and a lost sale does not lose all the margin",
+            "Because sales and profit are the same thing"
+          ],
+          "answer": 2,
+          "explain": "Lost online sales -> some buy in store instead -> revenue falls but not all of it is lost, and profit is only the margin on what is lost. Sales and profit are different, so treating them as the same is wrong."
+        },
+        {
+          "id": "2026-12-15-business-c2",
+          "q": "Weak consumer sentiment and rising unemployment before Christmas most directly threaten which type of small business first?",
+          "options": [
+            "Businesses with no customers",
+            "Utilities, because everyone stops using power",
+            "Banks, because deposits vanish",
+            "Businesses selling discretionary goods and services, because households cut these first"
+          ],
+          "answer": 3,
+          "explain": "Higher costs and job insecurity -> households cut discretionary spending first -> cafes, retailers and tradies see the fall in sales before essentials do. Households do not stop using utilities."
+        },
+        {
+          "id": "2026-12-15-business-c3",
+          "q": "Why do business lenders ask about back-up payment methods and cyber insurance?",
+          "options": [
+            "Because insurance guarantees the loan",
+            "An outage can stop income, and insurance and back-ups reduce the chance that the borrower cannot repay",
+            "Because banks sell the insurance themselves",
+            "Because banks need the borrower's passwords"
+          ],
+          "answer": 1,
+          "explain": "A system outage -> sales stop -> repayments are at risk; back-ups and cover shorten the disruption. Insurance helps repayment capacity but does not guarantee the loan."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "China's November activity data was not out on Monday: what October showed (output 4.8%, retail sales 0.4%, investment down 8.1% year to date), and the 'base effect' to watch when it arrives",
+          "d": "I found no release of China's November industrial output, retail sales or investment on Monday. The NBS calendar suggests mid-month release, and one search summary pointed to Tuesday 15 December, which I could not confirm. October's data, released on 16 November, showed industrial output up 4.8% (poll 5.3%), retail sales up 0.4% (poll 0.8%) and fixed-asset investment down 8.1% in January to October.",
+          "why": "China is Australia's largest trading partner, and weak domestic demand reduces what it buys from Australian miners and farmers.",
+          "sources": [
+            {
+              "title": "People's Daily: China's economy remains broadly stable in October",
+              "url": "https://en.people.cn/n3/2026/1116/c90000-20519382.html"
+            },
+            {
+              "title": "The Standard: China's economy falters in October as factory output, retail sales miss forecasts",
+              "url": "https://www.thestandard.com.hk/finance/article/348591/Chinas-economy-falters-in-October-as-factory-output-retail-sales-miss-forecasts"
+            },
+            {
+              "title": "Eastmoney (Chinese): 10月规模以上工业增加值同比增长4.8% 社会消费品零售总额同比增长0.4%",
+              "url": "https://finance.eastmoney.com/a/202611163931603485.html"
+            },
+            {
+              "title": "FXStreet: Standard Chartered, China growth support and soft inflation (preview of November data)",
+              "url": "https://www.fxstreet.com/news/china-growth-support-and-soft-inflation-standard-chartered-202612021948"
+            },
+            {
+              "title": "China Daily: China's retail sales up 1.3% in Nov 2025 (last year's comparison)",
+              "url": "http://global.chinadaily.com.cn/a/202512/15/WS693f6d1ba310d6866eb2ea0e.html"
+            }
+          ],
+          "when": "November data due about Tue 15 Dec (unconfirmed); October data released Mon 16 Nov",
+          "more": [
+            {
+              "h": "What I could and could not find",
+              "p": "You asked me to cover the November data if it was released on Monday. I found no report of it. The National Bureau of Statistics (NBS) publishes a calendar of release dates; I could not open the site from this environment, and a search summary of its table suggested 15 December, which is a Tuesday, but the calendar itself says dates are preliminary. So treat Tuesday as likely, not confirmed, and note that the brief was written before it came out."
+            },
+            {
+              "h": "The October baseline",
+              "p": "The NBS said value-added industrial output grew 4.8% in October from a year earlier, down from 5.5% in September and below a Reuters poll of 5.3%. Retail sales rose only 0.4% against 0.8% expected, and retail sales for January to October were up 1.0%. Fixed-asset investment (spending on factories, infrastructure and property) fell 8.1% in January to October, deeper than the 7.2% fall in the first nine months and worse than the 7.0% analysts expected. High-technology manufacturing output rose 17.6%, and services retail sales were up 2.5% in January to October.\n\nThe picture is of a two-speed economy: factories and exports holding up, with households and investment weak. That is the 'domestic demand' problem that last week's Central Economic Work Conference said it would address."
+            },
+            {
+              "h": "What to look for in November",
+              "p": "Standard Chartered's preview, published on 2 December, expected firmer activity, helped by holiday demand and exporters shipping early ahead of new US Section 301 tariffs (front-loading), stronger retail sales and a narrower contraction in fixed-asset investment. It also expected consumer price inflation of 0.5% in November, down from 0.7% in October. These are one bank's forecasts, not a consensus.\n\nA base effect also matters. A year-on-year growth rate compares this November with last November. Last year's November retail sales rose only 1.3%, the weakest since late 2022 according to coverage at the time, so this year's comparison is easy and could flatter growth. A modest rise in retail sales might say more about last year's weakness than about this year's strength."
+            },
+            {
+              "h": "Why Australians care",
+              "p": "If China's consumers and builders are weak, demand for iron ore and other commodities is weaker, which affects the Australian dollar, mining company profits and the tax receipts that feed the budget. For Westpac the link is indirect: through the business customers who export, and through the economy-wide effect on jobs and incomes.\n\nWhat to watch: whether retail sales growth beats 0.4%, whether investment keeps shrinking, and whether Beijing announces new support for 2027 after the Central Economic Work Conference."
+            }
+          ]
+        },
+        {
+          "h": "Trump hosts Xi for dinner on Tuesday at the end of the G20 in Miami: low expectations, a truce expiring on 10 January, and what is new since Friday",
+          "d": "The White House says the dinner on Tuesday 15 December at Trump National Doral is a small bilateral meal reciprocating a November lunch in Shenzhen, with no major announcements expected. The truce expires on 10 January and Trump has said the US will extend it. New since Friday: the dinner is confirmed for Tuesday, and a senior US official called it fairly impromptu.",
+          "why": "Whether tariffs and chip curbs stay frozen shapes Chinese growth, Hong Kong prices and Australian commodity demand.",
+          "sources": [
+            {
+              "title": "SCMP: No announcements expected from Trump-Xi Miami meeting, White House says",
+              "url": "https://scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+            },
+            {
+              "title": "TimesLIVE: Trump to host Xi for dinner at end of G20 summit",
+              "url": "https://www.timeslive.co.za/news/world/2026-12-12-trump-to-host-xi-for-dinner-at-end-of-g20-summit/"
+            },
+            {
+              "title": "SCMP: Trump says US will extend China trade truce ahead of G20 meeting",
+              "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+            },
+            {
+              "title": "SCMP: Why a US-led push against China's trade machine is unlikely at the G20",
+              "url": "https://scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20"
+            }
+          ],
+          "when": "Dinner Tue 15 Dec; reports Fri 11 to Mon 14 Dec",
+          "more": [
+            {
+              "h": "What is new",
+              "p": "Friday's brief said reports differed on the day of the dinner. Reporting now says it is on Tuesday 15 December at the end of the G20 summit at Trump National Doral, a small bilateral dinner returning a lunch Xi hosted for Trump in Shenzhen in November. The White House said no major announcements were expected, and a senior US official described the event as fairly impromptu, according to the sources I saw. It is reported as the fourth meeting between the two leaders.\n\nOutcomes are not yet known; all of these reports were written before the dinner."
+            },
+            {
+              "h": "The numbers and the deadline",
+              "p": "The existing US-China trade truce expires on 10 January, and Trump said on Thursday that Washington will extend it, adding that China would buy much more soybeans and other goods. No terms have been published, and I found no Chinese confirmation of what an extension would contain. A truce is an agreement to hold tariffs and some other measures where they are, so that the cost of trade for both sides does not suddenly rise.\n\nOther topics are reported to include rare earths and supply chains, and the friction caused by US limits on advanced AI chip exports to China and by American complaints about Chinese overcapacity."
+            },
+            {
+              "h": "Different views",
+              "p": "One analysis argued that a US-led push against China's trade practices is unlikely at the G20, because many countries rely on trade with both and prefer not to choose. Others see the truce as fragile, since chip restrictions strain it. And, as the White House itself has signalled, a dinner is not a negotiation: it can set a tone, but a deal needs officials to write terms, and a promise to buy soybeans is easy to make and hard to verify."
+            },
+            {
+              "h": "What it means for Australia and for Hong Kong",
+              "p": "A truce extension would remove a near-term source of risk for China's exporters and for Hong Kong shares, which have been sensitive to tariff headlines. It matters to Australia because China's growth drives demand for iron ore, and a tariff war that slows China tends to weaken the Australian dollar and mining profits. A failed extension would raise the chance of new tariffs after 10 January.\n\nWhat to watch: statements from either government after the dinner, whether a date for an extension is announced, and whether chip restrictions are mentioned. Check official US and Chinese statements, as media accounts may differ."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-china-c1",
+          "q": "Last November's retail sales rose only 1.3%. Why could that matter for the November 2026 year-on-year figure?",
+          "options": [
+            "A weak base makes the comparison easy, so a modest increase may flatter growth",
+            "Year-on-year figures ignore last year",
+            "A weak base means this year's sales must also be weak",
+            "It means retail sales are measured in a different currency"
+          ],
+          "answer": 0,
+          "explain": "Year-on-year growth = this November compared with last November -> a low base makes any recovery look larger -> the headline may overstate underlying strength. The base is one factor, not a prediction of weakness."
+        },
+        {
+          "id": "2026-12-15-china-c2",
+          "q": "Exporters shipped early ahead of new US tariffs, which Standard Chartered says may lift November activity. What is the likely later effect?",
+          "options": [
+            "Tariffs will be removed",
+            "Shipments will be permanently higher",
+            "The effect is the same in all months",
+            "Some demand is pulled forward, so later months may be weaker once the early shipments are done"
+          ],
+          "answer": 3,
+          "explain": "Front-loading -> orders shift earlier than normal -> a boost now -> a gap later when those orders have already been shipped. The boost is therefore temporary, not permanent."
+        },
+        {
+          "id": "2026-12-15-china-c3",
+          "q": "Why would extending the US-China truce matter to Hong Kong and Australia?",
+          "options": [
+            "It sets Australian interest rates",
+            "It ends the Chinese property downturn",
+            "It lowers the risk of new tariffs that would slow Chinese growth and demand for Australian commodities and hit Hong Kong shares",
+            "It forces China to buy more Australian wine"
+          ],
+          "answer": 2,
+          "explain": "Fewer tariff shocks -> steadier Chinese exports and growth -> steadier demand for iron ore and steadier Hong Kong sentiment. A truce does not directly set rates or end the property downturn."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 9,
+      "items": [
+        {
+          "h": "US shares fall again on Monday as the Fed signals two or three more hikes in 2027: why higher-for-longer rates hit stock prices",
+          "d": "A CNBC live page showed the Dow down 494.33 points (1.01%) to 48,499.55, the S&P 500 down 1.15% to 6,984.58 and the Nasdaq down 1.18% to 23,308.75, citing stubborn inflation worries and the Fed's rate projections, although its timestamps were inconsistent and I treat the figures as unconfirmed closes. The Fed raised rates to 4.00%-4.25% on 9 December.",
+          "why": "Higher expected interest rates lower the price investors will pay for future profits, so share prices drop even if companies' earnings have not changed.",
+          "sources": [
+            {
+              "title": "CNBC: Stock market news for Dec. 14, 2026",
+              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Fox Business: Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
+              "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp"
+            },
+            {
+              "title": "Central Banking: Fed delivers 25bp hike at final meeting of 2026",
+              "url": "https://www.centralbanking.com/node/7978186"
+            },
+            {
+              "title": "The Star: Fed's Warsh signals dot plot's days are numbered",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/10/fed039s-warsh-signals-dot-plot039s-days-are-numbered"
+            }
+          ],
+          "when": "Mon 14 Dec, New York; Fed Wed 9 Dec",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "On the CNBC live page, the Dow fell 494.33 points, or 1.01%, to 48,499.55, the S&P 500 fell 1.15% and the Nasdaq 1.18%. The page attributed the fall to worries about stubborn inflation and to Fed officials' projections of two more rate increases next year, and its headline mentioned technology and bank stocks floundering. The page's timestamp looked wrong (it was stamped before the session), so I cannot confirm these are final closes; the Dow number is consistent with Friday's close of 48,993.88 less 494.33.\n\nOn 9 December the Fed raised the target range by 0.25 percentage points to 4.00%-4.25%. Fox Business reported that nine officials projected two hikes in 2027 and eight projected three, and put PCE inflation at 3.8%."
+            },
+            {
+              "h": "Why rates move share prices",
+              "p": "A share is a claim on future profits. To value those profits today, investors discount them at a rate that depends on interest rates. When rates are expected to be higher for longer, future profits are worth less today, and shares of companies whose profits come far in the future, such as technology firms, are hit hardest. Higher rates also raise borrowing costs for companies and households, which can slow profits directly.\n\nThis is a mechanism, not a prediction: markets often anticipate the Fed, so a fall on Monday may mean that investors only now took the projections seriously. Nobody can say whether the move will last."
+            },
+            {
+              "h": "What to watch and what could change it",
+              "p": "Inflation data, which determines whether the Fed follows its projections, and any change in the Fed's tone. One analyst, Natixis's Christopher Hodge, was reported as expecting just one more hike; if inflation eased faster than the Fed fears, the projections would be revised. Another thing to watch is whether bank stocks continue to weaken, since CNBC highlighted them.\n\nFor Australia, a weaker Wall Street usually weighs on Tuesday's ASX open, and a stronger US dollar can pressure the Australian dollar. Neither was confirmed for Tuesday at the time of writing."
+            }
+          ]
+        },
+        {
+          "h": "Central bank week: the ECB, Bank of England and Bank of Japan decide on Thursday and Friday, with hikes expected (carried from Friday's previews; not re-verified today)",
+          "d": "Friday's previews said the ECB and Bank of England announce on Thursday 17 December and the Bank of Japan on Friday 18 December, with all three expected to raise rates. I found no new previews for the week today, so this is a background item. The Fed's 9 December hike and the RBA's hold at 4.85% on 8 December frame the week.",
+          "why": "When several central banks tighten at once, borrowing costs rise worldwide and the global flow of money towards safer assets can pressure currencies and shares.",
+          "sources": [
+            {
+              "title": "FXStreet: Forecasting the upcoming week, another test for the ECB, BoE and BoJ",
+              "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+            },
+            {
+              "title": "Trading Economics: week ahead",
+              "url": "https://tradingeconomics.com/articles/12112026162654.htm"
+            },
+            {
+              "title": "Investinglive: RBA leaves cash rate unchanged at 4.85%",
+              "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/"
+            }
+          ],
+          "when": "Thu 17 and Fri 18 Dec (from Fri 11 Dec previews)",
+          "more": [
+            {
+              "h": "Background: why a rising-rate year",
+              "p": "Several large central banks have been raising rates in 2026 after energy prices and inflation rose. The RBA has lifted its cash rate five times this year to 4.85%, the Fed has raised rates twice in three months (the second on 9 December), and earlier 2026 coverage has the ECB hiking in September. The pattern is unusual compared with the 2024 to 2025 period, when most banks were cutting.\n\nThe common cause is inflation staying above target, which the RBA says it expects to be above 3% for most of 2027."
+            },
+            {
+              "h": "What previews said, and a caution",
+              "p": "Friday's previews from FXStreet, Trading Economics and others said that the ECB, the Bank of England and the Bank of Japan were all expected to hike, though one summary said the Bank of England was less certain and previews disagreed. I could not reach those pages today, so I did not re-check their detail, and a search for fresh previews returned nothing from December. Treat expectations as expectations: a central bank that surprises markets can move currencies sharply.\n\nA hike in Japan would matter beyond Japan. Japan has long had very low rates, so investors borrowed in yen to invest elsewhere, and a rise can unwind some of those trades, which is why Japanese policy is watched by traders in Hong Kong and Sydney."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Rising rates overseas do not force the RBA to follow, but they affect the Australian dollar and the cost at which Australian banks borrow from abroad. Westpac and the other big banks raise a large part of their funding from wholesale markets, including overseas, so higher global rates can raise their funding costs even when the cash rate does not change. That is the difference between the cash rate and funding costs.\n\nWhat to watch: the decisions themselves, the language on future moves (central banks often say 'data-dependent'), and the next RBA date, which is not until 2027; the December-quarter CPI on 27 January is the next big local data point."
+            }
+          ]
+        },
+        {
+          "h": "G20 in Miami: South Africa excluded, Russia sending its foreign minister, and doubts that a big forum can still agree on anything",
+          "d": "The G20 leaders' summit at Trump National Doral runs Monday and Tuesday, 14 and 15 December. Reports say the US excluded South Africa, Russia sent Foreign Minister Lavrov instead of Putin, and one analysis expects a chair's statement rather than a consensus leaders' declaration. This is separate from the Trump-Xi dinner covered under Australia-China.",
+          "why": "The G20 matters to Australia because it is one of the few places where leaders of big economies can negotiate trade, finance and energy rules in the same room.",
+          "sources": [
+            {
+              "title": "KTAR (AP): Global leaders head to Miami for the G20 as questions abound about relevance",
+              "url": "https://ktar.com/national-news/global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums"
+            },
+            {
+              "title": "Africanews: G20 summit, Trump excludes South Africa from Florida gathering",
+              "url": "https://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/"
+            },
+            {
+              "title": "CFR Global Affairs: G20 leaders are headed to Miami, what to expect",
+              "url": "https://globalaffairs.org/index.php/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+            }
+          ],
+          "when": "Mon 14 to Tue 15 Dec",
+          "more": [
+            {
+              "h": "What is being reported",
+              "p": "The summit is at Trump National Doral in Miami. Coverage describes a contested gathering: the US excluded South Africa, Russia is represented by Foreign Minister Sergei Lavrov, and the agenda emphasises deregulation, growth, artificial intelligence and energy supply security. A security operation led by the Secret Service surrounds it. One report said up to 15 non-G20 countries were invited.\n\nThe Council on Foreign Relations' analysis expects the US to issue a chair's statement and not a consensus leaders' declaration. A chair's statement is the host's summary, so it does not require every government to sign it."
+            },
+            {
+              "h": "Why it is debated",
+              "p": "The G20 was created after the 2008 financial crisis to coordinate big economies. It works by consensus, so a disagreement among members, especially on wars and trade, can stop a joint statement. Critics say the forum has lost influence as members fall out; supporters say face-to-face meetings still matter, because leaders can settle things informally on the sidelines, as the Trump-Xi dinner shows.\n\nWhether an exclusion such as South Africa's will change how other countries behave is not clear from the sources I saw."
+            },
+            {
+              "h": "What it means for you",
+              "p": "Australia is a G20 member and a trade-dependent economy. Reduced coordination makes it harder to agree on trade rules and to respond jointly to a financial shock, so Australian policymakers rely more on bilateral deals. For markets, summit communiques rarely move prices directly, but sideline deals can, as the Trump-Xi dinner might.\n\nWhat to watch: whether any joint text emerges, what Australia's representatives say, and whether any sideline agreements on trade or energy are announced. I found no Australian government statement in these searches."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-15-global-c1",
+          "q": "The Fed signals two or three more hikes in 2027 and US shares fall. What is the best explanation for the link?",
+          "options": [
+            "Hikes immediately cut every company's sales to zero",
+            "Higher expected rates reduce the present value of future profits, so investors pay less for shares even if earnings are unchanged",
+            "Share prices ignore interest rates",
+            "Hikes make shares safer, so they are sold"
+          ],
+          "answer": 1,
+          "explain": "Higher rates -> future profits are discounted more -> lower share prices, especially for growth and technology companies. It operates through valuation, not through an instant fall in sales."
+        },
+        {
+          "id": "2026-12-15-global-c2",
+          "q": "Several central banks raise rates at once. Why might Australian banks' funding costs rise even if the RBA holds?",
+          "options": [
+            "Banks borrow in wholesale markets, including overseas, where rates follow global conditions",
+            "The RBA sets all bank funding costs",
+            "Funding costs depend only on the cash rate",
+            "Foreign banks lend free of charge"
+          ],
+          "answer": 0,
+          "explain": "Global rates up -> wholesale funding costs up -> lender margins squeezed unless loan rates adjust, even with the cash rate unchanged. The cash rate and funding costs are related but not identical."
+        },
+        {
+          "id": "2026-12-15-global-c3",
+          "q": "A G20 ends with a chair's statement instead of a consensus declaration. What does this signal?",
+          "options": [
+            "All members signed the same text",
+            "The IMF took over the summit",
+            "The summit was cancelled",
+            "Members could not agree on joint text, so the host summarised its view without everyone signing"
+          ],
+          "answer": 3,
+          "explain": "Consensus required -> disagreements on wars or trade block a joint declaration -> the host issues its own summary. Less coordination makes joint responses to shocks harder."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Front-loading",
+      "text": "Buying or shipping goods earlier than normal to beat an expected tariff or price rise. It lifts activity now but borrows from later months, so a strong month can be followed by a weak one. Standard Chartered expected China's November exports to be helped by shipments made early ahead of new US Section 301 tariffs."
+    },
+    {
+      "term": "Base effect",
+      "text": "A year-on-year growth rate compares this month with the same month a year ago, so the size of last year's number matters. If last year was weak, this year's growth looks stronger than the underlying trend. China's retail sales rose only 1.3% in November 2025, so November 2026's comparison is easy."
+    },
+    {
+      "term": "Consumer sentiment index",
+      "text": "A monthly survey of how households feel about their finances and the economy. A reading of 100 means optimists and pessimists are equal. The Westpac-Melbourne Institute index fell to 78.2 in November, the lowest since November 2022. It is an early signal of spending, not a forecast."
+    },
+    {
+      "term": "Cyber insurance (business interruption)",
+      "text": "A policy that can cover the costs of a cyber attack, such as investigation and notifying customers, and sometimes the income lost while systems are down, up to a limit and with exclusions. Woolworths has cyber insurance and has told its insurers about the attack. Reading the wording matters, because policies differ."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-15-q1",
+      "type": "written",
+      "q": "A DDoS attack took NAB's internet banking offline for about five hours, while a data breach at Woolworths reportedly exposed up to 14 million customer records. In 100 to 150 words, explain why these are different kinds of cyber risk for the firms and their customers, and why regulators told firms to put security ahead of availability.",
+      "topic": "regulation"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十一月十六日，"
+      },
+      {
+        "t": "统计局",
+        "py": "tǒngjìjú"
+      },
+      {
+        "t": "说，十月工业"
+      },
+      {
+        "t": "增加",
+        "py": "zēngjiā"
+      },
+      {
+        "t": "了4.8%。"
+      },
+      {
+        "t": "零售",
+        "py": "língshòu"
+      },
+      {
+        "t": "只"
+      },
+      {
+        "t": "增加",
+        "py": "zēngjiā"
+      },
+      {
+        "t": "了0.4%。前十个月的"
+      },
+      {
+        "t": "投资",
+        "py": "tóuzī"
+      },
+      {
+        "t": "比去年少了8.1%。"
+      }
+    ],
+    "english": "On 16 November the Statistics Bureau said industry grew 4.8% in October. Retail grew only 0.4%. Investment in the first ten months was 8.1% lower than last year.",
+    "original": {
+      "title": "统计局:10月规模以上工业增加值同比增长4.8% 社会消费品零售总额同比增长0.4% (东方财富)",
+      "url": "https://finance.eastmoney.com/a/202611163931603485.html"
+    },
+    "words": [
+      {
+        "hz": "统计局",
+        "py": "tǒngjìjú",
+        "en": "statistics bureau"
+      },
+      {
+        "hz": "增加",
+        "py": "zēngjiā",
+        "en": "to increase; to add"
+      },
+      {
+        "hz": "零售",
+        "py": "língshòu",
+        "en": "retail"
+      },
+      {
+        "hz": "投资",
+        "py": "tóuzī",
+        "en": "investment; to invest"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Monday 14 December the ASX 200 closed down 9.10 points, or 0.10%, at 8,865.70 (previous close 8,874.80), with energy and Woolworths (down about 4.7%) weak and technology firmer; a midday report had banks down about 0.5% and one afternoon summary had financials down 0.29%. The Hang Seng closed up 0.47% (about 104 points) at 22,332.37, led by Geely and BYD. A CNBC live page showed the Dow down 494.33 points (1.01%) to 48,499.55, the S&P 500 down 1.15% to 6,984.58 and the Nasdaq down 1.18% to 23,308.75, but its timestamps were inconsistent so I treat these as unconfirmed closes. I did not find the Australian dollar, the Australian 10-year yield, Brent crude or the market-implied next RBA move, so none are given.",
+    "forWestpac": "I did not find Westpac's Monday close, so none is given (the last confirmed close in the brief is $35.59 on Friday 11 December). The AGM is at 10am Sydney time on Wednesday 16 December, the 77 cent final dividend is due on 21 December, and the ABS labour force report is at 11:30am on Thursday 17 December after October's rise in unemployment to 4.9%. Westpac IQ now forecasts a peak unemployment rate of 5.4% in 2027.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec after five hikes in 2026; market-implied next move not found; next CPI 27 Jan",
+        "value": "4.85%"
+      },
+      {
+        "name": "US federal funds target",
+        "sub": "Raised 9 Dec; projections point to two or three more hikes in 2027 (Fox Business)",
+        "value": "4.00%-4.25%"
+      },
+      {
+        "name": "HKMA base rate",
+        "sub": "Raised 10 Dec per The Standard (single source); HKMA notice lists the adjustment",
+        "value": "4.5%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Mon 14 Dec close",
+        "value": "8,865.70",
+        "change": "-0.10%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Mon 14 Dec close (Longbridge)",
+        "value": "22,332.37",
+        "change": "+0.47%"
+      },
+      {
+        "name": "Dow Jones",
+        "sub": "Mon 14 Dec per CNBC live page; unconfirmed close",
+        "value": "48,499.55",
+        "change": "-1.01%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Mon 14 Dec per CNBC live page; unconfirmed close",
+        "value": "6,984.58",
+        "change": "-1.15%"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "sub": "Mon 14 Dec per CNBC live page; unconfirmed close",
+        "value": "23,308.75",
+        "change": "-1.18%"
+      },
+      {
+        "name": "Australian unemployment rate",
+        "sub": "October (ABS); November data due Thu 17 Dec",
+        "value": "4.9%"
+      }
+    ]
+  }
+}
