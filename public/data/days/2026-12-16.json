@@ -1,0 +1,1342 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T22:45:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 60,
+  "top": [
+    {
+      "h": "China's November data misses: retail sales +0.5%, factory output +4.6%, January-November investment down 8.9% and property investment down 22.1%",
+      "d": "Released Tuesday, the figures show weak consumption and a deepening property slump; retail sales excluding cars grew 2.8%, so cars were the main drag. For Australia, weaker Chinese construction means less demand for iron ore and a softer outlook for exporters."
+    },
+    {
+      "h": "Westpac's AGM is today at 10am Sydney time, after a weak Tuesday for bank shares (reports vary) and an A$ at about 64.4 US cents, its lowest in more than a year",
+      "d": "Preview only: the agenda includes director re-elections, the remuneration report and a CEO equity grant; likely questions are on cyber, the economy and small-business lending. The ASX 200 closed down 0.31% at 8,838.30, and I report no AGM outcomes."
+    },
+    {
+      "h": "Australia's November jobs report is tomorrow at 11:30am, as Woolworths' supply gaps spread to Sydney and Melbourne and Inghams withdraws its FY27 guidance",
+      "d": "Unemployment jumped to 4.9% in October against a 4.7% consensus; I found no November consensus. The Woolworths disruption shows how a cyber attack at one big customer squeezes suppliers' cash."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 10,
+      "items": [
+        {
+          "h": "Westpac's AGM is today at 10am Sydney time: what is on the agenda, how to read the votes, and what questions are likely on cyber, the economy and small-business lending",
+          "d": "The meeting starts at 10am in Penrith and is also webcast. As I read the notice, shareholders vote on re-electing the chair Steven Gregg and directors Tim Burroughs and Michael Ullmer, on the remuneration report, and on a long-term equity grant for CEO Anthony Miller. What is new since yesterday: the agenda detail below, and bank shares were weak on Tuesday (reports vary). This is a preview only; I report no outcomes.",
+          "why": "Because the pay vote is advisory, the useful signals are the size of any protest vote and which questions the chair has to answer in public.",
+          "sources": [
+            {
+              "title": "Westpac: 2026 notice of annual general meeting (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            },
+            {
+              "title": "Westpac: 2026 chairman's report (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-chairman-report-2026.pdf"
+            },
+            {
+              "title": "Australian Shareholders' Association: Westpac 2025 AGM report (last year's comparison)",
+              "url": "https://www.australianshareholders.com.au/wp-content/uploads/2025/12/WBC-AGM-Report-2025.pdf"
+            },
+            {
+              "title": "Westpac: 2025 AGM transcript (what shareholders asked last year)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-AGM-Transcript-2025.pdf"
+            }
+          ],
+          "when": "AGM Wed 16 Dec, 10am Sydney",
+          "more": [
+            {
+              "h": "What is on the agenda",
+              "p": "I could not open the notice of meeting itself, so this list comes from search summaries of it and should be checked against the PDF linked below. The summaries say the chair's letter names three directors standing for re-election: the chair Steven Gregg, Tim Burroughs and Michael Ullmer. The board recommends a vote in favour of adopting the remuneration report for the year ended 30 September 2026, and there is a separate item granting equity to the CEO as a long-term variable reward (LTVR, pay in shares or rights that only vests if multi-year targets are met).\n\nThe meeting is at 10am on Wednesday 16 December at the Western Sydney Convention Centre in Penrith, with a live webcast. Shareholders on the register at 7pm on Monday 14 December are entitled to vote, and written questions closed on 9 December. I could not confirm whether any shareholder-proposed resolution is on the agenda; the summaries I saw list none, but I did not see the full notice, so treat that as unverified."
+            },
+            {
+              "h": "How to read the votes",
+              "p": "The remuneration vote is advisory: a defeat does not cut anyone's pay by itself. Its force comes from the two-strikes rule. If 25% or more of votes cast are against the report at two annual meetings in a row, shareholders can then vote on whether the whole board must stand for re-election in a 'spill'. So 12% against is a polite complaint, while 25% or more is a formal strike. For comparison, the ASA recorded more than 95% support for resolutions 3 and 4 at the 2025 meeting; that is last year's result, and I found no 2026 ASA or proxy-adviser recommendation. Most votes come from large super funds and fund managers that lodged proxy instructions days earlier, so the final percentage usually reflects decisions already made rather than the debate in the room."
+            },
+            {
+              "h": "What the chair and CEO are likely to say, and what shareholders may ask",
+              "p": "The chairman's 2026 report, according to a search summary, says Miller has continued to bring focus and momentum in his second year as CEO.\n\nThe likely questions are my judgement from the week's news, not announced items. Cyber: after the Woolworths attack, a NAB outage and regulators' briefings, a shareholder is likely to ask what Westpac is doing for customers and how it tests its defences; past AGMs have drawn scam and technology-risk questions. The economy: unemployment is 4.9% and the RBA is at 4.85%, so bad debts are the obvious worry. Small-business lending: Westpac's growth in business lending and its treatment of small borrowers is a standing topic, and yesterday's brief mentioned a paywalled AFR report I could not read."
+            },
+            {
+              "h": "What to watch afterwards",
+              "p": "Voting results are normally lodged with the ASX shortly after the meeting. Compare the remuneration 'against' percentage with the 25% line, and note whether any director's re-election draws an unusually large protest. Shares were weak on Tuesday (see the banks section), so the market will also be listening for any comment on profit, bad debts and costs. I do not report the outcomes here, because the meeting takes place after this brief is published."
+            }
+          ],
+          "mention": "Ask which AGM question you would have wanted answered, and what a 'against' vote above 10% would signal to a board."
+        },
+        {
+          "h": "Australia's November jobs report is tomorrow at 11:30am (Thu 17 Dec): the three numbers to read after October's jump to 4.9%",
+          "d": "After unemployment rose to 4.9% in October, tomorrow's ABS labour force release is the next test of how fast the economy is cooling. I did not find a published consensus forecast for November, so I give none. What is new since yesterday: the October consensus was for 4.7% (so October was a 0.2 point surprise), and the A$ and bank shares both fell on Tuesday.",
+          "why": "Jobs data is the earliest signal for loan arrears at Westpac and for whether the RBA can stay on hold at 4.85%.",
+          "sources": [
+            {
+              "title": "ABS: Unemployment rate rises to 4.9%",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+            },
+            {
+              "title": "Investinglive: calendar and Australian jobs preview for the October report (19 Nov 2026)",
+              "url": "https://investinglive.com/news/economic-and-event-calendar-in-asia-thursday-november-19-2026-australian-jobs-report-preview/"
+            },
+            {
+              "title": "Westpac IQ: October labour force, no longer 'a little tight'",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/labour-force-october-2026"
+            },
+            {
+              "title": "Investinglive: RBA leaves cash rate unchanged at 4.85%",
+              "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/"
+            }
+          ],
+          "when": "Release Thu 17 Dec, 11:30am Sydney",
+          "more": [
+            {
+              "h": "Why October matters",
+              "p": "The ABS said unemployment rose to 4.9% in October from 4.7% in September, the highest since October 2021, with about 44,000 fewer people employed. A preview of the October report in mid-November had put the consensus at 4.7% unemployment and about 25,000 new jobs, so the outcome was a large surprise in the weak direction. Economists' forecasts are only an average of guesses, and a miss of 0.2 percentage points is big for this series.\n\nThe unemployment rate is the share of people in the labour force (those working plus those actively looking) who are looking for work. It can rise because jobs are lost, because more people start looking, or both. That is why the headline needs companions."
+            },
+            {
+              "h": "The three numbers to read",
+              "p": "First, the change in employment: whether the economy added or lost jobs, and whether the number was driven by full-time or part-time work. Second, the participation rate, the share of working-age people in the labour force. If participation falls, some people have stopped looking, so the unemployment rate can look better than the job market really is; yesterday's brief reported participation at 66.6% in October after a 0.2 point fall. Third, hours worked: firms often cut hours before they cut staff, so hours can signal weakness early.\n\nThe ABS figures are survey estimates with a margin of error, so one month's move is noisy. Look at the three-month direction. The release is scheduled for 11:30am Sydney time on Thursday 17 December."
+            },
+            {
+              "h": "Why a bank and the RBA care",
+              "p": "For a lender, rising unemployment is the main way household stress turns into bad debts: a borrower who loses income falls behind on repayments, arrears rise, and the bank sets aside more money (provisions) for expected losses, which reduces profit. That chain has a lag of months, which is why the monthly jobs number is the early warning rather than the arrears themselves.\n\nThe RBA left its cash rate at 4.85% on 8 December. Westpac's own economics team, Westpac IQ, has forecast unemployment peaking at 5.4% in 2027, a bank economist's view and not company guidance. If tomorrow's number is weak again, markets will ask whether the RBA's next move could be a cut; if it is strong, the debate shifts back to inflation. Either way it feeds the A$, bank funding costs and what customers say in branches."
+            },
+            {
+              "h": "What I could not find",
+              "p": "I found no published consensus for November's unemployment rate or employment change, and no Tuesday commentary from the RBA. I would look for a consensus on the morning of the release, and read the three numbers together rather than only the headline."
+            }
+          ]
+        },
+        {
+          "h": "Background: UNITE, the multi-year technology overhaul behind many AGM questions about Westpac's costs and cyber resilience",
+          "d": "This is a background explainer rather than news from the last 24 hours. UNITE is Westpac's multi-year program to simplify and replace older technology systems. One search result (Kalkine, a single source I could not open) says the program is about halfway through and absorbed around $950 million in FY26, so I treat that figure as unverified.",
+          "why": "A bank's technology spending is both a cost shareholders watch and the base for how safely it can run, which is why it comes up at the AGM and after cyber attacks.",
+          "sources": [
+            {
+              "title": "Kalkine: Halfway through UNITE, Westpac tech overhaul takes centre stage",
+              "url": "https://kalkine.com.au/news/technology/halfway-through-unite-westpac-asxwbc-tech-overhaul-takes-centre-stage-in-the-westpac-share-price-story"
+            },
+            {
+              "title": "Australian Shareholders' Association: Westpac 2025 voting report (UNITE focus)",
+              "url": "https://www.australianshareholders.com.au/wp-content/uploads/2025/12/WBC_VI_Report_25-.pdf"
+            },
+            {
+              "title": "APRA explains: cyber security",
+              "url": "https://www.apra.gov.au/apra-explains-cyber-security"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "What UNITE is and why banks do this",
+              "p": "Large banks run on layers of systems built over decades, often patched together after mergers. Older systems can be slow to change, costly to maintain and harder to secure, because few people understand every connection and some software is no longer supported by its maker. A program like UNITE replaces or simplifies those systems so that new products, controls and reporting can be built faster.\n\nThe Australian Shareholders' Association's 2025 report on Westpac carried the headline that good progress continues with an ongoing focus on UNITE. That is the ASA's judgment about last year, not an assessment of 2026."
+            },
+            {
+              "h": "The money and the risk",
+              "p": "A technology program is mostly cost before it is benefit. Spending runs through the income statement or is capitalised (recorded as an asset and written off over time), so it shows up in the cost line that analysts compare with income, the cost-to-income ratio. Kalkine, a single source, reports that UNITE absorbed around $950 million in FY26 and that the program is about halfway. I could not verify those numbers against Westpac's own reports, so do not quote them as fact.\n\nThe risk is the usual one for big programs: they can run late or over budget, and switching systems while customers use them can itself cause outages. Shareholders therefore ask two questions at AGMs: is it on time, and is it making the bank safer?"
+            },
+            {
+              "h": "The cyber link",
+              "p": "This week's Woolworths and NAB incidents show why this matters beyond cost. APRA's cyber guidance stresses that regulated firms must have security capability that matches the threats they face, which is hard when old systems are complex. Simpler, better-documented systems are easier to monitor, patch and recover. That is an argument, not a guarantee: a modern system can still be breached through people, suppliers or stolen passwords.\n\nFor a graduate in wealth or business banking, the practical point is that customers will judge the bank on whether services stay up and money stays safe. If a shareholder raises UNITE in Penrith, listen for whether management links the spend to resilience as well as efficiency."
+            },
+            {
+              "h": "What to watch",
+              "p": "Listen for any update on the program's stage, cost and expected benefits in the chair and CEO addresses today, and check them against Westpac's annual report. I have not read the 2026 annual report's technology section, so I make no claim about what it says."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-westpac-c1",
+          "q": "Large super funds and fund managers lodge proxy votes days before Westpac's AGM. What does this most likely imply about the debate in the room on the day?",
+          "options": [
+            "A strong question from a small shareholder can swing the remuneration vote on the day",
+            "Proxy votes are only advisory, so the show of hands on the day decides the result",
+            "The speeches and questions rarely change the result, so the real pressure on the board comes earlier through investor meetings and the pre-lodged votes",
+            "Retail shareholders attending in person hold most of the votes, so the room decides"
+          ],
+          "answer": 2,
+          "explain": "Institutions decide how to vote ahead of the meeting -> proxy instructions are counted into the result -> the debate mostly informs future engagement, not the day's outcome. The tempting wrong answer is that a speech can swing the vote; the votes are largely already lodged."
+        },
+        {
+          "id": "2026-12-16-westpac-c2",
+          "q": "Unemployment rose to 4.9% in October. What is the most likely route from that to lower profit at a bank like Westpac?",
+          "options": [
+            "Some borrowers lose income and fall behind, arrears rise after a lag, and the bank must set aside more provisions for expected losses",
+            "The bank's loans are repaid early, so interest income falls at once",
+            "The cash rate falls automatically with unemployment, which cuts the bank's margin immediately",
+            "Depositors withdraw their savings in proportion to the jobless rate"
+          ],
+          "answer": 0,
+          "explain": "Job loss -> lower income -> missed repayments -> higher arrears -> bigger provisions that reduce profit, with a delay of months. The cash rate does not move automatically with the jobless rate; the RBA decides, and it has held at 4.85%."
+        },
+        {
+          "id": "2026-12-16-westpac-c3",
+          "q": "If unemployment rises while the participation rate falls, what does that most plausibly suggest about the job market?",
+          "options": [
+            "The economy is creating many new jobs, so people no longer need to look",
+            "Some people have given up looking and left the labour force, so the unemployment rate may understate how weak hiring is",
+            "The unemployment rate has been calculated wrongly and should be ignored",
+            "Wages must be rising quickly, which pulls people out of the labour force"
+          ],
+          "answer": 1,
+          "explain": "Fewer people searching -> they are not counted as unemployed -> the headline rate looks better than underlying labour demand. Strong job creation would raise participation, not lower it, so the first wrong option has the direction reversed."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Bank shares lead the ASX lower on Tuesday as the Australian dollar falls to about 64.4 US cents, its lowest in more than a year (bank figures vary by report)",
+          "d": "The ASX 200 closed down 0.31% at 8,838.30, according to ABC's market blog, which also had the A$ at about 64.4 US cents. One summary put the ASX 200 banks index down 2.01%, and another report listed Westpac down 2.28% to $34.69, NAB down 2.83%, ANZ down 1.76% and CBA down 1.69%, but I could not confirm that report's date or the closing prices, so treat the bank figures as unconfirmed.",
+          "why": "A weaker A$ and a Fed still raising rates push up the cost and uncertainty of the offshore funding that Australian banks rely on, which is one reason bank shares react.",
+          "sources": [
+            {
+              "title": "ABC News: Australian dollar slumps, ASX down, Woolworths supply gaps continue (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+            },
+            {
+              "title": "News24: NAB, Westpac, ANZ and CBA slump as ASX falls for third day (date unconfirmed)",
+              "url": "https://www.news24.com.au/latest/australian-dollar-hits-12month-low-as-banks-and-miners-drag-down-asx/news-story/26270c935c8533e4c487fc1e0f5e49bd"
+            },
+            {
+              "title": "Kalkine: ASX morning wrap 15 Dec 2026, banks slide",
+              "url": "https://kalkinemedia.com/au/news/morning-wrap/asx-morning-wrap-15-dec-2026-asx-200-to-fall-as-sp-500-gives-back-early-gains-banks-slide"
+            }
+          ],
+          "when": "Tue 15 Dec close",
+          "more": [
+            {
+              "h": "What happened, and what I could not confirm",
+              "p": "The market had already fallen 2.44% on Friday and 0.10% on Monday, so Tuesday made a third lower session. The ABC blog gives the ASX 200 close of 8,838.30 (down 0.31%). Another summary said the ASX 200 banks index fell 2.01%. A News24 report lists individual bank falls, which would put Westpac at $34.69, down 2.28%; that is below the $35.59 close I reported for Friday 11 December, so it is plausible, but I could not open the pages to check the close or its date. I treat all individual bank prices as unconfirmed.\n\nOne morning wrap said banks were sliding before the open, taking its cue from a weak US session. The pattern is clear even if the numbers are not: financials were among the weakest parts of the market."
+            },
+            {
+              "h": "Why the dollar and the Fed matter to banks",
+              "p": "Australian banks fund part of their lending by borrowing in global markets, then converting the money into Australian dollars. When the Fed signals more rate rises, new overseas borrowing becomes more expensive, and a weaker Australian dollar can reflect investors demanding more compensation for Australian risk. Banks hedge their currency exposure, which means they pay to lock in the exchange rate, so the main effect is on the cost of funding rather than on a currency loss.\n\nThis is the mechanism, not a measured effect for this week. A bank's funding costs also depend on deposits, which come from customers in Australia, and on the RBA's cash rate, which has been on hold at 4.85% since 8 December. It is wrong to assume that the cash rate and bank funding costs move together one for one."
+            },
+            {
+              "h": "Different views",
+              "p": "One view is that the sell-off is mainly the market de-risking after a rough fortnight: the US fell again on Monday and the Dow lost 1.01%, so investors sold Australian banks, which are large and easy to sell, along with everything else. A second view is that bank-specific worries are in the price: cyber attacks, rising unemployment and the risk of more bad debts. A third is that the falls are modest after a strong year for bank shares, which I did not verify in this research. These views can all be partly true."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Thursday's jobs report (11:30am Sydney) will test the bad-debt worry. Westpac's AGM today is the first public chance for its chair and CEO to comment on the week. The final dividend of 77 cents is due on 21 December, per yesterday's brief. Check closing prices on the ASX site rather than relying on the unconfirmed figures above."
+            }
+          ]
+        },
+        {
+          "h": "Background: when the cash rate is 4.85% and unemployment is 4.9%, who gains and who loses in a bank's profit, and why margins are not simply 'higher rates, higher profit'",
+          "d": "This is a background explainer. The RBA's cash rate is 4.85% after five rises in 2026 and unemployment has risen to 4.9%. For a bank, the gap between what it earns on loans and pays on deposits (the net interest margin) can improve with rates, but competition for deposits and rising bad debts work the other way.",
+          "why": "It explains why Westpac's profit depends on more than the cash rate, and why jobs data and deposit costs matter as much as RBA decisions.",
+          "sources": [
+            {
+              "title": "Investinglive: RBA leaves cash rate unchanged at 4.85%",
+              "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/"
+            },
+            {
+              "title": "ABS: Unemployment rate rises to 4.9%",
+              "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+            },
+            {
+              "title": "Westpac IQ: October labour force, no longer 'a little tight'",
+              "url": "https://www.westpaciq.com.au/economics/2026/11/labour-force-october-2026"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "How a bank earns from the gap",
+              "p": "A bank's core income is net interest income: interest on loans minus interest paid on funding such as deposits and bonds. Dividing that by the bank's earning assets gives the net interest margin (NIM). When the RBA lifts the cash rate, loan rates rise, and deposits that pay little or nothing (everyday accounts) become more profitable. That is the case for higher rates helping banks.\n\nThe RBA has raised rates five times in 2026 to 4.85% and held on 8 December, according to Investinglive. I did not find a current NIM figure for Westpac, so I make no claim about its margin."
+            },
+            {
+              "h": "The three forces working against margin",
+              "p": "First, depositors move. When rates are high, customers shift money from low-paying accounts to savings accounts and term deposits, so the bank pays more on a growing share of its funding. Second, competition: if rival lenders cut their margins to win mortgages, a bank may follow, which squeezes the gap. Third, mix: a bank that grows fast in lower-margin loans lifts volume but not margin.\n\nThe result is that a rate rise can lift margin at first and then fade as customers and competitors adjust. That is why analysts watch a bank's margin trend and not just the cash rate."
+            },
+            {
+              "h": "The cost side: bad debts",
+              "p": "High rates also hurt borrowers. Unemployment rose to 4.9% in October, and Westpac IQ forecasts a peak of 5.4% in 2027, a bank economist's view. Lenders measure the cost with provisions, money set aside for expected losses. Provisions come out of profit before dividends.\n\nSo a bank can have a good margin and a bad year if arrears rise. The usual order is: income squeeze on households, then missed payments, then provisions. Because of the lag, a bank may report strong profit while the labour market is already weakening."
+            },
+            {
+              "h": "What it means for a graduate",
+              "p": "In wealth and business banking you will meet the same trade-off from the customer side: a business customer asking for a lower rate, or a wealth client moving cash to term deposits, changes the bank's margin. Being able to explain, in two sentences, why a rate rise does not simply mean higher profit is a good interview-level skill."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-banks-c1",
+          "q": "The Fed is still expected to raise rates while the RBA is on hold and the Australian dollar falls. Which mechanism best explains why this can pressure Australian banks?",
+          "options": [
+            "Banks lose money on every Australian loan because the dollar is lower",
+            "Banks that borrow part of their funding overseas face higher costs on new global debt, and the cost of hedging and market jitters feed through to margins",
+            "The RBA must copy the Fed's hike, which raises deposit costs automatically",
+            "Depositors move savings offshore to earn the higher US rate"
+          ],
+          "answer": 1,
+          "explain": "Higher global rates -> higher cost of new wholesale funding and hedging -> narrower margin or higher loan pricing. The dollar's fall does not itself make loans lose money; banks hedge, so the channel is funding cost, not currency loss."
+        },
+        {
+          "id": "2026-12-16-banks-c2",
+          "q": "A bank keeps its mortgage rates unchanged to win customers, while savers demand much higher rates on deposits. What is the most likely effect?",
+          "options": [
+            "The margin widens, because the cash rate is high",
+            "Margin is unaffected, because deposits and loans are separate businesses",
+            "Bad debts fall, because borrowers are happier",
+            "The net interest margin narrows, because funding costs rise faster than loan income"
+          ],
+          "answer": 3,
+          "explain": "Deposit rates up -> funding cost up while loan income is flat -> NIM narrows. A high cash rate alone does not widen margin; what counts is the gap between what the bank earns and pays."
+        },
+        {
+          "id": "2026-12-16-banks-c3",
+          "q": "What would most weaken the link between rising unemployment and higher bank bad debts?",
+          "options": [
+            "Most borrowers who lose a job find another quickly or have savings and offset balances that keep repayments going",
+            "The A$ falling to its lowest in more than a year",
+            "The RBA holding the cash rate at 4.85% for another month",
+            "Banks reporting a lower share price on the day"
+          ],
+          "answer": 0,
+          "explain": "Bad debts rise when lost income is not replaced -> if buffers or quick re-employment keep payments going, arrears stay low even when the jobless rate rises. The exchange rate, the cash rate hold and share prices do not change a borrower's ability to pay."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Hang Seng falls 0.9% on Tuesday to 22,126 as tech leads the decline and AI-model listings MiniMax and Z.AI drop 12% and 5%",
+          "d": "The Hang Seng Index closed down 206 points, or about 0.9%, at 22,126.36 on Tuesday after Monday's 0.47% rebound. The Hang Seng Tech Index fell about 1% to roughly 3,596 and turnover was HK$165.8 billion. Telecom and energy shares held up better. What is new since yesterday: the rebound did not last, and the biggest single falls were in newly listed Chinese AI companies.",
+          "why": "Hong Kong's market is the gateway for mainland companies raising money, so sharp falls in new listings can affect the deal pipeline that banks earn fees from.",
+          "sources": [
+            {
+              "title": "The Standard: Hang Seng narrows losses in afternoon on Tuesday, MiniMax down 12 percent",
+              "url": "https://www.thestandard.com.hk/finance/article/351427/Hang-Seng-Index-narrows-losses-in-afternoon-on-Tuesday-MiniMax-down-12-percent"
+            },
+            {
+              "title": "Longbridge: Market close, Hang Seng falls 206 points to 22,126",
+              "url": "https://longbridge.com/en/news/308773827"
+            },
+            {
+              "title": "Futu: Hang Seng drops 206 points, MiniMax plunges 12%",
+              "url": "https://news.futunn.com/en/post/1007386660/hong-kong-stocks-hang-seng-index-drops-206-points-minimax"
+            }
+          ],
+          "when": "Tue 15 Dec close",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The Standard and Longbridge agree on the close: 22,126, down 206 points. The Tech Index lost about 1% to roughly 3,596. The Standard reported that MiniMax (stock code 0100) lost 12% and Z.AI (2513) slumped 5%; Futu said MiniMax fell below the HK$200 mark. One outlier report gave a slightly different close (22,148.99), which I discarded because the other sources agree with each other.\n\nThe day also followed China's November activity data, which was released in the morning Hong Kong time and missed forecasts (see the China section). The Standard's headline says the index narrowed its losses in the afternoon, so the first reaction was worse than the close."
+            },
+            {
+              "h": "Why newly listed AI companies move so much",
+              "p": "A young company's value rests mostly on profits far in the future, not today's earnings. When the market's mood or interest-rate expectations change, those distant profits are marked down more than the nearer profits of an established company, so share prices swing harder. Newly listed shares also have a smaller history of trading, fewer analysts and often a small free float (the shares actually available to trade), which makes prices jumpier.\n\nHong Kong has become a listing venue for Chinese AI and technology firms, so these stocks are a barometer of risk appetite. A 12% fall in one name does not by itself show a problem with its business; I found no company-specific news explaining it."
+            },
+            {
+              "h": "Why it matters for banking careers in Hong Kong",
+              "p": "Investment banks and brokers earn fees when companies list, raise money or sell shares. A strong market makes companies more willing to list; a falling market can delay deals. A graduate who might later apply for Hong Kong roles should understand that hiring there tends to follow the pipeline: more listings, more demand for people in capital markets, wealth management and corporate banking.\n\nI have not seen figures on this year's Hong Kong IPO proceeds, so I do not give any. The point is the mechanism: market level, then deal appetite, then fees, then hiring."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether the Tech Index holds the 3,596 area, how the Hang Seng reacts to the outcome of the Trump-Xi dinner in Miami (not reported when I searched), and whether the weak mainland data prompts new support measures. I did not verify any scheduled policy meetings, so I give no dates."
+            }
+          ]
+        },
+        {
+          "h": "Background: how a bad China data day reaches Hong Kong through three channels: shares, property lending and the pegged currency",
+          "d": "This is a background explainer, tied to Tuesday's weak mainland data and the Hang Seng's fall. Hong Kong is exposed to China through its stock market, its banks' loans to mainland property and its linked exchange rate with the US dollar, which makes Hong Kong rates follow US policy even when local demand is soft.",
+          "why": "It shows how three different pipes connect Beijing's data to Hong Kong, which helps when judging whether a headline matters to a Hong Kong bank or a regional wealth client.",
+          "sources": [
+            {
+              "title": "Investinglive: China's November data misses across the board as property investment slumps 22%",
+              "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+            },
+            {
+              "title": "HKMA: Adjustment of base rate, 10 December 2026",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+            },
+            {
+              "title": "The Standard: HKMA raises base rate to 4.5 pc following Fed rate hike",
+              "url": "https://www.thestandard.com.hk/finance/article/350958/HKMA-raises-base-rate-to-45-pc-following-Fed-rate-hihke"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "Channel one: the stock market",
+              "p": "Many Hong Kong-listed companies earn their money on the mainland, so weak Chinese consumption or investment can lower their expected profits. On Tuesday, mainland retail sales rose just 0.5% and investment in the first 11 months fell 8.9%, according to reports of the official release. Hong Kong shares can move on such news the same day because the exchange is open while the data comes out."
+            },
+            {
+              "h": "Channel two: lending to property",
+              "p": "Property investment in China fell 22.1% in January to November. Banks in Hong Kong and mainland developers have long been linked through loans and bonds, so a deep fall in property investment raises the risk that some borrowers cannot repay. I did not find any specific loss reported this week, so this is the mechanism and not a claim about any bank.\n\nIn general, lenders respond by tightening credit to the sector, which can make the slump deeper."
+            },
+            {
+              "h": "Channel three: the linked exchange rate",
+              "p": "The Hong Kong dollar is linked to the US dollar within a narrow range. To defend it, the HKMA's base rate follows the Fed: it raised the base rate to 4.5% on 10 December after the Fed's hike, according to The Standard (the HKMA's own notice lists the adjustment). That means borrowing costs in Hong Kong can rise even when mainland demand is weak. The two forces are independent: one set by Washington, one by Beijing's economy.\n\nFor a bank, it means a Hong Kong business loan can cost more at the same time that the customer's mainland sales are falling."
+            },
+            {
+              "h": "How to use this",
+              "p": "When you read a headline about China, ask which pipe it hits: share prices, property credit or rates. Each affects different parts of a bank: equity capital markets, corporate lending, and funding cost. If you later apply for Hong Kong roles, being able to say which channel a news item affects is a clear way to show market literacy."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-hk-c1",
+          "q": "MiniMax fell 12% while the Hang Seng fell 0.9%. Why do newly listed, fast-growing AI firms typically move more than the index on a risk-off day?",
+          "options": [
+            "Their value depends on profits far in the future, so a shift in sentiment or rate expectations changes the estimated value by more, and thin trading history adds volatility",
+            "They pay large dividends, which the market cuts when sentiment falls",
+            "They are included in the index at a large weight, so they must fall the most",
+            "They are protected by the HKMA, so any fall must be company-specific"
+          ],
+          "answer": 0,
+          "explain": "Distant profits are discounted heavily -> higher risk aversion or rates cut present value more for growth names -> bigger price swings. Dividends are not the driver and the index weight does not make a stock fall more than its own news."
+        },
+        {
+          "id": "2026-12-16-hk-c2",
+          "q": "Hong Kong raised its base rate to 4.5% after the Fed hiked, while mainland demand is weak. Why can both happen at once?",
+          "options": [
+            "The HKMA raises rates whenever Chinese retail sales are weak",
+            "Weak mainland demand always pushes Hong Kong inflation higher",
+            "Under the linked exchange rate, Hong Kong's rates follow US policy to defend the peg, regardless of mainland conditions",
+            "The mainland central bank sets Hong Kong's base rate"
+          ],
+          "answer": 2,
+          "explain": "Peg to the US dollar -> HKMA base rate adjusts with the Fed -> Hong Kong borrowing costs rise even if the mainland is weak. Mainland data does not set the Hong Kong rate."
+        },
+        {
+          "id": "2026-12-16-hk-c3",
+          "q": "What would most weaken the link between a disappointing China data release and a fall in Hong Kong shares?",
+          "options": [
+            "If Hong Kong's market closes at 4pm local time",
+            "If the data were published in renminbi",
+            "If the Hang Seng Index has more than 80 members",
+            "If investors had already expected the weakness, so the release carried little new information"
+          ],
+          "answer": 3,
+          "explain": "Prices move on surprises -> if the weakness was already in the price, little new information arrives and there is no large repricing. The market close time, currency of the release and index size do not change the information content."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Background: Citi's plan to take Banamex public, with more than US$3 billion reportedly in view and a January target in one report",
+          "d": "This is background from October reporting, not news from the last 24 hours, and it adds to yesterday's Banamex numbers. Bloomberg reported on 14 October that Citi is preparing to deconsolidate Banamex and then list it, with Banamex's new owners-managers pitching a turnaround to investors. One report relayed on social media said a January listing was targeted and the raise could exceed US$3 billion; I could not verify that.",
+          "why": "How Citi exits Mexican retail banking shows how a global bank reshapes itself to lift returns, a theme that also sits behind Westpac's own simplification.",
+          "sources": [
+            {
+              "title": "Bloomberg: Citi plans for Banamex IPO as Chico Pardo's sons tout turnaround (14 Oct 2026)",
+              "url": "https://www.bloomberg.com/news/articles/2026-10-14/citi-plans-for-banamex-ipo-as-chico-pardo-s-sons-tout-turnaround"
+            },
+            {
+              "title": "Seeking Alpha via TradingView: Citigroup works on Banamex IPO",
+              "url": "https://www.tradingview.com/news/seekingalpha:f6c95a0f4094b:0-citigroup-works-on-banamex-ipo-as-chico-pardo-s-sons-promote-bank-s-revival-report/"
+            },
+            {
+              "title": "American Banker: Citi continues overseas retreat with sale of Banamex stake",
+              "url": "https://www.americanbanker.com/news/citi-marks-latest-milestone-in-overseas-consumer-retreats"
+            }
+          ],
+          "when": "Background (Oct 2026 reporting)",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Bloomberg's report, as relayed in summaries I could read, says CEO Jane Fraser told investors on the October earnings call that Citi is preparing to deconsolidate Banamex and eventually take it public, depending on market conditions and regulatory approvals. Banamex's new leadership, the sons of investor Fernando Chico Pardo, have been meeting investors in New York to present a more aggressive lending strategy and a turnaround.\n\nA second-hand report on social media, citing Bloomberg, said Citi was lining up Wall Street banks for an IPO that could raise more than US$3 billion, with a January listing targeted and the plans liable to change. I treat the size and the timing as single-source and unconfirmed. I found no news this week on any change."
+            },
+            {
+              "h": "Why deconsolidation matters",
+              "p": "Consolidation means a parent includes a subsidiary's full assets, income and risk in its own accounts. If Citi owns a majority, all of Banamex counts. After deconsolidation, Citi would report its remaining stake as an investment instead. Yesterday's brief covered the sales so far: about 49% of Banamex is sold once the last deals close, which leaves Citi with roughly 51% before an IPO, in line with the figure one report gave.\n\nThe point is capital. Banks must hold capital against the risks in their balance sheets. Taking Banamex's risk off the books frees capital that can fund buybacks or growth, which feeds the return metrics shareholders watch."
+            },
+            {
+              "h": "Different views",
+              "p": "Supporters argue that Mexico's retail bank fits poorly with a global wholesale bank and that the market will pay more for it as a stand-alone business. Sceptics point out that an IPO depends on investor appetite for emerging-market banks, which weakens when US rates rise and risk appetite falls, as it has this month. Both positions are arguments; the actual price will decide who is right."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Any filing or announcement fixing the listing date, the stake to be sold and the share price range. A January date would be soon, so confirmation would likely appear in coming weeks, but I found no schedule from Citi itself."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi's May 2026 investor-day targets, the 'return on tangible common equity' measure, and why a US$30 billion buyback helps it",
+          "d": "This is background from May 2026. At its investor day Citi set a target for return on tangible common equity (ROTCE, profit divided by the shareholders' equity left after removing goodwill and intangibles) of 11% to 13% for 2027 and 2028 and 14% to 15% for 2029 to 2031, kept 10% to 11% for 2026, and announced a multi-year US$30 billion buyback. One outlet reported different targets, which other sources did not support.",
+          "why": "ROTCE is the yardstick investors use to compare banks, so knowing how a buyback and a simplification feed into it is useful when you analyse Westpac too.",
+          "sources": [
+            {
+              "title": "The Star (Reuters): Citigroup targets stronger profitability as CEO Fraser drives overhaul (8 May 2026)",
+              "url": "https://www.thestar.com.my/business/business-news/2026/05/08/citigroup-targets-stronger-profitability-as-ceo-fraser-drives-overhaul"
+            },
+            {
+              "title": "Barchart: Citigroup targets higher returns, unveils $30 billion buyback",
+              "url": "https://www.barchart.com/story/news/1846952/citigroup-targets-higher-returns-unveils-30-billion-buyback-at-investor-day"
+            },
+            {
+              "title": "Investing.com: Citi shares edge lower as bank reveals investor day ROTCE targets",
+              "url": "https://www.investing.com/news/stock-market-news/citi-shares-fall-as-bank-reveals-investor-day-rotce-targets-4667601"
+            }
+          ],
+          "when": "Background (May 2026)",
+          "more": [
+            {
+              "h": "The targets",
+              "p": "At its May 2026 investor day, Citi said it expects ROTCE of 11% to 13% in 2027 and 2028, rising to 14% to 15% over 2029 to 2031, with 10% to 11% still its goal for 2026. It also announced a multi-year US$30 billion share buyback expected to start in the second quarter, according to Reuters-based and other reports. American Banker gave a different, higher range, but the other sources did not support it, so I use the Reuters-based figures.\n\nReaction was mixed in the coverage I saw: one report had the shares slightly lower on the day, another higher. RBC called the near-term ROTCE target underwhelming but the buyback a clear positive."
+            },
+            {
+              "h": "What ROTCE measures",
+              "p": "ROTCE divides profit available to shareholders by tangible common equity, which is shareholders' equity minus goodwill and other intangibles. It tells you how much profit the bank earns for each dollar of real, shareholder-owned capital. A higher number means more profit from the same capital. Investors compare it with the bank's cost of equity, the return they require; a bank earning below that destroys value.\n\nYou can raise ROTCE in three ways: earn more profit, cut costs, or reduce the equity in the denominator, for example by returning capital through buybacks."
+            },
+            {
+              "h": "How buybacks and exits help",
+              "p": "A buyback uses spare capital to purchase the bank's own shares and cancel them. Equity falls, the share count falls, and if profit holds up, ROTCE and earnings per share rise. Selling a unit such as Banamex releases the capital tied up in it, which can support more buybacks. This is why exits and buybacks appear in the same plan.\n\nThe constraint is regulators: capital cannot be returned if it would take the bank below the minimums, and a downturn that raises bad debts reduces the room."
+            },
+            {
+              "h": "What it means for you",
+              "p": "When you read Westpac's results, look for its return on equity and compare it with its cost of capital, and ask how much of any improvement comes from earnings and how much from buybacks. The same arithmetic applies. I did not find Westpac's current figures in this research, so I give none."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-citi-c1",
+          "q": "Why would Citi want to deconsolidate and list Banamex, rather than keep a majority stake?",
+          "options": [
+            "It lets Citi hide losses from regulators",
+            "Removing Banamex's assets and risk from Citi's accounts frees capital and simplifies the bank, which can lift returns on the remaining capital",
+            "It increases Citi's exposure to Mexico, which is its goal",
+            "It lowers the share count, which raises Citi's dividend automatically"
+          ],
+          "answer": 1,
+          "explain": "Deconsolidation -> less risk-weighted assets on Citi's books -> capital freed for buybacks or growth -> higher ROTCE. It does not conceal losses; the retained stake is still reported."
+        },
+        {
+          "id": "2026-12-16-citi-c2",
+          "q": "If Citi cancels shares through a US$30 billion buyback and profit is unchanged, what happens to ROTCE?",
+          "options": [
+            "It falls, because the bank has spent money",
+            "It stays the same, because buybacks do not change profit",
+            "It rises only if the bank also raises its dividend",
+            "It rises, because the equity in the denominator is smaller while profit stays the same"
+          ],
+          "answer": 3,
+          "explain": "Buyback -> equity falls -> same profit divided by less equity -> higher ROTCE. The tempting wrong answer is that it stays the same because profit is unchanged; ROTCE depends on the denominator too."
+        },
+        {
+          "id": "2026-12-16-citi-c3",
+          "q": "Fed rate rises and falling shares cause a risk-off mood. What is the most likely effect on the timing of a Banamex IPO?",
+          "options": [
+            "Investors demand lower prices or stay away, so the offer may be priced lower or delayed",
+            "The IPO is brought forward because Citi needs to raise capital quickly",
+            "The IPO is unaffected, because Mexico's market is independent of the US",
+            "The IPO price rises, because investors want safe emerging-market assets"
+          ],
+          "answer": 0,
+          "explain": "Risk-off -> lower appetite for emerging-market bank shares -> weaker pricing and more risk of delay. Mexican assets are not insulated from US rates and global sentiment."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "What regulators put on the table at last Thursday's cyber briefing: post-quantum cryptography and frontier AI, and why both are about attackers' speed",
+          "d": "APRA and ASIC, with the Australian Signals Directorate, called banks, super funds and insurers to a briefing on Thursday 10 December that, according to reports, covered post-quantum cryptography and frontier AI. An APRA spokesperson called both key priorities. What is new since yesterday's brief: the topics of the briefing, not any new rule. I found no reporting of a formal directive from it.",
+          "why": "It shows the regulators expect banks to prepare for faster, AI-assisted attacks, which will shape the controls and testing a Westpac graduate will work around.",
+          "sources": [
+            {
+              "title": "ABC News: Banks, corporations called to briefing with ASD (10 Dec live blog)",
+              "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+            },
+            {
+              "title": "NZ City: Banks, super funds and insurers called to emergency briefing on cyber attacks",
+              "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663"
+            },
+            {
+              "title": "ASIC: ASIC and APRA warn frontier AI awareness must turn to action (26-201MR)",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-201mr-asic-and-apra-warn-frontier-ai-awareness-must-turn-to-action/"
+            }
+          ],
+          "when": "Briefing Thu 10 Dec",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "According to the ABC's live blog and summaries of other reports, APRA and ASIC ran a closed briefing with ASD support for banks, super funds and insurers on 10 December, and the topics included post-quantum cryptography and frontier AI. An APRA spokesperson described those as key priorities. The Treasurer, Jim Chalmers, said the following day that the attacks could further damage the economy, as reported yesterday.\n\nThe ASIC media release that I could see by title says awareness of frontier AI must turn into action. I did not read its detail. Another outlet claimed firms had three weeks to show plans; I treated that as unconfirmed yesterday and still do."
+            },
+            {
+              "h": "What post-quantum cryptography is",
+              "p": "Encryption protects data by relying on maths problems that today's computers cannot solve in a practical time. A large quantum computer, if one is built, could break some widely used methods. 'Post-quantum' cryptography means new methods designed to resist such machines. The risk that worries security teams is 'harvest now, decrypt later': an attacker steals encrypted data today and waits until the technology exists to read it.\n\nThat makes long-lived sensitive data, such as customer identity and financial records, a present concern. This is the general reasoning behind the topic; I did not see what regulators said about timing, so I make no claim about deadlines."
+            },
+            {
+              "h": "Why frontier AI changes the picture",
+              "p": "Frontier AI means the most capable general-purpose models. The worry is not that AI invents new crimes but that it can lower the skill and time needed to find weaknesses, write convincing scam messages or probe a system, so attacks arrive faster and more often. That shrinks the window between a security flaw becoming known and being exploited, which puts pressure on banks to fix problems quickly.\n\nAPRA also published a letter to industry on artificial intelligence in April 2026, which shows the topic is not new. Good defence uses the same tools: banks can use AI to detect unusual activity too."
+            },
+            {
+              "h": "What it means for Westpac and what to watch",
+              "p": "Expect questions at today's AGM on how Westpac keeps customers safe, and expect banks to be asked for evidence of testing and recovery plans. Watch for APRA or ASIC publishing outcomes from the briefing, and whether any new expectation has a date. I found none yet."
+            }
+          ]
+        },
+        {
+          "h": "Background: the rules banks already work under for cyber and resilience, and why regulators want a system-wide cyber stress test",
+          "d": "This is a background explainer. APRA's standards on information security and operational risk already require banks to keep their defences matched to threats and to keep critical services running. A report by Cyber Daily (undated in what I saw) said APRA is developing a world-first cyber stress test for banks, which would test how the system copes with a shared shock.",
+          "why": "It helps you explain, in an interview or on the job, what 'regulated' means for cyber and why one bank's controls are not the whole story.",
+          "sources": [
+            {
+              "title": "APRA explains: cyber security",
+              "url": "https://www.apra.gov.au/apra-explains-cyber-security"
+            },
+            {
+              "title": "Cyber Daily: APRA developing world-first bank cyber stress test (undated)",
+              "url": "https://www.cyberdaily.au/security/14549-apra-developing-world-first-bank-cyber-stress-test"
+            },
+            {
+              "title": "APRA: letter to industry on artificial intelligence (April 2026)",
+              "url": "https://www.apra.gov.au/apra-letter-to-industry-on-artificial-intelligence-ai"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "The standing rules",
+              "p": "APRA, the prudential regulator, sets standards that regulated banks must follow. The information security standard (CPS 234) requires an entity to maintain security capability that matches the size of the threats to its information, to test its controls and to tell APRA about material incidents. The operational risk standard (CPS 230) is about managing operational risk and keeping critical operations running through disruptions, including those from suppliers. I am describing these from general knowledge, not from a document I read today, so check apra.gov.au for the exact wording.\n\nThe key idea is proportionality: a bank must do more as the threat grows."
+            },
+            {
+              "h": "Why a system-wide stress test",
+              "p": "A bank can test its own systems, but many banks share the same suppliers, payment networks and cloud services. A shock that hits a shared provider can hit many firms at once. A stress test applies one hypothetical scenario to every firm and asks what would break and how fast it could recover. Cyber Daily's report, which I could not date, said APRA is developing such a test as a world first.\n\nCompare this with financial stress tests, which ask whether banks would stay solvent in a deep recession. A cyber version asks whether they would stay operational."
+            },
+            {
+              "h": "Different views",
+              "p": "Supporters say tests expose weak links before an attacker does. Critics say tests are costly, can be gamed by rehearsing the scenario, and cannot capture every real attack. A third view is that the heaviest costs of cyber failures fall on customers and suppliers, not only banks, so rules should cover them too. Reading both sides is a good habit."
+            },
+            {
+              "h": "What to watch",
+              "p": "Any APRA consultation or announcement on testing, whether its first scenarios involve payments or data theft, and what Westpac says today about its own testing. I found no dates, so I give none."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-regulation-c1",
+          "q": "Why do security teams worry about 'harvest now, decrypt later' even though large quantum computers may not exist yet?",
+          "options": [
+            "Quantum computers are already used to break all bank passwords",
+            "Encryption stops working after a fixed number of years",
+            "Data stolen and stored today could be read later when the technology arrives, so long-lived sensitive records are at risk now",
+            "Attackers can only steal data after quantum computers exist"
+          ],
+          "answer": 2,
+          "explain": "Encrypted data copied now -> kept until a capable machine exists -> decrypted later, so data that must stay secret for years is exposed today. The wrong options treat the risk as already realised or ignore the stored-data step."
+        },
+        {
+          "id": "2026-12-16-regulation-c2",
+          "q": "If frontier AI lowers the time and skill needed to find software flaws, what is the most likely effect on what regulators expect from banks?",
+          "options": [
+            "Banks can relax patching, because AI also helps defenders by itself",
+            "The window between a flaw being known and exploited shrinks, so banks are expected to find and fix problems faster",
+            "Regulators will expect fewer incident reports",
+            "Banks no longer need to test recovery plans"
+          ],
+          "answer": 1,
+          "explain": "Faster attacks -> shorter time to fix -> higher expectation on speed of remediation and testing. AI can help defence but does not remove the need for patching; the distractors assume the burden falls."
+        },
+        {
+          "id": "2026-12-16-regulation-c3",
+          "q": "Why is a system-wide cyber stress test useful even when each bank already tests its own controls?",
+          "options": [
+            "It replaces cyber insurance for all banks",
+            "It proves that no future attack will succeed",
+            "It lets regulators fine banks without evidence",
+            "Shared suppliers and networks mean one shock can hit many firms at once, which individual tests do not reveal"
+          ],
+          "answer": 3,
+          "explain": "Shared dependencies -> correlated failure -> one scenario applied across firms shows system weak points. A test cannot prove safety, which is the tempting but wrong reading."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "A falling Australian dollar and your super: why the A$ at about 64.4 US cents cushions overseas shares for unhedged investors, even as markets fall",
+          "d": "The A$ fell to about 64.4 US cents on Tuesday, its lowest in more than a year, according to ABC's market blog, while US shares fell again on Monday. For a super option holding overseas shares without currency hedging, a weaker dollar raises the Australian-dollar value of those foreign assets, partly offsetting the fall in their local prices. This is general mechanics, not advice, and not a forecast.",
+          "why": "It shows why two investors in the same global shares can see different returns, and why the currency is a choice inside a super option.",
+          "sources": [
+            {
+              "title": "ABC News: Australian dollar slumps, ASX down, Woolworths supply gaps continue (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+            },
+            {
+              "title": "Investing.com: US stocks lower at close, Dow down 1.01% (Monday 14 Dec)",
+              "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935"
+            },
+            {
+              "title": "Small Caps: Weekly wrap, ASX 200 down 3.13% for the week",
+              "url": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
+            }
+          ],
+          "when": "Tue 15 Dec",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "On Monday the S&P 500 fell 1.15% to 6,984.58 and the Dow fell 1.01%, according to CNBC and Investing.com coverage. On Tuesday the Australian market closed down 0.31%, and the A$ slid to about 64.4 US cents, per ABC's blog. I did not find Tuesday's US closing prices.\n\nLast week the ASX 200 fell 3.13%, so many balanced super options are likely to have had a poor fortnight. I did not see any fund's unit price, so I give no figures for super returns."
+            },
+            {
+              "h": "How the currency changes the result",
+              "p": "Suppose a super option owns a US share. Its value in Australian dollars equals the US price multiplied by the exchange rate. If the A$ falls, the same US share is worth more Australian dollars. If the fund is hedged, it uses contracts that cancel out this currency effect, so the member gets only the share's local movement. Many options hold some assets hedged and some unhedged; the investment option's disclosure document shows which.\n\nSo a falling A$ cushions unhedged foreign shares when they fall, but it also cuts the other way: when the A$ rises, it reduces returns from unhedged overseas assets."
+            },
+            {
+              "h": "Why the currency is moving",
+              "p": "Commentary on the day tied the A$'s fall to the RBA being on hold while the Fed keeps raising rates, which draws money to US assets. That is the explanation reported, and I did not test it. Exchange rates move for several reasons at once, including global risk appetite: when investors become cautious they usually buy US dollars, which tends to push the A$ down.\n\nA falling A$ also raises the cost of imports, which can feed inflation, which matters to the RBA's next decision."
+            },
+            {
+              "h": "What it means for you",
+              "p": "Over the long run, currency swings tend to wash out for a retail member, while the choice of investment option and fees matter more. If you are choosing a super option, look at the percentage of overseas assets that is hedged and the time horizon, and avoid making moves based on a few days of prices. This is general information, not personal advice."
+            }
+          ]
+        },
+        {
+          "h": "Background: what a Westpac dividend date means for a shareholder, and why a fully franked dividend is worth more than the cash alone",
+          "d": "This is a background explainer. According to yesterday's brief, Westpac's final dividend of 77 cents a share is due to be paid on 21 December. For a shareholder, three dates matter: the record date, the ex-dividend date and the payment date, and franking credits can add value for some investors.",
+          "why": "Dividends and franking come up constantly with wealth clients, so you should be able to explain them in plain words.",
+          "sources": [
+            {
+              "title": "Westpac: 2026 Annual General Meeting page",
+              "url": "https://www.westpac.com.au/about-westpac/investor-centre/events-and-presentations/latest-agm"
+            },
+            {
+              "title": "Westpac: 2026 notice of annual general meeting (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            },
+            {
+              "title": "Westpac: 2025 AGM transcript (dividend and shareholder Q&A, for format)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-AGM-Transcript-2025.pdf"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "The three dates",
+              "p": "A company decides a dividend and announces three dates. The record date is when it checks its register to see who is owed the dividend. The ex-dividend date is usually one business day before the record date: if you buy on or after it, you do not receive that dividend, because the trade will not settle in time. The payment date is when the cash arrives. For Westpac's 77 cent final dividend, yesterday's brief gave the payment date as 21 December; I have not seen the other dates, so check Westpac's dividend page."
+            },
+            {
+              "h": "What happens to the share price",
+              "p": "On the ex-dividend date the share price tends to fall by about the amount of the dividend, because new buyers no longer get it. That is not a loss in the shareholder's wealth; the money has moved from the share price into the cash payment. So a small fall on ex-day is normal, not a warning sign. Other news can overwhelm the mechanical effect, as in a week like this one."
+            },
+            {
+              "h": "Franking credits",
+              "p": "Australia taxes company profit, then gives shareholders a franking credit with a franked dividend to show tax the company has already paid. The credit offsets the shareholder's own tax. If the shareholder's tax rate is lower than the company rate, the extra credit can reduce other tax or be refunded, depending on the shareholder's situation; the tax rules have conditions, so check them for your own case. A fully franked dividend therefore carries more value than the cash alone for many investors. I have not verified the franking level of Westpac's 2026 final dividend, so check the dividend statement.\n\nFor super funds in the accumulation phase taxed at a low rate, franking credits are a real benefit, and for individuals the benefit depends on their tax rate."
+            },
+            {
+              "h": "What it means for clients",
+              "p": "When a client asks whether to buy before a dividend, the answer is usually that it makes little difference to total wealth, because the price adjusts, and that tax treatment and the reason for owning the shares matter more. This is general information and not advice."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-wealth-c1",
+          "q": "US shares fall and the Australian dollar falls at the same time. What is the likely effect on an unhedged overseas share option in Australian dollars?",
+          "options": [
+            "The loss is made bigger, because both assets and currency fall",
+            "There is no effect, because super funds always hedge",
+            "The currency fall partly offsets the loss, because foreign assets are worth more Australian dollars",
+            "The currency fall only affects Australian shares"
+          ],
+          "answer": 2,
+          "explain": "US prices fall -> but A$ value = US price x exchange rate -> a lower A$ raises the multiplier and cushions the fall. Both falling does not compound for an unhedged holder; they work in opposite directions."
+        },
+        {
+          "id": "2026-12-16-wealth-c2",
+          "q": "A stock goes ex-dividend with a 77 cent dividend and nothing else changes. What does the share price most likely do?",
+          "options": [
+            "It tends to fall by about the dividend, because new buyers no longer receive it",
+            "It rises, because the company is rewarding holders",
+            "It stays the same, because dividends come from profits",
+            "It falls by twice the dividend"
+          ],
+          "answer": 0,
+          "explain": "Ex-date passes -> buyers lose the right to the dividend -> price adjusts down by roughly the dividend while holders keep the cash. The 'it rises' view confuses the payout with extra value."
+        },
+        {
+          "id": "2026-12-16-wealth-c3",
+          "q": "Why can a fully franked dividend be worth more than its cash amount to an investor taxed at a low rate?",
+          "options": [
+            "The cash amount is taxed twice, so the credit is a penalty",
+            "The franking credit reflects tax the company already paid, and it can offset or be refunded against the investor's lower tax bill",
+            "The company pays the investor extra cash to cover the credit",
+            "Franking credits only exist for foreign shares"
+          ],
+          "answer": 1,
+          "explain": "Company pays tax -> shareholder receives a credit for it -> credit offsets the investor's tax, with any excess possibly refunded when the investor's rate is lower. It is not a double tax; the credit exists to prevent that."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Woolworths' supply gaps spread to metropolitan Sydney and greater Melbourne, Coles shares rise 2.8% and Inghams withdraws its FY27 guidance",
+          "d": "ABC's market blog reported on Tuesday that Woolworths had widened the list of areas worst hit by supply gaps to include metropolitan Sydney and greater Melbourne, and had warned of 'a difficult few days'. Coles shares rose about 2.8% as shoppers switched, and Inghams pulled its FY27 guidance after the disruption hit orders and deliveries. What is new since yesterday: the spread of shelf gaps, and the first company to cut its outlook because of the knock-on effects.",
+          "why": "Shows how a cyber attack at one big customer moves through suppliers and competitors, and why business bankers watch cash flow before the damage is visible in accounts.",
+          "sources": [
+            {
+              "title": "ABC News: Woolworths warns of 'difficult few days' ahead as suppliers lose products (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080"
+            },
+            {
+              "title": "ABC News: Australian dollar slumps, ASX down, Woolworths supply gaps continue (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+            },
+            {
+              "title": "ABC News: Woolworths' smaller suppliers could lose up to $50,000 per week (14 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+            }
+          ],
+          "when": "Tue 15 Dec",
+          "more": [
+            {
+              "h": "What changed since yesterday",
+              "p": "Woolworths said there are gaps in meat, grocery, fruit and vegetables, and extended the list of worst-hit areas to metropolitan Sydney and greater Melbourne, per ABC. It told customers to expect a difficult few days and said it had plenty of supply available, with the problem being distribution systems. Earlier in the week it said the attack had cost about $180 million in sales by 13 December; on Tuesday its shares were down about 4.7% to $37.32 by midday, and Coles shares were up about 2.8%.\n\nInghams, a chicken producer that supplies grocers, withdrew its FY27 guidance after the disruption affected orders and deliveries, according to the market summary I saw. I did not read Inghams' own statement."
+            },
+            {
+              "h": "The supplier's cash squeeze",
+              "p": "ABC reported on 14 December that smaller suppliers could lose up to $50,000 a week while Woolworths' systems are down. The logic is simple: a supplier has to pay wages, fuel and ingredients now, but sales stop or are delayed. Perishable goods that cannot be delivered may be wasted. If its customer cannot place orders or process invoices, cash arrives late.\n\nThat is a working-capital problem, the gap between paying costs and getting paid. Businesses fill it with an overdraft, invoice finance or trade credit from their own suppliers, which is why a bank's business lenders become part of the story within days."
+            },
+            {
+              "h": "Winners, losers and second-order effects",
+              "p": "Coles benefits from shoppers switching, but a surge in demand also strains its own stock and staffing. Independent grocers and Metcash-supplied stores may also gain, although I found no figures. Suppliers who sell mainly to Woolworths lose most. Insurance may help: cyber and business-interruption policies can cover some losses, subject to limits and exclusions, but a supplier's own policy only pays out if its own systems are affected or if its contract includes dependent business cover."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether Woolworths gives a date for restoring online shopping and distribution, whether other suppliers withdraw guidance, and whether banks announce relief measures for affected small businesses. I found no bank announcement. Today's Westpac AGM may include a question on how it supports small business customers hit by supply-chain failures."
+            }
+          ]
+        },
+        {
+          "h": "Background: working capital, trade credit and what a business banker looks at first when a customer's customer goes dark",
+          "d": "This is a background explainer, prompted by the Woolworths disruption and likely AGM questions on small-business lending. Working capital is the money a business needs between paying its costs and being paid. When a major customer's systems fail, that gap widens fast, and lenders look at how long the business can bridge it.",
+          "why": "It gives you a simple checklist for a business-banking conversation, and a way to explain why SME lending is more about cash flow than about assets.",
+          "sources": [
+            {
+              "title": "ABC News: Woolworths' smaller suppliers could lose up to $50,000 per week (14 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+            },
+            {
+              "title": "ABC News: Woolworths warns of 'difficult few days' ahead (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080"
+            },
+            {
+              "title": "Westpac: 2026 notice of annual general meeting (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "What working capital is",
+              "p": "A business buys inputs, pays staff, delivers goods and then waits for customers to pay, often 30 to 60 days. Working capital finances that wait. A healthy business may be profitable on paper and still run out of cash if payments slow. The standard tools are an overdraft (a limit the owner can draw on), invoice finance (a lender advances most of the value of unpaid invoices) and trade credit (suppliers allow time to pay)."
+            },
+            {
+              "h": "What a lender asks first",
+              "p": "A business banker typically asks four questions after a shock. How many days of cash does the business have? How concentrated are its sales: does one customer, such as a big grocer, account for most? Are its goods perishable or can they be stored and sold later? And are existing loans current? A concentrated, perishable business that supplies a customer whose systems are down is more exposed than a diversified one with stock that keeps.\n\nThe bank can then offer a temporary limit increase, defer repayments or restructure the loan. Each choice is a trade-off between helping a customer and taking more risk; this is where credit judgement comes in."
+            },
+            {
+              "h": "The system view",
+              "p": "When many small suppliers are hit at once, the combined effect is a spike in requests for help, and a small rise in late payments. Banks watch arrears and hardship requests as an early warning. If the disruption lasts, insolvencies follow. The AGM's expected questions on small-business lending are partly about whether the bank treats such customers fairly in a crisis. I did not verify any Westpac measure announced this week."
+            },
+            {
+              "h": "Why it helps you",
+              "p": "In a graduate role you will often meet customers in this position. A calm, structured way to explain what the bank can offer, and what information it needs, builds trust. The structure above, cash days, concentration, perishability and loan status, is a good start."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-business-c1",
+          "q": "Why might a small supplier to Woolworths face cash trouble even if shoppers still want its products?",
+          "options": [
+            "Woolworths automatically lowers its prices to the supplier",
+            "Interest rates on the supplier's loans rise as soon as Woolworths is attacked",
+            "Customers stop wanting the supplier's goods",
+            "Its costs continue while deliveries and invoices are held up, so cash arrives later than it must be paid out"
+          ],
+          "answer": 3,
+          "explain": "Systems down -> orders and payments stall -> wages and ingredients still due -> working-capital gap. Demand is not the problem and loan rates do not respond to a customer's outage."
+        },
+        {
+          "id": "2026-12-16-business-c2",
+          "q": "Coles shares rose about 2.8% while Woolworths' systems were down. Which explanation best fits?",
+          "options": [
+            "Coles has also been attacked, so it must be cheaper to buy",
+            "Coles' costs fell because it now has fewer suppliers",
+            "Shoppers switching to Coles raises its expected sales, so investors mark up the shares",
+            "Coles' rise was caused by the RBA cutting rates"
+          ],
+          "answer": 2,
+          "explain": "Rival disrupted -> customers shift -> higher expected sales and earnings -> share price up. The second-order risk is that Coles strains its own supply, which is why the rise is not guaranteed to last."
+        },
+        {
+          "id": "2026-12-16-business-c3",
+          "q": "What would most weaken the case that Woolworths' supplier disruption will lead to bad debts at lenders?",
+          "options": [
+            "If Coles' shares keep rising",
+            "If Woolworths restores deliveries quickly and pays suppliers on time, so cash gaps are short",
+            "If the A$ falls further",
+            "If more suppliers withdraw guidance"
+          ],
+          "answer": 1,
+          "explain": "Bad debts need a long cash gap -> a quick restoration and normal payment shorten it, so most suppliers can bridge it with an overdraft. The other options either have no link or point to more stress, not less."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "China's November data misses: retail sales +0.5%, factory output +4.6%, investment down 8.9% for January to November, and property investment down 22.1%",
+          "d": "The National Bureau of Statistics released November data on Tuesday. Industrial output rose 4.6% from a year earlier (October 4.8%, forecasts about 5.0%), retail sales rose 0.5% (forecast 0.7%), and fixed-asset investment for January to November fell 8.9% (forecast -8.3%). Property investment fell 22.1% and the surveyed unemployment rate held at 5.1%. Retail sales excluding cars grew 2.8%, so cars were the main drag. This is the update that yesterday's brief said I could not confirm.",
+          "why": "Weak Chinese demand and a property slump lower the demand for Australian exports and raise risks for Westpac's China-linked business customers.",
+          "sources": [
+            {
+              "title": "CNBC: China's economy shows continued weakness in November as key indicators disappoint",
+              "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+            },
+            {
+              "title": "Investinglive: China's November data misses across the board as property investment slumps 22%",
+              "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+            },
+            {
+              "title": "ING Think: Chinese data comes in soft amid auto sector weakness",
+              "url": "https://think.ing.com/articles/china-november-data"
+            },
+            {
+              "title": "Free Malaysia Today (Reuters): China retail, industrial figures miss forecasts in November",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+            },
+            {
+              "title": "Eastmoney (Chinese): 统计局：11月规模以上工业增加值同比增长4.6% 社会消费品零售总额增长0.5%",
+              "url": "https://finance.eastmoney.com/a/202612153955554289.html"
+            }
+          ],
+          "when": "Released Tue 15 Dec",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Industrial output grew 4.6% year on year in November, down from 4.8% in October and below the roughly 5.0% in a Reuters poll; for January to November output grew 5.2%, compared with 6% in the same period of 2025, per CNBC. Retail sales rose 0.5%, below the 0.7% expected and above October's 0.4%; for January to November, retail sales rose 1.0% according to Chinese reports. Goods retail rose 0.4% and catering 0.8%.\n\nFixed-asset investment (spending on factories, infrastructure and property) fell 8.9% in January to November, worse than the 8.3% fall economists expected. In yesterday's brief the figure for January to October was a fall of 8.1%, so November alone was weaker than the average for the year. Real estate development investment fell 22.1%, and residential investment 21.9%. Private investment fell 12.1% while investment in intellectual property rose 9.4%, per Chinese reports of the NBS release."
+            },
+            {
+              "h": "What explains it",
+              "p": "Cars are the main explanation for retail. Excluding cars, retail sales grew 2.8%, so the headline is dragged by vehicle sales after earlier purchases were pulled forward (people bought sooner than they otherwise would have, so later months look weak). Property is the heavier problem: a 22.1% fall in development investment is a deep contraction, which also hurts steel, cement and related demand. New home prices fell 0.1% from October, and the annual fall narrowed to 2.2%, per ING and Investinglive; ING said the downward momentum has slowed this year but finding a trough is difficult.\n\nBase effects matter too: retail sales in November 2025 rose only 1.3%, so the comparison is easy, which makes today's 0.5% look even weaker."
+            },
+            {
+              "h": "What it means for Australia, Westpac and the banks",
+              "p": "China is Australia's largest export market, mostly for iron ore and other resources. When Chinese property and investment shrink, demand for steel inputs weakens, which can lower prices and volumes and reduce Australian export income, the A$, and the profits of resource companies and their suppliers. Weak consumer spending in China also affects Australian education, tourism and food exporters. For Westpac, the exposure is mostly indirect: business customers selling to China, and the effect on the Australian economy.\n\nI did not find today's iron ore price, so I make no claim about it."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "The official line is that the economy stayed stable, as the NBS release headlines tend to say. Analysts quoted in coverage stress broad weakness in consumption and investment. I found no specific analyst forecast of new stimulus, so I cannot say whether support is likely. Next, watch the Trump-Xi dinner outcome, the truce expiry on 10 January, and the next monthly data in the new year (date not verified)."
+            }
+          ],
+          "mention": "Ask whether the 22.1% property investment fall is more worrying than the 0.5% retail figure for Australian exporters."
+        },
+        {
+          "h": "Trump hosted Xi for dinner at the end of the Miami G20 on Tuesday: what was reported beforehand, and why I do not report an outcome",
+          "d": "Trump was to host Xi at the Trump National Doral resort on Tuesday evening, as a return of a lunch Xi gave him in Shenzhen in November. The US-China truce expires on 10 January and reports said both sides were expected to extend it. US officials expected no announcements. I found no report of what happened at the dinner, which fell in the Wednesday morning in Shanghai. What is new since yesterday: venue, purpose and the extension expectation.",
+          "why": "The truce decides whether tariffs rise again for Chinese exporters, which in turn decides the outlook for commodity demand and for Australian exporters.",
+          "sources": [
+            {
+              "title": "The National: Trump to press G20 leaders on energy and AI ahead of dinner with Xi",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/"
+            },
+            {
+              "title": "Irish Times: G20 summit, Trump and Xi take centre stage in Miami",
+              "url": "https://www.irishtimes.com/world/us/2026/12/14/divisions-over-ukraine-exposed-as-g20-summit-opens-in-florida/"
+            },
+            {
+              "title": "Fox News: Trump G20 summit in Miami puts Xi trade truce talks in focus",
+              "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+            }
+          ],
+          "when": "Dinner Tue night (Miami)",
+          "more": [
+            {
+              "h": "What was reported before the dinner",
+              "p": "The National and Reuters-based reports said the White House described the dinner as a return for the lunch Xi hosted for Trump in Shenzhen during an Asia-Pacific summit in November. The dinner was at Trump National Doral at the end of the G20. Reports said the two leaders were expected to extend a trade truce that expires on 10 January, and Trump had predicted an extension. US officials said they expected no announcements, and Democrat Gregory Meeks predicted the dinner would have zero results."
+            },
+            {
+              "h": "The pressures on both sides",
+              "p": "Fox News reported that Trump's preference to work with Xi on trade is limited by domestic pressure to be tough on China. On the Chinese side, today's data show a weak domestic economy, which gives Beijing a reason to avoid new tariffs. A truce is a temporary pause in tariff increases, so extending it keeps the status quo rather than solving the underlying dispute. That is my reading, not a quoted view."
+            },
+            {
+              "h": "Why Australia and Westpac care",
+              "p": "Higher US tariffs on Chinese goods would hit Chinese exporters, reduce their demand for inputs such as iron ore and energy, and put downward pressure on commodity prices, which feeds into the Australian dollar and export income. A breakdown would raise the chance of more volatile markets and tighter credit conditions. An extension would reduce that risk but not remove it. This is mechanism, not a prediction."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Any White House or Chinese foreign ministry statement after the dinner, whether an extension has a new end date, and markets' reaction in Asia on Wednesday. I did not find any report of the outcome when I searched, so I make no claim about it."
+            }
+          ]
+        },
+        {
+          "h": "Background: how China's property slump reaches Australia, from steel and iron ore to the A$ and the bank's business customers",
+          "d": "This is a background explainer, using Tuesday's figure that China's real estate development investment fell 22.1% in January to November. Property construction uses large amounts of steel, which is made partly from Australian iron ore. A lasting fall in construction therefore reduces demand for Australian exports.",
+          "why": "It helps you trace a headline from Beijing to an Australian business client, which is the core skill in market literacy for a business banker.",
+          "sources": [
+            {
+              "title": "Investinglive: China's November data misses across the board as property investment slumps 22%",
+              "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+            },
+            {
+              "title": "ING Think: Chinese data comes in soft amid auto sector weakness",
+              "url": "https://think.ing.com/articles/china-november-data"
+            },
+            {
+              "title": "21Jingji (Chinese): 国家统计局公布2026年1—11月份全国房地产市场基本情况",
+              "url": "https://m.21jingji.com/article/20261215/herald/10b4755da8c07f7830710e3fc4cae1bb.html"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "The chain",
+              "p": "Building apartments and offices needs steel and cement. Steel mills in China use iron ore, a large share of which is imported from Australia. If new construction falls, mills buy less ore, so prices and volumes can fall. Australian miners then earn less, pay less tax and royalties and spend less on suppliers. The A$ often weakens when commodity export income falls. Each link can be offset by other factors, so the chain is a guide, not a certainty."
+            },
+            {
+              "h": "The numbers behind it",
+              "p": "Real estate development investment in China fell 22.1% in the first 11 months of 2026, to about 6.08 trillion yuan, with residential investment down 21.9%, per Chinese reports of the NBS release. Funds available to developers fell 22.5% and domestic loans to them fell 34.6%, per one aggregator; I treat that as a lower-quality source. New home prices fell 0.1% month on month in November.\n\nFixed-asset investment excluding property fell 6.0% in January to November, according to an NBS spokesperson as reported by one source, so weakness is wider than property."
+            },
+            {
+              "h": "Why stimulus is hard",
+              "p": "Governments can boost construction by lending to developers or buying unsold homes, but that risks piling up bad loans. They can also boost consumption by paying subsidies, but ING noted that the car sales weakness followed the end of earlier support, which pulls spending forward and leaves a hole. The right mix is debated, and I found no new package this week."
+            },
+            {
+              "h": "What to watch",
+              "p": "Property investment and new home prices in the next NBS releases, any announcement of support for developers, and iron ore prices (I did not find today's). For Westpac, the thing to watch is whether Australian customers with China exposure ask for support."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-china-c1",
+          "q": "China's retail sales rose 0.5% overall but 2.8% excluding cars. What does the gap most plausibly imply?",
+          "options": [
+            "A car-specific drag, as earlier purchases were pulled forward, rather than a collapse across all spending",
+            "Spending on cars rose faster than everything else",
+            "The data must be wrong because the two figures differ",
+            "Shoppers are buying more cars because of lower prices"
+          ],
+          "answer": 0,
+          "explain": "Earlier car purchases -> weaker car sales now -> headline pulled down while non-car sales grow more strongly. Cars are the drag, not the strength; the gap is a clue about composition, not an error."
+        },
+        {
+          "id": "2026-12-16-china-c2",
+          "q": "If China's property investment keeps falling more than 20%, what is the most likely effect on Australia?",
+          "options": [
+            "Higher Chinese demand for Australian homes lifts local prices",
+            "More Australian exports to China because Chinese firms are cheaper",
+            "Less construction means less steel production, lower demand for iron ore and weaker export income and A$",
+            "No effect, because China buys mostly Australian services"
+          ],
+          "answer": 2,
+          "explain": "Construction down -> steel output and ore demand down -> lower prices and volumes -> lower export income and a softer A$. Property investment in China does not directly lift Australian home prices."
+        },
+        {
+          "id": "2026-12-16-china-c3",
+          "q": "A US-China truce is expected to be extended before it expires on 10 January. Why does that matter for Australian exporters even though Australia is not a party?",
+          "options": [
+            "It makes Australia the main supplier of goods to the US",
+            "It keeps Chinese industry and growth from a new tariff shock, which protects demand for Australian resources",
+            "It forces the RBA to raise rates",
+            "It stops Chinese factories from importing anything"
+          ],
+          "answer": 1,
+          "explain": "Truce holds -> lower tariff risk on Chinese exports -> steadier factory output and input demand -> support for commodity exports. Australia is affected indirectly through Chinese demand, not by being part of the deal."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Wall Street: Monday's falls confirmed (Dow -1.01%, S&P 500 -1.15%, Nasdaq -1.18%) and a US market that slid back toward correction on Tuesday",
+          "d": "US shares closed lower on Monday: the Dow fell 494.33 points (1.01%) to 48,499.55, the S&P 500 fell 1.15% to 6,984.58 and the Nasdaq fell 1.18% to 23,308.75. Tuesday coverage was intraday only, with headlines saying the S&P 500 had slid back into a correction (a fall of 10% from a recent peak). I did not find Tuesday's closing prices. What is new since yesterday: the Monday figures are now confirmed by two reports, unlike yesterday's page with inconsistent timestamps.",
+          "why": "The US sets the tone for global markets, so its slide helps explain why the ASX, Hang Seng and the A$ were weaker on Tuesday.",
+          "sources": [
+            {
+              "title": "CNBC: Stock market today, 14 December 2026 (live updates)",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Investing.com: US stocks lower at close of trade, Dow down 1.01%",
+              "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935"
+            },
+            {
+              "title": "24/7 Wall St: Stock futures rise after the S&P 500 slides back into a correction (15 Dec)",
+              "url": "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/"
+            }
+          ],
+          "when": "Mon 14 Dec close; Tue intraday",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Two sources now agree on Monday's closes: the Dow at 48,499.55 (down 1.01%), the S&P 500 at 6,984.58 (down 1.15%) and the Nasdaq at 23,308.75 (down 1.18%). Coverage tied the fall to tech weakness, inflation worries and Fed officials projecting two more rate rises next year. On Tuesday the available reports were intraday: one snapshot had the S&P 500 down 0.74% and later ones deeper, and a headline said the S&P 500 had slipped back into a correction. A Yahoo page labelled for Tuesday said the Dow had erased its 2026 gains, but its numbers matched Monday's session, so I do not rely on it.\n\nBecause I have no Tuesday close, I give none."
+            },
+            {
+              "h": "What a 'correction' is",
+              "p": "A correction is a fall of 10% or more from a recent peak. It is not an official event, just a label analysts use. The word suggests that prices may have run ahead of fundamentals and need to reset, and it is milder than a bear market, which is a fall of 20% or more. Corrections are common and often end without recession, but some are the start of larger falls, which is not knowable in advance."
+            },
+            {
+              "h": "Why higher rates hurt shares",
+              "p": "A share is worth the profits it will earn in the future, adjusted to today's money. The higher the interest rate, the less future money is worth now, so the same profits are worth less. The effect is biggest for companies whose profits are expected far in the future, such as technology firms, which is consistent with the tech-led falls. Higher rates also raise borrowing costs for companies and consumers, which can reduce profits. Fed officials pointing to two more rises in 2027, according to Fox Business, therefore weigh on valuations."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Bulls say earnings remain strong and the fall is a healthy reset. Bears say high rates and a hawkish Fed will keep pressure on valuations. Watch the ECB, Bank of England and Bank of Japan decisions on Thursday and Friday, as flagged in yesterday's brief, and whether Tuesday's close confirms the correction. I cannot give a view on direction."
+            }
+          ]
+        },
+        {
+          "h": "Background: why the Australian dollar can fall even though the RBA's cash rate is above US rates, and what 'interest rate differential' really measures",
+          "d": "This is a background explainer. The A$ fell to about 64.4 US cents on Tuesday, its lowest in more than a year. The RBA's cash rate of 4.85% is above the Fed's target range, yet commentary tied the fall to the RBA holding while the Fed keeps lifting rates. Exchange rates respond to expected changes and to risk appetite, not only to today's interest rate gap.",
+          "why": "Understanding the difference between the level of rates and the expected path helps you read FX and bank-funding headlines without over-simplifying.",
+          "sources": [
+            {
+              "title": "ABC News: Australian dollar slumps, ASX down, Woolworths supply gaps continue (15 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+            },
+            {
+              "title": "Investinglive: RBA leaves cash rate unchanged at 4.85%",
+              "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/"
+            },
+            {
+              "title": "Fox Business: Fed officials signal at least 2 more rate hikes in 2027",
+              "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "What the differential is",
+              "p": "An interest rate differential is the gap between the rates in two countries. Investors who can earn more in one currency tend to buy it, which pushes its value up, all else equal. The RBA's cash rate is 4.85% after it held on 8 December. Yesterday's brief gave the Fed's target as 4.00% to 4.25% after a hike on 9 December; I did not re-check that today. On those numbers, Australia still pays more than the US."
+            },
+            {
+              "h": "Why the currency still fell",
+              "p": "Markets trade expectations. If investors think the Fed will raise rates again in 2027, as Fed officials have signalled according to Fox Business, while the RBA stays on hold, they expect the gap to narrow, so the currency of the narrowing side weakens. Risk appetite also matters: the A$ is seen as a risk-sensitive currency because Australia exports commodities, so when shares fall and investors turn cautious, the A$ often falls with them. And weak Chinese data, which came out the same day, hits expectations for commodity demand.\n\nThese are reasons given or implied by commentary, and I did not test which one dominated on Tuesday."
+            },
+            {
+              "h": "Consequences for banks and households",
+              "p": "A lower A$ raises the price of imports such as fuel and electronics, which can add to inflation. It can help exporters, because their foreign income converts into more Australian dollars. For banks, it influences the cost of overseas funding and hedging, as described in the banks section. For households, overseas travel gets dearer."
+            },
+            {
+              "h": "What to watch",
+              "p": "Thursday's Australian jobs figures, the global central bank decisions that follow, and whether the A$ holds near 64.4 cents. I do not forecast the exchange rate."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-16-global-c1",
+          "q": "Fed officials point to more rate rises next year. Why does that tend to push down share prices, especially technology shares?",
+          "options": [
+            "Higher rates always make companies' current profits fall immediately",
+            "Higher rates make investors prefer riskier shares",
+            "Higher rates reduce the present value of future profits, and tech firms' profits are further in the future",
+            "Higher rates mean that dividends are cancelled"
+          ],
+          "answer": 2,
+          "explain": "Higher discount rate -> future earnings are worth less today -> long-dated growth stocks fall more. Higher rates do not make investors prefer riskier assets; they usually do the opposite."
+        },
+        {
+          "id": "2026-12-16-global-c2",
+          "q": "The RBA's cash rate is above the Fed's, yet the A$ fell to a one-year low. Which explanation best fits?",
+          "options": [
+            "Markets price the expected path: the Fed is expected to hike more while the RBA holds, so the gap narrows, and caution also hits risk-sensitive currencies",
+            "A higher RBA rate always lowers the A$",
+            "The A$ falls whenever the ASX 200 rises",
+            "Exchange rates depend only on today's interest rate gap"
+          ],
+          "answer": 0,
+          "explain": "Expected differential narrows -> money favours the US dollar, and risk-off cuts demand for the A$ -> A$ falls despite a higher cash rate. Believing that today's gap alone sets the exchange rate is the tempting mistake."
+        },
+        {
+          "id": "2026-12-16-global-c3",
+          "q": "Why does a correction in US shares often spill into Asian and Australian markets even without local news?",
+          "options": [
+            "Australian companies earn all their profits in the US",
+            "Time zones mean Asian markets must copy every US move exactly",
+            "Local companies lose their customers when the S&P 500 falls",
+            "Global investors reduce risk across markets together, so selling spreads when risk appetite falls"
+          ],
+          "answer": 3,
+          "explain": "US fall -> investors cut risk and sell liquid markets elsewhere -> lower Asian and Australian prices. Local profits do not all come from the US; it is common sentiment and fund flows that link markets."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Interest rate differential",
+      "text": "The gap between interest rates in two countries. Investors tend to favour the currency that pays more, but exchange rates move on expected changes as well as today's gap. The A$ fell to about 64.4 US cents even though the RBA's cash rate of 4.85% is above the Fed's, because the Fed was expected to keep raising rates while the RBA held."
+    },
+    {
+      "term": "Correction",
+      "text": "A fall of 10% or more in a market index from a recent peak. It is a label, not an official event, and it is milder than a bear market (20% or more). A headline on Tuesday said the S&P 500 had slid back into a correction."
+    },
+    {
+      "term": "Return on tangible common equity (ROTCE)",
+      "text": "A bank's profit available to shareholders divided by their equity after removing goodwill and intangibles. It shows how much profit a bank earns per dollar of real capital. A buyback can raise it by shrinking the equity in the denominator. Citi has set ROTCE targets of 11% to 13% for 2027 and 2028."
+    },
+    {
+      "term": "Fixed-asset investment",
+      "text": "Spending on long-lived assets such as factories, infrastructure and property. In China it fell 8.9% in January to November, with property development investment down 22.1%. The figure is cumulative from January, so one month's change moves it slowly."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-16-q1",
+      "type": "written",
+      "q": "China's retail sales grew only 0.5% in November and its property investment fell 22.1% in January to November. In 100 to 150 words, explain how weak Chinese construction and consumption could reach an Australian business customer of Westpac, and name one factor that could soften the effect.",
+      "topic": "china"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十二月十五日，统计局说，前十一个月，房地产投资比去年下降了22.1%。"
+      },
+      {
+        "t": "全国",
+        "py": "quánguó"
+      },
+      {
+        "t": "的投资也"
+      },
+      {
+        "t": "减少",
+        "py": "jiǎnshǎo"
+      },
+      {
+        "t": "了8.9%。十一月，新房"
+      },
+      {
+        "t": "房价",
+        "py": "fángjià"
+      },
+      {
+        "t": "比十月下降了0.1%。经济增长还是很"
+      },
+      {
+        "t": "慢",
+        "py": "màn"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "On 15 December the statistics bureau said that in the first eleven months, property investment was 22.1% lower than last year. Investment across the country also fell by 8.9%. In November, new-home prices were 0.1% lower than in October. Economic growth is still very slow.",
+    "original": {
+      "title": "国家统计局：1—11月份全国房地产开发投资同比下降22.1% (智通财经)",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3714035"
+    },
+    "words": [
+      {
+        "hz": "全国",
+        "py": "quánguó",
+        "en": "the whole country; nationwide"
+      },
+      {
+        "hz": "减少",
+        "py": "jiǎnshǎo",
+        "en": "to reduce; to decrease"
+      },
+      {
+        "hz": "房价",
+        "py": "fángjià",
+        "en": "house price"
+      },
+      {
+        "hz": "慢",
+        "py": "màn",
+        "en": "slow"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Tuesday 15 December the ASX 200 closed down 0.31% at 8,838.30 (ABC market blog), with a bank-led fall that varied by report: one summary had the ASX 200 banks index down 2.01%. The A$ fell to about 64.4 US cents, its lowest in more than a year. The Hang Seng closed down 206 points (0.9%) at 22,126.36, led by tech. For the US I have Monday's closes (Dow 48,499.55, down 1.01%; S&P 500 6,984.58, down 1.15%; Nasdaq 23,308.75, down 1.18%) but only intraday coverage for Tuesday, so no Tuesday close is given. I did not find the Australian 10-year yield or oil.",
+    "forWestpac": "One report listed Westpac down 2.28% to $34.69 on Tuesday, but I could not confirm its date or the close, so treat it as unverified (Friday 11 December's close in the earlier brief was $35.59). The AGM is at 10am Sydney time today, the 77 cent final dividend is due on 21 December, and Australia's labour force report is at 11:30am on Thursday 17 December.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec after five hikes in 2026; market-implied next move not found",
+        "value": "4.85%"
+      },
+      {
+        "name": "Australian dollar",
+        "sub": "Tue 15 Dec, lowest in more than a year (ABC blog)",
+        "value": "about 64.4 US cents"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Tue 15 Dec close (ABC blog)",
+        "value": "8,838.30",
+        "change": "-0.31%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Tue 15 Dec close (The Standard, Longbridge)",
+        "value": "22,126.36",
+        "change": "-0.9%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Mon 14 Dec close; Tuesday close not found",
+        "value": "6,984.58",
+        "change": "-1.15%"
+      },
+      {
+        "name": "Australian unemployment rate",
+        "sub": "October (ABS); November data due Thu 17 Dec",
+        "value": "4.9%"
+      },
+      {
+        "name": "China retail sales",
+        "sub": "November, year on year (NBS via press reports)",
+        "value": "0.5%"
+      },
+      {
+        "name": "China fixed-asset investment",
+        "sub": "Jan-Nov, year on year; property development investment -22.1%",
+        "value": "-8.9%"
+      }
+    ]
+  }
+}
