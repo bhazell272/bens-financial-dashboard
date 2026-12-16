@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7175,6 +7175,34 @@
       "hz": "慢",
       "py": "màn",
       "en": "slow",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-17-1",
+      "hz": "扩大",
+      "py": "kuòdà",
+      "en": "to expand; to enlarge",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-17-2",
+      "hz": "内需",
+      "py": "nèixū",
+      "en": "domestic demand",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-17-3",
+      "hz": "努力",
+      "py": "nǔlì",
+      "en": "to work hard; to make an effort",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-17-4",
+      "hz": "稳",
+      "py": "wěn",
+      "en": "steady; stable",
       "deck": "Finance words"
     }
   ]

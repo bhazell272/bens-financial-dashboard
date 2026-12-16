@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T22:50:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 62,
+  "top": [
+    {
+      "h": "Westpac's CEO tells the AGM bad debt charges will rise this financial year as unemployment heads towards 5.5%; bank shares fall and the ASX 200 closes down 1.32% at 8,721.8",
+      "d": "Reuters reports that Anthony Miller said rising mortgage stress, higher unemployment and lower property price forecasts will put upward pressure on credit impairment charges. The financials index fell 2.96% (Swingfolio), with CBA, NAB and ANZ also lower. Investor Daily reports that about 96.6% voted for the pay report."
+    },
+    {
+      "h": "Preview: Australia's November jobs report is at 11:30am today, after this brief; economists expect unemployment to hold at 4.9% and about 25,000 jobs",
+      "d": "The A$ is near its weakest in more than a year ahead of the data. Westpac's loss forecasts rest on unemployment rising, so this is the first test of its warning. I report no result."
+    },
+    {
+      "h": "Beijing says Trump told Xi the US will export more chips to China; the White House has not confirmed, and US chip stocks lead a Wall Street rebound",
+      "d": "The Hang Seng fell 0.77% to 21,956.81 on hot US core producer prices (+0.4% against 0.2% forecast), while the Dow, S&P 500 and Nasdaq closed up 0.43%, 1.17% and 1.48% (reports vary slightly)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 10,
+      "items": [
+        {
+          "h": "Westpac's AGM, what was reported: about 96.6% voted for the pay report and 96.9% for the CEO's equity grant, and the chair addressed KPMG concerns and a director leaving",
+          "d": "Westpac held its AGM on Wednesday in Penrith. According to Investor Daily, 96.63% of votes backed the remuneration report and 96.88% backed CEO Anthony Miller's equity grant. Chair Steven Gregg also addressed shareholder concerns about auditor KPMG, and director Peter Nash, a former KPMG partner, is retiring from the board. These percentages come from one report; I did not see the ASX poll results.",
+          "why": "A pay vote far below the 25% 'strike' line means shareholders are not signalling a board-level protest, and the KPMG discussion shows where governance attention is now focused.",
+          "sources": [
+            {
+              "title": "Investor Daily: Westpac keeps profit steady amid KPMG scrutiny (AGM report, 16 Dec)",
+              "url": "https://www.investordaily.com.au/westpac-keeps-profit-steady-amid-kpmg-scrutiny"
+            },
+            {
+              "title": "Westpac: 2026 notice of annual general meeting (PDF)",
+              "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-notice-annual-general-meeting-2026.pdf"
+            },
+            {
+              "title": "ABC News: 2019 Westpac AGM, second strike but no spill (background)",
+              "url": "https://www.abc.net.au/news/2019-12-12/westpac-chairman-agm-protest-vote/11792010"
+            }
+          ],
+          "when": "AGM Wed 16 Dec, Sydney",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Yesterday's brief previewed the meeting, so here is what has now been reported. Investor Daily's coverage says 96.63% of votes supported the remuneration report and 96.88% supported the long-term equity grant for CEO Anthony Miller. Both are single-source figures for me: the search summary I could see did not show the official ASX results announcement, and the figures may be updated when the final poll is lodged.\n\nThe same report says Westpac held net profit at about $7 billion excluding notable items for the 2026 financial year, and that the chair spoke about shareholder concerns over KPMG, which became Westpac's auditor at the end of 2024 after a competitive tender. According to the report, the board engaged with KPMG's new leadership and discussed safeguards. Peter Nash, a former KPMG partner, is retiring from the board, and Gregg said that was in Westpac's best interests given the attention on KPMG. I could not find a second source for the KPMG details."
+            },
+            {
+              "h": "How to read a 96% vote",
+              "p": "The pay vote is advisory. What matters is the two-strikes rule: if 25% or more of votes cast are against the remuneration report at two consecutive AGMs, shareholders then vote on whether the whole board must stand for re-election, called a spill. A result in the mid-90s for support, meaning roughly 3% against, is nowhere near a strike. For comparison, a search summary of the 2025 results shows the report passing with about 97.6%, so this year looks broadly similar, which is what you would expect when most votes come from large funds that follow proxy advice.\n\nThe contrast with 2018 and 2019 is instructive. Westpac received a strike in 2018 and a second strike in 2019, after which a board spill motion was rejected by more than 90% of votes cast, according to ABC coverage of the 2019 meeting. That was a period of anger over money laundering and compliance failures. A quiet pay vote in 2026 says shareholders are not currently angry about executive reward, even though the share price has been falling."
+            },
+            {
+              "h": "Why the auditor matters",
+              "p": "An auditor checks that the numbers in the accounts are fairly stated and that the bank's controls are sound. Shareholders rely on that check because they cannot see inside the bank. When a large audit firm faces public scrutiny, boards of its clients are asked whether they are comfortable, and whether they have fallback options. I could not find the details of the KPMG concerns in the sources I saw, so I do not describe them. What a graduate can take from it: governance questions at an AGM are often about trust in the checking system, not just profit.\n\nWhat to watch next: the formal voting results on the ASX announcements page for Westpac, and the final dividend of 77 cents due on 21 December, as noted in earlier briefs."
+            }
+          ],
+          "mention": "Ask a colleague whether a 3% 'against' vote on pay says anything at all, or whether the number only matters near 25%."
+        },
+        {
+          "h": "Westpac's CEO tells the AGM that bad debt charges will rise this financial year as mortgage stress grows and unemployment heads towards 5.5%; the sector sells off",
+          "d": "Reuters reports that Miller told the AGM the combination of rising stress, higher unemployment and lower property price forecasts will put upward pressure on credit impairment charges (the cost of expected loan losses) this financial year. Home-loan arrears rose 6 basis points, though total stressed assets have held steady since September. Westpac shares fell to their lowest since 12 October on the news, and the ASX 200 closed down 1.32%.",
+          "why": "A bank's bad debt charge comes straight off profit, so a warning from the CEO is read as a read-through for the whole sector.",
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Westpac warns of higher bad debt charges as mortgage stress rises",
+              "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+            },
+            {
+              "title": "Investing.com: Westpac flags higher credit impairment charges in 2027; shares fall",
+              "url": "https://www.investing.com/news/stock-market-news/westpac-flags-higher-credit-impairment-charges-in-2027-shares-fall-5088596"
+            },
+            {
+              "title": "Finimize: Australian bank stocks slid after Westpac flagged bad debts",
+              "url": "https://finimize.com/content/australian-bank-stocks-slid-after-westpac-flagged-bad-debts"
+            },
+            {
+              "title": "Swingfolio: ASX 200 -1.32% to 8,721.8 as financials fall 2.96%",
+              "url": "https://swingfolio.com/daily/2026-12-16/afternoon"
+            }
+          ],
+          "when": "Reports 15-16 Dec",
+          "more": [
+            {
+              "h": "What was said",
+              "p": "According to Reuters, Miller said 'the combination of these movements will put some upward pressure on credit impairment charges this financial year'. He said stress across the mortgage book is likely to keep rising and that stress across business and institutional portfolios is expected to rise from current levels. Westpac's unemployment assumption was reported as heading towards 5.5%. Arrears on Australian home loans rose 6 basis points (0.06 of a percentage point), while total stressed assets as a share of committed exposures were stable since September.\n\nOther reports in the search results add that Westpac sees housing credit growth below 4% in fiscal 2027 and a house price decline of about 13% from peak to trough. I saw those two figures only in a summary of the coverage, so treat them as unconfirmed until checked against the AGM address. Miller also said the five rate rises since February appear to have worked and that the cash rate has likely peaked."
+            },
+            {
+              "h": "From the CEO's words to the share price",
+              "p": "A credit impairment charge is the amount a bank sets aside for loans it expects will not be repaid. It is an expense: set aside more, and profit falls. Banks must estimate future losses under accounting rules, so when a CEO says the economy will weaken, the provision models are fed worse inputs, namely higher unemployment and lower property prices. That is why the warning was read as a forecast of lower profit, not as a one-off.\n\nShare reports vary: Reuters had Westpac down about 1.5% to $34.16 early, another outlet 2.4% at $33.86 by 11:09, and I could not confirm Westpac's close. The sector effect is clearer. The S&P/ASX 200 closed down 1.32% at 8,721.8 and the financials index fell 2.96% (Swingfolio), with the market down in seven of the past eight sessions according to an ABC-linked summary."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next hard test is the labour force report today at 11:30am Sydney (see the next story), since Westpac's loss forecast rests on unemployment rising. Further out, look at whether other banks make similar comments in their own updates. One caution: Westpac's view is one bank's planning assumption, not a certainty, and the RBA's own forecasts differ."
+            }
+          ],
+          "mention": "Ask what unemployment rate Westpac's credit models assume, and how much of the loss is already provided for."
+        },
+        {
+          "h": "Preview: Australia's November jobs report is out today at 11:30am (after this brief): economists expect unemployment to hold at 4.9% and about 25,000 jobs",
+          "d": "Consensus in previews is unemployment steady at 4.9%, a five-year high, and about 25,000 new jobs after October's fall of 43,500. Commonwealth Bank and Westpac economists are reported to expect a larger 35,000 gain. This is a preview only: the result is released after this briefing and I report none.",
+          "why": "The jobs number feeds Westpac's own loss forecasts and the RBA's decision, so it is the cleanest test of the AGM warning.",
+          "sources": [
+            {
+              "title": "FXStreet: Australia unemployment rate seen holding at 4.9% in November",
+              "url": "https://www.fxstreet.com/news/australia-unemployment-rate-seen-holding-at-five-year-high-of-49-in-november-202612162030"
+            },
+            {
+              "title": "Savings.com.au: Australia jobs preview, unemployment to hold at 4.9%",
+              "url": "https://www.savings.com.au/news/australia-tipped-to-add-35-000-jobs-but-labour-market-cracks-deepen"
+            },
+            {
+              "title": "Reuters via Investing.com: Westpac warns of higher bad debt charges as mortgage stress rises",
+              "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+            }
+          ],
+          "when": "Release Thu 17 Dec, 11:30am Sydney",
+          "more": [
+            {
+              "h": "What the market expects",
+              "p": "Previews published on Wednesday say economists expect the unemployment rate to hold at 4.9% in November, the same five-year high reached in October, with about 25,000 jobs added. October's drop of 43,500 jobs came when a gain had been forecast, and September lost 36,400. According to the Savings.com.au preview, Commonwealth Bank and Westpac both forecast a larger gain of about 35,000 jobs with unemployment unchanged, and the same piece quotes Westpac economist Ryan Wells saying unemployment is expected to peak at 5.4% in 2027.\n\nNote one inconsistency: one older-looking preview cited 4.7%, but it appears to refer to the October report, so I disregard it."
+            },
+            {
+              "h": "Three numbers to read",
+              "p": "First, employment change against the 25,000 consensus. A large miss in either direction moves the Australian dollar and rate expectations quickly. Second, the unemployment rate to one decimal place: 4.9% unchanged would be read as stabilising, 5.0% or more as the slowdown deepening. Third, the participation rate, which forecasts put at 66.7% to 66.9%. A rise in participation can push unemployment up even when jobs grow, because more people are counted as looking for work.\n\nA monthly survey is noisy, so economists look at the trend over three months, not one reading."
+            },
+            {
+              "h": "Why it matters for Westpac",
+              "p": "Miller's AGM remarks tie bad debt charges to unemployment heading towards 5.5%. If the November data shows unemployment holding at 4.9%, the path to 5.5% looks slower; a jump would make the warning look cautious. The RBA, at 4.85% after five rises this year, also watches unemployment closely. I do not know the result, and the brief will not say, so read the ABS release at abs.gov.au after 11:30am."
+            }
+          ],
+          "mention": "Ask which of the three numbers your team watches first and why."
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-westpac-c1",
+          "q": "Westpac's remuneration report won roughly 96.6% support at the AGM. Why does this result matter less than a vote of 25% or more against would have?",
+          "options": [
+            "Because the vote is binding, so pay was approved and cannot be challenged",
+            "Because the 25% line starts a two-strikes process that can lead to a vote on spilling the board, and the result is far below it",
+            "Because the votes of small shareholders are always ignored",
+            "Because pay votes only matter in the year the CEO is replaced"
+          ],
+          "answer": 1,
+          "explain": "Against vote of 25% or more -> a strike -> a second strike the next year -> a vote on re-electing the whole board. At about 3% against, none of that starts. The vote is advisory, not binding, so the first option is wrong."
+        },
+        {
+          "id": "2026-12-17-westpac-c2",
+          "q": "Miller said unemployment heading towards 5.5% and falling property price forecasts will put upward pressure on credit impairment charges. What is the most direct mechanism?",
+          "options": [
+            "Higher unemployment raises the RBA's cash rate, which raises Westpac's funding costs",
+            "Fewer working borrowers and lower collateral values raise the expected loan losses the bank must provide for, which is an expense that reduces profit",
+            "Higher unemployment increases deposits, which the bank must repay",
+            "Lower property prices reduce Westpac's dividend directly by law"
+          ],
+          "answer": 1,
+          "explain": "Higher unemployment -> more borrowers struggle -> lower house prices cut the security behind loans -> expected losses rise -> bigger provision expense -> lower profit. The cash-rate answer confuses the cause: weaker jobs tend to reduce, not raise, pressure on the RBA to hike."
+        },
+        {
+          "id": "2026-12-17-westpac-c3",
+          "q": "The November jobs data is released after this brief. If unemployment came in clearly below the 4.9% consensus, what would be the most likely effect on the argument behind Westpac's bad debt warning?",
+          "options": [
+            "It would make the warning look less urgent, because the main driver of loan stress, rising unemployment, is easing",
+            "It would prove the warning wrong, because one month decides the whole outlook",
+            "It would have no effect, because bad debts depend only on the cash rate",
+            "It would force Westpac to cut its dividend"
+          ],
+          "answer": 0,
+          "explain": "Lower unemployment -> fewer borrowers falling behind -> a lower path of expected losses -> the warning looks less urgent. One month does not 'prove' anything, since the survey is noisy and the trend matters."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "One bank's warning moves all four: ASX 200 falls 1.32% to 8,721.8 as financials drop 2.96% and CBA, NAB and ANZ fall alongside Westpac (sizes vary by report)",
+          "d": "After Westpac's AGM warning on bad debts, the ASX 200 closed down 1.32% and the financials index fell 2.96%, according to Swingfolio. Reuters had CBA, NAB and ANZ down 1.1% to 1.7% early, while Kalkine said CBA fell more than 3%, so I do not give a single close for each bank. The banks index has fallen in most recent sessions.",
+          "why": "It shows that investors treat one bank's credit warning as information about all four, because they share the same economy and customers.",
+          "sources": [
+            {
+              "title": "Reuters via KFGO: Australian shares slide to 3-week low as Westpac warning rattles banks",
+              "url": "https://kfgo.com/2026/12/15/australian-shares-slide-to-3-week-low-as-westpac-warning-rattles-banks/"
+            },
+            {
+              "title": "Swingfolio: ASX 200 -1.32% to 8,721.8 as financials fall 2.96%",
+              "url": "https://swingfolio.com/daily/2026-12-16/afternoon"
+            },
+            {
+              "title": "ABC News: Wednesday Finance with David Chau (16 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-16/finance-report-161226/107508778"
+            },
+            {
+              "title": "Kalkine: How did Westpac's bad debt warning ripple across the big four?",
+              "url": "https://kalkine.com.au/news/financial/commonwealth-bank-asxcba-how-did-westpacs-bad-debt-warning-ripple-across-the-big-four"
+            }
+          ],
+          "when": "Wed 16 Dec close",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The S&P/ASX 200 closed Wednesday at 8,721.8, down 116.5 points or 1.32%, with the financials index down 2.96%, according to Swingfolio, and ABC's finance report also described a 1.3% fall driven by the big banks. The market had fallen in seven of the last eight sessions, according to a summary of Morningstar/AAP, and the index slipped below its 200-day moving average (a long-term trend line) at 8,827, according to The Bull via a search summary.\n\nBank moves differ by source. Reuters, in early trade, had Commonwealth Bank, NAB and ANZ down between 1.1% and 1.7%, and said the banks index had its sixth straight loss, its lowest since 9 October. Kalkine says CBA fell more than 3%, without any news of its own. A search summary of a Market Index wrap listed larger falls, including Westpac down 5.3%, but I could not confirm the page's date, so I leave those figures out."
+            },
+            {
+              "h": "Why one warning moves all four",
+              "p": "The big four lend to the same households and businesses, fund themselves in the same markets and face the same regulators. So when Westpac's CEO says mortgage stress will keep rising, investors ask whether the same is true at CBA, NAB and ANZ. Finimize describes it as the market treating Westpac's outlook as a read-through for the sector. CBA has not given its own update, so the market uses Westpac's as a proxy.\n\nThis is a good example of a common misconception: a falling bank share price does not mean that bank has done something wrong. It means expected future profit has been revised down, and a rival's news can cause that."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "One view is that the warning is old news: the RBA has been raising rates all year and unemployment is up, so stress was always coming. The other is that Westpac supplied the first hard evidence of arrears rising, only 6 basis points but moving the right way for worry. Today's jobs data is the next test. Also watch CBA's own comments at its next update, and whether the banks index continues to fall."
+            }
+          ],
+          "mention": "Ask a colleague how they would tell the difference between a bank-specific problem and a sector read-through."
+        },
+        {
+          "h": "Background: why Westpac's warning is about provisions, not bad debts already lost, and how a bank decides to set money aside",
+          "d": "This is a background explainer. A credit impairment charge is an expense recorded when a bank raises its estimate of future loan losses, even if no customer has yet defaulted. It is driven by forecasts of unemployment and property prices, which is why a CEO's economic outlook can change the number.",
+          "why": "It explains why a forecast can hit profit before a single extra loan goes bad.",
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Westpac warns of higher bad debt charges as mortgage stress rises",
+              "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+            },
+            {
+              "title": "Investing.com: Westpac flags higher credit impairment charges in 2027; shares fall",
+              "url": "https://www.investing.com/news/stock-market-news/westpac-flags-higher-credit-impairment-charges-in-2027-shares-fall-5088596"
+            },
+            {
+              "title": "APRA: updates to credit risk capital framework (2 Dec 2026)",
+              "url": "https://mediarelease.co/au/mr03437-apra-announces-updates-to-credit-risk-capital-framework-02122026.html"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "Provisions versus write-offs",
+              "p": "When a customer stops paying and the bank gives up on collecting, the bank writes off the loan. A provision is different: it is money set aside in advance against losses the bank expects across its whole loan book. Under accounting rules the bank must estimate expected credit losses using forward-looking information such as unemployment forecasts and house price paths. The charge in the profit and loss statement is the change in that provision. So a rise in expected unemployment can lift the charge now, with the actual losses arriving later, if at all.\n\nI have not seen Westpac's current provision balance in the sources for this brief, so I give none."
+            },
+            {
+              "h": "What feeds the estimate",
+              "p": "Three inputs matter most. Unemployment: people who lose jobs fall behind on repayments first. Property prices: if a house is worth less than the loan, the bank recovers less when it sells. And interest rates: higher repayments push borrowers with thin buffers into difficulty. Miller's AGM remarks, as reported by Reuters, named rising stress and lower property price forecasts. Banks also add overlays, extra provisions for risks the models do not capture.\n\nGeneral point for a graduate: provisions are a judgement. Two banks with the same loans can book different charges if they hold different views, which is why analysts compare coverage ratios across banks."
+            },
+            {
+              "h": "Capital is the backstop",
+              "p": "Provisions cover expected losses; capital covers unexpected ones. APRA finalised changes to its credit risk capital framework on 2 December, lowering requirements for some lending such as residential development, effective 1 April 2027, according to a media release summary. That eases the capital side at the same time as the provision side may rise. I would not read it as a response to Westpac's comments, because the dates and process came earlier."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-banks-c1",
+          "q": "Westpac warned about bad debts, and CBA, NAB and ANZ shares also fell. What best explains why the others fell too?",
+          "options": [
+            "The four banks share a single board, so a warning applies to all",
+            "They lend to similar households and businesses in the same economy, so investors treated Westpac's outlook as a read-through to their own credit losses",
+            "Westpac's warning forces the other banks to cut dividends by law",
+            "The RBA lowered the cash rate in response"
+          ],
+          "answer": 1,
+          "explain": "Westpac's warning -> investors infer the same mortgage and business stress at peers -> expected profit falls across the sector -> prices fall. The banks have separate boards and no legal link, so the first option is wrong."
+        },
+        {
+          "id": "2026-12-17-banks-c2",
+          "q": "A bank raises its credit impairment charge although few customers have actually defaulted. What is the most likely reason?",
+          "options": [
+            "It is paying for losses that happened last year",
+            "Its forecasts for unemployment and property prices worsened, so the expected loss on the loan book rose",
+            "The cash rate fell, lowering its income",
+            "Regulators ordered it to write off a fixed share of loans"
+          ],
+          "answer": 1,
+          "explain": "Worse forecast -> higher modelled probability of default and lower collateral values -> bigger provision -> expense now. Actual defaults come later; the charge is forward-looking."
+        },
+        {
+          "id": "2026-12-17-banks-c3",
+          "q": "If unemployment stabilises near 4.9% instead of heading to 5.5%, what would you expect for bank provisions, other things equal?",
+          "options": [
+            "Provisions would rise faster, because stability invites more lending",
+            "Expected-loss estimates would be revised less sharply, so charges would rise by less than feared",
+            "Provisions would be released immediately to zero",
+            "Nothing would change, because provisions ignore unemployment"
+          ],
+          "answer": 1,
+          "explain": "Slower rise in unemployment -> smaller increase in modelled defaults -> smaller provision build. 'Zero' is wrong because stress already in the book still needs cover."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Hang Seng slips 0.77% to 21,956.81 on Wednesday after touching 21,714, its lowest in more than a year and a half, as hot US core producer prices and hawkish Fed talk weigh",
+          "d": "The Hang Seng fell 169.55 points to 21,956.81. The Hang Seng Tech Index closed at 3,556, down 1.1%, and the China Enterprises Index at 7,487, down 0.6%. Reports blame a hotter-than-expected US core PPI and hawkish comments from Fed officials; the index briefly retook 22,000 in the afternoon.",
+          "why": "Hong Kong shares react to US interest rate expectations because the Hong Kong dollar is pegged to the US dollar and global funds move between the two markets.",
+          "sources": [
+            {
+              "title": "Longbridge: Hang Seng briefly reclaimed 22,000 before closing down 169 points at 21,956",
+              "url": "https://longbridge.com/en/news/308906303"
+            },
+            {
+              "title": "Dim Sum Daily: Hang Seng closes 169 points lower at 21,956; Standard Chartered sets 24,600 target",
+              "url": "https://www.dimsumdaily.hk/hang-seng-index-closes-169-points-lower-at-21956-as-standard-chartered-sets-12-month-target-at-24600/"
+            },
+            {
+              "title": "Ad-hoc-news: Hang Seng closes 0.77% lower at 21,956.81 amid AI worries",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-77-prozent-lower-at-21-956-81-amid-ai-worries/70678255"
+            },
+            {
+              "title": "Futu: Hang Seng closes down 169 points, falling below 22,000",
+              "url": "https://news.futunn.com/en/post/1007518641/hong-kong-stocks-hang-seng-index-closes-down-169-points"
+            }
+          ],
+          "when": "Wed 16 Dec close",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Several outlets put the Hang Seng's close at 21,956.81, down 169.55 points or 0.77% from Tuesday's 22,126.36. It opened about 318 points lower, fell as far as 21,714, which one report calls its lowest in more than a year and a half, then briefly climbed above 22,000 in the afternoon before losing it again. One outlet gave a slightly different close (21,963.71, -0.74%), probably a timing difference, so I use the figure most sources agree on.\n\nThe Hang Seng Tech Index closed at 3,556 (-1.1%) and the China Enterprises Index at 7,487 (-0.6%). Reports said optical-communication, coal and pharmaceutical stocks bucked the trend, and one report said AI-model stock MiniMax rose more than 5% while BYD fell more than 4%."
+            },
+            {
+              "h": "Why US prices matter in Hong Kong",
+              "p": "US core producer prices, which strip out food and energy, rose 0.4% in November against a 0.2% forecast, according to BLS-based reports. Hot producer prices can feed into consumer inflation later, so investors expect the Fed, which raised rates by a quarter point last week, to keep tightening. Higher US rates reduce what future company profits are worth today (a higher discount rate), and they pull money towards US assets. Hong Kong feels this twice: its dollar is pegged to the US dollar, so local interest rates follow, and many listed firms are growth and tech names whose valuations are most sensitive to rates.\n\nThe linked exchange rate means the HKMA, Hong Kong's monetary authority, cannot set its own rate path. It lifted its base rate to 4.5% on 10 December, as covered earlier this week."
+            },
+            {
+              "h": "Different views",
+              "p": "Standard Chartered set a 12-month target of 24,600 for the index, according to Dim Sum Daily, meaning it sees about 12% upside from here; that is one house's forecast, not a fact. Bears point to the index hitting a new low and to AI-related worries. Reports on Wednesday's catalysts differ: some blame US inflation data, others AI worries (the Ad-hoc-news headline). For a graduate aiming at Hong Kong roles, the habit to build is noting both the local story (tech, property, mainland policy) and the US rate story, since the second can swamp the first on a given day."
+            }
+          ]
+        },
+        {
+          "h": "Background: HIBOR, the HKMA base rate and why Hong Kong borrowing costs can move before the HKMA does anything",
+          "d": "This is a background explainer. HIBOR is the rate banks charge each other in Hong Kong dollars. One-month HIBOR was reported at about 3.74% on 15 December, while the HKMA base rate rose to 4.5% on 10 December. The two measure different things, and the gap tells you something about liquidity.",
+          "why": "Mortgage and business lending in Hong Kong are priced off these rates, so they decide how fast US rate hikes reach Hong Kong borrowers.",
+          "sources": [
+            {
+              "title": "Public Bank (Hong Kong): HIBOR table",
+              "url": "https://www.publicbank.com.hk/en/usefultools/rates/hibor"
+            },
+            {
+              "title": "MacroMicro: HKD interest settlement rates",
+              "url": "https://en.macromicro.me/collections/1626/hk-finance-relative/3752/hkd-interest-settlement-rates"
+            },
+            {
+              "title": "HKMA: base rate press release, 10 Dec 2026",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "Two different rates",
+              "p": "The HKMA base rate is a formula-driven rate under the linked exchange rate system, tied to the US Fed's target range. With the Fed's range reported at 4.00% to 4.25%, a base rate of 4.5% is consistent with a margin of 50 basis points over the lower bound; that is my reading of the formula, not a statement I saw in the sources. HIBOR (Hong Kong Interbank Offered Rate) is a market rate at which banks lend to each other for different periods, overnight to twelve months. Public Bank's table shows one-month HIBOR at about 3.74% on 15 December and MacroMicro shows overnight around 3.04% that day.\n\nSo the base rate (4.5%, per the HKMA) is an official anchor and HIBOR is the market's price of money in the short run."
+            },
+            {
+              "h": "Why the gap matters",
+              "p": "When there is plenty of Hong Kong dollar cash in the banking system, HIBOR stays low, and banks can borrow cheaply even as the base rate rises. Mortgages tied to HIBOR therefore cost less than mortgages tied to the best lending rate (prime). When liquidity tightens, HIBOR rises, and a MacroMicro note says rising HIBOR suggests tighter liquidity. A rising HIBOR makes floating-rate borrowers' repayments increase before any official announcement.\n\nA caution: I only have single-day readings from table pages, and the dates on some pages looked unreliable, so I do not give a trend."
+            },
+            {
+              "h": "The Australian parallel",
+              "p": "Westpac's customers have a similar split: variable loans move with the cash rate and bank funding costs, which depend on bank bill and deposit markets and not only the RBA. A Hong Kong banker would explain it the same way: the official rate sets the direction, but the market price of money sets how quickly and how far borrowers feel it. That is a useful interview answer on how rates reach customers."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-hk-c1",
+          "q": "Hot US core producer prices pushed expectations of more Fed hikes up, and the Hang Seng fell. What is the most likely link?",
+          "options": [
+            "Higher US rate expectations lift discount rates and pull funds to US assets, reducing the value of Hong Kong-listed shares, especially tech",
+            "US producer prices set Hong Kong company profits directly",
+            "Higher US inflation raises Hong Kong exports at once",
+            "The HKMA is forced to sell shares"
+          ],
+          "answer": 0,
+          "explain": "Hot PPI -> expected Fed hikes -> higher discount rates and a stronger pull to US assets -> lower valuations in rate-sensitive Hong Kong tech. PPI does not set Hong Kong profits directly."
+        },
+        {
+          "id": "2026-12-17-hk-c2",
+          "q": "Why can the HKMA not set Hong Kong interest rates independently of the Fed?",
+          "options": [
+            "Because the Hong Kong dollar is pegged to the US dollar, so lower local rates would draw money out and weaken the currency",
+            "Because Hong Kong banks are owned by US firms",
+            "Because HIBOR is set by the Fed",
+            "Because Hong Kong has no central bank function"
+          ],
+          "answer": 0,
+          "explain": "Pegged currency -> if local rates sit far below US rates, money flows out to earn more -> pressure on the peg -> local rates must follow the US. The peg, not ownership, is the cause."
+        },
+        {
+          "id": "2026-12-17-hk-c3",
+          "q": "If Hong Kong dollar liquidity tightens, what would you expect for HIBOR and for floating-rate HIBOR mortgages?",
+          "options": [
+            "HIBOR would rise and monthly repayments on HIBOR-linked loans would rise, even before the base rate changes",
+            "HIBOR would fall because banks hold more cash",
+            "Nothing, because mortgages follow only the prime rate",
+            "Repayments would fall because the HKMA subsidises them"
+          ],
+          "answer": 0,
+          "explain": "Less cash -> banks charge more to lend to each other -> HIBOR up -> HIBOR-linked loans reprice up. Prime-linked loans react differently, which is why the type of loan matters."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Citi's economists estimate core PCE inflation rose to 3.4% in November, after US core producer prices came in hot: how a producer-price report becomes a forecast for the Fed's favourite gauge",
+          "d": "According to a roic.ai report on the data, Citigroup estimated that core PCE inflation would rise to 3.4% for November, 0.1 percentage point above October, after core producer prices rose 0.4% against a 0.2% forecast. This is Citi's estimate, not an official number.",
+          "why": "It shows how bank economists turn raw releases into forecasts that move rate expectations, the daily work behind sell-side research in Hong Kong and Sydney.",
+          "sources": [
+            {
+              "title": "roic.ai: Core producer inflation runs hot in November",
+              "url": "https://www.roic.ai/news/core-producer-inflation-runs-hot-in-november-challenging-feds-rate-path-12-15-2026"
+            },
+            {
+              "title": "Babypips: US PPI Nov 2026, core rises, headline falls",
+              "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+            }
+          ],
+          "when": "Reports 15-16 Dec",
+          "more": [
+            {
+              "h": "What Citi said",
+              "p": "The roic.ai report on the November US producer price data says core PPI rose 0.4%, double the 0.2% forecast, while headline PPI fell 0.1% because a 15.6% fall in the gasoline index accounted for more than 80% of the headline decline, according to the BLS as quoted. The report adds that Citigroup estimated core PCE, the Fed's preferred inflation gauge, would rise to 3.4% for November, up 0.1 percentage point from October. I did not see Citi's own note, so I rely on this single secondary report.\n\nThe report also gives 12-month figures: core PPI 4.9% (below a 5.1% forecast) and CPI 3.7% with core CPI 2.9%."
+            },
+            {
+              "h": "How PPI becomes a PCE estimate",
+              "p": "The PCE price index measures what consumers pay, but it includes components borrowed from other data. Some parts of the producer price report, such as airfares, portfolio management fees and medical services, feed directly into PCE. So economists take the PPI release, pick out those components, combine them with the earlier consumer price (CPI) report, and re-estimate core PCE before the official figure arrives. A hot PPI in those components lifts the estimate.\n\nThis is general background about how the translation works; I do not know which components drove Citi's estimate."
+            },
+            {
+              "h": "Why a Westpac graduate should care",
+              "p": "Fed expectations drive the US dollar, which drives the Australian dollar and so import prices and the RBA's task. The Australian dollar fell to its lowest in more than a year against a stronger US dollar on Wednesday. Banks like Citi publish research that many clients use to position, so understanding how an estimate is built is a skill that transfers to any bank's markets or wealth team. Different views: some analysts note that headline PPI actually fell, so the 'hot' label applies to the core measure only."
+            }
+          ]
+        },
+        {
+          "h": "Background: Citi's push into Asian wealth, with Asia-Pacific wealth revenue up 12% to US$2.58 billion in nine months and two Hong Kong-based promotions to managing director",
+          "d": "This is a background explainer based on early December reports. Citi's Asia-Pacific wealth revenue grew 12% year on year to US$2.58 billion in the first nine months of 2026, according to an exchange filing quoted by the SCMP, and Citi promoted two Hong Kong-based wealth executives to managing director on 8 December. Citi plans a sizeable share of its global wealth hiring in Asia.",
+          "why": "For someone starting in Westpac wealth who may look at Hong Kong, it shows where an international bank is adding wealth staff.",
+          "sources": [
+            {
+              "title": "SCMP: Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow",
+              "url": "https://www.scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-as-hong-kong-mainland-china-rich-ranks-grow"
+            },
+            {
+              "title": "Globe and Mail: Citigroup to accelerate Asia wealth expansion with major hiring push",
+              "url": "https://www.theglobeandmail.com/investing/markets/stocks/C/pressreleases/2117682/citigroup-to-accelerate-asia-wealth-expansion-with-major-hiring-push/"
+            }
+          ],
+          "when": "Background (reports 8 Dec)",
+          "more": [
+            {
+              "h": "The figures",
+              "p": "A search summary of SCMP coverage says Citi's wealth revenue in Asia-Pacific grew 12% year on year to US$2.58 billion in the first nine months of the year, and that the bank promoted 277 professionals to managing director globally, including two in Hong Kong's wealth business and three in Singapore. A separate report says Citi's Asia wealth business, covering Japan, Asia North, Australia and Asia South, generated nearly US$3 billion in 2025, almost 35% of Citi's global wealth revenue, and that Citi plans to put a substantial share of its global wealth hiring into Asia. I saw these only in search summaries, not the full articles."
+            },
+            {
+              "h": "Why Hong Kong",
+              "p": "Hong Kong is a hub for wealthy clients from mainland China and the region, and a booking centre for investment products, which is what a wealth business sells: advice, investments, lending against assets and banking for rich families. Citi's Asia North region covers Hong Kong and mainland China. A Citi economist is also reported to forecast Hong Kong real growth of 3.7% next year, though the date of that item was unclear, so I treat it as indicative.\n\nOne search result listed Citi exiting consumer banking in 13 markets including Australia. I could not confirm its date or details, so I do not rely on it; in Australia, Citi should be understood mainly as an institutional bank, but check current facts before saying so in an interview."
+            },
+            {
+              "h": "What it means for you",
+              "p": "Wealth is a growth area at international banks and at Westpac, so staff exchange and secondments between Sydney and Hong Kong can exist at larger firms. Different views: wealth revenue is cyclical because it depends on market levels and client activity, so a falling Hang Seng, as on Wednesday, can slow it. A sensible thing to watch is whether Citi's year-end results confirm the Asia wealth trend."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-citi-c1",
+          "q": "Core PPI rose 0.4% against a 0.2% forecast, and Citi's economists raised their core PCE estimate. What is the most direct reason a producer-price report can change a PCE forecast?",
+          "options": [
+            "Some PPI components, such as airfares and portfolio management fees, feed directly into the PCE price index",
+            "PPI and PCE are the same index with different names",
+            "Producer prices are set by the Fed",
+            "PCE only counts gasoline"
+          ],
+          "answer": 0,
+          "explain": "Hot PPI in components that map into PCE -> economists raise the PCE estimate before the official figure -> markets lift Fed hike expectations. They are different indexes, not the same one."
+        },
+        {
+          "id": "2026-12-17-citi-c2",
+          "q": "Headline PPI fell 0.1% while core PPI rose 0.4%. What best explains the gap?",
+          "options": [
+            "A large fall in gasoline prices pulled down the headline, which includes energy, while core excludes energy and food",
+            "Core PPI is calculated only for the services sector",
+            "The headline number was revised wrongly",
+            "Core inflation always runs below headline inflation"
+          ],
+          "answer": 0,
+          "explain": "Gasoline falls -> headline (includes energy) drops -> core (excludes food and energy) shows underlying pressure -> the two diverge. The idea that core is always lower is wrong."
+        },
+        {
+          "id": "2026-12-17-citi-c3",
+          "q": "Why might a sharp fall in Asian share markets slow a bank's wealth revenue?",
+          "options": [
+            "Wealth fees and client trading depend on asset values and activity, so lower markets reduce fees on assets and client deals",
+            "Wealth revenue comes only from the central bank",
+            "Lower share prices raise client fees",
+            "Wealth clients must stop investing by law"
+          ],
+          "answer": 0,
+          "explain": "Lower markets -> smaller client assets -> lower asset-based fees and less client trading -> lower wealth revenue. Wealth is not funded by the central bank."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "APRA's super spending data: funds spent $13.1 billion in 2025-26 excluding advice (+8.0%), with investment costs up 14.5% and risk and compliance up 37.7%, and its deputy chair ties it to cyber and AI risk",
+          "d": "APRA published its fourth annual fund-level expenditure data on Wednesday. Spending excluding advice rose 8.0% to $13.1 billion while APRA-regulated assets grew 10.6% to $3.4 trillion. Deputy chair David Bradbury said trustees must make the investments needed to manage cyber, scam, technology and AI threats while showing the spending benefits members.",
+          "why": "It shows regulators pushing funds to spend on resilience but also to prove value, the same trade-off banks face under APRA's rules.",
+          "sources": [
+            {
+              "title": "APRA: data highlights changing trends in superannuation expenditure",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-data-highlights-changing-trends-superannuation-expenditure"
+            },
+            {
+              "title": "Capital Brief: Superannuation fund expenditure rises 8% to $13.1b",
+              "url": "https://www.capitalbrief.com/briefing/superannuation-fund-expenditure-rises-8-to-131b-apra-12de99f9-cf92-4d47-bd1a-82cace1d6d74/"
+            },
+            {
+              "title": "Financial Standard: Super fund expenditures boom",
+              "url": "https://www.financialstandard.com.au/news/super-fund-expenditures-boom-179814945"
+            }
+          ],
+          "when": "Released Wed 16 Dec",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "According to APRA's release as summarised in search results, total expenditure excluding advice rose 8.0% to $13.1 billion in the year to 30 June 2026, while APRA-regulated super assets grew 10.6% to $3.4 trillion. Investment management expenses rose 14.5% to $6.2 billion and made up over three-quarters of the increase. Administration and other operating expenditure grew 2.7% to $6.9 billion. IT services spending rose 15.3% to more than $1 billion, risk and compliance spending jumped 37.7% to $319 million, and financial advice expenses rose 15.2% to $3.0 billion.\n\nNote one inconsistency: another APRA table from June shows APRA-regulated assets up 11.9%; the two may use different bases, so I use the 10.6% figure that comes with the expenditure release."
+            },
+            {
+              "h": "What the regulator said",
+              "p": "APRA's Bradbury said, as reported, that APRA expects trustees to make the investments required to manage members' savings safely and effectively, particularly as threats from cyber attacks, scams, technology disruption and emerging AI risks evolve. APRA said it is using the data to review and scrutinise expenditure across the industry where member benefits may not be evident. That is the two-sided message: spend enough to be safe, and be able to show members what they get for it.\n\nThe regulator's interest connects to this week's cyber briefing and the Woolworths and NAB incidents covered earlier in the week."
+            },
+            {
+              "h": "How to read it, and different views",
+              "p": "Because assets grew faster (10.6%) than non-advice spending (8.0%), costs relative to assets fell slightly on my rough calculation, so the headline 'spending boom' is partly a size effect. Investment management costs rose faster at 14.5%, which can reflect more spending on private markets and external managers; whether that adds value net of fees is the debate. For members the useful number is fees as a share of balance, not total dollars. What to watch: APRA's follow-up scrutiny of funds with high spending and weak member outcomes."
+            }
+          ]
+        },
+        {
+          "h": "Background: APRA's 2 December capital changes, a 12-year director limit, and why capital rules matter as banks warn on bad debts",
+          "d": "This is a background explainer on an announcement from two weeks ago. APRA finalised changes that lower standardised capital requirements for some lower-risk lending, such as residential development and unrated corporate loans, from 1 April 2027, removed trans-Tasman funding limits, and finalised a 12-year tenure limit for non-executive directors of banks, insurers and super trustees.",
+          "why": "Capital rules decide how much loss a bank can absorb, which is why they matter more once banks warn that provisions will rise.",
+          "sources": [
+            {
+              "title": "Media release: APRA announces updates to credit risk capital framework (2 Dec 2026)",
+              "url": "https://mediarelease.co/au/mr03437-apra-announces-updates-to-credit-risk-capital-framework-02122026.html"
+            },
+            {
+              "title": "The Adviser: APRA opens door to more competitive residential development lending",
+              "url": "https://www.theadviser.com.au/lender/49346-apra-opens-door-to-more-competitive-residential-development-lending"
+            },
+            {
+              "title": "Bright Law: APRA regulatory update December 2026",
+              "url": "https://www.brightlaw.com.au/apra-regulatory-update-december-2026/"
+            }
+          ],
+          "when": "Background (2 Dec)",
+          "more": [
+            {
+              "h": "What APRA changed",
+              "p": "Search results say APRA announced on 2 December 2026 that it will lower standardised capital requirements for certain residential development, unrated corporate lending and domestic infrastructure lending, taking effect from 1 April 2027, with liquidity and market risk work continuing in 2027. A law-firm update says APRA also finalised its updated CPS 510 governance standard, with a maximum tenure of 12 years for non-executive directors of locally incorporated banks, insurers and super trustees, and a letter removing the trans-Tasman non-equity funding limits for banks' New Zealand operations. I saw these only in summaries."
+            },
+            {
+              "h": "Why capital matters",
+              "p": "Capital is a bank's own money used to absorb unexpected losses. Rules assign a risk weight to each loan type; a lower weight means less capital is needed against that loan, so the bank can lend more per dollar of capital or return more to shareholders. The Adviser's headline frames the development lending change as opening the door to more competitive lending. The risk is the usual one: capital relief arrives while stress is rising, so regulators and investors watch whether banks use the room for growth or keep it as a buffer.\n\nWestpac's AGM warning on rising impairments is a reminder that provisions and capital work together: provisions cover expected losses, capital covers the unexpected."
+            },
+            {
+              "h": "Different views",
+              "p": "Supporters say the earlier rules were too blunt for lower-risk lending and held back housing supply. Sceptics say the timing, with banks flagging rising stress, calls for caution. The 12-year limit on directors aims at independence and renewal, though long-serving directors also bring experience. I did not see any bank's reaction, so I make no claim about the effect on Westpac."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-regulation-c1",
+          "q": "APRA's data shows super fund spending rose 8.0% while assets grew 10.6%. What is the best way to judge whether members are better or worse off?",
+          "options": [
+            "Look at costs as a share of member balances and what the spending delivered, since total dollars rise with fund size",
+            "Look only at the total dollars spent",
+            "Assume higher spending always means better returns",
+            "Ignore expenditure and look only at the fund's name"
+          ],
+          "answer": 0,
+          "explain": "Assets grow -> total costs rise with size -> the relevant measure is cost per dollar of balance plus outcomes. A bigger total does not by itself mean worse value."
+        },
+        {
+          "id": "2026-12-17-regulation-c2",
+          "q": "APRA wants funds to spend more on cyber and also to prove the spending benefits members. Why do both demands exist?",
+          "options": [
+            "Because attacks threaten members' savings, so resilience is needed, but fees come out of members' balances, so waste harms them",
+            "Because cyber spending is illegal",
+            "Because the two demands cancel each other out",
+            "Because members pay no fees"
+          ],
+          "answer": 0,
+          "explain": "Cyber and scam risk -> losses and outages for members -> need to spend; but spending is paid from member balances -> must show value. The two aims balance, not cancel."
+        },
+        {
+          "id": "2026-12-17-regulation-c3",
+          "q": "APRA lowers capital requirements for some lending from April 2027 while a bank warns on bad debts. What is the most likely tension?",
+          "options": [
+            "More lending capacity could meet rising loan stress, so supervisors will watch whether banks keep buffers",
+            "Lower capital rules guarantee fewer losses",
+            "Capital rules affect only deposits",
+            "Banks must pay out all freed capital as dividends"
+          ],
+          "answer": 0,
+          "explain": "Lower risk weights -> more lending per dollar of capital -> if the economy weakens, losses could land on a thinner buffer. Capital relief does not stop losses."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "What APRA's super spending data means for your balance: $13.1 billion of costs, $3.0 billion on advice, and why fees as a share of your balance is the number to compare",
+          "d": "APRA's release says super spending excluding advice rose 8.0% to $13.1 billion and advice costs rose 15.2% to $3.0 billion in 2025-26. For members the question is cost per dollar and what it buys. Super assets in APRA's June 2026 statistics were $4,767.2 billion in total, up 9.5% on a year earlier.",
+          "why": "Fees compound against you the same way returns compound for you, so comparing them is a basic wealth-advice skill.",
+          "sources": [
+            {
+              "title": "APRA: data highlights changing trends in superannuation expenditure",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-data-highlights-changing-trends-superannuation-expenditure"
+            },
+            {
+              "title": "APRA: superannuation statistics for June 2026",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-releases-superannuation-statistics-june-2026"
+            },
+            {
+              "title": "Capital Brief: Superannuation fund expenditure rises 8% to $13.1b",
+              "url": "https://www.capitalbrief.com/briefing/superannuation-fund-expenditure-rises-8-to-131b-apra-12de99f9-cf92-4d47-bd1a-82cace1d6d74/"
+            }
+          ],
+          "when": "Release Wed 16 Dec",
+          "more": [
+            {
+              "h": "The numbers in plain terms",
+              "p": "APRA's release, as summarised, says non-advice expenditure was $13.1 billion for the year to 30 June 2026 and advice expenses were $3.0 billion, up 15.2%. APRA's separate June 2026 statistics, as summarised, put total super assets at $4,767.2 billion, up 9.5% on June 2025, and contributions at $236.3 billion, up 12.8%. A Checkrate page reports an industry-wide return of 8.6% for 2025-26 across APRA-regulated funds, a secondary source, and APRA does not publish a MySuper-specific average for that year.\n\nSplit by type: investment management costs ($6.2 billion, +14.5%) are paid for managing the money; administration ($6.9 billion, +2.7%) pays for running accounts and service."
+            },
+            {
+              "h": "Why fees matter more than they look",
+              "p": "A fee of 1% a year sounds small, but it comes out of the balance every year, including years when returns are poor. Over decades the difference between 0.5% and 1% can be a large share of retirement savings. That is general arithmetic, not a figure from the sources. Rising advice costs also matter: advice is paid for by members, often through a levy on all members, even those who do not use it, and regulators scrutinise whether it is fair.\n\nThe same release shows IT services spending up 15.3% and risk and compliance up 37.7%, which funds the cyber and compliance work members may not notice but benefit from."
+            },
+            {
+              "h": "Where Westpac wealth fits",
+              "p": "As a wealth graduate you will meet clients asking 'what am I paying?' Being able to separate investment costs, administration and advice, and to explain what each buys, is a core skill. Different views: lower fees are not always better if cheaper means weaker service or returns; the test is fees against net outcomes over time. What to watch: how APRA follows up on funds whose spending rises without a clear member benefit."
+            }
+          ]
+        },
+        {
+          "h": "Background (dates unconfirmed): ASIC's warnings on AI-driven super cold calls and on managed-account advice, where 34 of 50 reviewed files recommended a pricier product",
+          "d": "This is a background explainer; the search results did not give reliable dates. ASIC has warned licensees over AI-driven calls pitching super, and reviewed 50 advice files, finding 34 recommended a separately managed account that cost more than the client's existing investments before ongoing advice fees.",
+          "why": "Advice quality and conflicts are a core part of the wealth career you are entering, and regulators are focused on them.",
+          "sources": [
+            {
+              "title": "Financial Newswire: ASIC puts licensees on notice over AI super calls",
+              "url": "https://financialnewswire.com.au/superannuation/asic-puts-licensees-on-notice-over-ai-super-calls/"
+            },
+            {
+              "title": "GT Law: Corporate advisory update, December 2026",
+              "url": "https://www.gtlaw.com.au/insights/corporate-advisory-update-december-2026"
+            }
+          ],
+          "when": "Background (dates unconfirmed)",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "A Financial Newswire item says ASIC warned about AI bots making unsolicited super cold calls and said it will consider enforcement where it finds misconduct. ASIC also issued a public warning about a marketing business that generates super leads. A law firm's December update says ASIC reviewed 50 advice files and flagged conflicts: 34 recommended a separately managed account (SMA) that cost more than the client's existing investments, before ongoing advice fees, and ASIC is considering enforcement where clients may have been significantly harmed. The update also lists ASIC's 2026-27 priorities, including harmful advice and lead-generation models. I could not confirm the dates of these items."
+            },
+            {
+              "h": "How a conflict arises",
+              "p": "An SMA is a portfolio of investments held in the client's name and run by a manager, often offered through an advice firm's platform. The advice firm can earn from the platform and the manager, so an adviser may have an incentive to recommend it even when a cheaper option fits. The legal duty is to act in the client's best interests, so the test in a file review is whether the recommendation was better for the client after all costs, not whether the product is bad in itself. Lead generation, where a business collects contact details and sells them to advisers, raises a similar issue because the person calling is paid for sign-ups."
+            },
+            {
+              "h": "What it means for you",
+              "p": "Westpac wealth sits under the same rules, so expect heavy training on best interests and documentation. A useful habit: for any recommendation, write down the alternative you considered and the total cost difference. What to watch: any ASIC enforcement outcomes that name advice firms. Different views: industry groups say SMAs can suit larger balances and complex needs, which is why the finding is about fit, not a ban."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-wealth-c1",
+          "q": "A super fund charges 0.3% more in fees than a similar fund, with the same gross returns. What is the most likely effect on a member over 30 years?",
+          "options": [
+            "A noticeably lower final balance, because the extra fee compounds against the balance every year",
+            "No effect, because fees are small",
+            "A higher balance, because costlier funds always perform better",
+            "The same balance, because fees are paid by the employer"
+          ],
+          "answer": 0,
+          "explain": "Higher fee -> lower net return each year -> a smaller base for compounding -> a growing gap by retirement. 'Costlier funds perform better' is a misconception."
+        },
+        {
+          "id": "2026-12-17-wealth-c2",
+          "q": "ASIC found 34 of 50 files recommended a managed account that cost more than the client's existing investments. Why is that a concern?",
+          "options": [
+            "Extra cost reduces the client's net return unless the product gives a benefit that justifies it, and the adviser may be influenced by what they earn",
+            "Managed accounts are illegal",
+            "Higher costs always raise returns",
+            "The client must pay tax on all costs"
+          ],
+          "answer": 0,
+          "explain": "Higher cost -> lower net return unless offset -> an adviser paid by the platform may favour it -> a breach of best-interests duty. The product itself is not illegal."
+        },
+        {
+          "id": "2026-12-17-wealth-c3",
+          "q": "If super fund assets grow faster than a fund's costs, what happens to costs as a share of members' balances, other things equal?",
+          "options": [
+            "They fall",
+            "They rise",
+            "They stay the same by definition",
+            "They become negative"
+          ],
+          "answer": 0,
+          "explain": "Assets grow faster than costs -> costs divided by assets falls -> members pay less per dollar. Total dollars can still rise."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Woolworths confirms a criminal investigation into its cyber attack and says online services will not return until 2027, with stores open but supply gaps continuing",
+          "d": "Woolworths chief executive Amanda Bardwell confirmed on ABC News Breakfast that a criminal investigation is under way, according to the ABC. A 16 December ASX announcement says online services will return in stages in 2027 once they are known to be safe, while stores stay open with supply gaps. Names, addresses and some dates of birth were included in the breach, she said.",
+          "why": "For a business banker the issue is cash: suppliers and the retailer face weeks or months of disrupted sales and extra costs.",
+          "sources": [
+            {
+              "title": "ABC News live blog (17 Dec): jobs report test for ASX, Woolworths boss speaks",
+              "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+            },
+            {
+              "title": "ABC News: Inside the briefing given to Woolworths staff",
+              "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
+            },
+            {
+              "title": "Securities.io: Woolworths keeps online services offline until 2027",
+              "url": "https://www.securities.io/woolworths-keeps-online-services-offline-until-2027-after-cyberattacks/"
+            }
+          ],
+          "when": "Thu 17 Dec (reports)",
+          "more": [
+            {
+              "h": "What is new",
+              "p": "The ABC's live blog says Bardwell told ABC News Breakfast that a criminal investigation is under way. Search summaries of other reports say the matter is with the NSW Police Cybercrime Squad, that Woolworths is working with the Australian Signals Directorate and the National Office of Cyber Security, and that the NSW Supreme Court granted an interim injunction concerning potentially affected data. An ASX announcement on 16 December, quoted in one report, says online services will not return until 2027 and will be restored in stages. Bardwell said the breach 'did, unfortunately, include names, addresses, some dates of birth'. A separate claim that a hacker took data on about 14 million members is unconfirmed by the company, so treat it as unverified."
+            },
+            {
+              "h": "How it reaches suppliers and banks",
+              "p": "Stores remain open and receive regular deliveries, but many have supply gaps, as earlier briefs noted. For a supplier, a retailer's ordering and payment systems being disrupted can mean orders arrive late, invoices are queried or paid later, and stock sits unsold. A small supplier that sells mostly to one big customer then faces a gap between money going out (wages, ingredients) and money coming in. That gap is working capital, and it is where a business bank steps in with an overdraft or invoice finance. The Victorian Farmers Federation said it is working closely with Woolworths on a return to normal, per one report.\n\nI did not find any report of Woolworths changing supplier payment terms, so I make no claim about that."
+            },
+            {
+              "h": "What to watch",
+              "p": "Key questions for banks: how long suppliers can cope on current finance, whether Woolworths' disruption leads to more requests for short-term credit, and whether cyber insurance covers business interruption for suppliers. Different views: Coles shares rose on earlier days as shoppers shifted, a reminder that one firm's loss can be a competitor's gain. Watch Woolworths' own updates and any regulator or privacy commissioner statements."
+            }
+          ],
+          "mention": "Ask which of your business customers are suppliers to large retailers and how they would manage a 60-day gap."
+        },
+        {
+          "h": "Background: Westpac's warning that business stress will rise, set beside SME insolvency data and the shift of risky small-business lending to non-banks",
+          "d": "This is a background explainer. Miller said Westpac expects stress across business and institutional portfolios to rise from current levels. Separately, industry reports say business-related personal insolvencies rose 14.4% in 2025-26 to 4,046, and that non-bank lenders are doing more of the court-enforced recovery. These data are older than 48 hours.",
+          "why": "It shows where business-bank risk sits: small borrowers in stressed sectors, with the big banks choosing low-risk lending.",
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Westpac warns of higher bad debt charges as mortgage stress rises",
+              "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+            },
+            {
+              "title": "Broker Daily: CBA leads business lending boom",
+              "url": "https://www.brokerdaily.au/lender/22083-cba-leads-business-lending-boom"
+            },
+            {
+              "title": "Broker News: Non-bank lenders drive record court actions as SME insolvencies rise",
+              "url": "https://www.brokernews.com.au/news/breaking-news/non-bank-lenders-drive-record-court-actions-as-sme-insolvencies-rise-288762.aspx"
+            }
+          ],
+          "when": "Background",
+          "more": [
+            {
+              "h": "What Westpac said",
+              "p": "According to Reuters' report on the AGM, Miller said stress across the business and institutional portfolios is expected to rise from current levels, and that total stressed assets have been stable since September. The reports did not give a business-lending arrears number, so I give none. Combined with Westpac's unemployment assumption of heading towards 5.5%, the signal is that business borrowers, particularly small firms, are expected to feel more pressure."
+            },
+            {
+              "h": "The wider picture",
+              "p": "Broker Daily, reporting an earlier month, says CBA recorded the largest monthly rise among the majors in loans to non-financial businesses, up $2.8 billion (1.1%) to $250.6 billion, and says other banks such as ANZ, NAB and Judo Bank also saw strong growth. The same article says business-related personal insolvencies rose 14.4% in 2025-26 to 4,046 cases, citing the Australian Financial Security Authority. Broker News and other pages say non-bank lenders now drive record court-enforced insolvency actions, while the big banks reduced theirs, with one commentator attributing it to banks focusing on residential mortgages and blue-chip corporates. A site I did not check for rigour reported that majors approve only 25% to 35% of small business applications under $1 million, so I do not rely on that figure."
+            },
+            {
+              "h": "Why it matters to a business banker",
+              "p": "Small businesses are often tied to the owner's house as security, so business stress and mortgage stress connect: a failing business can become a mortgage problem. Sectors named in an earlier RBA Financial Stability Review as stressed were hospitality, discretionary retail, manufacturing and construction, but the RBA said risks to financial stability from insolvencies remained contained because most involved small firms with little bank debt. What to watch: whether insolvency rates keep rising and whether Westpac says more about business arrears at its next result."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-business-c1",
+          "q": "Woolworths' online services will be offline until 2027 and stores have supply gaps. How does this most plausibly reach a small food supplier's bank?",
+          "options": [
+            "Lower and later sales push the supplier's cash flow short, so it may ask for working capital finance while the gap lasts",
+            "The supplier's deposits automatically earn a higher rate",
+            "The bank must close the supplier's account",
+            "Interest rates on the supplier's loan fall"
+          ],
+          "answer": 0,
+          "explain": "Retailer disruption -> fewer or delayed orders and payments -> supplier's costs continue while cash in falls -> need for short-term finance, which raises the bank's exposure."
+        },
+        {
+          "id": "2026-12-17-business-c2",
+          "q": "Why might the same fall in business conditions hurt a bank's mortgage book as well as its business book?",
+          "options": [
+            "Small-business owners often secure loans against their homes and earn their income from the business, so business stress becomes household stress",
+            "Mortgages are legally linked to business loans",
+            "Higher business insolvencies lower deposit rates",
+            "Banks cannot lend to businesses and homeowners at the same time"
+          ],
+          "answer": 0,
+          "explain": "Business falters -> owner's income and security fall -> mortgage repayments at risk. The loans are not legally linked."
+        },
+        {
+          "id": "2026-12-17-business-c3",
+          "q": "Non-bank lenders account for more of the court-enforced insolvency actions while the big banks do less. Which explanation best fits?",
+          "options": [
+            "Banks concentrate on lower-risk lending, so riskier small-business borrowers sit more with non-banks that then enforce",
+            "Banks are banned from recovering debts",
+            "Non-banks lend only to large corporations",
+            "Insolvency is caused by bank deposits"
+          ],
+          "answer": 0,
+          "explain": "Banks choose safer loans -> riskier borrowers shift to non-banks -> more enforcement by them. The claim comes from commentary, so it is a pattern, not proof of cause."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "China's Central Economic Work Conference (9-10 Dec) sets 2027: a 'more active and effective' fiscal stance, moderately loose money, domestic demand first, and 'control new supply, clear stock' in property",
+          "d": "According to Chinese media reports of the meeting, 2027's priorities start with boosting domestic demand and prioritising jobs. Fiscal policy goes from 'more active' to 'more active and effective', monetary policy stays moderately loose, and property policy is to control new supply, clear inventory by category and stabilise the market. Deficit and bond figures in reports are analysts' predictions, not official numbers.",
+          "why": "China's demand drives Australian iron ore and exports, so the stance for 2027 shapes the outlook for Westpac's business customers.",
+          "sources": [
+            {
+              "title": "新浪财经: 中央经济工作会议定调 2027年把握好六个重大问题",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvcat3144544.shtml"
+            },
+            {
+              "title": "新华网: 从中央经济工作会议看2027年经济工作如何发力",
+              "url": "https://www.news.cn/20261211/406286d4e0c745a1a721f120e48d40fe/c.html"
+            },
+            {
+              "title": "21财经: 中央经济工作会议部署明年经济工作，释放九大信号",
+              "url": "https://m.21jingji.com/article/20261210/herald/da2347a5363522448c4e859a281bc340.html"
+            }
+          ],
+          "when": "Meeting 9-10 Dec; reports 10-12 Dec",
+          "more": [
+            {
+              "h": "What the meeting said",
+              "p": "Reports say the Central Economic Work Conference met in Beijing on 9 and 10 December, reviewed 2026 and set out the work for 2027, the first year of the 15th Five-Year Plan period. Sina Finance says it adds the word 'effective' to the fiscal wording, so it becomes a 'more active and effective' fiscal policy, while 21st Century Business Herald says it called for appropriate deficit, debt and spending, better spending structure, and bigger transfers to local governments. Monetary policy stays 'moderately loose', with financial institutions told to support technology, private and small firms and services consumption. Sina says GDP grew 4.6% year on year in the first three quarters of 2026. Cultivating domestic demand is listed first among the six major issues for 2027.\n\nThe numbers some outlets quote for 2027, such as a deficit ratio around 4% and 4.4 to 4.6 trillion yuan of new special bonds, are described as analysts' forecasts, not official figures, so I do not treat them as fact."
+            },
+            {
+              "h": "Property and consumption",
+              "p": "The meeting's property line, according to the Sina reports, is to firmly control new supply, clear existing inventory by category, improve policies supporting housing demand and try to stabilise the market. That follows Tuesday's data in which property development investment was down 22.1% for January to November, as covered yesterday. On consumption, reports say the old-for-new trade-in programme will be refined and new areas such as the 'silver economy' and experience consumption will be encouraged, and the plan includes an 'AI Plus' push.\n\nA fair reading is continuity: a supportive tone without a large new stimulus announced at the meeting. Details usually come in March at the National People's Congress."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "A steadier Chinese property market and stronger domestic demand would support steel output and so iron ore demand, which matters for the Australian dollar, miners' earnings and Westpac's business customers in the resources supply chain. Spot iron ore was reported at about US$89.83 a tonne on Wednesday, intraday, compared with a Westpac forecast of US$97 for the December quarter from its May update, according to search results, so prices are running below that forecast. Different views: sceptics note China has repeatedly promised support while investment data keep falling. What to watch: March's NPC targets and monthly property data."
+            }
+          ]
+        },
+        {
+          "h": "After the Trump-Xi dinner, Beijing says Trump signalled the US is willing to export more chips to China; the White House has not confirmed, and Nvidia said it would halt shipments of some chips",
+          "d": "Chinese state media and the foreign ministry say the leaders, at a dinner after the G20 on Tuesday, agreed to cooperate in the chip sector and that Trump said the US is willing to export more chips to China. The White House did not immediately confirm, and the chip type was not specified. On Tuesday Nvidia said it would halt shipments of a number of its chips to China.",
+          "why": "This is the outcome I could not report yesterday, and it is one-sided: it comes from Beijing's account, so treat it as a claim until Washington confirms.",
+          "sources": [
+            {
+              "title": "Forbes: Trump told Xi he was willing to export more chips to China, Beijing says",
+              "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+            },
+            {
+              "title": "ABC News (US): Trump tells Xi US is willing to export more chips to China, Chinese state media says",
+              "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+            },
+            {
+              "title": "Korea Times: Xi says Trump told him US could export more computing chips to China",
+              "url": "https://www.koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china"
+            },
+            {
+              "title": "Invezz: China says Trump signaled US openness to chip exports",
+              "url": "https://invezz.com/news/2026/12/16/china-says-trump-signaled-us-openness-to-chip-exports-what-was-discussed/"
+            }
+          ],
+          "when": "Dinner Tue 15 Dec; reports Wed 16-Thu 17 Dec",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Reports say the dinner took place on Tuesday evening at Trump's Doral resort after the G20 wrapped up. According to the Chinese state media readout, the presidents 'agreed to cooperate in the chip sector to achieve mutual benefit and a win-win outcome', and Trump said the US is willing to export more chips to China. The readout did not specify what kind of chips and did not mention AI guardrails, which Trump had said would be high on the agenda. The White House did not immediately respond on Wednesday morning, and had earlier said chip exports would not be on the agenda. The Korea Times headline says Xi said Trump told him the US could export more computing chips.\n\nContext in the same coverage: Nvidia said on Tuesday it would halt shipments of a number of its chips to China, and a bipartisan group of senators had urged Commerce Secretary Howard Lutnick to revoke or suspend Nvidia's export licences. Trump previously approved sales of Nvidia's H20 and H200 chips. I found no independent confirmation of the details."
+            },
+            {
+              "h": "Why markets cared",
+              "p": "Chipmakers rallied on Wednesday: Wall Street closed higher with Nvidia and Micron leading, per Yahoo Finance and CNBC summaries, after Beijing's statement. Export controls limit which advanced chips US firms can sell to China, so any easing raises potential sales for US chip makers and changes what Chinese AI firms can build. For Hong Kong, many listed Chinese tech and AI names trade on exactly this news."
+            },
+            {
+              "h": "The Australian angle and caution",
+              "p": "Australia is not at the table, but trade tension between its largest trading partner and its largest ally affects the Australian dollar, iron ore sentiment and risk appetite. A thaw in tech trade would be mildly positive for sentiment; a denial from Washington would reverse it. Different views: some analysts see a tactical gesture, others see a real shift. What to watch: a White House statement, Commerce Department licence decisions and Nvidia's next filing. Until then, the claim is Beijing's."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-china-c1",
+          "q": "China's meeting puts domestic demand first and says to control new housing supply and clear stock. If this stabilises property, what is the most likely effect on Australia?",
+          "options": [
+            "Steadier steel demand would support iron ore prices and Australian export income, helping the A$ and resource-linked business customers",
+            "Iron ore demand would fall because fewer homes are built",
+            "The RBA would lower the cash rate automatically",
+            "Chinese demand would stop mattering for Australia"
+          ],
+          "answer": 0,
+          "explain": "Property stabilises -> construction and steel demand firm -> iron ore demand and price hold up -> export income and the A$ are supported. Controlling new supply helps prices but is not the same as less steel demand over time, so the second option mixes up the mechanism."
+        },
+        {
+          "id": "2026-12-17-china-c2",
+          "q": "Beijing says Trump offered to export more chips, but the White House did not confirm. What is the best way to treat that claim?",
+          "options": [
+            "As one side's account until the other side confirms, because each government has reasons to frame the outcome",
+            "As a confirmed agreement because a state media readout is official",
+            "As proof that export controls have ended",
+            "As irrelevant to markets"
+          ],
+          "answer": 0,
+          "explain": "A one-sided readout -> may be framed to suit the sender -> wait for corroboration -> markets can still move on it. A readout is not a signed deal."
+        },
+        {
+          "id": "2026-12-17-china-c3",
+          "q": "Iron ore is around US$90 against a US$97 December-quarter forecast. What is the most likely consequence for Australian miners if the gap persists?",
+          "options": [
+            "Lower revenue per tonne than forecast, which weakens earnings and export income unless volumes or costs offset it",
+            "Higher revenue per tonne",
+            "No effect on earnings because miners sell at fixed prices forever",
+            "A stronger A$ because exports fall"
+          ],
+          "answer": 0,
+          "explain": "Lower iron ore price -> less income per tonne -> weaker miner profits and export receipts -> lower support for the A$. The forecast gap also depends on single-day, intraday data."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "US core producer prices rise 0.4% in November, double the forecast, while headline PPI falls 0.1% on gasoline: why the Fed's path matters for Australia",
+          "d": "The BLS report on Tuesday showed headline producer prices down 0.1% as a 15.6% fall in gasoline accounted for more than 80% of the decline, while core PPI rose 0.4% against a 0.2% forecast. On 12 months, core PPI was 4.9%, below a 5.1% forecast. The Fed raised rates by a quarter point on 9 December and signalled at least two more hikes in 2027.",
+          "why": "Hot core prices make further Fed hikes more likely, which strengthens the US dollar and weakens the A$.",
+          "sources": [
+            {
+              "title": "Babypips: US PPI Nov 2026, core rises 0.4%, headline falls 0.1%",
+              "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+            },
+            {
+              "title": "Premarket Daily: November PPI falls 0.1% as gasoline slides, core rises 0.4%",
+              "url": "https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/"
+            },
+            {
+              "title": "Investinglive: FOMC dot plot and economic projections for December 2026",
+              "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+            }
+          ],
+          "when": "Released Tue 15 Dec (US)",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The Producer Price Index measures what businesses receive for goods and services at the wholesale level. For November, headline PPI fell 0.1% month on month; according to the BLS as quoted, a 15.6% fall in gasoline accounted for more than 80% of that fall. Core PPI (excluding food and energy) rose 0.4% against a 0.2% forecast. Twelve-month core PPI was 4.9% against 5.1% forecast. Reports differ on the 12-month headline figure (5.7% against a forecast of 5.9% or 6.0%), so I do not rely on it. The same coverage gives 12-month CPI inflation at 3.7% and core CPI at 2.9%, as reported."
+            },
+            {
+              "h": "Why core matters more than headline",
+              "p": "Energy prices swing with oil and gasoline, so economists often judge underlying inflation using core measures. A falling headline with a rising core suggests the energy drop is hiding firmer pressure elsewhere. Central bankers look for pressure that is persistent: services prices, wages and margins. That is why a 0.4% core rise, twice the forecast, is read as a hawkish surprise. The Fed raised its target range by a quarter point last week to 4.00% to 4.25%, a 12-0 vote according to a search summary, with the dot plot indicating at least two more hikes in 2027."
+            },
+            {
+              "h": "What it means for Australia and Westpac",
+              "p": "Higher expected US rates tend to lift the US dollar, which pushes down the Australian dollar and makes imports dearer. Australian bond yields also tend to follow US yields, which influences bank funding costs. Westpac's customers with floating-rate loans are exposed to the RBA, not the Fed, but global funding costs shape what banks charge. Different views: the 12-month core PPI came in below forecast, so some argue the trend is easing. What to watch: the US CPI and PCE releases, and Fed speakers."
+            }
+          ]
+        },
+        {
+          "h": "Wall Street rebounds on Wednesday as chip stocks lead: Dow up 0.43% to 47,916.42, S&P 500 up 1.17% to 6,974.08 and Nasdaq up 1.48% to 23,448.50 (reports vary slightly)",
+          "d": "CNBC and other summaries have the Dow gaining 202.91 points to 47,916.42, the S&P 500 jumping 1.17% to 6,974.08 and the Nasdaq rising 1.48% to 23,448.50. Chipmakers, led by Nvidia and Micron, rebounded after Beijing's account of the Trump-Xi dinner. Yahoo's live page showed slightly different percentages, probably from earlier in the day.",
+          "why": "It shows how one headline about US-China chip trade can reverse a sell-off in US tech, which in turn sets the tone for Asian markets.",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Stock market today, Wednesday 16 Dec",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            },
+            {
+              "title": "Proactive Investors: Wall Street closes higher as chipmakers lead rebound",
+              "url": "https://www.proactiveinvestors.com/companies/news/1103639/markets-live-wall-street-moves-higher-as-ftse-finishes-deep-in-the-red-1103639.html"
+            }
+          ],
+          "when": "Wed 16 Dec US close",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "US stocks closed higher on Wednesday after two days of losses, according to a summary of CNBC and Proactive Investors. The Dow added 202.91 points (0.43%) to 47,916.42, the S&P 500 rose 1.17% to 6,974.08 and the Nasdaq Composite rose 1.48% to 23,448.50. The Dow is down 0.3% for 2026 while the Nasdaq is up 0.9%. Yahoo Finance's live page showed Dow +0.4%, S&P +1.1% and Nasdaq +1.4%, which is probably an earlier snapshot. Coverage of the previous session is inconsistent in the results I saw, so I give no figure for Tuesday's close."
+            },
+            {
+              "h": "Why chips led",
+              "p": "Reports say chip stocks rose after Beijing signalled Trump was open to more chip exports. Chipmakers' sales depend partly on the Chinese market, so an easing of export controls would raise potential revenue. The caution: the claim came from Beijing and was not confirmed by the White House, and Nvidia had said the day before it would halt some China shipments. So the rally rests on an unconfirmed headline plus a rebound after a fall, which can reverse."
+            },
+            {
+              "h": "The link to Asia and Sydney",
+              "p": "US closes set the tone for Asia's open: a strong Nasdaq usually helps Hong Kong tech and Australian tech names, though Hong Kong and the ASX had already closed on Wednesday. Today's open may show whether the rebound carries over, with the Australian jobs data at 11:30am. Different views: commentary on Wednesday said Wall Street had earlier given back its 2026 return as the Fed and the AI trade collided, so the market is fragile. What to watch: Fed speakers, chip headlines and US data."
+            }
+          ]
+        },
+        {
+          "h": "The Australian dollar slides to its lowest in more than a year ahead of the jobs data, with a stronger US dollar the main driver (the level varies by report)",
+          "d": "FXStreet says AUD/USD has fallen for three sessions and is at its weakest in more than a year, and that US dollar strength probably explains more of Wednesday's decline than Australian news. Levels vary by source, from about 64.3 US cents to near 63.7. Octa reports that markets expect the RBA's next move to be a cut while the Fed is expected to hike.",
+          "why": "A lower A$ raises prices of imports and helps exporters, and the Fed-RBA gap is why it is falling.",
+          "sources": [
+            {
+              "title": "FXStreet: Australian dollar drops to an 18-month low ahead of jobs data",
+              "url": "https://www.fxstreet.com/news/australian-dollar-drops-to-an-18-month-low-ahead-of-australian-jobs-data-202612162234"
+            },
+            {
+              "title": "Stocks Down Under: ASX 200 morning snapshot, 16 December 2026",
+              "url": "https://stocksdownunder.com/asx-200-morning-snapshot-16-december-2026/"
+            }
+          ],
+          "when": "Wed 16 Dec",
+          "more": [
+            {
+              "h": "What is reported",
+              "p": "FXStreet's 16 December piece says the Australian dollar has fallen for three straight sessions and that AUD/USD is at its weakest since June 2025. A Stocks Down Under snapshot puts the A$ at 64.32 US cents intraday on Wednesday, down 0.34%, about its weakest since May 2025. Another page cites a level near 0.6370. Reports differ on how far back: FXStreet put Monday's break below 65 US cents at the lowest since November 2025, while others say 16 to 18 months, so the safe wording is a low of more than a year. The RBA left the cash rate at 4.85% in December. Octa, a single source, says the market expects the RBA to cut next while the Fed is expected to raise."
+            },
+            {
+              "h": "The mechanism",
+              "p": "An exchange rate reflects the relative return and demand for two currencies. If US rates are expected to rise while Australian rates are expected to stay or fall, investors earn more by holding US dollars, so they buy US dollars and sell Australian dollars. Hot US producer prices on Tuesday strengthen that story. Commodity prices also matter: iron ore at around US$90 a tonne is lower than Westpac's forecast, according to search results, which weakens the export-income side. FXStreet adds that the pair looks oversold, which can mean a bounce."
+            },
+            {
+              "h": "What it means",
+              "p": "For Westpac customers: imports such as fuel, electronics and travel get dearer, which can add to inflation, while exporters, such as farmers and miners, earn more in Australian dollars. Super members with unhedged overseas shares gain when the A$ falls, as discussed earlier this week. The jobs result at 11:30am today could move the pair, but I do not know the result. What to watch: US inflation data, the RBA's February meeting and iron ore."
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-17-global-c1",
+          "q": "Headline PPI fell 0.1% while core PPI rose 0.4%. Why do central bankers give core more weight when deciding on rates?",
+          "options": [
+            "Core strips out volatile energy and food, so it better shows persistent price pressure the central bank can influence",
+            "Core always equals the true inflation rate",
+            "Energy prices are irrelevant to households",
+            "Headline is always higher than core"
+          ],
+          "answer": 0,
+          "explain": "Gasoline falls pull headline down temporarily -> core shows underlying pressure -> persistence is what justifies policy action. Energy still matters for households, so the third option is wrong."
+        },
+        {
+          "id": "2026-12-17-global-c2",
+          "q": "Hot US core prices raise expectations of more Fed hikes. What is the most likely effect on the Australian dollar, other things equal?",
+          "options": [
+            "It falls, because higher expected US returns attract money into US dollars",
+            "It rises, because the RBA must match the Fed immediately",
+            "It is unaffected because the two currencies are unrelated",
+            "It rises because Australian exports become cheaper"
+          ],
+          "answer": 0,
+          "explain": "Higher expected US rates -> more demand for US dollars -> A$ falls versus the US dollar. The RBA is not bound to match the Fed."
+        },
+        {
+          "id": "2026-12-17-global-c3",
+          "q": "Chip stocks rallied on a Beijing statement that the White House had not confirmed. What would most weaken the case that the rally is durable?",
+          "options": [
+            "Washington denying or limiting the claim, since the rally depends on exports actually being allowed",
+            "A rise in Beijing's trading hours",
+            "Chip stocks having fallen the day before",
+            "Nvidia releasing a new product catalogue"
+          ],
+          "answer": 0,
+          "explain": "Unconfirmed claim -> optimism priced in -> denial removes the support -> shares fall back. A prior fall explains why a rebound could be large, not why it would last."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Credit impairment charge",
+      "text": "The expense a bank records when it raises its estimate of future loan losses. It depends on forecasts of unemployment and property prices, so a CEO's outlook can change it before customers default. Westpac's CEO said it will face upward pressure this financial year."
+    },
+    {
+      "term": "HIBOR",
+      "text": "The Hong Kong Interbank Offered Rate: the rate at which banks lend Hong Kong dollars to each other. It moves with market liquidity, while the HKMA base rate follows the Fed. One-month HIBOR was reported at about 3.74% on 15 December."
+    },
+    {
+      "term": "Core PCE",
+      "text": "The US personal consumption expenditures price index excluding food and energy, the inflation gauge the Fed prefers. Economists estimate it from the CPI and PPI reports before it is published. Citi estimated 3.4% for November."
+    },
+    {
+      "term": "Export controls",
+      "text": "Government limits on which products a country's firms may sell abroad, used on advanced chips. Easing them would raise potential sales for chip makers. Beijing says Trump signalled willingness to export more chips to China; Washington has not confirmed."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-17-q1",
+      "type": "written",
+      "q": "Westpac's CEO said rising unemployment and falling property price forecasts will raise bad debt charges this financial year, and the big four's shares fell together. In 100 to 150 words, explain the chain from higher unemployment to lower bank profit, why CBA, NAB and ANZ were hit too, and one piece of evidence that would make you less worried.",
+      "topic": "westpac"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十二月九日到十日，中央经济工作会议在北京开。会议说，明年先要"
+      },
+      {
+        "t": "扩大",
+        "py": "kuòdà"
+      },
+      {
+        "t": "内需",
+        "py": "nèixū"
+      },
+      {
+        "t": "，让大家多消费。会议也说，要"
+      },
+      {
+        "t": "努力",
+        "py": "nǔlì"
+      },
+      {
+        "t": "，"
+      },
+      {
+        "t": "稳",
+        "py": "wěn"
+      },
+      {
+        "t": "住房地产市场。"
+      }
+    ],
+    "english": "On 9 and 10 December the Central Economic Work Conference met in Beijing. It said that next year the first job is to expand domestic demand, so that everyone spends more. It also said it will work hard to keep the property market steady.",
+    "original": {
+      "title": "中央经济工作会议定调：2027年把握好六个重大问题 (新浪财经)",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvcat3144544.shtml"
+    },
+    "words": [
+      {
+        "hz": "扩大",
+        "py": "kuòdà",
+        "en": "to expand; to enlarge"
+      },
+      {
+        "hz": "内需",
+        "py": "nèixū",
+        "en": "domestic demand"
+      },
+      {
+        "hz": "努力",
+        "py": "nǔlì",
+        "en": "to work hard; to make an effort"
+      },
+      {
+        "hz": "稳",
+        "py": "wěn",
+        "en": "steady; stable"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Wednesday 16 December the ASX 200 closed down 1.32% at 8,721.8 as the financials index fell 2.96% after Westpac's AGM warning on bad debts (Swingfolio; ABC and Morningstar/AAP agree on the size). The Hang Seng closed down 0.77% at 21,956.81 after touching 21,714, with the Tech Index down 1.1% at 3,556. On Wall Street, summaries of CNBC and Proactive Investors have the Dow up 0.43% at 47,916.42, the S&P 500 up 1.17% at 6,974.08 and the Nasdaq up 1.48% at 23,448.50, led by chipmakers; Yahoo's live page showed slightly smaller gains. The A$ is near its lowest in more than a year, about 64.3 US cents intraday (levels vary by report). I did not find the Australian 10-year yield or an overnight oil price.",
+    "forWestpac": "Reuters had Westpac down about 1.5% to $34.16 early on the warning, its lowest since 12 October, and another outlet had it down 2.4% to $33.86 by 11:09; I could not confirm the close. The remuneration vote and equity grant passed with about 96.6% and 96.9% support (Investor Daily, single source). The 77 cent final dividend is due on 21 December. Australia's labour force report is at 11:30am today.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec after five hikes in 2026; Octa says markets expect the next move to be a cut (single source)",
+        "value": "4.85%"
+      },
+      {
+        "name": "Australian dollar",
+        "sub": "Wed 16 Dec intraday, weakest in more than a year (Stocks Down Under, FXStreet)",
+        "value": "about 64.3 US cents"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Wed 16 Dec close (Swingfolio, ABC)",
+        "value": "8,721.8",
+        "change": "-1.32%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Wed 16 Dec close (Longbridge, Dim Sum Daily)",
+        "value": "21,956.81",
+        "change": "-0.77%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Wed 16 Dec close (CNBC/Proactive summaries)",
+        "value": "6,974.08",
+        "change": "+1.17%"
+      },
+      {
+        "name": "US Fed funds target",
+        "sub": "Raised 25bp on 9 Dec; at least two more hikes signalled for 2027",
+        "value": "4.00%-4.25%"
+      },
+      {
+        "name": "Iron ore",
+        "sub": "Wed 16 Dec, intraday (Stocks Down Under)",
+        "value": "US$89.83 a tonne"
+      },
+      {
+        "name": "Australian unemployment rate",
+        "sub": "October actual; November consensus 4.9%, released 11:30am Thu 17 Dec",
+        "value": "4.9%"
+      }
+    ]
+  }
+}
