@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7203,6 +7203,34 @@
       "hz": "稳",
       "py": "wěn",
       "en": "steady; stable",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-18-1",
+      "hz": "收盘",
+      "py": "shōupán",
+      "en": "to close (the market); closing",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-18-2",
+      "hz": "点",
+      "py": "diǎn",
+      "en": "point (of an index)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-18-3",
+      "hz": "成交额",
+      "py": "chéngjiāo’é",
+      "en": "value traded; turnover",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-18-4",
+      "hz": "万亿",
+      "py": "wànyì",
+      "en": "trillion (ten thousand hundred-millions)",
       "deck": "Finance words"
     }
   ]

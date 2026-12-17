@@ -1,0 +1,1355 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T06:50:00+08:00",
+  "readMinutes": 15,
+  "fullMinutes": 62,
+  "top": [
+    {
+      "h": "Australia's November jobs: unemployment falls to 4.8% (from 4.9%) and jobs rise 17,900, but full-time jobs fall about 42,000; the ASX 200 ends flat at 8,724.4 as rate-cut hopes cool",
+      "d": "Participation held at 66.5% and employment missed the roughly 25,000 forecast. Reuters says early RBA cuts look slightly less likely, and the big four fell between 0.3% and 1.9% on the day (sizes vary by report)."
+    },
+    {
+      "h": "Wall Street surges on Thursday: the S&P 500 rises about 3.2% to roughly 7,196, the Nasdaq about 4.1% and the Dow more than 1,000 points as Nvidia jumps almost 12% (levels vary slightly by report)",
+      "d": "Chip stocks led and all 11 S&P 500 sectors rose, after a week of falls. A US jobless claims figure of 181,000 was below forecast but may be distorted by cyberattacks on state systems."
+    },
+    {
+      "h": "Fitch reportedly affirms Westpac at AA- with a stable outlook (single source) while expecting its problem loans to rise in FY27; Hang Seng closes down 0.38% at 21,872.67 on the lowest turnover since 7 October",
+      "d": "Westpac's shares fell about 5% on Wednesday to a 52-week low (Market Index had 5.3% to $32.86, Kalkine 4.6%), and the rating note is consistent with its AGM warning of higher bad-debt charges from a strong capital base."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "items": [
+        {
+          "h": "Australia's November jobs report is out: unemployment falls to 4.8% but all the jobs are part-time, and what it means for Westpac's 5.5% warning",
+          "d": "Unemployment eased to 4.8% in November from 4.9%, with employment up 17,900 (below the roughly 25,000 expected) and participation steady at 66.5%. Full-time jobs fell by about 42,000 while part-time jobs rose, so the headline looks better than the detail. A day after Westpac's CEO warned that unemployment is heading towards 5.5%, the data neither confirms nor refutes that path.",
+          "why": "Westpac's bad-debt warning depends on unemployment, and the quality of jobs (full-time versus part-time) matters for whether households can keep paying mortgages.",
+          "more": [
+            {
+              "h": "What the ABS numbers show",
+              "p": "Yesterday (Thursday 17 December, 11:30am Sydney) the ABS released November labour force data. According to coverage by ABC, Reuters and investingLive, the unemployment rate fell to 4.8% from 4.9% in October, which economists had been expecting to hold at 4.9%. Employment rose by 17,900 against a forecast of about 25,000, and the participation rate held at 66.5%. Participation is the share of the working-age population that is either working or actively looking for work; when it is steady, a falling unemployment rate is not just people giving up the search.\n\nI saw no source calling 4.8% the lowest since a given date, so I make no such claim. Figures vary slightly: Reuters had full-time jobs down 41,800, investingLive said about 42,000, and one source had part-time jobs up about 60,000. All three are consistent with a net gain of 17,900."
+            },
+            {
+              "h": "Why the detail matters more than the headline",
+              "p": "A full-time job usually means more hours, more pay and more reliable income to service a mortgage. When full-time work falls 42,000 and part-time rises, the headline unemployment rate can improve while household income, in aggregate, does not. Indeed's Callam Pickering described it as another ugly jobs report, according to one summary. Reuters reported that the net gain partly reversed October's fall of about 43,900 (the ABS called it about 44,000 at the time).\n\nThe measure to watch next to the rate is total hours worked, which captures the full-time/part-time mix. I did not see the November hours figure in the coverage I could reach, so I do not quote it."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "On Wednesday Westpac's CEO told the AGM that rising stress, higher unemployment and lower property price forecasts would push up credit impairment charges, and the bank pointed to unemployment heading towards 5.5% (Reuters, as reported in yesterday's brief). A fall to 4.8% does not remove that warning: it is a forecast about where unemployment goes over the next year, not a statement about one month. Bank economists also know a single monthly survey is noisy.\n\nWhat the data does change is the odds on the RBA. Reuters said it marginally lessened the case for early interest rate cuts, and another summary had traders pricing about a 64% chance of a quarter-point cut by May (single-source figure). Fewer cuts means borrowers with variable loans stay under pressure for longer, which is the mechanism behind the bank's own warning."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Economists differ on timing. A roundup before the RBA's 8 December meeting had ANZ expecting the first cut in June 2027, Westpac's economists August 2027 and Standard Chartered not before the third quarter of 2027. The next big test cited by investingLive is the December quarter CPI on 27 January, with February still described as live for the RBA.\n\nA question for your own reading: if unemployment falls but full-time jobs shrink, would you expect arrears to fall, rise or stay flat, and what data would tell you?"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News: Unemployment rate declines slightly to 4.8pc in November as part-time jobs increase (17 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"
+            },
+            {
+              "title": "investingLive: Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
+              "url": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/"
+            },
+            {
+              "title": "Reuters via Investing.com: Australia unemployment dips in November, market still seeks rate cuts",
+              "url": "https://au.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-4839573"
+            },
+            {
+              "title": "PIQ Markets: Australia unemployment falls to 4.8% in November as jobs rise 17,900",
+              "url": "https://piqmarkets.com/story/australia-unemployment-falls-to-4-8-in-november-as-jobs-rise-17-900"
+            }
+          ],
+          "when": "Released Thu 17 Dec, 11:30am Sydney",
+          "mention": "Ask: with full-time jobs down 42,000, is hours worked or the unemployment rate the better guide to mortgage arrears?"
+        },
+        {
+          "h": "Fitch affirms Westpac at AA- with a stable outlook, but expects its weaker loans to rise in FY27 (single-source report)",
+          "d": "A report on Westpac stock says Fitch affirmed the bank's long-term rating at AA- with a stable outlook on 17 December. The same report says Fitch expects Westpac's stage 3 (problem) loan ratio to weaken in the 2027 financial year, but its CET1 capital ratio to stay above 12%. I saw this from one aggregator only, not Fitch's own release.",
+          "why": "A stable credit rating means lenders keep funding Westpac at similar cost even as bad debts are expected to rise, which is why credit ratings matter to a bank's profit.",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "According to an ad-hoc-news summary dated 17 December, Fitch Ratings affirmed Westpac's long-term issuer rating at AA- with a stable outlook. The report says Fitch expects the stage 3 loan ratio to weaken in FY27 while the CET1 ratio stays above 12%. I could not find Fitch's own release, so treat the details as single-source and check Fitch or Westpac's ASX announcements before quoting them.\n\nThe timing sits alongside Wednesday's AGM warning that credit impairment charges will rise this financial year. A rating agency affirming the rating while expecting weaker asset quality is consistent with the bank's own message: more bad debts, but from a strong capital base."
+            },
+            {
+              "h": "Background: what a rating is and why a bank cares",
+              "p": "A credit rating is an agency's opinion of how likely a borrower is to repay. AA- is in the high-quality range. Banks do not hold much of their funding as equity; they borrow from depositors and from wholesale markets, including by issuing bonds, often to overseas investors. A higher rating usually lets a bank borrow more cheaply and from a wider group of investors. A downgrade would raise funding costs, and since funding costs feed into loan pricing and margins, rating decisions matter well beyond a headline.\n\nStage 3 loans are those the bank classifies as credit-impaired, meaning there is objective evidence they may not be repaid in full. Rating agencies watch this ratio because it shows how much of the loan book is already in trouble. CET1 (common equity tier 1) is the highest-quality capital, the buffer that absorbs losses first; yesterday's brief used Westpac's AGM to explain provisions against that buffer."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "Analyst opinion on Westpac is split on valuation rather than on safety. One broker described the shares as trading at a demanding valuation given limited growth prospects, and Morgan Stanley was reported to be underweight with a $30.50 target (single report). Market Index reported that Westpac closed Wednesday down about 5.3% at $32.86 after touching $32.72, while other outlets cited smaller falls at different times of day, so reports vary on the exact move.\n\nWatch for the bank's next formal disclosure of impairment charges and arrears, which investors will compare against the AGM message, and whether any other agency comments on the sector. I did not see a verified date for either, so I give none."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Ad-hoc-news: Westpac stock, Fitch affirms AA- rating, stable outlook",
+              "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/westpac-stock-fitch-affirms-aa-rating-stable-outlook/70682822"
+            },
+            {
+              "title": "IBTimes Australia: Westpac shares plunge 5% after CEO warns mortgage stress will push bad debts higher",
+              "url": "https://www.ibtimes.com.au/westpac-shares-fall-bad-debt-warning-1880761"
+            },
+            {
+              "title": "Motley Fool Australia: Westpac shares fall 5% to fresh 52-week low (16 Dec)",
+              "url": "https://fool.com.au/2026/12/16/westpac-shares-fall-5-to-fresh-52-week-low-today-is-it-time-to-buy-in-the-dip"
+            }
+          ],
+          "when": "Rating note 17 Dec (single source)"
+        },
+        {
+          "h": "Background (single low-quality source): a report says Westpac has about 12,000 offshore contractors and may shift some tech work back with AI agents; no timetable or target given",
+          "d": "A website called Asia Daily reports that Westpac has about 12,000 offshore and 5,000 Australian contractors, and that AI agents could bring some technology work back onshore. It says no timetable or cut target has been given. I could not find this in a major outlet, so treat it as unconfirmed.",
+          "why": "It shows why AI is a cost and jobs question for banks, relevant to a graduate entering a technology-heavy business.",
+          "more": [
+            {
+              "h": "What the report says and does not say",
+              "p": "The Asia Daily article (single source, which I could not match to Westpac's own statements or a major newspaper) says Westpac uses about 12,000 contractors offshore and about 5,000 in Australia, and that AI agents could let some of that work move back to Australia. It says there is no timetable or reduction target. Without a second source I cannot say who gave those numbers, what 'contractor' covers, or whether the framing is Westpac's.\n\nWhat I can verify from other reporting this year: Westpac gave staff and contractors a Microsoft-based AI assistant in February 2026, runs five AI agents on Amazon Bedrock in lending processes (itnews quotes an executive saying they saved more than 150,000 hours), and in August announced a partnership with the AI lab Amp to set up Amp Labs in Australia with dedicated AI engineers."
+            },
+            {
+              "h": "Background: why banks look at contractors and AI",
+              "p": "A bank's costs are mostly people and technology. Contractors give flexibility: a project can scale up and down without permanent headcount. Offshore teams are usually cheaper per hour. AI coding and process agents change the sums, because if a task that took a team of offshore developers can be done by a smaller onshore team with agents, the cost advantage of offshoring shrinks, and the bank gains control and may reduce cyber and data-handling risk.\n\nThe trade-off is that new tools make mistakes and need oversight. Regulators such as APRA expect banks to manage the risk of relying on service providers and automated systems. That is why the same article that suggests savings also matters to the technology uplift Westpac's AGM questioners keep raising."
+            },
+            {
+              "h": "What it means for a graduate and what to watch",
+              "p": "For someone joining in 2027, the practical point is that tools like these will be in your workflow from day one, and your value will come from judgement and checking the output, not typing. Bank graduates in wealth and business banking will meet AI in file review, document drafting and customer-notes summaries.\n\nWhat to watch: whether Westpac or a major outlet confirms the numbers, and whether the bank gives any target. Until then, this is a story to hold lightly. If you want to ask about it in a team conversation, ask which tasks agents handle well today and who checks the results."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Asia Daily: Westpac plans AI shift that could reduce work for 12,000 offshore contractors",
+              "url": "https://asiadaily.org/news/23150/"
+            },
+            {
+              "title": "iTnews: Westpac plugs five AWS AI agents into core lending processes",
+              "url": "https://www.itnews.com.au/news/westpac-plugs-five-aws-ai-agents-into-core-lending-processes-627914"
+            },
+            {
+              "title": "Westpac media release, 5 February 2026 (AI assistant for staff)",
+              "url": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/5-february/"
+            }
+          ],
+          "when": "Background, unconfirmed"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-westpac-c1",
+          "q": "Unemployment fell to 4.8% in November, but full-time jobs fell by about 42,000 while part-time jobs rose. Which is the most likely implication for households with variable-rate mortgages?",
+          "options": [
+            "Aggregate household income may not improve, because full-time jobs usually carry more hours and pay, so arrears risk can persist",
+            "The fall in the unemployment rate means income pressure has eased, so mortgage arrears should now fall",
+            "Part-time jobs are paid more per hour, so household budgets will improve",
+            "The RBA must now cut rates immediately, which lifts disposable income straight away"
+          ],
+          "answer": 0,
+          "explain": "Fewer full-time jobs and more part-time ones can leave total hours and pay flat or lower even as the unemployment rate falls, so repayment strain may continue. The first option is tempting but treats the rate as the whole story."
+        },
+        {
+          "id": "2026-12-18-westpac-c2",
+          "q": "Westpac's CEO warned that bad debt charges will rise as unemployment heads towards 5.5%. Which mechanism best explains why rising unemployment raises a bank's charges?",
+          "options": [
+            "Unemployed borrowers lower the RBA cash rate, which cuts the bank's lending income",
+            "More borrowers lose income and miss repayments, so the bank expects more loan losses and sets aside more money up front",
+            "Bank staff become less productive when unemployment rises, which raises costs",
+            "Depositors withdraw savings because unemployment rises, forcing asset sales"
+          ],
+          "answer": 1,
+          "explain": "Job losses reduce repayment capacity, which raises expected defaults. Under accounting rules the bank books a credit impairment charge when it expects losses, before the loans actually fail. The RBA does not set rates because individual borrowers are unemployed."
+        },
+        {
+          "id": "2026-12-18-westpac-c3",
+          "q": "Fitch affirmed Westpac at AA- while expecting its problem-loan ratio to weaken. What would most weaken the link between rising bad loans and a rating downgrade?",
+          "options": [
+            "A fall in the share price on the day of the AGM",
+            "A lower dividend per share than last year",
+            "A CET1 capital ratio that stays comfortably above 12%, so losses are absorbed without threatening solvency",
+            "A bigger number of staff attending the AGM"
+          ],
+          "answer": 2,
+          "explain": "Rating agencies care most about whether losses can be absorbed by capital and earnings. Strong capital breaks the chain from more bad loans to a weaker credit view. A share price fall is a market reaction, not a measure of the bank's ability to repay creditors."
+        }
+      ],
+      "minutes": 9
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "items": [
+        {
+          "h": "The big four on jobs day: bank shares fall between 0.3% and 1.9% as the ASX 200 ends almost flat at 8,724.4 and the jobs data clouds the rate-cut outlook",
+          "d": "Reuters wire coverage says the ASX 200 gave up early gains to close 2.6 points higher at 8,724.40, down about 1.7% for the week. Financials fell 0.8%, with the big four down between 1.9% and 0.3% (sizes vary by bank in that report). The theme was that a still-resilient jobs figure dampens hopes of early rate cuts, while Westpac's warning keeps investors alert to household stress.",
+          "why": "Banks react to both sides of the labour data: lower unemployment helps bad debts but fewer cuts keeps borrowers under pressure.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "On Thursday the ASX 200 rose early after Wednesday's 1.32% fall, then lost those gains once the labour force data landed at 11:30am. Business Recorder, carrying a Reuters report, says the index closed 2.6 points higher at 8,724.40, which matches Wednesday's close of 8,721.8 reported in yesterday's brief. An Investing.com item put the gain at 0.03%, which is the same move. The index was down about 1.7% on the week, with one session to go.\n\nFinancials fell 0.8%, with the big four losing between 1.9% and 0.3%. The report does not say which bank fell 1.9%, and I did not find a clean per-bank table for Thursday, so I do not name sizes by bank."
+            },
+            {
+              "h": "Why the same data hurts and helps banks",
+              "p": "A fall in unemployment is good for banks because fewer borrowers lose their incomes, so fewer loans go bad. But banks also trade on interest rate expectations. With the RBA cash rate at 4.85% after five hikes in 2026, markets had been leaning towards a cut at some point in 2027. A jobs report that is not weak enough reduces the chance of an early cut. For banks, a longer period of high rates keeps borrowers' repayments high, which slows loan growth and raises the risk of arrears.\n\nIt is also a mix: Westpac's CEO warned on Wednesday that stress is rising, and the sector had just been sold off. After a big fall, investors tend to look for evidence either way; mixed evidence tends to produce a flat or slightly negative day."
+            },
+            {
+              "h": "Different views",
+              "p": "One analyst view in the coverage was that the data keeps the RBA in a data-dependent holding pattern. Another reading is that a drop in full-time employment is a warning sign and weakens the 'jobs are fine' argument. Economists who expect cuts later in 2027 (ANZ in June, Westpac in August, per a pre-meeting roundup) are saying the same thing at different speeds.\n\nI did not find Thursday's Australian dollar or 10-year yield move in the reports I could reach, so I have left those out of the market summary."
+            },
+            {
+              "h": "What to watch",
+              "p": "The next datapoints are the RBA's minutes for the December meeting (I saw one source naming 22 December; treat the date as unconfirmed) and the December quarter CPI on 27 January, which investingLive calls the decisive test for February. Bank shares will move on any sign of arrears rising or falling; the major banks' next formal updates are their trading updates and half-year results, dates I have not verified."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Business Recorder (Reuters wire): Australian shares surrender early gains as jobs data clouds rate-cut outlook",
+              "url": "https://www.brecorder.com/news/40454076/australian-shares-surrender-early-gains-as-jobs-data-clouds-rate-cut-outlook"
+            },
+            {
+              "title": "ABC News: Unemployment rate declines slightly to 4.8pc in November as part-time jobs increase (17 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"
+            },
+            {
+              "title": "Reuters via Investing.com: Australia unemployment dips in November, market still seeks rate cuts",
+              "url": "https://au.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-4839573"
+            }
+          ],
+          "when": "Thu 17 Dec close",
+          "mention": "Ask: why can good jobs news mean a flat or down day for bank shares?"
+        },
+        {
+          "h": "Background: negative gearing is being restricted to new builds from July 2027, and the big banks have already changed how they assess investor loans (coverage from May-September 2026)",
+          "d": "After the May 2026 Budget, lenders told brokers they will treat negative gearing as largely limited to new-build properties when assessing investor loans. Reports say Westpac, NAB, ANZ, CBA and Macquarie have adjusted serviceability calculators, and early estimates put the hit to investor borrowing capacity at 8% to 15%. The start date reported is 1 July 2027, and contracts signed on or before 12 May 2026 generally keep the old treatment. This is background, not today's news.",
+          "why": "It shows how a tax change reaches banks through the way they judge whether a borrower can afford a loan, which is a core graduate skill.",
+          "more": [
+            {
+              "h": "Background: what negative gearing is",
+              "p": "Negative gearing is when the costs of owning an investment property, mostly loan interest, are higher than the rent it earns. The loss can normally be deducted from other income such as salary, lowering tax. Supporters say it encourages investment in rental housing; critics say it favours existing property and higher earners. The reports I saw describe a 2026 Budget decision to restrict it to new-build investment property, with changes not due to start until 1 July 2027, and the bill had not become law at the time of those reports.\n\nBecause the law is not yet in force, the story is about expectations: banks are adjusting now because they lend over decades and must judge what a borrower can afford once the new rules apply."
+            },
+            {
+              "h": "The numbers and what a bank actually changes",
+              "p": "Lenders assess serviceability: whether a borrower's income, after expenses and tax, can cover the repayments even if rates rise. Negative gearing used to be counted as an 'add-back', because the tax refund improves cash flow. Macquarie was reported first to strip most add-backs from its calculators. CBA counts the benefit only where a property qualifies under the new rules, NAB is recalibrating its calculators so negative gearing largely applies to new builds, and ANZ told brokers to document a contingency plan where removal creates a shortfall. Westpac said it had effectively accepted the restriction to new builds and that the change could create a serviceability shortfall.\n\nOne broker's early estimate was that borrowing capacity could fall 8% to 12%; another put it at about 15% for investors with one or two properties. These are estimates, not official figures."
+            },
+            {
+              "h": "Why it matters for banks, and different views",
+              "p": "Investor lending is profitable for banks, so lower borrowing capacity means slower growth in that segment and more competition for owner-occupiers and new-build loans. Brokers disagree on how fast banks should rewrite their rules. InvestorKit argued that investors are 'not the enemy' as lending slumps. The counterpoint from the banks' risk teams is that you cannot wait for the law to pass if borrowers' ability to repay is about to change.\n\nFor your own reading, notice the pattern: a policy decision, then a risk-model change, then a customer outcome. Bank graduates are often asked to explain this chain."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether the legislation passes and the final start date and grandfathering rules, which I could not verify beyond the reports above, and whether lenders loosen or tighten further. Mortgage broker coverage (The Adviser, Broker News, MPA) is where changes show up first."
+            }
+          ],
+          "sources": [
+            {
+              "title": "MPA: Major lenders move on negative gearing as Budget bill heads to parliament",
+              "url": "https://www.mpamag.com/au/specialty/education/major-lenders-move-on-negative-gearing-as-budget-bill-heads-to-parliament/576524"
+            },
+            {
+              "title": "Broker News: NAB tightens lending ahead of tax shake-up",
+              "url": "https://www.brokernews.com.au/news/breaking-news/nab-tightens-lending-ahead-of-tax-shakeup-289407.aspx"
+            },
+            {
+              "title": "Capital Brief: Westpac shifts gears",
+              "url": "https://www.capitalbrief.com/newsletter/westpac-shifts-gears-115a7a91-1658-4b75-8fd3-3e785bf80313/"
+            },
+            {
+              "title": "The Adviser: More lenders announce investor servicing reset",
+              "url": "https://www.theadviser.com.au/lender/48477-more-lenders-announce-investor-servicing-reset"
+            }
+          ],
+          "when": "Background, May-Sep 2026 coverage"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-banks-c1",
+          "q": "The ASX 200 rose early on Thursday, then ended almost flat after unemployment fell to 4.8%, and the big four lost ground. Which mechanism best explains why 'better' jobs news did not lift bank shares?",
+          "options": [
+            "Lower unemployment directly reduces bank profits",
+            "Resilient jobs reduce the chance of early RBA rate cuts, so borrowers stay under high repayments for longer, which keeps arrears risk alive",
+            "The jobs report raised the RBA cash rate immediately",
+            "Banks make money only when unemployment rises"
+          ],
+          "answer": 1,
+          "explain": "A strong labour market delays expected cuts. Longer high rates keep mortgage stress and credit-cost risk in the picture. Option one is wrong in direction: lower unemployment usually helps bank credit quality."
+        },
+        {
+          "id": "2026-12-18-banks-c2",
+          "q": "Lenders have started stripping negative gearing add-backs from investor serviceability calculators even though the law is not yet in force. Why would banks move early?",
+          "options": [
+            "Banks are legally required to follow draft rules from the day they are announced",
+            "Because investor loans are always riskier than owner-occupier loans",
+            "Because removing add-backs raises the RBA cash rate",
+            "Loans last for decades, so banks must judge whether borrowers can afford repayments under the tax treatment they expect to apply later"
+          ],
+          "answer": 3,
+          "explain": "Serviceability is a forward-looking test of repayment ability over the life of the loan. If the tax benefit is expected to disappear, counting it is a risk. The tempting first option confuses expectation with legal obligation."
+        },
+        {
+          "id": "2026-12-18-banks-c3",
+          "q": "If investor borrowing capacity falls 8% to 15% as estimated, what would you most expect for the big banks' lending?",
+          "options": [
+            "Slower growth in investor loans and stronger competition for owner-occupier and new-build lending",
+            "Investor loan growth speeds up because borrowers are screened more tightly",
+            "Bank funding costs fall because borrowers have less debt",
+            "Mortgage arrears fall to zero"
+          ],
+          "answer": 0,
+          "explain": "Lower capacity means smaller loans or fewer approvals for investors, so banks chase other segments. Tighter screening may reduce future arrears risk, but it does not speed growth or erase arrears."
+        }
+      ],
+      "minutes": 6
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "items": [
+        {
+          "h": "Hang Seng slips 0.38% to 21,872.67 on Thursday on the lowest turnover since 7 October, while AI-model stock Z.AI jumps about 8%",
+          "d": "The Hang Seng Index closed down 84.14 points at 21,872.67 after an intraday low of 21,757.25, with 61 constituents falling and 32 rising. Turnover was about HK$150.4 billion, the lowest since 7 October, and southbound mainland funds were net buyers of about HK$2.2 billion. AI-model names bucked the trend: Z.AI rose about 7.7% to 7.9% and MiniMax about 5.5%.",
+          "why": "Thin trading and falling prices together say investors are cautious, not panicking, and the AI-names rebound shows money is picking themes rather than the whole market.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Several outlets (Longbridge, Futu, The Standard and ad-hoc-news) agree the Hang Seng closed at about 21,872.67, down 84.14 points or 0.38% from Wednesday's 21,956.81. It opened 0.52% lower, touched an intraday low of 21,757.25 and recovered part of the loss. Trading Economics shows a slightly different figure of 21,869, so providers vary by a few points. The Hang Seng Tech Index finished at about 3,553.97, with The Standard describing it as flat and Futu as down 0.08%; the China Enterprises Index fell about 0.20%.\n\nBreadth was poor: 32 constituents rose and 61 fell. Wednesday's close was described by AP, as cited in one outlet, as the lowest in more than a year."
+            },
+            {
+              "h": "Why turnover matters",
+              "p": "Turnover is the total value traded. Falling prices on high turnover suggest forced or panicked selling; falling prices on the lowest turnover in more than two months suggest many investors are simply waiting. Sellers are not rushing, but buyers are not stepping in either. That is a market lacking a catalyst, which is why analysts quoted by Futu pointed to GF Securities' view that Hong Kong still needs to wait for a bottom in organic earnings growth.\n\nSouthbound flows are mainland investors buying Hong Kong shares through Stock Connect. Net buying of about HK$2.2 billion shows mainland money continuing to buy dips, a support that foreign investors in Hong Kong often watch."
+            },
+            {
+              "h": "The AI-model exception",
+              "p": "Z.AI and MiniMax listed in Hong Kong recently and have been volatile; this week they fell on Tuesday (12% and 5% in yesterday's coverage) and rose on Thursday. Futu linked the Thursday gains to frequent updates to domestic Chinese models. Newly listed, narrative-driven stocks can swing sharply on small news, so one day's gain does not establish a trend.\n\nI did not find a Thursday HIBOR level or HKMA action, so there is no funding-market datapoint today."
+            },
+            {
+              "h": "What to watch",
+              "p": "Wall Street's large rally on Thursday (see Global) may give Friday's Hong Kong session a better start, but I have no Friday data, so this is a mechanism, not a forecast. Chinese policy moves, including the PBOC's next loan prime rate fixing (an investing calendar lists 21 December), are the other near-term catalyst."
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Standard (HK): Hang Seng Index drops on Thursday, Z.AI jumps 8 percent",
+              "url": "https://www.thestandard.com.hk/finance/article/351656/Hang-Seng-Index-drops-on-Thursday-ZAI-jumps-8-percent"
+            },
+            {
+              "title": "Longbridge: Hang Seng Index closes down 84 points at 21,872",
+              "url": "https://longbridge.com/en/news/309026975"
+            },
+            {
+              "title": "Futu: Hong Kong stock market close review, Hang Seng falls 0.38%",
+              "url": "https://news.futunn.com/en/post/1007640577/hong-kong-stock-market-close-review-hang-seng-index-falls"
+            },
+            {
+              "title": "Gate News: Hong Kong stock market closes down 0.38% on Dec 17",
+              "url": "https://www.gate.com/news/detail/hong-kong-stock-market-closes-down-038-on-dec-17-ai-stocks-lead-gains-26330347"
+            }
+          ],
+          "when": "Thu 17 Dec close",
+          "mention": "Ask: does low turnover on a down day signal fear or indifference?"
+        },
+        {
+          "h": "Background: southbound Stock Connect, and why mainland buying of Hong Kong shares matters when foreign investors are cautious",
+          "d": "Southbound flows mean mainland investors buy Hong Kong-listed shares through Stock Connect. On Thursday net southbound buying was about HK$2.2 billion on a day when 61 Hang Seng constituents fell and 32 rose. This explainer shows how that support works and where it can fail.",
+          "why": "For anyone considering a Hong Kong finance career, Stock Connect is one of the main channels linking mainland savings to Hong Kong markets.",
+          "more": [
+            {
+              "h": "How it works",
+              "p": "Stock Connect lets investors in mainland China trade eligible Hong Kong shares (southbound) and lets international investors trade eligible mainland shares (northbound), through local brokers and with limits on daily quotas. Southbound money is renminbi converted into Hong Kong dollars to buy shares. When the Hang Seng is falling, mainland buyers often step in, because many Hong Kong-listed Chinese companies trade at lower prices than their mainland-listed equivalents or are not available at home, such as some large technology companies.\n\nThe Thursday figure, about HK$2.2 billion net buying (Futu/The Standard), is moderate rather than large. I saw no comparison with recent days, so I cannot say if it was higher or lower than usual."
+            },
+            {
+              "h": "Why it helps and where it can fail",
+              "p": "Reliable buying supports prices and can limit falls, so a market with southbound inflows may fall less than one without. The risk is that it makes Hong Kong more sensitive to mainland sentiment and rules: if mainland regulators tighten limits, or mainland savers lose appetite after poor Chinese data (November data was weak, per the 16 December brief), the support weakens.\n\nA second risk is currency. Southbound investors hold Hong Kong dollars, which are pegged to the US dollar. If US rates rise, as the Fed raised on 9 December, Hong Kong rates generally follow because of the peg, and that affects valuations of property and rate-sensitive stocks."
+            },
+            {
+              "h": "What a graduate should take from it",
+              "p": "The point is that Hong Kong's market is not just 'Hong Kong': it is a meeting place of mainland savings, global funds and the US dollar. If you later apply for Hong Kong roles, interviewers expect you to know the connect schemes by name and to explain which way money flows. This is general background; I did not find an official Stock Connect statement today.\n\nWhat to watch: net southbound buying in coming sessions, and whether turnover recovers from the two-month low."
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Standard (HK): Hang Seng Index drops on Thursday, Z.AI jumps 8 percent",
+              "url": "https://www.thestandard.com.hk/finance/article/351656/Hang-Seng-Index-drops-on-Thursday-ZAI-jumps-8-percent"
+            },
+            {
+              "title": "Futu: Hong Kong stock market close review",
+              "url": "https://news.futunn.com/en/post/1007640577/hong-kong-stock-market-close-review-hang-seng-index-falls"
+            }
+          ],
+          "when": "Background"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-hk-c1",
+          "q": "The Hang Seng fell on Thursday with turnover at its lowest since 7 October. What does low turnover on a down day most plausibly signal?",
+          "options": [
+            "Panicked forced selling, because selling pressure is always heavy when prices fall",
+            "That the index must rise tomorrow, because low turnover guarantees a rebound",
+            "Many investors waiting on the sidelines for a catalyst, so neither sellers nor buyers are in a rush",
+            "That the HKMA has intervened in the market"
+          ],
+          "answer": 2,
+          "explain": "Heavy selling shows up as high turnover. Light trading with falling prices suggests hesitation rather than capitulation. It does not guarantee a rebound."
+        },
+        {
+          "id": "2026-12-18-hk-c2",
+          "q": "Southbound mainland investors were net buyers of Hong Kong shares on a down day. Which effect is most likely?",
+          "options": [
+            "It guarantees the Hang Seng cannot fall",
+            "It lowers Hong Kong's interest rates relative to US rates",
+            "It forces the HKMA to unpeg the currency",
+            "It supports prices and can limit falls, but makes Hong Kong more sensitive to mainland sentiment and rules"
+          ],
+          "answer": 3,
+          "explain": "Net buying adds demand, which cushions prices. But a market that relies on one group of buyers is exposed if that group retreats. Buying flows do not change the peg."
+        },
+        {
+          "id": "2026-12-18-hk-c3",
+          "q": "New AI-model stocks such as Z.AI and MiniMax swing 5% to 12% on small news. What would most weaken the case that Thursday's rally marks a durable trend?",
+          "options": [
+            "The stocks are newly listed with limited trading history, so prices respond sharply to headlines and sentiment",
+            "The stocks are heavily bought by mainland investors, who never sell",
+            "Both stocks rose on the same day, which proves a trend",
+            "Hang Seng turnover was low, so all AI stocks must rise"
+          ],
+          "answer": 0,
+          "explain": "Young, narrative-driven stocks react to headlines, so one-day moves say little about trend. Index direction on one day or the currency of trading does not weaken the trend argument in that way."
+        }
+      ],
+      "minutes": 5
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "items": [
+        {
+          "h": "Citibank raised its US base (prime) rate to 7.25% from 7.00% effective 10 December, the day after the Fed hiked: how a policy rate becomes a loan price",
+          "d": "A Business Wire release says Citibank, N.A. raised its base lending rate to 7.25% from 7.00%, effective Thursday 10 December 2026. One outlet reports the announcement came on 9 December, the same day the Fed raised its target range by 25 basis points to 4.00%-4.25%. Citi's previous change was on 17 September, from 6.75% to 7.00%.",
+          "why": "It is the cleanest example of the link from a central bank decision to what borrowers pay, which is the first mechanism bank graduates are tested on.",
+          "more": [
+            {
+              "h": "What was announced",
+              "p": "According to a Citigroup press release carried by Morningstar and FF News, Citibank raised its base lending rate to 7.25% from 7.00%, effective Thursday 10 December 2026. The prior change was on 17 September 2026, from 6.75% to 7.00%, per the same release series. Trend.az reports the Fed's 25 basis point rise on 9 December, to a 4.00%-4.25% target range; the Federal Reserve's own implementation note for 9 December gives the same range.\n\nThis is an older item (a week old) that I did not see in recent briefs and that connects directly to the Fed story. Citi is a US bank with a large Asia and Australian business, so its pricing decisions are also a read on how banks pass on central bank moves."
+            },
+            {
+              "h": "How the base rate works",
+              "p": "The base (or prime) rate is the rate a bank charges its most creditworthy customers and a benchmark for many consumer and business loans: credit cards, home equity lines and some floating-rate business loans. US banks usually move it right after a Fed decision, by the same amount. Here the Fed rose 0.25 percentage points and Citi's base rate rose 0.25 percentage points, a one-for-one pass-through.\n\nThe contrast with Australia is useful. In Australia, variable mortgage rates usually follow the RBA cash rate with a lag set by each bank, and the bank's own funding costs (deposits, wholesale funding) also matter. That is the point from earlier briefs about the cash rate versus funding costs."
+            },
+            {
+              "h": "What it means for Citi, and different views",
+              "p": "A higher base rate lifts interest income on floating loans, but it can raise defaults if borrowers cannot afford the increase and can slow loan demand. For Citi, the net effect depends on deposit costs as well. A rate hike is not automatically good for bank profit: net interest margin depends on the gap between what a bank earns and what it pays.\n\nSome analysts argue that a hiking cycle with a growth scare is bad for banks because credit risk rises faster than margins. I did not find a Citi-specific analyst comment for this week, so I attribute no view to a named analyst."
+            },
+            {
+              "h": "What to watch",
+              "p": "Whether the Fed's signalled path (reports say at least two more hikes in 2027) leads Citi to change the base rate again, and Citi's fourth-quarter results date, which I have not verified. For the Australian reader, Citi's moves are a preview of how US rates feed into global bank pricing."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Morningstar / Business Wire: Citi raises base rate (9 Dec)",
+              "url": "https://www.morningstar.com/news/business-wire/20261209343475/citi-raises-base-rate"
+            },
+            {
+              "title": "FF News: Citibank increases base lending rate to 7.25% effective December 10",
+              "url": "https://ffnews.com/news/citi-raises-base-rate-81df25ae"
+            },
+            {
+              "title": "Trend.az: Citi raises base lending rate to 7.25% from 7%",
+              "url": "https://www.trend.az/world/4256064.html"
+            },
+            {
+              "title": "Federal Reserve: Implementation note issued December 9, 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            }
+          ],
+          "when": "Citi release 9 Dec; effective 10 Dec"
+        },
+        {
+          "h": "Citi's CFO told a Goldman Sachs conference on 8 December that 2026 returns and credit costs are beating guidance but Q4 investment banking revenue should fall about 10%; shares hit a 36-week low (reports vary)",
+          "d": "Reports of the Goldman Sachs US Financial Services Conference say Citi's CFO expected fourth-quarter investment banking revenue to fall about 10%, while saying 2026 returns, efficiency and credit costs are better than guidance and that 2027 should show further gains as the Banamex separation and buybacks continue. A Trading Economics note says Citigroup shares fell to $109.92, the lowest since March, down 11.39% over four weeks.",
+          "why": "It shows how a bank can be beating its full-year targets and still see its shares fall when the next quarter's fee income weakens.",
+          "more": [
+            {
+              "h": "What was said",
+              "p": "Per RTTNews and a Journal Arta summary of the 8 December Goldman Sachs conference, Citi's CFO said fourth-quarter investment banking revenue should fall about 10% (the Reuters headline said the same). The same sources say 2026 returns, efficiency and credit costs are running better than guidance, and that the bank expects further improvement in 2027 as the Banamex separation and share buybacks continue. Citi's own conference transcript is on its website; I did not read it, so I rely on the summaries.\n\nTrading Economics says the shares fell to $109.92 (a 36-week low) and are down 11.39% over four weeks. I could not confirm the date of the low, so treat it as 'recently'."
+            },
+            {
+              "h": "Background: why investment banking revenue is lumpy",
+              "p": "Investment banking fees come from advising on mergers, underwriting share and bond sales and similar deals. They depend on deals actually completing, which depends on confidence, share prices and the cost of funding. A fall of about 10% from the prior year, if repeated across the industry, says deal-making is slowing. Compare that to a bank's loan interest income, which is more stable.\n\nA full-year view of 'beating guidance' and a quarterly view of 'fees down' can both be true. Investors often look at the direction of the next quarter more than the full year, which is why shares can fall on weak guidance even when the year was good."
+            },
+            {
+              "h": "The Asia and Australia link, and different views",
+              "p": "Citi describes a strategy of growing wealth in Asia (yesterday's brief covered Asia-Pacific wealth revenue up 12% to US$2.58 billion in nine months) and running corporate and institutional banking across Asia North and Australia. In June 2026 it appointed Jianxun Toh as head of corporate banking for Japan, Asia North and Australia (per a Citi appointment note). Fee income from Asia matters because it diversifies away from US deal-making.\n\nThe sceptical reading is that Citi is still restructuring, and shares fall when investors see slower fee income. I did not find a named analyst comment this week."
+            },
+            {
+              "h": "What to watch",
+              "p": "Citi's fourth-quarter results (I did not verify a date), and whether Banamex's separation proceeds on the timetable the CFO described. For Australian readers, the mechanism is general: a global bank's fee income and capital returns shape how much it can invest in local businesses."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Journal Arta: Citigroup Goldman Sachs conference CFO 2026 guidance (9 Dec)",
+              "url": "https://journalarta.com/en/2026/12/09/citigroup-goldman-sachs-conference-cfo-2026-guidance/"
+            },
+            {
+              "title": "RTTNews: Citigroup to meet FY26 view, unveils near-term and medium-term outlook",
+              "url": "https://www.rttnews.com/3721618/citigroup-to-meet-fy26-view-unveils-near-term-medium-term-outlook.aspx"
+            },
+            {
+              "title": "Trading Economics: Citigroup shares hit 36-week low",
+              "url": "https://tradingeconomics.com/c:us/news/608847"
+            }
+          ],
+          "when": "Conference 8 Dec; shares to a 36-week low (date unconfirmed)"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-citi-c1",
+          "q": "The Fed raised its target range by 0.25 percentage points on 9 December and Citibank raised its base rate by 0.25 points the next day. What is the best explanation for the link?",
+          "options": [
+            "The Fed directly sets Citibank's loan prices",
+            "Citibank's base rate rose because its deposits fell by 0.25%",
+            "Base rates are fixed once a year and have no link to central banks",
+            "The base rate is a benchmark that banks set off the central bank's policy rate, so floating loan prices move with it"
+          ],
+          "answer": 3,
+          "explain": "Banks anchor their lending benchmarks to the policy rate, so a hike passes through quickly. The Fed sets a target for interbank rates; each bank sets its own loan rates."
+        },
+        {
+          "id": "2026-12-18-citi-c2",
+          "q": "Citi's CFO said 2026 returns are beating guidance but fourth-quarter investment banking revenue should fall about 10%, and shares fell. Why could shares fall despite a good year?",
+          "options": [
+            "Investors price the next period's earnings, so weaker fee income ahead can outweigh past outperformance",
+            "Shares always fall when a bank beats guidance",
+            "Investment banking revenue is the same as loan interest income",
+            "A CFO speaking at a conference causes shares to fall"
+          ],
+          "answer": 0,
+          "explain": "Share prices reflect expected future profit. Past results are already in the price. The other options confuse revenue types or invent an automatic reaction."
+        },
+        {
+          "id": "2026-12-18-citi-c3",
+          "q": "A higher base rate lifts what Citi earns on floating-rate loans. What would most reduce the benefit to its profit?",
+          "options": [
+            "More customers opening accounts",
+            "Rising deposit costs and more borrowers failing to repay at the higher rates",
+            "A fall in the price of Citi shares",
+            "An increase in the number of branches"
+          ],
+          "answer": 1,
+          "explain": "Net interest margin is earnings on loans minus the cost of funding, and credit losses reduce profit. A higher rate helps only if funding costs and defaults rise by less."
+        }
+      ],
+      "minutes": 6
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "items": [
+        {
+          "h": "RBA on hold at 4.85% after five hikes: what the November jobs data does to the 'cut' debate, and why 27 January CPI is the next test",
+          "d": "The RBA held at 4.85% on 8 December after five hikes in 2026. With unemployment at 4.8% but full-time jobs falling, Reuters says early cuts look slightly less likely, while economists' first-cut forecasts range from June to the third quarter of 2027. The December quarter CPI on 27 January is described as the decisive test for February.",
+          "why": "The RBA's choice between inflation and jobs sets mortgage rates, bank profits and the A$, so it is the single most useful thing to understand before joining a bank.",
+          "more": [
+            {
+              "h": "What the RBA did and why",
+              "p": "Westpac's economics team reports the Monetary Policy Board voted unanimously on 8 December to keep the cash rate target at 4.85%, the last decision of 2026. Its note describes the Board as on a 'hold hold' as an inflation mindset downplays growth risks. Before the meeting ASX rate tracker data had put the chance of a hold at about 97%. The cash rate is the rate on overnight loans between banks, and it is the base for variable mortgage rates and business loans.\n\nThe RBA raised five times in 2026. A pause after a run of hikes lets the central bank see how earlier increases pass through to spending, because changes in the cash rate affect households and businesses with a lag."
+            },
+            {
+              "h": "What the jobs data changes",
+              "p": "Thursday's labour force report showed unemployment falling to 4.8% but a loss of about 42,000 full-time jobs (see Westpac). Reuters said the data marginally lessen the case for early cuts, and one source had traders pricing about a 64% chance of a quarter-point cut by May. ABC quoted BetaShares economist David Bassanese as saying the RBA's November rise looks like the 'straw that broke the camel's back', which points toward easing rather than more hikes. Reasonable readers can take opposite messages from the same data.\n\nThe central bank cares about two things: inflation, which wants rates higher for longer, and employment, which wants them lower. When the jobs data is mixed, the inflation numbers decide."
+            },
+            {
+              "h": "Different views and timing",
+              "p": "Forecasts vary: ANZ sees the first cut in June 2027, Westpac in August, Standard Chartered not before the third quarter. investingLive wrote that February stays live and that the December quarter CPI on 27 January is decisive. I did not find a confirmed date for the December meeting minutes; one source said 22 December, so treat that as unconfirmed.\n\nFor bank earnings the issue is not just the level of rates but the timing: a longer hold keeps pressure on borrowers (higher arrears) while helping net interest margins on some loans, a mixed result."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Westpac IQ: RBA decision 8 December 2026",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/rba-decision-8-december-2026"
+            },
+            {
+              "title": "investingLive: RBA set to pause at 4.85% after five hikes, but February stays live",
+              "url": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/"
+            },
+            {
+              "title": "The Adviser: December rate hold expected, but what comes next?",
+              "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
+            },
+            {
+              "title": "ABC News: Unemployment rate declines slightly to 4.8pc in November as part-time jobs increase (17 Dec)",
+              "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"
+            },
+            {
+              "title": "Reuters via Investing.com: Australia unemployment dips in November, market still seeks rate cuts",
+              "url": "https://au.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-4839573"
+            }
+          ],
+          "when": "Decision 8 Dec; jobs data 17 Dec"
+        },
+        {
+          "h": "ASIC review finds the ATO is a creditor in almost every small-business restructuring plan and about 83% of the unsecured claims, and it releases new guidance for directors in financial trouble",
+          "d": "ASIC's review of small business restructuring (media release 26-277MR) says restructuring can help struggling small businesses, and that the ATO was a creditor in almost all proposed plans, holding about 83% of estimated admissible unsecured claims. A weekly tax roundup says ASIC's December insolvency update adds new guidance for directors under financial pressure. I read these through summaries, not the full ASIC report.",
+          "why": "It shows that the tax office, not the banks, is often the largest unsecured creditor of a small business in trouble, which changes how a business banker thinks about risk.",
+          "more": [
+            {
+              "h": "What ASIC reported",
+              "p": "ASIC's media release 26-277MR says its review highlights how small business restructuring, a streamlined process introduced in 2021, can help businesses in financial difficulty. A search summary of the review says the ATO was a creditor in almost all proposed plans and accounted for about 83% of total estimated admissible unsecured claims. I could not access the full report this morning, so I rely on that summary.\n\nA weekly roundup from Nanak Accountants for the week to 16 December says ASIC's December Corporate Insolvency Update announces new guidance for directors under financial pressure; I did not see the guidance itself."
+            },
+            {
+              "h": "Background: how small business restructuring works",
+              "p": "Small business restructuring lets eligible companies with limited debts stay under their directors' control while a restructuring practitioner helps put a plan to creditors. Creditors vote and, if they accept, the company repays a share of its debts over time. It is faster and cheaper than formal administration. A 'secured' creditor such as a bank with a charge over assets is paid from those assets first; 'unsecured' creditors, such as the tax office, trade suppliers and employees' entitlements in some cases, share what is left, which is why unsecured claims matter so much to the plan's outcome.\n\nThe 83% figure says that in these plans the tax office holds most of the claims by value. A plan succeeds or fails largely on whether the ATO votes yes."
+            },
+            {
+              "h": "What it means for banks and what to watch",
+              "p": "For a business bank, a borrower who owes the tax office a large sum is a warning sign: unpaid tax can rank ahead of the bank in some situations, and it signals that cash flow is tight. Westpac's CEO warned on Wednesday that stress would also appear in business lending. The practical lesson is to ask any business borrower about their ATO payment plan.\n\nWhat to watch: the next ASIC insolvency statistics and any ATO policy change on debt collection. I did not verify publication dates for either."
+            }
+          ],
+          "sources": [
+            {
+              "title": "ASIC 26-277MR: Review highlights how small business restructuring can help businesses experiencing financial difficulty",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-277mr-asic-review-highlights-how-small-business-restructuring-can-help-businesses-experiencing-financial-difficulty"
+            },
+            {
+              "title": "Nanak Accountants: Tax and business news, week to 16 December 2026",
+              "url": "https://nanakaccountants.com.au/blog/tax-business-news-16-december-2026/"
+            }
+          ],
+          "when": "ASIC release, 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-regulation-c1",
+          "q": "The RBA held at 4.85% after five hikes in 2026. What best explains why a central bank pauses rather than keeps hiking?",
+          "options": [
+            "Rate changes affect spending with a lag, so the bank waits to see how earlier hikes pass through before doing more",
+            "Rates stop working after five changes",
+            "The cash rate is capped at the 4.85% level by law",
+            "A pause automatically lowers inflation by itself"
+          ],
+          "answer": 0,
+          "explain": "Monetary policy works with a delay through borrowing costs and spending. A pause lets the RBA judge the effect of earlier hikes. A pause itself does not reduce inflation."
+        },
+        {
+          "id": "2026-12-18-regulation-c2",
+          "q": "Unemployment fell to 4.8% but full-time jobs fell by about 42,000. Why can the same report support both 'rates are done' and 'cuts are not coming soon' views?",
+          "options": [
+            "The ABS publishes two different reports",
+            "The headline rate suggests the labour market is not weakening much, while the fall in full-time jobs hints at underlying weakness",
+            "The RBA only reads the participation rate",
+            "Part-time jobs are counted as unemployment"
+          ],
+          "answer": 1,
+          "explain": "Mixed signals give each side evidence; the inflation data on 27 January then decides. The other options are factual errors about the data."
+        },
+        {
+          "id": "2026-12-18-regulation-c3",
+          "q": "The ATO accounts for about 83% of unsecured claims in small business restructuring plans. If the ATO votes no, what is the most likely effect?",
+          "options": [
+            "The plan passes because trade suppliers outvote it, as each creditor gets one vote",
+            "The bank's secured loan is automatically cancelled",
+            "The business's tax debt is wiped under the plan",
+            "The plan probably fails because the ATO holds most of the claims by value, which can push the business toward liquidation"
+          ],
+          "answer": 3,
+          "explain": "Votes are weighted by value of claims, so the biggest creditor can decide the result. A failed plan leaves formal insolvency as the alternative. Nothing is cancelled or wiped by the vote."
+        }
+      ],
+      "minutes": 5
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "items": [
+        {
+          "h": "Self-managed super funds: reported ATO figures show large balances earned about 10.3% a year over five years while small funds earned far less (the small-fund figure is single-source)",
+          "d": "A Superguide roundup of ATO figures says SMSFs with balances over $500,000 returned an average of 10.3% a year over the five years to June 2025, while those with $200,000 or less returned about 1.0%. I could confirm the 10.3% figure on an ATO graphic, but not the 1.0% figure. The gap is a reminder of how fixed costs weigh on small balances.",
+          "why": "If you ever advise a client on setting up an SMSF, the balance size and costs are the first things to check, since small funds carry the same fixed costs as big ones.",
+          "more": [
+            {
+              "h": "What was reported",
+              "p": "Superguide's December 2026 news roundup says the ATO released SMSF statistics on 15 December showing the five-year average return for funds with $200,000 or less was 1.0% a year, against 10.3% for funds over $500,000. A separate search found an ATO graphic showing a 10.3% five-year average return on assets for SMSFs over $500,000, based on the 2020-21 to 2024-25 financial years, but no page showing the 1.0% figure. Treat the small-fund number as unconfirmed until you can check the ATO's own publication. I also did not verify the release date.\n\nThe returns are averages across funds and are measured differently from the published returns of large APRA-regulated funds, so comparing them one-for-one needs care."
+            },
+            {
+              "h": "Why size matters",
+              "p": "An SMSF has costs that do not scale with the balance: an annual audit, accounting and tax return fees, and an ASIC levy. These are the same for a $150,000 fund and a $1.5 million fund. If the costs are, say, a couple of thousand dollars a year, that is a large share of a small balance and a tiny one of a large balance, pulling down the return on small funds. This is general logic, not a figure from the report.\n\nSmall funds can also be more concentrated, with a large share in cash or one property, which changes risk and return. Large industry or retail funds spread fixed costs across millions of members."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "SMSF advocates argue that control and flexibility matter and that outcomes depend on the trustee's investments. Critics point to the cost and performance gap for smaller balances. Which side is right depends on your balance, time and skill.\n\nWhat to watch: the ATO's own publication to confirm the figures, and how APRA's super spending data (covered on 17 December) compares on costs. For a Westpac wealth graduate, the key skill is being able to explain, in plain English, why a client with a small balance should be cautious about an SMSF."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Superguide: Super news for December 2026",
+              "url": "https://www.superguide.com.au/super-booster/super-news-for-december-2026"
+            },
+            {
+              "title": "ATO: Latest annual statistics show growth in SMSF sector continues",
+              "url": "https://ato.gov.au/individuals-and-families/super-for-individuals-and-families/self-managed-super-funds-smsf/smsf-newsroom/latest-annual-statistics-show-growth-in-smsf-sector-continues"
+            }
+          ],
+          "when": "Reported 15 Dec (date unconfirmed)"
+        },
+        {
+          "h": "Intrafund advice: the Financial Services Minister is moving to allow collectively charged retirement advice inside super funds, and advisers' body FAAA calls retirement advice a 'red line'",
+          "d": "Superguide and IFA coverage says the government is moving to open the door to intrafund advice that is charged collectively across fund members, with advisers debating the limits. The FAAA reportedly calls retirement advice a red line. I saw this only through summaries, so details and dates are unconfirmed.",
+          "why": "It is a live fight over who gives financial advice and who pays for it, central to Westpac's wealth business.",
+          "more": [
+            {
+              "h": "What is being debated",
+              "p": "Intrafund advice is simple, limited advice a super fund gives to its own members and pays for from the fund, spreading the cost across all members rather than billing each person. The Superguide summary says the Financial Services Minister is moving to open the door to collectively charged intrafund advice, and that the Financial Advice Association Australia (FAAA) calls retirement advice a 'red line'. The IFA article on what changed in retirement in 2026 covers the wider debate. I could not read the full pieces, so treat details as summarised.\n\nThe collective charging question is who pays: if all members fund the advice, members who never use it subsidise those who do."
+            },
+            {
+              "h": "Why advisers object and funds want it",
+              "p": "Funds argue that most members never see an adviser because personal advice is costly, and that cheap, scaled advice at the point of retirement helps people choose between an account-based pension and other options. Advisers argue that retirement advice is complex and high-stakes, and that a collectively funded service from a fund with a product to sell can create conflicts of interest. A 'red line' means they would resist it going further than basic help.\n\nThe broader backdrop, covered on 17 December, is that APRA data shows funds spent $3.0 billion on advice in 2025-26, so who pays for it is a large question."
+            },
+            {
+              "h": "What it means for Westpac wealth and what to watch",
+              "p": "Westpac's wealth and advice business competes with funds for the same customers. If funds can offer more advice cheaply to members, it pressures the fee-for-service model, but it may also lift the number of people who seek advice and then need a personal adviser. I saw no Westpac comment.\n\nWhat to watch: the draft legislation or consultation, and any formal industry response. I did not find confirmed dates, so I give none."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Superguide: Super news for December 2026",
+              "url": "https://www.superguide.com.au/super-booster/super-news-for-december-2026"
+            },
+            {
+              "title": "IFA: What changed in retirement in 2026?",
+              "url": "https://www.ifa.com.au/what-changed-in-retirement-in-2026"
+            },
+            {
+              "title": "Lexology: Super Alert, 11 December 2026",
+              "url": "https://www.lexology.com/library/detail.aspx?g=4a3d1de0-7fc7-45fe-bfde-9e2a7cbccd3f"
+            }
+          ],
+          "when": "Reported this week"
+        },
+        {
+          "h": "Background: Division 296, the extra tax on super balances above $3 million, and why the ATO is taking comments on a draft ruling until 18 December",
+          "d": "A Superguide roundup says the ATO is preparing draft rulings on Division 296 tax for balances above $3 million, with comments on a draft taxation ruling closing 18 December 2026. It is a niche issue for most graduates but a recurring client question. I have not seen the ruling itself.",
+          "why": "Understanding who pays extra tax on large super balances helps you explain super to clients and to your own family.",
+          "more": [
+            {
+              "h": "What Division 296 is",
+              "p": "Division 296 is an additional tax on earnings attributable to super balances above a threshold, reported at $3 million. Only a small share of people have balances that large. The Superguide summary says the ATO is preparing draft rulings, and that comments on a draft taxation ruling close on 18 December 2026. A taxation ruling is the ATO's published view on how it will apply the law, and consultations let practitioners point out problems before the view is final.\n\nI did not see the draft ruling or any detail of how earnings are calculated, so I do not describe them."
+            },
+            {
+              "h": "Why the details matter",
+              "p": "The key design question for any tax like this is how to measure the earnings that belong to the part of the balance above the threshold. If the measure includes unrealised gains (increases in the value of assets that have not been sold), a person could owe tax on paper gains and need cash to pay it. That is a common criticism of such taxes, and is why practitioners want clear ATO guidance.\n\nI do not have a source saying how the final rules treat this, so view it as the question to look for."
+            },
+            {
+              "h": "What to watch",
+              "p": "The close of comments on 18 December, any final ruling, and fund and adviser commentary. For a wealth graduate, the habit to build is reading the ATO's guidance, not just press summaries."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Superguide: Super news for December 2026",
+              "url": "https://www.superguide.com.au/super-booster/super-news-for-december-2026"
+            },
+            {
+              "title": "Lexology: Super Alert, 11 December 2026",
+              "url": "https://www.lexology.com/library/detail.aspx?g=4a3d1de0-7fc7-45fe-bfde-9e2a7cbccd3f"
+            }
+          ],
+          "when": "Background; comments close 18 Dec"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-wealth-c1",
+          "q": "Reported figures suggest large SMSFs outperformed small ones over five years. Which mechanism most plausibly explains part of the gap?",
+          "options": [
+            "Small funds pay higher income tax rates in every case",
+            "Fixed costs such as audit and accounting fees are a bigger share of a small balance, reducing its net return",
+            "Large funds avoid all fees",
+            "Returns depend only on the trustee's age"
+          ],
+          "answer": 1,
+          "explain": "A fixed-dollar cost reduces a small balance's percentage return much more. The other options are false or unsupported."
+        },
+        {
+          "id": "2026-12-18-wealth-c2",
+          "q": "If intrafund advice is charged collectively across all members, who bears an effect most directly?",
+          "options": [
+            "Only members who use the advice pay",
+            "Advisers' fees fall to zero",
+            "Members who never use the advice help pay for those who do",
+            "The fund's investment returns rise automatically"
+          ],
+          "answer": 2,
+          "explain": "Collective charging spreads cost across everyone, so non-users subsidise users. Spreading the cost does not change investment performance."
+        },
+        {
+          "id": "2026-12-18-wealth-c3",
+          "q": "Why would a tax on super earnings above $3 million that counts unrealised gains cause difficulty?",
+          "options": [
+            "Unrealised gains are always lower than realised gains",
+            "It would cut the pension age",
+            "It applies to every member regardless of balance",
+            "A member could owe tax on gains not yet sold and need cash to pay it"
+          ],
+          "answer": 3,
+          "explain": "Paper gains create a tax bill without cash proceeds, creating a liquidity problem. The other options are not what the design question is about."
+        }
+      ],
+      "minutes": 6
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "items": [
+        {
+          "h": "The ATO as 'overdraft': a December 2026 update puts total tax debt at about $126 billion, with about $20.7 billion in insolvency-related debt, and what it means for small-business lending",
+          "d": "An accountant's analysis of the ATO's FY26 figures says total outstanding tax debt was about $126.28 billion, with $20.67 billion tied to insolvency. A separate Turks legal update says the ATO's debt book remains over $100 billion and describes some businesses as using it as a working-capital overdraft. These are secondary sources, not the ATO's own report.",
+          "why": "When businesses owe the tax office this much, a bank lending to them is competing with the ATO for the same cash flow.",
+          "more": [
+            {
+              "h": "The numbers, with caveats",
+              "p": "SV Partners' analysis of the ATO's FY26 debt figures puts total outstanding collectable and non-collectable debt at $126.28 billion, with insolvency debt of $20.67 billion. Turks Legal's September 2026 update says the ATO's total debt book remains over $100 billion. The two sources use different dates and definitions, so the figures are not directly comparable; I did not see the ATO's own report. Note that not all of the debt is collectable: some sits with companies in liquidation.\n\nThe ASIC small business restructuring review (see Regulation) found the ATO accounts for about 83% of unsecured claims in restructuring plans, which supports the idea that tax is the largest unpaid bill for struggling firms."
+            },
+            {
+              "h": "Background: why firms use the tax office as a lender",
+              "p": "A business that collects GST and withholds PAYG tax from wages holds that money for a short time before paying it over. When cash is tight, the temptation is to delay payment. Unlike a bank loan, the ATO has historically charged a general interest charge, which is not a flat default fee, and its enforcement has varied. Turks Legal describes this as using the ATO like a working-capital overdraft.\n\nFor a bank's business manager, the signs include late BAS lodgement, an ATO payment plan and director penalty notices. These are early warnings in credit assessments."
+            },
+            {
+              "h": "What it means for banks and what to watch",
+              "p": "If many small firms carry large tax debts, lenders get less comfort from the headline sales growth, because part of their cash flow is spoken for. Westpac's CEO flagged this week that stress is expected in business and institutional lending as well as mortgages. Non-bank lenders often step in with higher-priced finance.\n\nWhat to watch: the ATO's own annual report figures, any change in its debt-collection posture, and arrears in business loan portfolios reported by the banks. I do not have dates."
+            }
+          ],
+          "sources": [
+            {
+              "title": "SV Partners: What the ATO's FY26 debt figures tell us",
+              "url": "https://svpartners.com.au/ato-fy26-debt-figures/"
+            },
+            {
+              "title": "Turks Legal: Insolvency update, September 2026 (PDF)",
+              "url": "https://www.turkslegal.com.au/hubfs/Turks%20Insolvency%20Update%20(September%202026)-2.pdf"
+            }
+          ],
+          "when": "Reported Dec 2026"
+        },
+        {
+          "h": "Background: the first five questions a business banker asks when a small-business customer asks for a loan",
+          "d": "This is an explainer rather than today's news. It sets out how a business banker thinks about cash flow, security, tax debts, concentration and the owner, using this week's tax-debt and insolvency stories as examples.",
+          "why": "These are the questions you will be asked to think about on a Westpac business banking rotation.",
+          "more": [
+            {
+              "h": "Cash flow comes first",
+              "p": "A bank lends against the business's ability to repay from its operating cash flow, not from the value of its security. Bankers look at earnings before interest and tax compared with interest and loan repayments, usually called a coverage ratio, and test whether repayments are still covered if revenue falls or the interest rate rises by a few percentage points. With the RBA cash rate at 4.85% after five hikes this year, variable-rate business loans are far more expensive than they were in 2025.\n\nOther obligations come ahead of the bank's comfort: wages, rent and tax. That is why unpaid tax is a red flag."
+            },
+            {
+              "h": "Tax, customers and security",
+              "p": "A tax debt shows the business is already stretched. The ATO is a heavy unsecured creditor in small-business failures (about 83% of unsecured claims in restructuring plans, ASIC). Customer concentration is another: yesterday's brief on Woolworths' outage showed how suppliers depending on one big customer can be hurt when that customer's operations stop. Security means what the bank can claim if repayments stop; property helps, but cash flow is what repays the loan.\n\nThe owner matters: a small business is often the owner. Bankers ask about personal guarantees, other debts, and experience."
+            },
+            {
+              "h": "What to take from it",
+              "p": "The five ideas are cash flow, tax, concentration, security and the owner. Applied to this week: Westpac's CEO warned of rising stress in business lending, and the ATO debt figures show where small-business stress shows first. A graduate can build credibility by asking about the tax position early, and by explaining in plain terms why.\n\nThis is general teaching context, not a claim about any bank's internal credit policy, which I have not seen."
+            }
+          ],
+          "sources": [
+            {
+              "title": "ASIC 26-277MR: Small business restructuring review",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-277mr-asic-review-highlights-how-small-business-restructuring-can-help-businesses-experiencing-financial-difficulty"
+            },
+            {
+              "title": "SV Partners: What the ATO's FY26 debt figures tell us",
+              "url": "https://svpartners.com.au/ato-fy26-debt-figures/"
+            }
+          ],
+          "when": "Background"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-business-c1",
+          "q": "A small business is behind on its tax and on a payment plan with the ATO. Why would that worry a bank considering a loan?",
+          "options": [
+            "It shows the business is profitable",
+            "The ATO will guarantee the bank loan",
+            "It signals cash flow is tight, and tax obligations draw on the same cash that would repay the bank",
+            "Tax debts have no effect on cash flow"
+          ],
+          "answer": 2,
+          "explain": "Tax owed is a call on cash. If the firm cannot pay tax on time, it may struggle with loan repayments too. The ATO does not guarantee bank loans."
+        },
+        {
+          "id": "2026-12-18-business-c2",
+          "q": "The cash rate is 4.85% after five hikes. What is the most likely effect on a business with a large variable-rate loan?",
+          "options": [
+            "Its loan balance falls automatically",
+            "Its customers' spending rises",
+            "Its tax debt is reduced",
+            "Higher interest costs squeeze cash flow, weakening its coverage ratio"
+          ],
+          "answer": 3,
+          "explain": "Variable rates pass through to interest cost, reducing the cash left for repayments. The other options have no mechanism."
+        },
+        {
+          "id": "2026-12-18-business-c3",
+          "q": "What would most weaken the argument that a large ATO debt makes a business a poor lending risk?",
+          "options": [
+            "Evidence that the debt is on an agreed payment plan being met on time while sales and margins are growing",
+            "The business has told the bank it expects sales to recover eventually",
+            "The ATO has charged interest on the debt",
+            "The business has been trading for more than five years"
+          ],
+          "answer": 0,
+          "explain": "Debt on a plan that is being met, alongside growing cash flow, shows the obligation is manageable. Unrelated facts do not address repayment capacity."
+        }
+      ],
+      "minutes": 4
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "items": [
+        {
+          "h": "China's A-shares close mixed on Thursday: the Shanghai Composite falls 0.17% to 3,616.04 on lower turnover of about 1.35 trillion yuan, while the ChiNext rises 0.31%",
+          "d": "Sina Finance reports say the Shanghai Composite closed down 0.17% at 3,616.04, the Shenzhen Component up 0.07% at 10,813.23 and the ChiNext up 0.31% at 2,366.47. Turnover across the two exchanges was about 1.35 trillion yuan, about 50.3 billion less than the previous session. Consumer electronics, quantum technology and cybersecurity led gains, while coal, solar equipment and autos fell.",
+          "why": "Falling turnover with a mixed close suggests investors are cautious ahead of the Central Economic Work Conference follow-through and next week's PBOC fixing.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "According to Sina Finance's close report (via a search summary, so I did not open the full article), the Shanghai Composite fell 0.17% to 3,616.04 on turnover of 624.27 billion yuan for the index, with total two-market turnover about 1.35 trillion yuan, 50.3 billion less than the previous day. The Shenzhen Component rose 0.07% to 10,813.23 and the ChiNext rose 0.31% to 2,366.47. About 2,726 stocks rose (50 hit the daily limit) and 2,615 fell. The Shanghai index was higher during the session but turned negative late.\n\nThe Chinese headline in today's Chinese section comes from this reporting. One 163.com report showing a Shanghai gain of 1.19% is dated 2025 and is not Thursday's session."
+            },
+            {
+              "h": "What the market was doing",
+              "p": "Leaders were consumer electronics, quantum technology, cybersecurity and humanoid-robot themes, which are technology and policy-favoured sectors; laggards were coal, solar equipment and vehicle makers. That mix, with technology rising and heavy industry and cyclicals falling, matches Hong Kong's Thursday, where AI-model stocks rose while the index fell.\n\nTurnover shrinking by about 3.5% suggests no strong conviction in either direction. Falling turnover tends to follow a weak patch of data; yesterday's brief covered November retail sales up only 0.5% and property investment down 22.1% for January to November."
+            },
+            {
+              "h": "Why it matters to Australia",
+              "p": "China's market tone matters to Australia through commodities and the Australian dollar, which is often used as a proxy for Chinese sentiment. Coal stocks falling in China is a minor signal for coal demand; I did not see a Thursday iron ore price, so I do not quote one.\n\nWhat to watch: the PBOC's next loan prime rate fixing (an Investing.com calendar lists 21 December, and the last fixing left rates unchanged for an 18th month) and any follow-up to the Central Economic Work Conference."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Sina Finance: A-share hourly report, 17 December 2026, 23:00",
+              "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xes1.html"
+            },
+            {
+              "title": "Sina Finance: Shanghai index hourly report, 17 December 2026, 16:00",
+              "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xe0d.html"
+            },
+            {
+              "title": "The Standard (HK): Hang Seng Index drops on Thursday, Z.AI jumps 8 percent",
+              "url": "https://www.thestandard.com.hk/finance/article/351656/Hang-Seng-Index-drops-on-Thursday-ZAI-jumps-8-percent"
+            }
+          ],
+          "when": "Thu 17 Dec close, Shanghai"
+        },
+        {
+          "h": "Australia-China trade: two-way trade is reported at a record A$356.6 billion (the PM's office said A$326 billion), Chinese approvals jumped to A$14.1 billion, and a glass anti-dumping decision is due 23 December",
+          "d": "A UTS weekly brief quotes ABS data showing record two-way trade with China of A$356.6 billion, while a 20 November report citing the Prime Minister's Office gave A$326 billion for the last financial year, so reports vary and the measures may differ. Approved Chinese investment proposals rose more than fivefold to A$14.1 billion in 2025-26 (a commentary notes approvals are not completed investments). The 10th China-Australia High Level Dialogue was held in Sydney on 4 December.",
+          "why": "Trade with China is the main driver of the Australian dollar and of bank business customers in mining and agriculture, so the facts behind it matter.",
+          "more": [
+            {
+              "h": "The numbers and why they differ",
+              "p": "The UTS Australia-China Relations Institute brief, quoting its director James Laurenceson, says ABS data show two-way trade with China at a record A$356.6 billion. A November report citing the Prime Minister's Office said two-way goods and services trade reached A$326 billion in the last financial year. I cannot tell which period or measure each uses, so I treat both as reported figures and suggest checking the ABS release.\n\nOther reported details: iron ore shipments to China reached 821 million tonnes over the past year, up 4%, and barley is at about 79% of its pre-restriction volume. FIRB data shows approved Chinese investment proposals rose more than fivefold to A$14.1 billion in 2025-26, the highest in six years, though a commentary on Pearls and Irritations says the cause is unexplained and approvals are not completed deals."
+            },
+            {
+              "h": "Dialogue and remaining frictions",
+              "p": "The 10th China-Australia High Level Dialogue took place in Sydney on 4 December with about 40 delegates, discussing trade, bilateral ties and regional issues; a Factrail summary says security frictions were not settled. China also extended its unilateral visa waiver for Australia and 48 other countries to 31 December 2028, for stays up to 30 days, according to the UTS brief.\n\nOn trade remedies, the Trade Remedies Commission's final recommendation on a pending anti-dumping case on glass and window products is due to the minister by 23 December, according to the same brief. A report that Darwin Port tensions have eased rests on an unnamed source, so I leave it as unconfirmed."
+            },
+            {
+              "h": "What it means for banks and the A$",
+              "p": "Iron ore, coal, LNG and agriculture exports to China support Australia's income and the A$. If Chinese demand weakens, as November data suggested, the effect travels through commodity prices to the A$ and to the business customers of banks. I did not find a Thursday A$ or iron ore price, so I give none.\n\nWhat to watch: the ABS trade release, the 23 December anti-dumping recommendation and any Chinese policy support after the Central Economic Work Conference."
+            }
+          ],
+          "sources": [
+            {
+              "title": "UTS ACRI: Australia-China Weekly Brief, December 2026 issues",
+              "url": "https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues"
+            },
+            {
+              "title": "Pearls and Irritations: The $14 billion mystery in Australia's Chinese investment figures",
+              "url": "https://pearlsandirritations.com/post/2026/12/the-14-billion-mystery-in-australias-chinese-investment-figures/"
+            },
+            {
+              "title": "Wisevoter: China-Australia dialogue advances ties in Sydney (4 Dec)",
+              "url": "https://wisevoter.com/world/2026/12/04/china-australia-high-level-dialogue-sydney"
+            }
+          ],
+          "when": "Reports 20 Nov to 17 Dec"
+        },
+        {
+          "h": "Background: China's loan prime rate has been unchanged at 3.00% (one year) and 3.50% (five year) for 18 months, and why it matters to the Australian dollar",
+          "d": "The PBOC left its loan prime rates at 3.00% and 3.50% on 20 November, an 18th straight month unchanged, and an Investing.com calendar lists the next fixing on 21 December. This explainer covers what the loan prime rate is and why Australians watch it.",
+          "why": "The loan prime rate is China's headline lending benchmark, and unchanged rates have been a recurring non-event for the A$.",
+          "more": [
+            {
+              "h": "What it is",
+              "p": "The loan prime rate (LPR) is China's benchmark lending rate, published monthly by the PBOC based on quotes from major banks. The one-year rate sets most corporate loans and the five-year rate guides mortgages. FinScans reports that on 20 November the one-year rate stayed at 3.00% and the five-year at 3.50%, the 18th consecutive month with no change.\n\nThe Investing.com economic calendar lists the next release on 21 December with no forecast. I did not see a source predicting a change."
+            },
+            {
+              "h": "Why the A$ cares",
+              "p": "The Australian dollar often trades as a proxy for Chinese growth, because China is Australia's largest trading partner. Commentators said an unchanged LPR gave the A$ no new catalyst in November. A cut would signal more stimulus, supporting commodity demand and the A$; no cut keeps a flat signal. With the Central Economic Work Conference promising a more active fiscal stance and moderately loose money for 2027 (see the 17 December brief), traders are watching for action.\n\nOn the other side, the Fed raised rates on 9 December, so a Chinese cut would widen the gap between US and Chinese rates and put pressure on the yuan, a tension that makes the PBOC cautious."
+            },
+            {
+              "h": "What to watch",
+              "p": "The 21 December fixing and any signals from the PBOC about the policy stance. For a Westpac reader, the link is: weaker Chinese demand lowers iron ore prices, which lowers the A$, which affects Australian import prices and the business customers who export to China."
+            }
+          ],
+          "sources": [
+            {
+              "title": "FinScans: PBOC holds Loan Prime Rates steady at 3.00% and 3.50% in November",
+              "url": "https://finscans.com/news/2026/11/20/pboc-holds-loan-prime-rates-steady-at-300-and-350-in"
+            },
+            {
+              "title": "Investing.com: PBOC loan prime rate calendar",
+              "url": "https://www.investing.com/economic-calendar/pboc-loan-prime-rate-1967"
+            },
+            {
+              "title": "FXStreet: Australian dollar remains subdued due to steady China rates",
+              "url": "https://www.fxstreet.com/news/australian-dollar-remains-subdued-due-to-steady-china-rates-stable-us-dollar-202611200206"
+            }
+          ],
+          "when": "Background"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-china-c1",
+          "q": "China's A-share turnover fell about 50 billion yuan while the Shanghai Composite slipped. What is the most reasonable reading?",
+          "options": [
+            "A crash is under way because turnover fell",
+            "The PBOC cut rates",
+            "Foreign investors took over the market",
+            "Investors are cautious and lack conviction, with neither buyers nor sellers committing"
+          ],
+          "answer": 3,
+          "explain": "Shrinking turnover with small price moves suggests hesitation. A crash normally comes with high turnover, and nothing in the reports indicates a PBOC cut."
+        },
+        {
+          "id": "2026-12-18-china-c2",
+          "q": "Weak Chinese demand lowers iron ore prices. Through which chain would that most plausibly reach an Australian bank?",
+          "options": [
+            "Lower iron ore prices raise Westpac's deposit rate",
+            "Lower iron ore prices cut export income and the A$, hurting mining-related business customers' cash flow and credit quality",
+            "Lower iron ore prices reduce Australian wages directly",
+            "Lower iron ore prices raise the RBA cash rate"
+          ],
+          "answer": 1,
+          "explain": "Commodity income drives export revenue and currency; weaker cash flow among resource-linked customers raises credit risk. The other options skip steps or reverse them."
+        },
+        {
+          "id": "2026-12-18-china-c3",
+          "q": "A cut to the loan prime rate would most likely have which effect on the A$, all else equal?",
+          "options": [
+            "Weaken it, because a cut means China is buying fewer goods from Australia",
+            "No effect, because the LPR only affects Chinese consumers",
+            "Support it, because easier credit is read as supporting Chinese growth and commodity demand",
+            "Weaken it, because lower Chinese rates automatically raise Australian interest rates"
+          ],
+          "answer": 2,
+          "explain": "Traders treat the A$ as a China-growth proxy, so stimulus is generally supportive, though a wider US-China rate gap can pull the other way. A cut does not reduce Australian sales directly."
+        }
+      ],
+      "minutes": 7
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "items": [
+        {
+          "h": "Wall Street surges on Thursday: S&P 500 up about 3.2% to roughly 7,196, Nasdaq up about 4.1% and the Dow up more than 1,000 points as Nvidia jumps almost 12% (closing levels vary slightly by report)",
+          "d": "Reports of the Thursday 17 December close put the S&P 500 up 3.19% at 7,196.60, the Nasdaq Composite up 4.14% at 24,420.18 and the Dow up 1,057.37 points to 48,973.79, citing CNBC. Another report gave the S&P 500 at 7,195.20 (up 3.11%) and the Dow at 48,925.80. Chip stocks led: Nvidia rose about 11.75%, Arm 12.77% and AMD 11.60%, and all 11 S&P 500 sectors rose.",
+          "why": "It is one of the biggest one-day moves of the year, and it follows a week of falls, so it shows how fast sentiment can flip on AI.",
+          "more": [
+            {
+              "h": "The numbers and where they vary",
+              "p": "Invezz, MLQ and a summary of CNBC data report that on Thursday the S&P 500 gained 3.19% to 7,196.60, the Nasdaq Composite 4.14% to 24,420.18 and the Dow 1,057.37 points (2.21%) to 48,973.79. A second source has the S&P 500 at 7,195.20 (3.11%) and the Dow at 48,925.80 (2.04%). The difference is small and may reflect early versus final data. Nvidia closed up about 11.75%, adding about $350 billion in market value according to Benzinga as relayed by a search summary, and the VIX fell to a one-week low. AP, per one summary, called it the second-best day of the year, while another count had it third-best.\n\nThis follows Wednesday's rebound (S&P 500 +1.17% in yesterday's brief) and Monday and Tuesday's falls (Dow -1.01% on Monday), so the index recovered much of the week's losses."
+            },
+            {
+              "h": "What drove it, and what is not known",
+              "p": "Reports attribute the move to a rush back into AI and chip stocks, with all 11 sectors higher. I did not see a single confirmed trigger, and the coverage I saw mentions an AI-related funding report and Trump's expanded White House AI accord as context (Benzinga), neither of which I could verify. I therefore describe the cause as AI sentiment, not a specific event.\n\nA 3% daily move in the S&P 500 is unusual; it tells you the market was positioned defensively before and had to chase. A reversal can be just as sharp."
+            },
+            {
+              "h": "What it means for Australia and for you",
+              "p": "ASX futures and the A$ tend to follow Wall Street's risk mood on the next Australian session, but I have no Friday Australian data. A stronger tech sentiment can lift superannuation balances invested in global shares, and it may hit the A$ if the US dollar strengthens. These are general mechanisms.\n\nDifferent view: a one-day jump after a sell-off is not a trend, and with the Fed having raised rates on 9 December and signalling more in 2027, valuations remain sensitive to rate news. What to watch: Friday's Wall Street close and the next US inflation data."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Invezz: Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge (17 Dec)",
+              "url": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+            },
+            {
+              "title": "MLQ: Dow jumps 1,057 points as Nvidia gains 12% and S&P 500 adds 3.2%",
+              "url": "https://mlq.ai/news/dow-jumps-1057-points-as-nvidia-gains-12-and-s-p-500-adds-32/"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today, Thursday 17 December",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "title": "Newsquawk: US market wrap, stocks rally in tech-led rebound, weighing on bonds",
+              "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+            }
+          ],
+          "when": "Thu 17 Dec US close"
+        },
+        {
+          "h": "US weekly jobless claims fall to 181,000 against 195,000 expected, but analysts warn cyberattacks on state systems may have understated claims; the 10-year Treasury yield is near 4.95%",
+          "d": "Initial claims for unemployment benefits fell by 14,000 to 181,000 in the week to 12 December, below the 195,000 forecast, with continuing claims up 30,000 to about 1.68 million. Reuters noted steep drops in Texas and Pennsylvania followed reported cyberattacks on their systems, so the fall may be overstated. Several outlets put the 10-year Treasury yield near 4.94% to 4.95% on Thursday.",
+          "why": "A strong-looking jobs number matters to the Fed's path, but a data-quality caveat is a reason not to trust it blindly.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Bitcoin Magazine and Benzinga, relaying the Labor Department, report that initial claims fell 14,000 to 181,000 for the week ended 12 December against an expected 195,000, with the four-week average at about 187,000. Continuing claims rose by 30,000 to about 1.68 million. Newsquawk and a Reuters item noted the possibility that cyberattacks on some state systems caused incomplete reporting, particularly in Texas and Pennsylvania. Without those states' normal filings the national total may be too low.\n\nOn bonds, outlets reported the 10-year Treasury yield up about 5 basis points to roughly 4.94% to 4.95% on Thursday, with the 2-year near 4.75%; one analysis had it at 4.966%, so reports vary."
+            },
+            {
+              "h": "What the data tells the Fed",
+              "p": "Initial claims are a weekly gauge of how many people are newly losing jobs. Lower claims suggest layoffs are limited, which lets the Fed worry more about inflation. The Fed raised its target range by 25 basis points to 4.00%-4.25% on 9 December (Fed implementation note), and reports say it signalled at least two more rises in 2027. Strong labour data supports that path, while a distorted number reduces how much weight to place on it.\n\nContinuing claims, which count people still receiving benefits, rose, a sign that those who lose jobs take longer to find new ones. A single week is noisy."
+            },
+            {
+              "h": "Different views and what to watch",
+              "p": "One CME FedWatch-based claim of an 85% chance of a January hike appeared in only one source, so I do not rely on it. The market debate is between growth fears and inflation fears: higher yields can reflect either. Watch next week's claims data for whether the fall persists once state systems recover, and for any Fed speaker comment. I do not have a confirmed schedule."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Bitcoin Magazine: US jobless claims fall to 181,000",
+              "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000"
+            },
+            {
+              "title": "Benzinga: Nasdaq surges 2%, US initial jobless claims decline",
+              "url": "https://www.benzinga.com/markets/market-summary/26/12/64245328/nasdaq-surges-2-us-initial-jobless-claims-decline"
+            },
+            {
+              "title": "Federal Reserve: Implementation note issued December 9, 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            },
+            {
+              "title": "Khanlist: US Treasury yields rise as 10-year rate nears 4.95%",
+              "url": "https://khanlist.com/story/us-treasury-yields-rise-as-10-year-rate-nears-495-amid-oil-8eace252"
+            }
+          ],
+          "when": "Thu 17 Dec"
+        },
+        {
+          "h": "Background: how to read yields and oil falling after a Fed hike, 'growth fear' versus 'inflation fear', and why the same yield can mean different things",
+          "d": "One analysis argues that falling oil, metals and yields after a Fed hike suggest growth fears, not inflation fears, citing a four-day fall of 5% in the S&P 500 and 8% in oil as the 10-year yield dropped from 5.01% to 4.83%. Thursday's reports have yields rising again as stocks surged. This explainer sets out why the market can read the same move in two ways.",
+          "why": "Bond yields are the market's weather report. Knowing the two readings helps you understand why shares, the A$ and bank stocks react as they do.",
+          "more": [
+            {
+              "h": "Two readings of a yield",
+              "p": "A bond yield rises when investors expect higher interest rates or higher inflation, or demand a bigger premium for risk. It falls when they expect slower growth or lower rates. After a Fed hike, a falling yield suggests the market thinks the hike will hurt growth; a rising yield suggests it thinks inflation is still a problem. A Seeking Alpha analysis argued the former, citing falling oil and metals, which tend to fall when growth is expected to slow.\n\nThe figures in that piece (S&P 500 down 5%, oil down 8%, the yield from 5.01% to 4.83% over four trading days) are from one analyst and I could not verify them across sources."
+            },
+            {
+              "h": "How it connects to this week",
+              "p": "In the days after the Fed's 9 December hike, reports describe yields going up and down. By Thursday outlets had the 10-year near 4.95% while stocks surged on AI sentiment. That combination, higher yields with higher stocks, is consistent with a market that sees strong growth and is not scared of the rise. It can also be a one-day squeeze. The honest answer is that one day does not settle the question.\n\nFor Australia, higher US yields tend to strengthen the US dollar, which weighs on the A$, as the 16 December brief covered in the interest rate differential discussion."
+            },
+            {
+              "h": "What to watch",
+              "p": "Next US inflation data and Fed speakers, plus oil. If oil and metals keep falling while yields rise, the story becomes more about inflation fear; if they fall together, growth fear. I give no forecast."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Seeking Alpha: Falling oil, metals and yields after a Fed hike suggest growth fears, not inflation",
+              "url": "https://seekingalpha.com/article/4978510-falling-oil-metals-yields-fed-hike-suggest-growth-fears-not-inflation"
+            },
+            {
+              "title": "ROIC.ai: Treasury yield curve steepens slightly as rates hold steady post-Fed hike (16 Dec)",
+              "url": "https://www.roic.ai/news/treasury-yield-curve-steepens-slightly-as-rates-hold-steady-post-fed-hike-12-16-2026"
+            }
+          ],
+          "when": "Background"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-18-global-c1",
+          "q": "The S&P 500 jumped about 3% in one day, led by Nvidia, after falling earlier in the week. Which statement best describes what a move like this suggests?",
+          "options": [
+            "Sentiment can flip fast when investors are positioned defensively, but one day does not establish a trend",
+            "A 3% rise proves the sell-off was over",
+            "Rate hikes have no effect on shares, so the rebound was inevitable",
+            "Nvidia's rise forces the Fed to cut rates to protect the gain"
+          ],
+          "answer": 0,
+          "explain": "After a sell-off, defensive positioning means buyers chase, producing a sharp rebound that can reverse. One day proves nothing about direction."
+        },
+        {
+          "id": "2026-12-18-global-c2",
+          "q": "US weekly jobless claims fell to 181,000, but cyberattacks may have caused incomplete reporting. What is the best conclusion?",
+          "options": [
+            "The labour market has definitely strengthened",
+            "Treat the drop with caution, since part of it may be a data-collection effect rather than fewer layoffs",
+            "The Fed will cut rates next week",
+            "Claims no longer matter"
+          ],
+          "answer": 1,
+          "explain": "If some state systems under-reported, a lower number does not mean fewer job losses. The tempting first conclusion treats a distorted figure as reliable."
+        },
+        {
+          "id": "2026-12-18-global-c3",
+          "q": "After a Fed hike, the 10-year yield falls while oil and metals fall too. Which reading is most consistent with that pattern?",
+          "options": [
+            "Investors expect inflation to surge, which always pushes oil and yields down",
+            "The Fed has quietly cut rates, which lowers yields",
+            "Investors expect slower growth, which lowers rate and commodity demand expectations",
+            "Oil producers have stopped selling, which lowers oil prices"
+          ],
+          "answer": 2,
+          "explain": "Falling yields alongside falling cyclical commodities points to growth fears. Inflation fear would usually push yields up. The Fed did not cut."
+        }
+      ],
+      "minutes": 7
+    }
+  ],
+  "primer": [
+    {
+      "term": "Participation rate",
+      "text": "The share of people aged 15 and over who are either working or actively looking for work. Unemployment can fall because more people find jobs or because people stop looking, so the participation rate (66.5% in November) tells you which. A steady participation rate with a falling unemployment rate points to a genuine improvement."
+    },
+    {
+      "term": "Full-time versus part-time employment",
+      "text": "The ABS counts jobs, not hours, so one full-time job and one part-time job each add one to employment. When full-time jobs fall about 42,000 and part-time jobs rise, total employment can rise while total hours worked and household income do not. Economists watch hours worked alongside the headline."
+    },
+    {
+      "term": "Serviceability",
+      "text": "A bank's test of whether a borrower can afford repayments from their income, after living costs and tax, including a buffer if rates rise. Changes to tax treatment, such as negative gearing, change what a lender counts as the borrower's income and so how much they can borrow."
+    },
+    {
+      "term": "Credit rating (AA-) and stage 3 loans",
+      "text": "A credit rating is an agency's opinion on how likely a borrower is to repay; AA- is high quality. Stage 3 loans are those a bank classifies as credit-impaired. Agencies watch the stage 3 ratio and the bank's capital to judge whether losses can be absorbed without raising its funding cost."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-18-q1",
+      "type": "written",
+      "q": "Unemployment fell to 4.8% but full-time jobs fell about 42,000, and bank shares ended lower while the ASX 200 was flat. In 100 to 150 words, explain how this report could both reduce and increase worries about bank bad debts, what it does to the RBA's rate path, and one piece of data you would want next.",
+      "topic": "westpac"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "十二月十七日，上海股市"
+      },
+      {
+        "t": "收盘",
+        "py": "shōupán"
+      },
+      {
+        "t": "。沪指小跌，收在三千六百一十六"
+      },
+      {
+        "t": "点",
+        "py": "diǎn"
+      },
+      {
+        "t": "。两个市场的"
+      },
+      {
+        "t": "成交额",
+        "py": "chéngjiāo’é"
+      },
+      {
+        "t": "是一点三五"
+      },
+      {
+        "t": "万亿",
+        "py": "wànyì"
+      },
+      {
+        "t": "元，比前一天少。"
+      }
+    ],
+    "english": "On 17 December the Shanghai stock market closed. The Shanghai index fell slightly and finished at 3,616 points. The value traded in the two markets was about 1.35 trillion yuan, less than the day before.",
+    "original": {
+      "title": "新浪A股热点小时报：2026年12月17日23时 (新浪财经)",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xes1.html"
+    },
+    "words": [
+      {
+        "hz": "收盘",
+        "py": "shōupán",
+        "en": "to close (the market); closing"
+      },
+      {
+        "hz": "点",
+        "py": "diǎn",
+        "en": "point (of an index)"
+      },
+      {
+        "hz": "成交额",
+        "py": "chéngjiāo’é",
+        "en": "value traded; turnover"
+      },
+      {
+        "hz": "万亿",
+        "py": "wànyì",
+        "en": "trillion (ten thousand hundred-millions)"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Thursday 17 December the ASX 200 closed 2.6 points higher at 8,724.40, down about 1.7% on the week, after giving back early gains once the jobs report landed (Reuters via Business Recorder); financials fell 0.8% with the big four between 0.3% and 1.9% lower. The Hang Seng closed down 0.38% at 21,872.67 on turnover of HK$150.4 billion, the lowest since 7 October, and the Shanghai Composite fell 0.17% to 3,616.04 (Sina Finance). On Wall Street, reports put the S&P 500 up about 3.2% at roughly 7,196, the Nasdaq up about 4.1% and the Dow up more than 1,000 points as Nvidia jumped almost 12%, with small differences between reports. I did not find a Thursday close for the A$ or Australia's 10-year yield, so neither is given.",
+    "forWestpac": "Market Index had Westpac closing Wednesday down about 5.3% at $32.86, while others cited smaller falls at different times (reports vary); I did not find Westpac's Thursday close. A report says Fitch affirmed its AA- rating with a stable outlook on 17 December (single source). The 77 cent final dividend is due on 21 December, and Westpac said on Wednesday that bad-debt charges will rise this year as unemployment heads towards 5.5%.",
+    "extras": [
+      {
+        "name": "Australian unemployment rate",
+        "sub": "November (ABS via ABC, Reuters); October was 4.9%; participation 66.5%",
+        "value": "4.8%",
+        "change": "-0.1 pt"
+      },
+      {
+        "name": "Australian employment change",
+        "sub": "November; forecast about 25,000; full-time about -42,000 (reports vary slightly)",
+        "value": "+17,900"
+      },
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec after five hikes in 2026; one source had about a 64% chance of a cut by May (single source)",
+        "value": "4.85%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Thu 17 Dec close (Business Recorder/Reuters)",
+        "value": "8,724.40",
+        "change": "+0.03%"
+      },
+      {
+        "name": "Hang Seng Index",
+        "sub": "Thu 17 Dec close (Longbridge, Futu, The Standard)",
+        "value": "21,872.67",
+        "change": "-0.38%"
+      },
+      {
+        "name": "Shanghai Composite",
+        "sub": "Thu 17 Dec close (Sina Finance)",
+        "value": "3,616.04",
+        "change": "-0.17%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Thu 17 Dec close (CNBC data via summaries; another report 7,195.20, +3.11%)",
+        "value": "7,196.60",
+        "change": "+3.19%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "Thu 17 Dec, reports vary between about 4.94% and 4.97%",
+        "value": "about 4.95%"
+      },
+      {
+        "name": "US Fed funds target",
+        "sub": "Raised 25bp on 9 Dec (Federal Reserve implementation note)",
+        "value": "4.00%-4.25%"
+      },
+      {
+        "name": "US initial jobless claims",
+        "sub": "Week to 12 Dec; forecast 195,000; possible cyberattack distortion",
+        "value": "181,000"
+      }
+    ]
+  }
+}
