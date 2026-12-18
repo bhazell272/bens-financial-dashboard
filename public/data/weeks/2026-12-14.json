@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-14",
+ "range": "14–18 December",
+ "readMinutes": 7,
+ "paragraph": "The week was about Westpac's own warning landing on top of a shaky global backdrop, and then a sharp rebound in risk appetite that did not fully reach the banks. The ASX 200 started it at 8,874.80 after the previous Friday's rout, slipped 0.10% on Monday and 0.31% on Tuesday, then fell 1.32% to 8,721.8 on Wednesday when Westpac's CEO told the AGM that bad debt charges will rise this financial year as mortgage stress grows and unemployment heads towards 5.5%; the financials index fell 2.96% and Westpac closed down about 5% at $32.86. Thursday's jobs report showed unemployment easing to 4.8% but with jobs gains that were all part-time, which cooled rate-cut hopes and left the index almost flat at 8,724.4, even as Wall Street surged (the S&P 500 up about 3.2% and the Nasdaq about 4.1%) on a Nvidia-led chip rally. On Friday the banks bounced, with the ASX 200 reported up about 0.7% to 8,788.3, still about 1% down on the week, and Westpac closed at $32.80 (ASX, Morningstar and Yahoo Finance via search), about 7.8% below the $35.59 it started the week on. The Bank of Japan raised its rate to 1.5% on Friday, the ECB raised to 2.75% and the Bank of England surprised by holding at 4%. The Australian dollar fell to about 64.3 US cents, its lowest in more than a year, and the Hang Seng ended the week around 22,006, about 1% lower. Woolworths' ongoing cyber outage and a wave of attacks on financial firms stayed in the background.",
+ "changes": [
+  {
+   "topic": "Westpac",
+   "text": "Westpac's AGM on Wednesday 16 December passed the pay report and the CEO's equity grant with about 96.6% and 96.9% support (one source), but the headline was the CEO's warning that bad debt charges will rise this year as mortgage stress grows and unemployment heads towards 5.5%. Shares fell about 5% to close at $32.86 (Market Index), near a 52-week low, and ended Friday at $32.80, down about 7.8% from the previous Friday's $35.59. A single-source report says Fitch affirmed Westpac at AA- with a stable outlook on 17 December while expecting weaker loans to rise in FY27. The 77 cent final dividend is due on 21 December."
+  },
+  {
+   "topic": "Big four banks",
+   "text": "The ASX 200 financials index fell 2.96% on Wednesday and CBA, NAB and ANZ fell alongside Westpac, so one bank's provisioning warning moved all four. Bank shares kept falling on Thursday (financials down about 0.8%), with Market Index reporting the bank sub-index at its lowest close since May 2025 and a seven-day losing run. On Friday the banks rebounded (financials up about 1.4% and CBA up more than 2%, per search summaries) but remained down roughly 4% on the week. Earlier in the week, Westpac's and ANZ's CEOs were reported warning that mortgage arrears will keep rising through 2027."
+  },
+  {
+   "topic": "Rates & RBA",
+   "text": "The RBA's cash rate stayed at 4.85% after its 8 December hold. Thursday's ABS labour force report showed unemployment falling to 4.8% from 4.9% and jobs up 17,900, but full-time jobs fell about 42,000, which cooled rate-cut hopes. The RBA's minutes of the December meeting are due on Tuesday 22 December, and the next CPI is on 27 January."
+  },
+  {
+   "topic": "Global central banks & markets",
+   "text": "Wall Street slid on Monday on higher-for-longer Fed worries, then rebounded strongly: on Thursday the S&P 500 rose about 3.2%, the Nasdaq about 4.1% and the Dow more than 1,000 points as Nvidia jumped almost 12%. US core producer prices rose 0.4% in November, double the forecast. The ECB raised its deposit rate to 2.75% on Thursday, the Bank of England held at 4% in a close 5-4 vote against expectations of a hike, and the Bank of Japan raised to 1.5% on Friday in a 7-2 vote, the highest since 1995, with the yen giving back its early gain."
+  },
+  {
+   "topic": "Regulation & cyber",
+   "text": "After last week's NAB outage, regulators kept pressing banks, super funds and insurers on cyber defences (one report says three weeks to show plans against AI-powered hacking, single source), and Treasurer Chalmers called cyber attacks a significant economic vulnerability with APRA building a system-wide stress test. Woolworths' cyber attack has cost about $180 million in sales and its online store was reported offline until 2027. APRA also reported super fund spending of $13.1 billion in 2025-26, and ASIC found the ATO is a creditor in almost every small-business restructuring plan."
+  },
+  {
+   "topic": "Wealth & super",
+   "text": "Westpac's 77 cent dividend is about 2.3% of Friday's $32.80 close, while the share price fell about $2.79 over the week, which shows why total return (price plus income) matters more than yield alone. With the RBA at 4.85%, cash and term deposits still pay more than the bank dividend yield, and a falling Australian dollar makes unhedged overseas holdings worth more in A$ terms."
+  },
+  {
+   "topic": "Business banking",
+   "text": "Westpac's CEO tying bad debts to unemployment heading for 5.5% is a warning about small business as well as households, with ATO tax debt, Woolworths' supply gaps spreading to Sydney and Melbourne, and Inghams withdrawing its FY27 guidance adding to the stress. The Australian dollar at about 64.3 US cents raises import costs for businesses that buy in US dollars."
+  },
+  {
+   "topic": "Australia–China",
+   "text": "China's November data missed: retail sales rose 0.5%, factory output 4.6%, and January-to-November investment fell 8.9%, with property investment down 22.1%. Trump said the US will extend the trade truce that expires on 10 January and Beijing said Trump told Xi the US would export more chips to China, which the White House had not confirmed when last checked."
+  },
+  {
+   "topic": "Hong Kong",
+   "text": "The Hang Seng fell on Tuesday and Wednesday and closed Thursday at 21,872.67, its lowest in more than a year, on the thinnest turnover since 7 October. On Friday it rose 133 points to about 22,006, still about 1% below the previous Friday's 22,227.41 by my arithmetic (one outlet put the weekly fall at 27 points, so the sources differ)."
+  },
+  {
+   "topic": "Citi",
+   "text": "Citi's US base lending rate rose to 7.25% on 10 December after the Fed's hike, and its CFO said 2026 is landing at the better end of guidance. Nothing in this week's briefs changed Citi's own outlook; the Thursday chip rebound eased the AI-financing worries that had also touched Citi and Asian banks' data-centre lending."
+  }
+ ],
+ "dots": "First, a bank-specific warning can matter more than the global tape. Westpac fell about 5% on Wednesday when its CEO said bad debts will rise, and the shares ended the week about 7.8% lower even though Wall Street rallied by over 3% on Thursday. The mechanism is that the market is repricing the credit cycle: five RBA rises in 2026, unemployment heading to 5.5% and arrears expected to keep rising mean higher provisions, which cut profit before any of those loans are lost, and the 1.87% margin and CET1 buffer cannot offset a rising loss charge. Second, rates are now the hinge for banks in both directions. The jobs report (unemployment 4.8% but part-time jobs only) cooled cut hopes, the ECB and Bank of Japan raised rates and the Fed still points to more, which keeps funding and mortgage costs high and customers stretched, while a cut would help borrowers but squeeze deposit margins. Third, cyber and resilience keep returning: NAB's outage, Woolworths' weeks-long outage and regulators' emergency briefings mean uptime is a supervisory and customer-trust issue as well as a cost one. For the Westpac AGM, which fell this week, that meant questions on both credit and technology, and its answer on credit was the one the market sold.",
+ "next": [
+  {
+   "day": "Mon 21",
+   "text": "Westpac's 77 cent final dividend is due to be paid (per its result and a Kalkine notice). The Bank of Japan's new 1.5% rate takes effect this day (Babypips). The ASX trades its normal hours."
+  },
+  {
+   "day": "Tue 22",
+   "text": "The RBA publishes the minutes of its 7-8 December meeting at 11:30am AEDT (RBA calendar, as returned by search). Investors will read them for how worried the board was about slowing activity, since a cut was not discussed on 8 December."
+  },
+  {
+   "day": "Wed 23",
+   "text": "US November core PCE inflation, the final Q3 GDP estimate and durable goods orders are listed for this day (FXStreet and Litefinance calendars; I could not open the official calendar to confirm the time)."
+  },
+  {
+   "day": "Thu 24",
+   "text": "Christmas Eve: the ASX has an early close, listed by most sources at about 2:10pm Sydney time (two sites say 2:00pm, so check the ASX notice). US and European exchanges also close early."
+  },
+  {
+   "day": "Fri 25",
+   "text": "Christmas Day: the ASX is closed. The ASX is also closed on Monday 28 December for the observed Boxing Day holiday and reopens on Tuesday 29 December (third-party holiday calendars; the ASX's own notice was not opened)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Market Index: ASX 200 Live Today, Friday 18 December",
+   "url": "https://www.marketindex.com.au/news/asx-200-live-today-friday-18th-december"
+  },
+  {
+   "title": "Kalkine Media: ASX 200 closes higher as banks and tech stocks rebound, but week ends in the red",
+   "url": "https://kalkinemedia.com/au/stocks/bluechip/asx-200-closes-higher-as-banks-and-tech-stocks-rebound-but-week-ends-in-the-red"
+  },
+  {
+   "title": "Skrill Network: ASX Weekly Wrap, tech rally rescues a 1% weekly fall",
+   "url": "https://skrillnetwork.com/asx-weekly-wrap-tech-surge-rescues-a-rough-week-as-the-index-ends-down-about-1percent"
+  },
+  {
+   "title": "Morningstar Australia: Westpac (ASX:WBC) share price",
+   "url": "https://www.morningstar.com.au/investments/security/ASX/WBC"
+  },
+  {
+   "title": "Reuters via Investing.com: Australian shares slide to 3-week low as Westpac warning rattles banks",
+   "url": "https://www.investing.com/news/economy-news/australian-shares-slide-to-3week-low-as-westpac-warning-rattles-banks-5088612"
+  },
+  {
+   "title": "ABC News: Woolworths offline until 2027, AMP forecasts 'mild recession' and four rate cuts, as it happened (16 December)",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+  },
+  {
+   "title": "Longbridge: HK Stocks Close (Dec 18)",
+   "url": "https://longbridge.com/en/news/309162461"
+  },
+  {
+   "title": "Babypips: BOJ hiked to 1.50% as expected, but Ueda stays mum on further tightening",
+   "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+  },
+  {
+   "title": "Matrix News: Bank of England holds rates at 4% as ECB raises its key rate",
+   "url": "https://web.matrixnews.in/news/g6o7t6cxyt7oy/bank-of-england-holds-rates-at-4-percent-as-ecb-raises-its-key-rate"
+  },
+  {
+   "title": "CEO Economy: S&P 500 jumps 3.19% as Nasdaq surges 4.14% and chipmakers rally",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
+  },
+  {
+   "title": "RBA: Statement by the Monetary Policy Board (8 December 2026)",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+  },
+  {
+   "title": "FXStreet: Week ahead, could the US PCE report fuel a last-minute Santa rally",
+   "url": "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934"
+  },
+  {
+   "title": "Litefinance: Forex economic calendar 21.12.2026 to 27.12.2026",
+   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  },
+  {
+   "title": "financecalendar.com: Is the stock market open on Christmas Eve 2026? ASX hours",
+   "url": "https://www.financecalendar.com/event/asx-christmas-eve-2026-early-close/"
+  },
+  {
+   "title": "Kalkine: Westpac to hold 2026 AGM at Western Sydney Convention Centre on 16 December",
+   "url": "https://kalkine.com.au/news/announcements/westpac-banking-corporation-to-hold-2026-agm-at-western-sydney-convention-centre-on-16-december"
+  }
+ ]
+}

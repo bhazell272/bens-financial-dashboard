@@ -1,11 +1,21 @@
 {
-  "week": "2026-12-14",
-  "question": "Will Westpac (ASX: WBC) shares close on Friday 18 December above their Friday 11 December close of A$35.59?",
-  "options": [
-    "Higher",
-    "Lower or unchanged"
-  ],
-  "now": "Westpac closed Fri 11 Dec at A$35.59, down 3.16% from A$36.75, per Yahoo Finance and Morningstar price pages as returned in search (Kalkine quoted an intraday A$35.84, down 2.48%). The ASX 200 closed down 2.44% at 8,874.80.",
-  "closesAt": "2026-12-14T15:00:00Z",
-  "claude": "eyJjYWxsIjogMCwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIEhpZ2hlci4gV2VzdHBhYyBjbG9zZWQgRnJpZGF5IGF0IEEkMzUuNTkgYWZ0ZXIgYSAzLjE2JSBmYWxsIGluIGEgZ2xvYmFsIHNlbGwtb2ZmIHRoYXQgdG9vayB0aGUgQVNYIDIwMCBkb3duIDIuNDQlLCBhbmQgV2FsbCBTdHJlZXQgc3RlYWRpZWQgdGhhdCBuaWdodCAoTmFzZGFxICsxLjA5JSkgd2hpbGUgQnJlbnQgZmVsbCBhYm91dCA2JSwgd2hpY2ggZWFzZXMgdGhlIGluZmxhdGlvbiB3b3JyeSBiZWhpbmQgdGhlIHJhdGUtaGlrZSBmZWFycy4gVGhlIG1lY2hhbmlzbSBpcyB0aGF0IGEgZmFsbCBkcml2ZW4gYnkgZ2xvYmFsIHJpc2sgYXBwZXRpdGUsIG5vdCBieSBuZXcgbmV3cyBvbiBXZXN0cGFjJ3Mgb3duIGVhcm5pbmdzLCB0ZW5kcyB0byBiZSBwYXJ0bHkgcmV0cmFjZWQgb25jZSB0aGUgc2VsbGluZyBlYXNlcywgYW5kIHRoZSA3NyBjZW50IGRpdmlkZW5kIGR1ZSBvbiAyMSBEZWNlbWJlciwgYWJvdXQgMi4yJSBvZiB0aGUgcHJpY2UsIGdpdmVzIHZhbHVlIGJ1eWVycyBhIHJlYXNvbiB0byBzdGVwIGluLiBUcnVtcCdzIHN0YXRlbWVudCB0aGF0IHRoZSBVUy1DaGluYSB0cnVjZSB3aWxsIGJlIGV4dGVuZGVkIGFuZCBXZWRuZXNkYXkncyBBR00gYXJlIHRoZSBtYWluIGNoYW5jZXMgb2YgYSBiZXR0ZXIgdG9uZS4gVGhlIG1haW4gcmlzayBpcyB0aGF0IFRodXJzZGF5J3Mgam9icyByZXBvcnQgcmV2aXZlcyB0YWxrIG9mIGFuIFJCQSByaXNlLCB0aGF0IGhpa2VzIGJ5IHRoZSBFQ0IsIEJhbmsgb2YgRW5nbGFuZCBhbmQgQmFuayBvZiBKYXBhbiBsaWZ0IGdsb2JhbCB5aWVsZHMsIG9yIHRoYXQgQUktZmluYW5jaW5nIHdvcnJpZXMgcmV0dXJuLCBhbmQgdGhlIEFHTSBjb3VsZCBhbHNvIGJyaW5nIGhhcmQgcXVlc3Rpb25zIG9uIGFycmVhcnMgYW5kIHRoZSByZXBvcnRlZCBBUFJBIGFncmVlbWVudCBvbiBTTUUgbGVuZGluZy4ifQ=="
+ "week": "2026-12-14",
+ "question": "Will Westpac (ASX: WBC) shares close on Friday 18 December above their Friday 11 December close of A$35.59?",
+ "options": [
+  "Higher",
+  "Lower or unchanged"
+ ],
+ "now": "Westpac closed Fri 11 Dec at A$35.59, down 3.16% from A$36.75, per Yahoo Finance and Morningstar price pages as returned in search (Kalkine quoted an intraday A$35.84, down 2.48%). The ASX 200 closed down 2.44% at 8,874.80.",
+ "closesAt": "2026-12-14T15:00:00Z",
+ "claude": "eyJjYWxsIjogMCwgImp1c3RpZmljYXRpb24iOiAiSSBjYWxsIEhpZ2hlci4gV2VzdHBhYyBjbG9zZWQgRnJpZGF5IGF0IEEkMzUuNTkgYWZ0ZXIgYSAzLjE2JSBmYWxsIGluIGEgZ2xvYmFsIHNlbGwtb2ZmIHRoYXQgdG9vayB0aGUgQVNYIDIwMCBkb3duIDIuNDQlLCBhbmQgV2FsbCBTdHJlZXQgc3RlYWRpZWQgdGhhdCBuaWdodCAoTmFzZGFxICsxLjA5JSkgd2hpbGUgQnJlbnQgZmVsbCBhYm91dCA2JSwgd2hpY2ggZWFzZXMgdGhlIGluZmxhdGlvbiB3b3JyeSBiZWhpbmQgdGhlIHJhdGUtaGlrZSBmZWFycy4gVGhlIG1lY2hhbmlzbSBpcyB0aGF0IGEgZmFsbCBkcml2ZW4gYnkgZ2xvYmFsIHJpc2sgYXBwZXRpdGUsIG5vdCBieSBuZXcgbmV3cyBvbiBXZXN0cGFjJ3Mgb3duIGVhcm5pbmdzLCB0ZW5kcyB0byBiZSBwYXJ0bHkgcmV0cmFjZWQgb25jZSB0aGUgc2VsbGluZyBlYXNlcywgYW5kIHRoZSA3NyBjZW50IGRpdmlkZW5kIGR1ZSBvbiAyMSBEZWNlbWJlciwgYWJvdXQgMi4yJSBvZiB0aGUgcHJpY2UsIGdpdmVzIHZhbHVlIGJ1eWVycyBhIHJlYXNvbiB0byBzdGVwIGluLiBUcnVtcCdzIHN0YXRlbWVudCB0aGF0IHRoZSBVUy1DaGluYSB0cnVjZSB3aWxsIGJlIGV4dGVuZGVkIGFuZCBXZWRuZXNkYXkncyBBR00gYXJlIHRoZSBtYWluIGNoYW5jZXMgb2YgYSBiZXR0ZXIgdG9uZS4gVGhlIG1haW4gcmlzayBpcyB0aGF0IFRodXJzZGF5J3Mgam9icyByZXBvcnQgcmV2aXZlcyB0YWxrIG9mIGFuIFJCQSByaXNlLCB0aGF0IGhpa2VzIGJ5IHRoZSBFQ0IsIEJhbmsgb2YgRW5nbGFuZCBhbmQgQmFuayBvZiBKYXBhbiBsaWZ0IGdsb2JhbCB5aWVsZHMsIG9yIHRoYXQgQUktZmluYW5jaW5nIHdvcnJpZXMgcmV0dXJuLCBhbmQgdGhlIEFHTSBjb3VsZCBhbHNvIGJyaW5nIGhhcmQgcXVlc3Rpb25zIG9uIGFycmVhcnMgYW5kIHRoZSByZXBvcnRlZCBBUFJBIGFncmVlbWVudCBvbiBTTUUgbGVuZGluZy4ifQ==",
+ "result": {
+  "answer": 1,
+  "actual": "Westpac closed Friday 18 December 2026 at A$32.80, up A$0.36 (+1.11%) on Thursday's A$32.44, but about 7.8% below the 11 December close of A$35.59, so the answer was Lower or unchanged. Source: ASX and Morningstar Australia price pages (Morningstar: last close as of 18 Dec 2026, 4:10pm AEDT) and Yahoo Finance, as returned in search; I could not open the pages directly, and Kalkine had an intraday A$32.92 at 4:00pm.",
+  "claude": {
+   "evidence": 3,
+   "mechanism": 1,
+   "risk": 2
+  },
+  "claudeSaw": "The call was wrong. Claude expected a global-risk selloff to be partly retraced and named the AGM as a chance of a better tone, but the next move came from Westpac's own news: on Wednesday the CEO warned that bad debt charges will rise as unemployment heads towards 5.5%, the financials index fell 2.96% and Westpac closed at A$32.86, then ended Friday at A$32.80 after a bounce, far below A$35.59. Evidence scored 3 because the cited facts were accurate and specific. Mechanism scored 1 because it treated the fall as risk appetite only when arrears were already a live Westpac-specific worry, and because the dividend (a payment on 21 December, not a new buyer trigger) was weak support. Risk scored 2: it named the AGM arrears questions as a risk, but then listed the AGM as an upside, so the one risk that happened was under-weighted. The lesson is to ask whether a fall is market-wide or specific to the company before betting on a bounce, and to treat a scheduled event as a two-sided risk."
+ }
 }

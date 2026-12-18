@@ -1,31 +1,36 @@
 {
-  "updated": "2026-12-18",
-  "summary": "Three weeks scored: Claude called AUD/USD below 0.67, the ASX 200 higher and the Hang Seng lower, and was right all three times (reasoning 5/9, 7/9, then 7/9). Your calls weren't recorded, so nothing is counted for you yet.",
-  "streak": 0,
-  "opened30": 0,
-  "quizAccuracy": null,
-  "writtenAvg": null,
-  "predictions": {
-    "you": 0,
-    "claude": 3
+ "updated": "2026-12-18",
+ "summary": "Four weeks scored: Claude was right three times (AUD/USD below 0.67, the ASX 200 higher, the Hang Seng lower) and wrong on Westpac closing higher on 18 December, when the bank's own bad-debt warning at the AGM drove the shares down. Reasoning scores were 5/9, 7/9, 7/9 then 6/9. Your calls weren't recorded, so nothing is counted for you yet.",
+ "streak": 0,
+ "opened30": 0,
+ "quizAccuracy": null,
+ "writtenAvg": null,
+ "predictions": {
+  "you": 0,
+  "claude": 3
+ },
+ "wordsKnown": 0,
+ "reasoning": [
+  {
+   "week": "2026-11-23",
+   "you": null,
+   "claude": 5
   },
-  "wordsKnown": 0,
-  "reasoning": [
-    {
-      "week": "2026-11-23",
-      "you": null,
-      "claude": 5
-    },
-    {
-      "week": "2026-11-30",
-      "you": null,
-      "claude": 7
-    },
-    {
-      "week": "2026-12-07",
-      "you": null,
-      "claude": 7
-    }
-  ],
-  "weakest": []
+  {
+   "week": "2026-11-30",
+   "you": null,
+   "claude": 7
+  },
+  {
+   "week": "2026-12-07",
+   "you": null,
+   "claude": 7
+  },
+  {
+   "week": "2026-12-14",
+   "you": null,
+   "claude": 6
+  }
+ ],
+ "weakest": []
 }
