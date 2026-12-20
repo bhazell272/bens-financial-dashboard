@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7231,6 +7231,41 @@
       "hz": "万亿",
       "py": "wànyì",
       "en": "trillion (ten thousand hundred-millions)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-21-1",
+      "hz": "缩量",
+      "py": "suōliàng",
+      "en": "(trading) volume shrinks",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-21-2",
+      "hz": "海南",
+      "py": "Hǎinán",
+      "en": "Hainan (island province)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-21-3",
+      "hz": "自贸区",
+      "py": "zìmàoqū",
+      "en": "free trade zone",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-21-4",
+      "hz": "板块",
+      "py": "bǎnkuài",
+      "en": "(market) sector",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-21-5",
+      "hz": "领涨",
+      "py": "lǐngzhǎng",
+      "en": "to lead the gains",
       "deck": "Finance words"
     }
   ]

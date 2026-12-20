@@ -1,0 +1,1383 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-20T22:50:00Z",
+ "readMinutes": 13,
+ "fullMinutes": 75,
+ "top": [
+  {
+   "h": "Westpac's 77 cent final dividend is due to be paid today, but its shares fell about 7.8% last week (A$35.59 to A$32.80), so the payout is small next to the price move",
+   "d": "The dividend is about 2.3% of Friday's close and fully franked. Banks rebounded on Friday, with the ASX 200 up about 0.7% to 8,788.3 (reports vary slightly), but the bank index had touched its lowest close since May 2025 the day before. The RBA's December minutes are due tomorrow."
+  },
+  {
+   "h": "Wall Street ends the week strongly (S&P 500 up 1.5% to 7,301.33, Nasdaq up 1.9%) even as the New York Fed's Williams says AI-driven demand calls for 'somewhat higher' rates; the 10-year yield is about 4.98%",
+   "d": "Friday was a record options-expiry day, so some of the move was mechanical. Wednesday's US core PCE inflation report is the next test, and the ASX closes early on Thursday and is shut on 25 and 28 December."
+  },
+  {
+   "h": "China's A-shares end the week mixed: the CSI 300 closes at 3,990.70 (-0.05%) as Hainan stocks surge and growth stocks fall; Beijing says the US trade truce will be extended, but Washington disputes its chip claims",
+   "d": "The CSI 300's Friday close is the reference level for this week's prediction. The Hang Seng rose 0.61% to 22,006.64, while Hong Kong's IPO market has slowed sharply in the fourth quarter."
+  }
+ ],
+ "sections": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "minutes": 12,
+   "items": [
+    {
+     "h": "Westpac's 77 cent final dividend is due to be paid today: what it is worth, and why it did not cushion the share price",
+     "d": "Westpac's 2026 final dividend of 77 cents a share, fully franked, has a payment date of today, Monday 21 December (Westpac investor centre and the ASX notice of 2 November). That is about 2.3% of Friday's A$32.80 close. The shares fell about 7.8% last week, so the cheque is small next to the price move.",
+     "why": "A dividend is only part of what an investor earns: the price change over the same period can be several times bigger, as last week showed.",
+     "more": [
+      {
+       "h": "What is being paid and when",
+       "p": "Westpac's investor centre lists the 2026 final ordinary dividend as 77 cents per share, fully franked, to be paid on 21 December 2026. The ASX notice that Westpac lodged on 2 November (Appendix 3A.1) gives the dates in order: the ex-dividend date was 5 November, the record date was 6 November and the payment date is 21 December. The same notice says a New Zealand imputation credit of NZD 0.06 cents a share attaches to the dividend. One news summary (Journal Arta) puts the full-year dividends at A$1.54, and Westpac's investor centre says the 2025 final of 77 cents was paid on 19 December 2025.\n\nI cannot confirm from here that money has actually landed in accounts, because payment happens during today; the date is from Westpac's own notice. Check your own bank statement or the share registry if you hold the shares.\n\nTwo terms matter. The ex-dividend date is the first day the shares trade without the right to the dividend: buy on or after 5 November and you did not get this one. The record date is the day the share registry takes its list of owners; the cheque goes to whoever was on that list, not to whoever owns the shares today."
+      },
+      {
+       "h": "The arithmetic: yield, franking and the price move",
+       "p": "Westpac closed Friday at A$32.80 (Morningstar and Yahoo Finance pages, as reported in last week's wrap). Dividing 77 cents by A$32.80 gives about 2.35%, my own calculation. Franking is the Australian system that passes company tax already paid to shareholders as a credit. Assuming the 30% company tax rate, a fully franked 77 cents carries a credit of about 33 cents (0.77 x 30/70), so the grossed-up dividend is about A$1.10 for tax purposes. How much that is worth to you depends on your own tax rate; a super fund in the pension phase can have the credit refunded.\n\nNow the price. The shares started last week at A$35.59 and ended at A$32.80, a fall of about A$2.79 or 7.8%. That fall is roughly 3.6 times the dividend. A buyer who held through the week was down on the share price by far more than the dividend paid, which is why advisers talk about total return (price change plus dividends), not yield alone."
+      },
+      {
+       "h": "What it means for the bank and for you",
+       "p": "For Westpac the dividend is a cash outflow from capital that the bank has to earn back. The board decides each half how much profit to pay out after checking the bank's capital buffer, which is why last week's warning about rising bad-debt charges matters to shareholders: higher provisions reduce profit and therefore the room for dividends and buybacks. The final dividend was set on 2 November with the full-year result; what the board decides for the interim next year will depend on how credit costs develop.\n\nFor a graduate planning to join the bank, a practical point: staff are often shareholders and customers will ask about the dividend around now. Be ready to explain that a bank's payout ratio is a choice made against its capital requirements, and that a 2.3% cash yield sits below the RBA's 4.85% cash rate, which is why many income investors compare shares with term deposits. The difference is that shares can also rise and fall in price.\n\nWhat to watch: the next dividend decision comes with the half-year result, whose date I did not verify."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Westpac investor centre: 2026 final ordinary dividend",
+       "url": "https://www.westpac.com.au/content/public/wbc/en/about-westpac/investor-centre.html"
+      },
+      {
+       "title": "ASX announcement: Westpac Appendix 3A.1 dividend notice (2 Nov 2026)",
+       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0763k5lj8hxnfd.pdf"
+      },
+      {
+       "title": "Kalkine: Westpac dividend payment approaches as capital priorities take shape",
+       "url": "https://kalkine.com.au/news/financial/westpac-asxwbc-dividend-payment-approaches-as-capital-priorities-take-shape"
+      },
+      {
+       "title": "Journal Arta: Westpac shares fall as bank warns of higher credit impairment charges (16 Dec)",
+       "url": "https://journalarta.com/en/2026/12/16/westpac-shares-fall-2-as-bank-warns-of-higher-credit-impairment-charges/"
+      }
+     ],
+     "when": "Payment date Mon 21 Dec",
+     "mention": "Ask: with the shares down about 7.8% last week, is it fair to judge a bank on its 2.3% dividend yield alone?"
+    },
+    {
+     "h": "Westpac's worst week in almost two years: the shares bounced about 1.5% on Friday but stayed far below where the week began",
+     "d": "An IBTimes report says Westpac gained 1.5% on Friday as the banks bounced after a seven-session slide, but was still headed for its worst weekly performance since February 2025. Other price pages put its close at A$32.80, up about 1.1% on the day (reports vary on the exact bounce). The bank had begun the week at A$35.59.",
+     "why": "A bank-specific warning (bad debts will rise) can erase a week of gains even when the wider market rallies, which is a lesson in separating market risk from company risk.",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "Westpac's week started with the shares at A$35.59 after the previous Friday's sell-off. On Wednesday 16 December its chief executive told the AGM that bad-debt charges will rise this financial year as mortgage stress grows and unemployment heads towards 5.5% (reported in earlier briefs). The shares fell about 5% that day to A$32.86 (Market Index) and the bank index kept sliding until Thursday.\n\nOn Friday IBTimes reported that Westpac gained 1.5% as the banks snapped a seven-session losing run, while still heading for its worst week since February 2025. Morningstar and Yahoo pages, as quoted in last week's wrap, had a Friday close of A$32.80, up about 1.1% from Thursday's A$32.44. The two figures differ because one is an intraday report and the other a close; I use the close for arithmetic and note the difference rather than pick one silently."
+      },
+      {
+       "h": "Why one warning moved the price so much",
+       "p": "Banks make money by lending at a higher rate than they pay, and lose money when borrowers stop paying. When a bank expects more borrowers to struggle it sets aside more money now, called a provision, and that charge is deducted from profit before any loan has actually been lost. Investors price shares on future profits, so a signal that provisions will rise cuts the expected profit and the price falls on the day.\n\nThe warning also carried a number: unemployment heading towards 5.5% from the 4.8% the ABS reported for November. A rise of that size is the kind of shift that turns \"stretched\" households into households missing repayments. The rest of the market was strong, with Wall Street up more than 3% on the week, which shows the fall was about Westpac and its sector, not about global risk appetite. That distinction is exactly what last week's prediction missed.\n\nI did not find a broker note giving a new price target in the sources I could reach, so I do not quote one."
+      },
+      {
+       "h": "What to watch this week",
+       "p": "Three things. First, Tuesday's RBA minutes: if the board sounded worried about activity, rate-cut hopes rise, which helps borrowers but squeezes deposit margins. Second, the holiday-thin trading: the ASX closes early on Thursday 24 December and is shut on 25 and 28 December (third-party calendars, not the ASX notice), so a few trades can move prices more than usual. Third, whether the dividend payment today brings any reinvestment buying through the dividend reinvestment plan, a mechanical effect I cannot measure from the sources.\n\nA test of your own reading: after a company-specific fall of this size, would you expect the shares to recover quickly or slowly, and what evidence about arrears would change your mind?"
+      }
+     ],
+     "sources": [
+      {
+       "title": "IBTimes Australia: ASX 200 climbs as banks snap losing streak and tech rallies on Nvidia surge",
+       "url": "https://www.ibtimes.com.au/australian-shares-banks-technology-stocks-rebound-1880875"
+      },
+      {
+       "title": "Market Index: ASX 200 live, Friday 18 December",
+       "url": "https://www.marketindex.com.au/news/asx-200-live-today-friday-18th-december"
+      },
+      {
+       "title": "Morningstar Australia: Westpac (ASX:WBC) share price",
+       "url": "https://www.morningstar.com.au/investments/security/ASX/WBC"
+      }
+     ],
+     "when": "Fri 18 Dec close",
+     "mention": "Ask: when a bank warns on bad debts, how do you tell a one-day overreaction from a lasting change in its profit outlook?"
+    },
+    {
+     "h": "Westpac's own economists now tip a 13% peak-to-trough fall in house prices, with an RBA cut not before August 2027 (date of the forecast not confirmed)",
+     "d": "A mortgage-industry report says Westpac has cut its house price forecast for the second time in three months and now expects national dwelling prices to fall 13% from peak to trough, with sales volumes down 28% and the RBA starting to cut in August 2027. It was a 10.9% fall in early November, and 6% in September, according to other reports.",
+     "why": "Falling house prices cut the value of the security behind mortgages, which raises the loss a bank suffers if a borrower defaults.",
+     "more": [
+      {
+       "h": "What the forecasts say",
+       "p": "MPA reports that Westpac's economists have cut their forecast again and now see national dwelling prices falling 13% from peak to trough, before the RBA starts cutting rates in August 2027 and the market steadies. The same report has sales volumes dropping 28% from their peak, versus 24% in the earlier forecast. Earlier coverage in the same search had the price call at about 10.9% in early November and 6% in September.\n\nI could not confirm the publication date of the 13% report from the snippets I saw, so treat the timing as uncertain. A separate December report on the AGM says Westpac expects housing credit growth to slow below 4% in FY27, while an August forecast had 4.7%; I could not tell which is more recent, so I would not rely on either number."
+      },
+      {
+       "h": "Why house prices matter to the bank's loss",
+       "p": "Westpac, like every big bank, is mostly a mortgage lender. If a borrower stops paying, the bank can sell the home to recover the loan. The risk is measured by the loan-to-value ratio (LVR): a $600,000 loan on a $750,000 home has an LVR of 80%. If prices fall 13%, the home is worth about $652,000, and the same loan is now at about 92% of the value. Recoveries get thinner, and a forced sale in a falling market can bring in less again.\n\nThat is why the bank links its warning to both unemployment and property values. Unemployment decides how many borrowers cannot pay; house prices decide how much the bank loses on those that cannot. The FY26 result already showed impairment charges rising sharply, which one result summary put at A$864 million, up 104% (single summary, not checked against the filing).\n\nA key point for a graduate: the first losses fall on the borrower's equity, then on the bank, then on its capital buffer (CET1). Most borrowers with low LVRs will not cause losses even if prices fall."
+      },
+      {
+       "h": "Different views and what to watch",
+       "p": "Forecasters are moving fast, which is itself a warning that the range of outcomes is wide. A forecast for August 2027 as the first cut assumes inflation falls enough, which the RBA will test with the 27 January CPI. Economists at other banks had earlier pointed to June or later 2027 for a first cut (last week's brief), so Westpac's is within that range.\n\nWatch three things: the minutes of the RBA meeting on Tuesday; monthly home price indices in early January (I did not verify the release dates); and arrears data in the next bank updates. Westpac's economists and Westpac's bankers are different teams, but their outlooks feed the same credit decisions."
+      }
+     ],
+     "sources": [
+      {
+       "title": "MPA: Westpac deepens house price slump call, with RBA cuts the only exit",
+       "url": "https://www.mpamag.com/au/news/general/westpac-deepens-house-price-slump-call-with-rba-cuts-the-only-exit/600681"
+      },
+      {
+       "title": "Journal Arta: Westpac shares fall 2% as bank warns of higher credit impairment charges (16 Dec)",
+       "url": "https://journalarta.com/en/2026/12/16/westpac-shares-fall-2-as-bank-warns-of-higher-credit-impairment-charges/"
+      },
+      {
+       "title": "The Nightly: Westpac banks $6.8b as boss warns of more rate pain and house prices tipped to plunge nearly 11pc",
+       "url": "https://thenightly.com.au/business/westpac-banks-68b-as-boss-warns-of-more-rate-pain-and-house-prices-tipped-to-plunge-nearly-11pc-c-23102709"
+      }
+     ],
+     "when": "Published date not confirmed",
+     "mention": "Ask: how does Westpac's own economics team's house price call feed into the credit team's provisioning?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-westpac-c1",
+     "q": "What is the most likely reason Westpac's shares fell more than 7% last week while Wall Street rallied?",
+     "options": [
+      "Global investors sold all bank shares because the US Federal Reserve raised rates",
+      "The bank's own warning that bad-debt charges will rise cut its expected profit, a company-specific effect",
+      "Westpac's dividend payment reduced the share price by the dividend amount",
+      "Higher unemployment raised the bank's interest income immediately"
+     ],
+     "answer": 1,
+     "explain": "Rising unemployment and mortgage stress mean higher provisions, which cut expected profit before any loan is lost, so investors repriced the shares. The ex-dividend date was 5 November, so the dividend did not cause last week's move, and higher unemployment hurts a bank rather than raising income."
+    },
+    {
+     "id": "2026-12-21-westpac-c2",
+     "q": "A 77 cent dividend is about 2.3% of a A$32.80 share price, yet the shares fell about 7.8% in a week. What does this show?",
+     "options": [
+      "Dividends are irrelevant to returns",
+      "A fully franked dividend rises when the price falls",
+      "The yield rises when profit falls, so the investor is better off",
+      "Total return depends on price change plus dividends, and the price move can dominate in a week"
+     ],
+     "answer": 3,
+     "explain": "An investor's return is the dividend plus the change in price, so a price fall of A$2.79 outweighs a 77 cent payment. Dividends are not irrelevant (they are most of the long-run return for some holders), and a falling price raises the yield mechanically but does not make the investor better off."
+    },
+    {
+     "id": "2026-12-21-westpac-c3",
+     "q": "Westpac's economists expect house prices to fall 13% peak to trough. Why does that raise the risk to the bank even for borrowers who keep paying?",
+     "options": [
+      "It lowers the value of the security, so any later default would bring bigger losses and the bank may hold more capital against it",
+      "It automatically raises the cash rate",
+      "It makes every borrower's repayments larger",
+      "It reduces the number of mortgages the bank holds to zero"
+     ],
+     "answer": 0,
+     "explain": "Lower prices raise the loan-to-value ratio, so if a borrower later defaults the bank recovers less from selling the home, and banks and regulators respond by setting aside or holding more capital. Falling prices do not set the cash rate or change a borrower's repayment on a fixed loan."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "name": "Big four banks",
+   "minutes": 8,
+   "items": [
+    {
+     "h": "The big four bounce on Friday: ASX 200 rises about 0.7% to 8,788.3 after the banks index touched its lowest close since May 2025 on Thursday",
+     "d": "AAP's market report (via CommBank's newsroom) has the ASX 200 up 63.9 points, or 0.73%, to 8,788.3 on Friday, while an automated site says 8,784.40 and IBTimes says 8,770 in its headline, so the levels vary. The bank sub-index had hit its lowest close since May 2025 on Thursday after a seven-session slide. The index is still down more than 4% in two weeks and about 1% on the week.",
+     "why": "Banks are the biggest weight in the ASX 200, so when they fall for seven days the whole market feels it, and a bounce is needed before the index can recover.",
+     "more": [
+      {
+       "h": "What happened on Friday",
+       "p": "AAP's report, carried on CommBank's newsroom, says the S&P/ASX 200 rose 63.9 points, or 0.73%, to 8,788.3 on Friday 18 December. It adds that the top 200 has fallen more than 4% in the past two weeks and is on track for a modest 0.85% gain for 2026. A separate automated report says 0.69% to 8,784.40 and the IBTimes headline says 8,770, so the exact level is uncertain by up to about 20 points; all agree on a gain of roughly 0.7%.\n\nIBTimes says the banks snapped a seven-session losing run and that the ASX 200 Banks index on Thursday had its lowest close since May 2025. Last week's wrap, built on Market Index and Kalkine, had the financials up about 1.4% and CBA up more than 2% on Friday (search summaries). Chip-maker Nvidia's surge of about 12% on Thursday also lifted tech stocks, which gave the market a second engine on Friday."
+      },
+      {
+       "h": "Why the banks drive the index",
+       "p": "The ASX 200 is weighted by market value, meaning big companies count for more. The four big banks, with BHP and CSL, make up a large share of it, so a drop in all four at once does most of the damage. Last Wednesday's 2.96% fall in the financials index was larger than the market's 1.32% fall, a sign that the selling was concentrated in banks.\n\nWhy did all four fall when only Westpac warned? Because the factors behind the warning are shared: rising unemployment, mortgage stress and a falling housing market affect every big lender's loan book. An investor who thinks one bank will have higher bad debts will usually assume the others will too, so the whole sector reprices. That is a sector-wide effect rather than a company-specific one.\n\nA bounce after a seven-day slide is not proof that the worry has passed; it may simply be buyers stepping in after prices fell."
+      },
+      {
+       "h": "What to watch",
+       "p": "The week is short. The RBA's December minutes are due on Tuesday 22 December (RBA schedule: minutes come two weeks after the meeting); the ASX closes early on Thursday 24 December and is shut on 25 and 28 December (third-party calendars, last week's brief). With fewer traders around, prices can swing more on small orders.\n\nFor your own reading: a bank index at a 19-month low with the economy still growing slowly is a market judgment about future bad debts. The test is whether arrears data in the new year confirm or contradict it."
+      }
+     ],
+     "sources": [
+      {
+       "title": "CommBank newsroom (AAP): Aussie shares rebound but end lower for the week",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+      },
+      {
+       "title": "IBTimes Australia: ASX 200 climbs as banks snap losing streak",
+       "url": "https://www.ibtimes.com.au/australian-shares-banks-technology-stocks-rebound-1880875"
+      },
+      {
+       "title": "Journal Arta: S&P/ASX 200 gains 0.69% as Wall Street's AI rally lifts Asian markets",
+       "url": "https://journalarta.com/en/2026/12/18/sp-asx-200-gains-0-69-as-wall-streets-ai-rally-lifts-asian-markets/"
+      }
+     ],
+     "when": "Fri 18 Dec",
+     "mention": "Ask: when four banks fall together, how do you tell a sector-wide worry from a single bank's problem?"
+    },
+    {
+     "h": "About $9 billion of bank dividends land before Christmas: NAB 85 cents, ANZ 83 cents (80% franked), Westpac 77 cents; CBA pays none this month",
+     "d": "A Your Life Choices report says roughly $9 billion is being paid to shareholders of NAB, ANZ, Westpac and Macquarie between 15 and 21 December. NAB paid 85 cents (fully franked) on 15 December, ANZ's 83 cents (franked at 80%) was payable on 18 December, and Westpac pays 77 cents today. Macquarie is not one of the big four, and CBA does not pay in December.",
+     "why": "Dividends show how much profit a bank returns versus keeps as capital, and a lower franking percentage changes what a shareholder actually receives.",
+     "more": [
+      {
+       "h": "Who pays what",
+       "p": "The Your Life Choices report says four companies are returning about $9 billion between 15 and 21 December: NAB, Macquarie, ANZ and Westpac. NAB paid its 85 cent fully franked final dividend on 15 December. ANZ's official newsroom says it declared a final FY26 dividend of 83 cents, franked at 80% (up from 75% in the first half), with a payment date of Friday 18 December and an ex-dividend date of 12 November; with the interim, the full-year total is A$1.66, in line with FY25. Westpac's 77 cents is fully franked and due today. Macquarie's A$3.25 interim, franked at 35%, was paid on 17 December.\n\nThe report calls these \"major banks\" but Macquarie is not one of the big four (ANZ, CBA, NAB, Westpac); I treat it separately. CBA pays its interim dividend in the new year; I saw only that it is typically announced in February, so I give no amount."
+      },
+      {
+       "h": "What franking changes",
+       "p": "A fully franked dividend carries a credit for company tax already paid. An 80% franked dividend carries 80% of the maximum credit, so the cash is the same but the tax offset is smaller. Assuming the 30% company tax rate, a fully franked 83 cents would carry about 36 cents in credits; at 80% franking it carries about 28.5 cents. These figures are my calculation, not the bank's.\n\nWhy would a bank change its franking level? Franking credits come from tax the company actually pays in Australia. A bank with a lot of income taxed overseas has fewer credits to pass on. ANZ's move up to 80% from 75% in the half is a sign its Australian tax paid rose relative to dividends, although I have not seen ANZ's own explanation.\n\nFor a super fund or an individual on a low tax rate, franking credits are worth most, and are refundable in some cases."
+      },
+      {
+       "h": "What it means for capital",
+       "p": "Paying out $9 billion across four companies is possible because the banks hold capital well above the regulatory minimum. After last week's warnings that bad debts will rise, investors ask whether a bank can keep paying 85 cents or 83 cents if profit falls. The board decides every half year, balancing dividends against the buffer needed for a downturn.\n\nA dividend is not guaranteed. Westpac's board declared the same 77 cent final in 2026 as in 2025 (Kalkine), a sign of steady payouts but not growth. The next set of decisions come with February's half-year results; I did not verify the dates.\n\nFor a Westpac graduate: be ready to explain why a bank pays the same dividend in a year when provisions are rising, and what the CET1 ratio says about whether it can continue."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Your Life Choices: $9B payday just in time for Christmas",
+       "url": "https://www.yourlifechoices.com.au/finance/9b-payday-just-in-time-for-christmas-who-qualifies-for-the-cash/"
+      },
+      {
+       "title": "ANZ newsroom: 2026 full year result and proposed final dividend",
+       "url": "https://www.anz.com.au/newsroom/media/2026/november/2026-full-year-result---proposed-final-dividend/"
+      },
+      {
+       "title": "Westpac investor centre: 2026 final ordinary dividend",
+       "url": "https://www.westpac.com.au/content/public/wbc/en/about-westpac/investor-centre.html"
+      }
+     ],
+     "when": "Paid 15-21 Dec",
+     "mention": "Ask: why did ANZ lift its franking to 80% while Westpac stays at 100%?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-banks-c1",
+     "q": "Westpac alone warned on bad debts, yet CBA, NAB and ANZ shares fell too. Which mechanism best explains this?",
+     "options": [
+      "The four banks are legally one company",
+      "Westpac's dividend automatically reduced the other banks' payouts",
+      "Investors assumed all four share the same drivers: unemployment, mortgage stress and falling house prices",
+      "A Westpac warning changes the RBA cash rate"
+     ],
+     "answer": 2,
+     "explain": "Big banks hold similar mortgage books, so a warning about unemployment and stress implies higher provisions for all, and investors reprice the sector. The others are not owned by Westpac and a warning does not set the cash rate."
+    },
+    {
+     "id": "2026-12-21-banks-c2",
+     "q": "The ASX 200 Banks index fell for seven sessions, then bounced 1.4% or more. What does a bounce alone tell you about the credit outlook?",
+     "options": [
+      "Little by itself: it may be buyers stepping in after a fall, so arrears data are needed to judge credit",
+      "It proves bad debts will fall",
+      "It proves the RBA will cut next week",
+      "It shows the bank dividends were cancelled"
+     ],
+     "answer": 0,
+     "explain": "Prices can rebound after heavy selling without any change in loan performance, so only arrears and provision data change the credit story. A bounce does not prove improving credit, an RBA cut or anything about dividends."
+    },
+    {
+     "id": "2026-12-21-banks-c3",
+     "q": "ANZ moved to franking its dividend at 80% from 75%. For an Australian shareholder on a low tax rate, what is the effect, other things equal?",
+     "options": [
+      "A smaller cash dividend",
+      "No change, as franking is only for companies",
+      "A higher company tax bill for the shareholder",
+      "A larger franking credit with the same cash dividend, so a higher after-tax benefit"
+     ],
+     "answer": 3,
+     "explain": "Franking credits pass on tax the company paid, so a higher franked percentage gives the shareholder a bigger credit on the same cash. A low-rate taxpayer values the credit most. Franking changes the tax offset, not the cash paid."
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "Hang Seng rises 0.61% to 22,006.64 on Friday as the Tech index stays flat; Rayson jumps 43.6% on its debut",
+     "d": "The Hang Seng Index closed up 0.61% at 22,006.64 on Friday 18 December, the China Enterprises Index rose 0.56% to 7,514.94 and the Tech index dipped 0.03% to 3,552.74 (Bastille Post, one report). A listing, Rayson (6800.HK), closed at HK$313 on its first day, up 43.58% (TickDB). Thursday's close of 21,872.67 had been the lowest in more than a year.",
+     "why": "A rebound from a 12-month low shows buyers returning, but a flat tech index and a weak IPO market suggest that the confidence is not yet broad.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "Bastille Post reported that the Hang Seng Index rose 0.61% to 22,006.64 on Friday, the Hang Seng China Enterprises Index (H-shares, mainland companies listed in Hong Kong) rose 0.56% to 7,514.94, and the Hang Seng Tech Index dipped 0.03% to 3,552.74. I found no second source for the 22,006.64 level, although last week's brief had the Hang Seng at \"about 22,006\" from Longbridge. Thursday's close of 21,872.67 was the lowest in more than a year on the thinnest turnover since 7 October (Longbridge, Futu and The Standard).\n\nBy my arithmetic from the earlier close of 22,227.41, Friday's close left the index about 1% below the previous Friday, though one outlet put the weekly fall at 27 points, so the sources differ. I use the cautious wording \"about 1% lower\"."
+      },
+      {
+       "h": "What the debut says",
+       "p": "TickDB's IPO radar says Rayson (6800.HK) debuted on 18 December at HK$313.00, up 43.58%. A strong first-day jump shows demand for a new listing, but a first-day pop is a poor guide to later returns. The Investing.com report summarised in the next Hong Kong story says nine of the year's ten largest IPOs now trade below their offer prices.\n\nThe Tech index's flat result matters because technology and platform companies make up a big part of the Hang Seng's recent gains. When the tech gauge does not move on a day the broad index rises, the lift usually came from other sectors such as banks and energy; I did not see a sector breakdown for Friday, so I do not name the drivers."
+      },
+      {
+       "h": "What it means for you",
+       "p": "Banks such as HSBC are heavily weighted in the Hang Seng, and bank profits depend on Hong Kong interest rates. One analysis says the HKMA raised its base rate to 4.50% after the Fed's hike to 4.00-4.25%, and that any intervention to defend the peg drains liquidity and lifts HIBOR (single secondary source; I did not find the HKMA's own release). That is useful context for a future Hong Kong role: the city's rates follow the US, not China's.\n\nWhat to watch: Hong Kong's market is normally closed on Christmas Day; I did not verify the 2026 holiday and half-day dates on the HKEX site, so check before planning."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Bastille Post: Hang Seng higher Friday, tech index flat on mixed tech stocks",
+       "url": "https://www.bastillepost.com/global/article/6471127-hang-seng-higher-friday-tech-index-flat-on-mixed-tech-stocks-analyst"
+      },
+      {
+       "title": "TickDB: US, HK and China IPO radar (Dec 18): Rayson +43.6% debut",
+       "url": "https://tickdb.ai/blog/ipo-news/us-hk-china-ipo-radar-dec-18-rayson-436-debut-ant-140-test-mxt257ri"
+      },
+      {
+       "title": "Longbridge: HK stocks close (Dec 18)",
+       "url": "https://longbridge.com/en/news/309162461"
+      },
+      {
+       "title": "TradingSMA: Why Hong Kong just hiked to 4.50% (single secondary source)",
+       "url": "https://tradingsma.com/en/articles/news-852eb7c8-fbbe-44af-996a-83289528229d"
+      }
+     ],
+     "when": "Fri 18 Dec close",
+     "mention": "Ask: when Hong Kong's rates follow the Fed, what does that do to its property developers and banks?"
+    },
+    {
+     "h": "Hong Kong's IPO boom has stalled in the fourth quarter: about US$3 billion raised since October against US$22.4 billion in the prior three months (Investing.com, 19 December)",
+     "d": "An Investing.com report dated 19 December says Hong Kong IPO proceeds are just over US$3 billion so far in the fourth quarter, down from US$22.4 billion in the previous three months, and that nine of the year's ten largest IPOs are trading below their offer prices. Other coverage says Beijing has tightened scrutiny of some listings, and that abandoned listings reached their highest rate since 2008.",
+     "why": "A slower IPO market means fewer fees for the investment banks and fewer new-economy companies for investors, which matters if you may want a Hong Kong role.",
+     "more": [
+      {
+       "h": "What is reported",
+       "p": "The Investing.com article (19 December) says IPO proceeds in the fourth quarter are just over US$3 billion, compared with US$22.4 billion in the previous three months, and that nine of the year's ten largest IPOs now trade below their offer prices. It also says regulatory delays are a factor, because some companies with offshore structures have been asked to reorganise before listing.\n\nOther coverage gives the wider setting. Edge Malaysia (30 November) reports, from Bloomberg data, that companies have raised US$98.1 billion in Hong Kong through listings, placements and block trades this year, the most since 2021. The Star (Bloomberg, 5 November) reports that the rate of abandoned listings is the highest since the global financial crisis, and a Nikkei Asia figure via 36Kr puts 577 applications under review at the end of September. SCMP says four companies shelved listings even after completing public offering procedures in the second half. These are different measures from different dates, so I do not add them together."
+      },
+      {
+       "h": "Why it matters",
+       "p": "An IPO is when a company sells shares to the public for the first time. Banks that run the deals (underwriters) earn fees of a percentage of the money raised, so a fall from US$22.4 billion to about US$3 billion in a quarter cuts those fees sharply. The banks most exposed are the investment banks with big Hong Kong teams, such as Citi, which is another reason the story links to hiring.\n\nIt also affects investors. When most of the biggest IPOs trade below the offer price, buyers become wary of new issues and demand more discount, which makes the next IPO harder to price. Companies then delay, and the queue lengthens.\n\nBeijing's role matters. Reuters (via The Star, 31 March) said Beijing discouraged IPO applications by firms registered outside China that hold onshore assets, and Bloomberg (via The Star, 5 November) said it is tightening scrutiny of listed companies spinning off units. Regulation can switch the pipeline on or off, which is why the people who work in these teams follow Chinese policy closely."
+      },
+      {
+       "h": "What to watch",
+       "p": "A year-end rush is hoped for by some in the market (SCMP), but I found no confirmed list of listings for the last week of December. Watch the first listings of January, the number of applications that lapse, and whether the Hang Seng's low turnover recovers. A thin IPO year would cut bonus pools for the banks that rely on deal fees, which is a career-relevant point if you apply for Hong Kong roles."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Yahoo Finance (Investing.com): Hong Kong's IPO boom stalls as more than 600 companies await listings",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/hong-kong-ipo-boom-stalls-030232851.html"
+      },
+      {
+       "title": "The Star (Bloomberg): HK deal upswing slows with most IPOs abandoned since 2008 (5 Nov)",
+       "url": "https://www.thestar.com.my/business/business-news/2026/11/05/hk-deal-upswing-slows-with-most-ipos-abandoned-since-2008"
+      },
+      {
+       "title": "The Edge Malaysia: Monday 30 Nov 2026",
+       "url": "https://theedgemalaysia.com/node/827824"
+      },
+      {
+       "title": "SCMP: Has Hong Kong's IPO boom hit a wall or will a year-end rush still come?",
+       "url": "https://www.scmp.com/business/markets/article/3372736/has-hong-kongs-ipo-boom-hit-wall-or-year-end-rush-still-come"
+      }
+     ],
+     "when": "Reported 19 Dec",
+     "mention": "Ask: if IPO fees fall by about 85% quarter to quarter, which teams in an investment bank feel it first?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-hk-c1",
+     "q": "The Hang Seng Index rose 0.61% on Friday while the Hang Seng Tech index was flat. What does this most likely suggest?",
+     "options": [
+      "Technology stocks drove the whole rise",
+      "The Tech index is not part of the market",
+      "All Hong Kong stocks fell",
+      "The gain came mainly from non-tech sectors, since the tech gauge did not move"
+     ],
+     "answer": 3,
+     "explain": "If the broad index rises while a sub-index is flat, the lift must have come from other sectors. The Tech index is a separate gauge of a group of shares within the market, and the broad index did rise."
+    },
+    {
+     "id": "2026-12-21-hk-c2",
+     "q": "Hong Kong IPO proceeds fell from US$22.4 billion to about US$3 billion between quarters, and most big new listings trade below their offer price. What is the most likely effect on future deals?",
+     "options": [
+      "Companies will price new issues at higher premiums",
+      "Investors demand bigger discounts and companies delay, so fewer deals are done",
+      "Underwriting fees rise",
+      "The HKMA cuts the base rate"
+     ],
+     "answer": 1,
+     "explain": "When recent IPOs lose value, buyers want a discount to compensate for the risk, issuers may not accept it and postpone. Fewer deals reduce underwriting fees. Premium pricing and higher fees need strong demand, which is missing."
+    },
+    {
+     "id": "2026-12-21-hk-c3",
+     "q": "One analysis says the HKMA raised its base rate to 4.50% after the Fed's hike. Why does Hong Kong's rate follow the Fed's?",
+     "options": [
+      "China's central bank sets Hong Kong's rates",
+      "Hong Kong has no banks",
+      "Hong Kong's currency is linked to the US dollar, so capital would leave if its rates fell far below US rates",
+      "The HKMA copies the RBA"
+     ],
+     "answer": 2,
+     "explain": "With the Hong Kong dollar tied to the US dollar, a gap in rates would push money to the higher-yielding currency and stress the peg, so Hong Kong rates track US rates. The PBOC and the RBA do not set Hong Kong's rate."
+    }
+   ]
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "Citi at the year-end: a Dec 20 review says Q3 return on tangible equity was 11.5% against a 14-15% goal, with Banamex and loan quality the swing factors (single source)",
+     "d": "A 24/7 Wall St piece dated 20 December says Citigroup shares have more than doubled for five-year holders but remain more than 65% below their 2006 high. It cites third-quarter net income of US$5.2 billion, earnings of US$2.85 a share, a return on tangible common equity of 11.5% and a 12% rise in the quarterly dividend, and flags a Banamex loss and rising loan trouble as risks.",
+     "why": "Citi shows how a global bank is judged on return on equity versus its target, which is the same yardstick Westpac's investors use.",
+     "more": [
+      {
+       "h": "What the piece says",
+       "p": "The 24/7 Wall St article of 20 December says Citigroup stock handed five-year holders a gain of more than 2.1 times, yet is still more than 65% below its 2006 high, so the start date changes the story. It cites third-quarter results of net income of US$5.2 billion, earnings per share of US$2.85 and a return on tangible common equity (ROTCE) of 11.5%, and says the quarterly dividend rose 12%. It quotes Chief Executive Jane Fraser calling new targets \"simply the next waypoints\" on a path to a 14% to 15% return. A search summary says the targets were set at a May 2026 investor day for 2029 and 2031.\n\nThe piece also flags two risks: a loss at Banamex (Citi's Mexican business) and rising loan trouble. I could not open the article, so I rely on the summary; the numbers come from one source and I did not check them against Citi's filing."
+      },
+      {
+       "h": "How to read ROTCE",
+       "p": "Return on tangible common equity is profit available to common shareholders divided by the shareholders' equity that is not goodwill or other intangibles. It tells you how much profit the bank earns on each dollar of shareholder capital. At 11.5% against a goal of 14% to 15%, Citi is earning less than it wants, which is why management talks about a path.\n\nWhy does the gap matter? Investors compare ROTCE with the cost of equity, the return they require for the risk. A bank that earns below that rate tends to trade below its tangible book value; one that earns above trades at a premium. Citi's long discount to book value is the market's way of saying it doubts the target.\n\nThe same lens works for Westpac: its return on equity is a central measure, and the market's reaction last week to higher credit costs was a fall in expected returns."
+      },
+      {
+       "h": "What it means for Australia and for you",
+       "p": "Citi's Australian business is mainly institutional rather than retail, and it is a large markets and wealth bank in Asia-Pacific; Australian graduates often meet it as a counterparty or employer. The relevant points for your reading are the pace of credit losses and where it invests: Citi's Asia wealth push (the next story) is the part of the plan most relevant to Hong Kong.\n\nWatch the fourth-quarter result, which I did not find a date for. A rise in credit costs at Citi from consumer cards or Banamex would show whether the stress seen in Australia's mortgages is part of a wider pattern or a local one."
+      }
+     ],
+     "sources": [
+      {
+       "title": "24/7 Wall St: $1,000 in Citigroup from five years ago (20 Dec 2026)",
+       "url": "https://247wallst.com/investing/2026/12/20/1000-in-citigroup-from-five-years-ago-is-worth-more-than-2100-but-the-stock-is-still-more-than-65-below-its-2006-high/"
+      },
+      {
+       "title": "StreetInsider: Citigroup targets stronger profitability as CEO Fraser drives overhaul",
+       "url": "https://www.streetinsider.com/dr/news.php?id=26448548"
+      },
+      {
+       "title": "Fortune: Citi's 5-year comeback under Jane Fraser (27 May 2026)",
+       "url": "https://fortune.com/2026/05/27/most-powerful-women-citigroup-ceo-jane-fraser-turnaround-big-banks-wall-street/"
+      }
+     ],
+     "when": "Dated 20 Dec",
+     "mention": "Ask: why does a bank earning 11.5% on tangible equity trade at a different multiple from one earning 14%?"
+    },
+    {
+     "h": "Background: Citi's Asia wealth push, with about 100 private bankers and 400 other specialists to be hired and a 15-20% return target for wealth in 2027-28 (May-October 2026 reports)",
+     "d": "Reuters-based reports from May say Citi plans to put a large share of its global wealth hiring in Asia, about 100 private bankers and roughly 400 other staff, and that Asia wealth made about US$3 billion in 2025, roughly 35% of Citi's wealth revenue. Citi set a 15-20% return on tangible equity target for wealth in 2027 and 2028. Citi's Hong Kong wealth symposium in October fits the same push.",
+     "why": "A big bank hiring wealth staff in Hong Kong is one clear signal of where Asian finance jobs and fees are growing, which matters if you apply for a Hong Kong role.",
+     "more": [
+      {
+       "h": "What was reported (background, not new this week)",
+       "p": "Reuters, as carried by Zawya and Yahoo Finance in May 2026, reported that Citi's global wealth head Andy Sieg said Asia would take a large share of its wealth hiring, with about 100 private bankers and roughly 400 other specialists. He called the region's private bank the fastest growing and most productive part of the business. Nasdaq's summary says Asia wealth generated about US$3 billion in revenue in 2025, roughly 35% of Citi's global wealth revenue, and that Citi set a 15% to 20% return on tangible common equity target for wealth in 2027 and 2028.\n\nSCMP reported two Hong Kong-based promotions to managing director in Citi's wealth business (I did not see the date), and a Malay Mail press release dated 27 October 2026 says Citi held its Wealth Symposium in Hong Kong. A separate Reuters-style summary mentioned in the Dec 17 brief put Asia-Pacific wealth revenue up 12% to US$2.58 billion in nine months; that is a different measure and period, so I do not mix it with the 2025 figure."
+      },
+      {
+       "h": "Why wealth, and why Asia",
+       "p": "Wealth management earns fees on the size of a client's assets, so revenue is steadier than trading or deal fees. A private banker serves very wealthy clients with custody, lending, investments and advice. Citi's 15-20% return target for the unit is higher than its group target, so growing wealth lifts the group's return on equity.\n\nAsia matters because mainland Chinese and Hong Kong families have been creating wealth quickly, and Hong Kong is the hub where they can hold money offshore. That is the same reason Hong Kong's weak IPO market (the previous section) hurts: the people who sell shares in IPOs are often the same clients the private banks want.\n\nFor a Westpac graduate in wealth and business, the lesson is transferable: Westpac's own wealth operations also depend on fees from asset balances, and falling markets reduce them."
+      },
+      {
+       "h": "Different views and what to watch",
+       "p": "Hiring plans are not results. Large hiring pushes can take years to pay back and may be cut if markets or deal activity weaken. Watch Citi's fourth-quarter report for wealth revenue and headcount, and the Hong Kong market's turnover in the new year. I did not find a date for either, so I give none."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Zawya (Reuters): Citi to boost Asia wealth business with significant hires, global head says",
+       "url": "https://www.zawya.com/en/business/banking-and-insurance/citi-to-boost-asia-wealth-business-with-significant-hires-global-head-says-kqai5x4d"
+      },
+      {
+       "title": "Nasdaq: Citigroup to accelerate Asia wealth expansion with major hiring push",
+       "url": "https://www.nasdaq.com/articles/citigroup-accelerate-asia-wealth-expansion-major-hiring-push"
+      },
+      {
+       "title": "Malay Mail: Citi hosts Wealth Symposium 2026 in Hong Kong (27 Oct 2026)",
+       "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/10/27/citi-hosts-wealth-symposium-2026-in-hong-kong-examining-the-trends-reshaping-investment-portfolios/497065"
+      },
+      {
+       "title": "SCMP: Wealth hub bet, Citi bolsters team in Hong Kong",
+       "url": "https://scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow"
+      }
+     ],
+     "when": "Background, May-Oct 2026",
+     "mention": "Ask: how does a bank's Asia wealth business depend on Hong Kong's IPO and trading activity?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-citi-c1",
+     "q": "Citi's return on tangible common equity was 11.5% in Q3 against a goal of 14-15%. What does this gap most plausibly mean for the shares?",
+     "options": [
+      "Investors may value the shares below tangible book until returns rise toward the goal",
+      "The shares must be worth double",
+      "Dividends will be cancelled",
+      "It has no link to valuation"
+     ],
+     "answer": 0,
+     "explain": "A return below the investor's required return usually means the market pays less than the bank's tangible book value, and closing the gap would support a higher valuation. It does not force a dividend cut or double the price."
+    },
+    {
+     "id": "2026-12-21-citi-c2",
+     "q": "Citi's wealth unit is targeted to earn 15-20%, above the group's. If wealth grows faster than the rest, what happens to the group's return on equity, other things equal?",
+     "options": [
+      "It falls",
+      "It stays the same",
+      "It rises, because a higher-return unit becomes a bigger share of profit and capital",
+      "It becomes negative"
+     ],
+     "answer": 2,
+     "explain": "Group return is a weighted mix of its units, so a faster-growing high-return unit lifts the average. The reverse would happen if a low-return unit grew faster."
+    },
+    {
+     "id": "2026-12-21-citi-c3",
+     "q": "Hong Kong IPOs have slowed sharply. Why might that matter for Citi's Asia wealth business as well as its deal fees?",
+     "options": [
+      "Wealth clients need IPOs to be legal",
+      "IPO sellers and holders are often wealthy clients, so fewer listings means fewer share sales and less new money to manage",
+      "Citi cannot lend in Hong Kong",
+      "IPOs set the HKMA base rate"
+     ],
+     "answer": 1,
+     "explain": "A listing turns founders' holdings into cash that private banks can manage, so a slow IPO market cuts both fee income and inflows. IPOs do not set rates or licensing."
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "name": "Regulation",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "RBA minutes are due tomorrow (Tuesday 22 December): what to look for after a unanimous hold at 4.85%",
+     "d": "The RBA's Monetary Policy Board held the cash rate at 4.85% on 8 December in a unanimous decision (NAB), after five rises in 2026. Its minutes come out two weeks after each meeting, which puts them on Tuesday 22 December; last week's brief gave 11:30am AEDT but I could not reconfirm the time. Markets will read them for how much the board discussed a cut or a hike.",
+     "why": "The minutes show the debate behind a decision, so they can move rate expectations, bank share prices and the Australian dollar without any new rate decision.",
+     "more": [
+      {
+       "h": "What is known",
+       "p": "NAB's RBA Watch says the Monetary Policy Board left the cash rate unchanged at 4.85% on 8 December, in a unanimous decision. Kalkine describes it as an 18-year high. The RBA's own schedule lists the meeting as 7 to 8 December and publishes minutes two weeks later, which would be Tuesday 22 December. A search of the RBA's pages did not show an 11:30am release time, although last week's brief had it from the RBA calendar; check the RBA site for the exact time.\n\nBy contrast with the statement on decision day, the minutes record the board's reasoning: what it thought of inflation, jobs, household spending and the risks on each side. In 2025 the equivalent minutes (as Bloomberg reported on 23 December 2025) showed the board discussing the conditions in which a rate rise might be needed; the lesson is that minutes can add detail the decision-day statement leaves out."
+      },
+      {
+       "h": "The numbers around it",
+       "p": "The cash rate is 4.85% after five rises in 2026 (RBA statement of 8 December). Last week's ABS data had unemployment at 4.8% with 17,900 jobs added but about 42,000 fewer full-time jobs. Westpac's CEO warned on Wednesday that unemployment is heading towards 5.5%. The next CPI release is 27 January (earlier brief).\n\nOne source said markets priced about a 64% chance of a cut by May (single source, last week), and Westpac's economists expect the first cut in August 2027 (MPA). The minutes will be read for hints about whether the board shares those views."
+      },
+      {
+       "h": "What to look for",
+       "p": "Three phrases matter. First, how the board weighed activity: if it spoke of weaker consumption or business investment, the minutes lean toward cuts. Second, whether it still talks of a hiking bias: in a tightening cycle boards keep that option open. Third, what it said about financial stability, including household stress, since APRA and the RBA share concerns about borrowers.\n\nFor banks the effect works through funding costs and borrowers: a dovish tone helps borrowers but squeezes deposit margins; a hawkish tone does the opposite. After the sell-off, bank shares are sensitive to any hint on credit. I will report what the minutes say tomorrow rather than guess."
+      }
+     ],
+     "sources": [
+      {
+       "title": "NAB: RBA Watch, RBA leaves the cash rate at 4.85% as expected",
+       "url": "https://www.nab.com.au/news/interest-rates/rba-leaves-the-cash-rate-unchanged-as-expected"
+      },
+      {
+       "title": "RBA: Statement by the Monetary Policy Board (8 December 2026)",
+       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      },
+      {
+       "title": "RBA: Monetary policy minutes 2026",
+       "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/"
+      },
+      {
+       "title": "Kalkine: The RBA's final call of 2026, why the cash rate stayed at an 18-year high",
+       "url": "https://kalkine.com.au/news/economic-news/the-rbas-final-call-of-2026-macro-why-the-cash-rate-stayed-at-an-18-year-high"
+      }
+     ],
+     "when": "Tue 22 Dec",
+     "mention": "Ask: which line in the minutes would change your view on whether the next RBA move is a cut or a rise?"
+    },
+    {
+     "h": "ASIC and APRA streamline the Financial Accountability Regime: what is changing and why the dates in reports conflict",
+     "d": "Search results show ASIC and APRA announcing changes to reduce administrative burden under the Financial Accountability Regime (FAR), with a consultation stage and an aim to finalise by the end of 2026 for effect in early 2027. Sources disagree on the dates (one gives 16 November 2026), and APRA also opened a consultation on 10 December on financial reporting changes for the new accounting standard AASB 18.",
+     "why": "FAR makes named senior executives personally accountable, so how it is administered shapes what a graduate's future bosses must prove and report.",
+     "more": [
+      {
+       "h": "What was found",
+       "p": "ASIC's media release 26-121MR is headed \"ASIC and APRA announce FAR changes to reduce administrative burden\", and 26-204MR is headed \"ASIC and APRA commence consultation on FAR streamlining\". APRA has a matching release. One search summary says the regulators finalised changes published on 16 November 2026; another says they intend to finalise by the end of 2026, effective early 2027. I could not open the releases, so I do not know which is right, and I do not state specifics of the changes. A Bright Law update for December 2026 says APRA intends to remove the need for routine fit-and-proper reporting by the end of 2026, which I treat as a single-source summary.\n\nSeparately, APRA opened consultation on 10 December on targeted changes to financial reporting requirements for authorised deposit-taking institutions (ADIs, the technical term for banks), to align with the new accounting standard AASB 18."
+      },
+      {
+       "h": "Why FAR matters",
+       "p": "The Financial Accountability Regime applied to banks first and was later extended to insurers and super trustees. It requires a bank to name the senior people who are accountable for each area, such as risk, technology or lending, and to set out what each is responsible for. If something goes wrong, regulators can examine whether the named person took reasonable steps. Penalties can include fines and disqualification.\n\nThe idea is to stop the problem seen in past scandals where everyone was responsible and nobody was. The cost is paperwork, which is why the regulators are trying to cut the reporting burden without removing the accountability. For banks the saving is time spent on notifications; for regulators the issue is keeping enough visibility.\n\nThis links directly to last week's story about cyber outages. If a bank outage occurs, the question \"who was accountable for technology resilience?\" is a FAR question."
+      },
+      {
+       "h": "What to watch",
+       "p": "I could not confirm the final timetable, so the key checks are the regulators' own pages for the final changes and an effective date. For you, the practical lesson is that at a big bank, accountability is written down: early in a role, ask which accountable person your team reports to, and what that person must certify."
+      }
+     ],
+     "sources": [
+      {
+       "title": "ASIC: 26-121MR ASIC and APRA announce FAR changes to reduce administrative burden",
+       "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-121mr-asic-and-apra-announce-far-changes-to-reduce-administrative-burden/"
+      },
+      {
+       "title": "ASIC: 26-204MR ASIC and APRA commence consultation on FAR streamlining",
+       "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-204mr-asic-and-apra-commence-consultation-on-far-streamlining/"
+      },
+      {
+       "title": "APRA: APRA and ASIC announce FAR changes to reduce administrative burden",
+       "url": "https://www.apra.gov.au/news-and-publications/apra-and-asic-announce-far-changes-to-reduce-administrative-burden"
+      },
+      {
+       "title": "Bright Law: APRA regulatory update December 2026",
+       "url": "https://www.brightlaw.com.au/apra-regulatory-update-december-2026/"
+      }
+     ],
+     "when": "Dates conflict across sources",
+     "mention": "Ask: how does FAR change who answers when a bank outage like NAB's happens?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-regulation-c1",
+     "q": "The RBA minutes are about a meeting already decided. Why can they still move bank shares and the dollar?",
+     "options": [
+      "They change the cash rate retroactively",
+      "They reveal the board's reasoning and risks, which change expectations about future rate moves",
+      "They set bank dividends",
+      "They are the same as the statement"
+     ],
+     "answer": 1,
+     "explain": "Markets price future rates, and minutes show how close the board was to a move and what worries it. A more dovish tone raises cut hopes, lowers the A$ and changes bank margins and borrower stress. The decision itself is already fixed."
+    },
+    {
+     "id": "2026-12-21-regulation-c2",
+     "q": "If the minutes show the board leaning towards rate cuts because of weaker spending, what is the most likely effect on a bank like Westpac, other things equal?",
+     "options": [
+      "Bad debts rise immediately",
+      "Both borrowers and margins improve",
+      "Mortgage stress eases but deposit margins are squeezed",
+      "Nothing changes"
+     ],
+     "answer": 2,
+     "explain": "Expected cuts reduce repayments for variable borrowers, easing credit risk, but banks earn less on deposits when rates fall. Weak spending itself carries other risks. It is a trade-off, not a free gain."
+    },
+    {
+     "id": "2026-12-21-regulation-c3",
+     "q": "FAR names an accountable executive for each area. Why does this lower the chance of the 'everyone and no one is responsible' problem?",
+     "options": [
+      "It removes all regulation",
+      "It guarantees no outages",
+      "It lowers the cash rate",
+      "Each area has a named person the regulator can examine and sanction"
+     ],
+     "answer": 3,
+     "explain": "Clear individual responsibility makes executives act to avoid personal liability and gives regulators a person to question. It does not guarantee outcomes or replace other rules."
+    }
+   ]
+  },
+  {
+   "id": "wealth",
+   "name": "Wealth & super",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "Australia's super system holds about A$4.7 trillion, with fewer funds: APRA's annual bulletin for the year to 30 June 2026 says 53 licensees, down from 58",
+     "d": "APRA's release of its Annual Superannuation Bulletin for the year to 30 June 2026 lists total super assets of A$4,727 billion, with A$3,372 billion in APRA-regulated funds and A$1,107 billion in self-managed funds. The number of APRA-regulated licensees fell to 53 from 58. APRA's quarterly statistics put June assets at A$4,767.2 billion, so the totals differ by measure.",
+     "why": "Fewer, bigger funds can cut costs and widen what a fund can invest in, but they also concentrate risk, so the trend matters for how your own super is run.",
+     "more": [
+      {
+       "h": "What the figures say",
+       "p": "APRA's media release says the Annual Superannuation Bulletin for the year ended 30 June 2026 shows total super assets of A$4,727 billion. Of that, A$3,372 billion is in APRA-regulated funds and A$1,107 billion is in self-managed super funds (SMSFs). As at 30 June 2026 there were 53 APRA-regulated registrable superannuation entity (RSE) licensees, down from 58 a year earlier.\n\nAPRA's quarterly statistics highlights for June 2026 put total assets at A$4,767.2 billion, described as A$4.8 trillion. The gap of about A$40 billion may reflect different scope or revisions, but the sources do not explain it, so I give both and use the bulletin's A$4,727 billion for the annual picture. I did not open the full bulletin tables. Last week's brief reported APRA's separate spending data, which showed funds spent A$13.1 billion in 2025-26."
+      },
+      {
+       "h": "Why consolidation happens",
+       "p": "An RSE licensee is the trustee company licensed to run super funds. When two funds merge, the number of licensees falls. Mergers happen because larger funds spread fixed costs (systems, compliance, investment teams) across more members and can invest directly in infrastructure and private assets. Regulators have encouraged this through the annual performance test, under which funds that underperform must tell members and can be barred from taking new ones.\n\nThe risk side is that a fund of A$300 billion is a bigger system risk than one of A$30 billion, and mergers carry transition risk. APRA has been alleging a rollover problem at Diversa after a technology migration (one search summary), which shows the danger of moving systems.\n\nSMSFs hold A$1,107 billion, about a quarter of the total. Last week's brief reported ATO figures that large SMSFs earned more than small ones over five years, so size matters there too."
+      },
+      {
+       "h": "What it means for you and for Westpac",
+       "p": "You will be a member of an APRA-regulated fund through your employer, and the trend is toward funds with more investment options, more scale and more direct control of assets. The practical test remains fees, performance after fees and insurance, rather than the fund's size alone.\n\nFor Westpac's wealth business, a more concentrated super industry means bigger counterparties, because the large funds negotiate lower fees on platforms, advice and investment products. Business that once came from many small trustees now depends on a few large ones.\n\nWatch for APRA's Treasury-linked changes: a search summary says Treasury announced on 18 November it will change the test used to hold funds accountable for investment performance and fees, and that a bill covering financial advice, digital assets and tax transparency was introduced on 26 November. I did not open either document, so I treat them as unverified leads."
+      }
+     ],
+     "sources": [
+      {
+       "title": "APRA: Annual Superannuation Bulletin for the year to 30 June 2026 (media release)",
+       "url": "https://www.apra.gov.au/node/95309"
+      },
+      {
+       "title": "APRA: Quarterly superannuation performance statistics highlights, June 2026",
+       "url": "https://www.apra.gov.au/quarterly-superannuation-performance-statistics-highlights-june-2026"
+      },
+      {
+       "title": "APRA: APRA releases superannuation statistics, June 2026",
+       "url": "https://www.apra.gov.au/news-and-publications/apra-releases-superannuation-statistics-june-2026"
+      }
+     ],
+     "when": "Released mid-Dec 2026",
+     "mention": "Ask: as the number of super trustees falls, does the Westpac wealth business gain or lose negotiating power?"
+    },
+    {
+     "h": "Background: what '77 cents fully franked' means for your own pocket, and why super funds value franking most",
+     "d": "Westpac's 77 cent dividend, paid today, is fully franked: it carries a credit for company tax already paid. Assuming the 30% company tax rate, the credit is about 33 cents, which is my calculation. How valuable that credit is depends on the holder's tax rate, and a super fund in the pension phase can have it refunded.",
+     "why": "Two investors can get the same cash dividend and a different after-tax result, so franking is one of the first things an Australian investor must understand.",
+     "more": [
+      {
+       "h": "How franking works",
+       "p": "When a company pays Australian tax on its profit, it can pass a credit for that tax to shareholders when it pays a dividend. Westpac's dividend of 77 cents is described as fully franked (investor centre), meaning the credit covers the full tax on that dividend. At the 30% company tax rate the credit is 0.77 x 30/70, about 33 cents. The grossed-up dividend (cash plus credit) is about A$1.10, and that is the amount counted as income on your tax return, with the credit then subtracted from your tax bill. These are my calculations assuming a 30% rate; the ATO's own guide is the final word.\n\nA holder taxed at 30% breaks even on the credit: tax on A$1.10 is 33 cents, and the credit is 33 cents, leaving the 77 cents untouched. A holder taxed at 45% pays 49.5 cents of tax and uses 33 cents of credit, so owes about 16.5 cents. A holder taxed at 15%, such as a super fund in the accumulation phase, pays 16.5 cents of tax, so has about 16.5 cents of unused credit that offsets other tax."
+      },
+      {
+       "h": "Why super funds like it",
+       "p": "A super fund in the pension phase pays no tax on its earnings, so the whole franking credit can be refunded in cash. For such a holder, 77 cents of cash plus 33 cents of refund is worth about A$1.10, a yield of about 3.35% on A$32.80 rather than 2.35% (my arithmetic). That is a large part of why Australian investors favour franked dividends and why bank shares are popular in retirement portfolios.\n\nThe flip side is that franking credits only exist if the company pays tax in Australia. ANZ's move to 80% franking (previous section) shows that the percentage can vary from year to year, and the 35% franking on Macquarie's interim shows that it can be much lower."
+      },
+      {
+       "h": "What it means for decisions",
+       "p": "For your own investing, compare dividends on a grossed-up, after-tax basis, but do not let the franking tail wag the dog: last week's 7.8% price fall in Westpac shows that price risk can swamp it. A franked dividend is one component of total return.\n\nQuestion to try: if you are on a 30% marginal tax rate, is a fully franked 3% yield better or worse than a 3% term-deposit interest rate, and why? (The interest is taxed at 30%; the franked dividend has the credit.)"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Westpac investor centre: 2026 final ordinary dividend, 77 cents fully franked",
+       "url": "https://www.westpac.com.au/content/public/wbc/en/about-westpac/investor-centre.html"
+      },
+      {
+       "title": "ANZ newsroom: 2026 full year result and proposed final dividend",
+       "url": "https://www.anz.com.au/newsroom/media/2026/november/2026-full-year-result---proposed-final-dividend/"
+      },
+      {
+       "title": "Motley Fool Australia: Everything you need to know about the Westpac dividend (2 Nov 2026)",
+       "url": "https://www.fool.com.au/2026/11/02/everything-you-need-to-know-about-the-westpac-dividend-3/"
+      }
+     ],
+     "when": "Background, today's payment",
+     "mention": "Ask: for a pension-phase super fund, is a franked 2.35% bank yield worth about 3.35%?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-wealth-c1",
+     "q": "Super funds are merging, and licensees fell from 58 to 53. Which mechanism best explains why funds merge?",
+     "options": [
+      "Regulators ban small funds from existing",
+      "Merged funds pay no fees",
+      "Larger funds spread fixed costs over more members and can invest in larger assets",
+      "Mergers always raise returns"
+     ],
+     "answer": 2,
+     "explain": "Scale lowers per-member cost and enables direct investing, and the performance test adds pressure. Mergers are not banned outright, do not remove fees and carry transition risk, so they do not always raise returns."
+    },
+    {
+     "id": "2026-12-21-wealth-c2",
+     "q": "A super fund in the pension phase pays no tax on earnings. How does a fully franked 77 cent dividend benefit it more than a taxpayer on 45%?",
+     "options": [
+      "The cash dividend is larger",
+      "It does not receive the dividend",
+      "It pays more tax",
+      "It receives the credit as a cash refund, while the 45% taxpayer owes extra tax after using the credit"
+     ],
+     "answer": 3,
+     "explain": "Franking credits offset tax, and where there is no tax they are refunded. A 45% taxpayer uses the credit but still owes the difference up to their rate. The cash dividend is the same."
+    },
+    {
+     "id": "2026-12-21-wealth-c3",
+     "q": "Westpac shares paid a 77 cent dividend in a week they fell A$2.79. Why does an adviser still say franked dividends matter in a portfolio?",
+     "options": [
+      "Franked dividends cannot lose money",
+      "Dividends are one stable component of total return, but price changes can dominate over short periods",
+      "Prices never move",
+      "The franking credit equals the price change"
+     ],
+     "answer": 1,
+     "explain": "Total return is price change plus income, and income is steadier but cannot offset large price swings. Franking improves after-tax income for some holders; it does not protect against falls."
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business banking",
+   "minutes": 7,
+   "items": [
+    {
+     "h": "Record 39,130 businesses carry an ATO tax default over $100,000, up 27% in a year, CreditorWatch's November index says, and it expects insolvencies to rise in 2027",
+     "d": "CreditorWatch's Business Risk Index for November 2026 counts 39,130 businesses with an ATO tax default of more than $100,000 in effect, a record and up 27% on a year earlier. It expects insolvencies to rise in 2027 and says much of the deterioration was visible before the RBA's latest two rate rises. Its chief executive names contagion, where suppliers absorb the cost when a business stops paying, as the main 2027 risk.",
+     "why": "Tax debt and late trade payments are early warnings of insolvency, so they tell a business banker which small-business customers to watch before a loan goes bad.",
+     "more": [
+      {
+       "h": "What the index says",
+       "p": "CreditorWatch's Business Risk Index for November 2026 headlines 39,130 businesses with an ATO tax default of more than $100,000 in effect, up 27% in a year. An IT Brief report on the same data gives the same count and says the index expects insolvencies to rise in 2027, and that much of the deterioration in payments and tax debts now emerging was evident before the RBA's latest two interest rate rises. CreditorWatch chief executive Patrick Coghlan calls contagion the main 2027 risk.\n\nThe index also reports that businesses with a single trade payment default have an insolvency rate over the next 12 months 13 times higher than those with none. IT Brief says food and beverage businesses with such a default had a closure rate of 46.7%; the wording of that figure is unclear in the summary I saw, so I treat it with caution. An earlier June 2026 edition had businesses owing the ATO more than $100,000 with an average 12-month insolvency rate of 21.9%, 31 times the national average of 0.7%."
+      },
+      {
+       "h": "Why defaults predict insolvency",
+       "p": "A business that does not pay the ATO is usually using the tax office as an unofficial overdraft, which is cheaper than a bank loan and easier to get. That works until the ATO enforces, or the debt grows too large to pay. A trade payment default, where a business pays suppliers late, is another early sign that cash is short.\n\nContagion is the second-round effect. When a business fails, it leaves suppliers unpaid; a supplier with thin margins can then fail too. The chain makes insolvency data lag the stress in payments, which is why a lender watches payment behaviour, not just profit.\n\nCreditorWatch also notes that more businesses are being removed from the default register, probably because of repayment arrangements with the ATO, which partly offsets the signal. That is a reminder to read the data both ways."
+      },
+      {
+       "h": "What it means for business banking and Westpac",
+       "p": "Westpac's CEO tied rising bad debts to small business as well as households last week, and last week's brief reported ASIC finding the ATO is a creditor in almost every small-business restructuring plan and total ATO debt of about $126 billion. A bank lending to a business with a large ATO debt ranks behind a creditor with legal powers, so the bank's recovery may be lower.\n\nFor the bank's business banking team the practical steps are early contact with customers showing late payments, checking ATO debt status as part of credit review and looking at supplier concentration in a client's trade.\n\nWatch: CreditorWatch expects January to be the first test for insolvencies (one search summary); I did not find the date of the next index."
+      }
+     ],
+     "sources": [
+      {
+       "title": "CreditorWatch: Business Risk Index, November 2026",
+       "url": "https://creditorwatch.com.au/blog/business-risk-index-november-2026/"
+      },
+      {
+       "title": "IT Brief Australia: ATO tax debts lift insolvency risk for Australian firms",
+       "url": "https://itbrief.com.au/story/ato-tax-debts-lift-insolvency-risk-for-australian-firms"
+      },
+      {
+       "title": "IT Brief Australia: Australian business cash flow stress points to 2027 rise",
+       "url": "https://itbrief.com.au/story/australian-business-cash-flow-stress-points-to-2027-rise"
+      }
+     ],
+     "when": "November 2026 index",
+     "mention": "Ask: what does a banker do differently with a customer who has a six-figure ATO default?"
+    },
+    {
+     "h": "Background: why business loan demand can rise while confidence is near record lows (reports vary, date not confirmed)",
+     "d": "A Broker Daily report says businesses are struggling but demand for finance keeps rising, with NAB describing a 'triple threat' of higher rates, global uncertainty and high fuel and diesel costs that pushed confidence to near-historic lows. One summary has business loan demand up 12.2% and asset finance demand down 2.7%, and the Australian Banking Association saying small-business loan margins fell to a five-year low.",
+     "why": "Rising loan demand can mean healthy growth or businesses borrowing to survive, so a banker must know which before lending.",
+     "more": [
+      {
+       "h": "What was reported",
+       "p": "Broker Daily's article is headed \"Businesses are struggling, but demand for finance keeps rising\". A search summary of that and related pages says NAB reports a \"triple threat\" of higher interest rates, global uncertainty and elevated fuel and diesel costs pushing business confidence to near-historic lows, that business loan demand rose 12.2% while asset finance demand fell 2.7%, and that the Australian Banking Association found the margin on small business loans over the cash rate had fallen to a five-year low. It also says the RBA links part of recent small-business credit strength to non-bank lenders that specialise in the segment, and expects financial stress among smaller businesses to increase.\n\nI could not confirm the publication dates of these figures or open the pages, and the loan-demand percentages may refer to different series, so use them as indications rather than precise facts."
+      },
+      {
+       "h": "How to read the gap",
+       "p": "Business sentiment surveys ask how owners feel; loan demand measures what they do. Both can be true. A business facing higher fuel costs may borrow to cover working capital, which pushes up demand for credit even as confidence falls. Asset finance (loans for equipment and vehicles) falling suggests firms are delaying investment, while working-capital borrowing shows a need for cash. The mix tells a banker more than the total.\n\nMargins matter too. If the gap between the loan rate and the cash rate for small business has hit a five-year low, banks are competing, which can lead to underpricing of risk. At the same time stress is expected to rise. A thin margin gives less cushion for losses, a point to remember when Westpac's own provisions are already rising.\n\nNon-bank lenders are the other half: the RBA's view (as summarised) is that they have been taking part of the lending, often at higher rates and with different risk controls."
+      },
+      {
+       "h": "What to ask a customer, and what to watch",
+       "p": "A banker's first questions in this setting are about cash conversion: how long does the business wait to be paid, how long does it take to pay suppliers, and what are its tax obligations? These link directly to the CreditorWatch data in the first story.\n\nWatch the ABS and RBA credit aggregates in January, the next NAB business survey, and the ATO's debt figures. I did not verify release dates for these."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Broker Daily: Businesses are struggling, but demand for finance keeps rising",
+       "url": "https://www.brokerdaily.au/economy/22187-businesses-are-struggling-but-demand-for-finance-keeps-rising"
+      },
+      {
+       "title": "RBA Bulletin: Small business economic and financial conditions (2025)",
+       "url": "https://www.rba.gov.au/publications/bulletin/2025/oct/pdf/small-business-economic-and-financial-conditions.pdf"
+      },
+      {
+       "title": "NAB: Unlocking growth for small and medium enterprises",
+       "url": "https://news.nab.com.au/content/dam/nab-news/documents/NAB-SME-Insights-Paper.pdf"
+      }
+     ],
+     "when": "Background, dates unconfirmed",
+     "mention": "Ask: is a rise in loan demand from small businesses good news or a warning sign right now?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-business-c1",
+     "q": "CreditorWatch counts a record 39,130 businesses with ATO defaults over $100,000. Why is this a warning for lenders beyond the tax office itself?",
+     "options": [
+      "The ATO sets bank interest rates",
+      "Tax debts raise sales",
+      "Banks must repay the ATO",
+      "The ATO ranks ahead of the bank in recovery and the debt shows the business is short of cash"
+     ],
+     "answer": 3,
+     "explain": "Unpaid tax shows the business is using the ATO as a cheap overdraft, and the ATO's enforcement powers mean a bank may recover less if it fails. The ATO does not set rates, and tax debt does not lift sales."
+    },
+    {
+     "id": "2026-12-21-business-c2",
+     "q": "A supplier fails to be paid by a customer that has collapsed. What is the most likely second-round effect CreditorWatch calls contagion?",
+     "options": [
+      "The supplier may fail too, creating a chain of insolvencies",
+      "The supplier's profit rises",
+      "The cash rate falls",
+      "The customer is repaid first"
+     ],
+     "answer": 0,
+     "explain": "A business with thin margins that loses a payment may not pay its own bills, so one failure can spread through the supply chain. Unpaid suppliers are usually behind other creditors, so they do not profit or get repaid first."
+    },
+    {
+     "id": "2026-12-21-business-c3",
+     "q": "Loan demand is up 12.2% while confidence is near record lows. What is the most plausible explanation?",
+     "options": [
+      "Banks are lending for free",
+      "Confidence surveys measure loans",
+      "Firms are borrowing to cover working-capital needs, not to expand",
+      "Firms are borrowing because rates fell"
+     ],
+     "answer": 2,
+     "explain": "Higher costs and slower sales raise the need for working capital, so credit demand can rise with falling confidence. Rates have been rising, not falling, and surveys do not measure loans."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "name": "Australia–China",
+   "minutes": 10,
+   "items": [
+    {
+     "h": "China's A-shares end the week mixed: Shanghai +0.10% to 3,619.74 on a late rally, the CSI 300 about flat at 3,990.70 (-0.05%) and the ChiNext down 1.19%, as Hainan stocks surge",
+     "d": "On Friday 18 December the Shanghai Composite rose 0.10% to 3,619.74 after a late rally, while the Shenzhen Component fell 0.84% to 10,722.55 and the ChiNext fell 1.19% to 2,338.39 (Bastille Post). FX168's close report has the CSI 300 down 1.85 points, or 0.05%, at 3,990.70 (a second Chinese review agrees; Business Recorder rounded it to a 0.1% fall). Turnover was about 1.35-1.36 trillion yuan, and Hainan free-trade-port stocks led.",
+     "why": "The CSI 300 is the benchmark of China's largest mainland-listed companies, and this week's flat close is the reference level for the prediction on this page.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "Bastille Post reports that on Friday 18 December the Shanghai Composite closed up 0.1% at 3,619.74, the Shenzhen Component down 0.84% at 10,722.55, the ChiNext down 1.19% at 2,338.39 and the STAR Composite down 0.34% at 1,531.37. For the week the Shanghai Composite slipped 0.26% and the Shenzhen Component gained 0.36%. Chinese reports say Shanghai turned positive in the last 20 minutes of trading and that turnover on the two markets was about 1.35 trillion yuan (some say 1.36 trillion), about 4 to 5 billion yuan less than Thursday.\n\nThe CSI 300 closed down 1.85 points, or 0.05%, at 3,990.70, according to FX168's close report and a Chinese review that also gives that day's range (open 4,008.44, high 4,018.04, low 3,974.10); search results for Yahoo Finance, Investing.com and TradeAlmanac also showed the same close. Business Recorder rounded the fall to 0.1%. I could not open the pages themselves, so the figures are from search results. The index was at 4,005.79 on 4 December (CFi quote page), so it is near the 4,000 level."
+      },
+      {
+       "h": "Why the indexes diverged",
+       "p": "The CSI 300 tracks the 300 largest and most liquid stocks on the Shanghai and Shenzhen exchanges, weighted by free-float market value. The ChiNext holds smaller growth companies, especially technology and new energy. On Friday the large state-linked companies and banks were steady (banking and energy supported Shanghai per Bastille Post) while growth stocks fell, a rotation from high-priced tech to cheaper large caps. A Toutiao post by an individual commentator describes money leaving high-priced tech stocks.\n\nThe day's leading theme was Hainan. Friday was the first anniversary of Hainan free trade port's island-wide customs closure, and Chinese reports say the immigration authority announced six new measures on 17 December, including visa-free entry for 20 more countries. Hainan-related stocks hit their daily limit up (10%), and tourism and hotel stocks were also active. Robotics and property stocks fell. A policy theme can lift a narrow group without changing the broad index, which is why the CSI 300 barely moved."
+      },
+      {
+       "h": "What it means and what to watch",
+       "p": "For a reader in Shanghai, the pattern is useful: a flat benchmark can hide large moves underneath. For Westpac and Australia, the link is indirect, through demand for commodities and the Australian dollar.\n\nWatch Monday 21 December for China's loan prime rate. The LPR is normally published on the 20th, and 20 December is a Sunday, so I expect it today (my inference, not confirmed). The one-year rate has been unchanged at 3.0% for 18 months through November (Business Today Malaysia), so a hold is the base case. Mainland markets trade as normal on Friday 25 December, because Christmas is not a mainland holiday (my understanding; I could not open the exchange's 2026 calendar). That is also the date the prediction on this site resolves."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Bastille Post: Chinese stocks mixed Friday as investors weigh data, trade truce outlook",
+       "url": "https://www.bastillepost.com/global/article/6471130-chinese-stocks-mixed-friday-as-investors-weigh-data-trade-truce-outlook-analyst"
+      },
+      {
+       "title": "Toutiao: 2026年12月18日A股收盘：沪指尾盘翻红，但钱正在撤离科技高位股",
+       "url": "https://www.toutiao.com/w/1884897418241160/"
+      },
+      {
+       "title": "10jqka: A股缩量整固 海南自贸区板块领涨 (19 Dec)",
+       "url": "https://stock.10jqka.com.cn/20261219/c683058933.shtml"
+      },
+      {
+       "title": "FX168: 沪深300指数12月18日收盘下跌0.05%，报3990.7点",
+       "url": "https://www.fx168news.com/express/fastnews/1488619"
+      },
+      {
+       "title": "2026年12月18日A股复盘：尾盘翻红，海南封关爆发",
+       "url": "https://ashare.syq.net.cn/reviews/2026-12-18.html"
+      },
+      {
+       "title": "Business Recorder: China stocks end week flat as Wall Street tech rally fails to lift sentiment",
+       "url": "https://www.brecorder.com/news/40454255/china-stocks-end-week-flat-as-wall-street-tech-rally-fails-to-lift-sentiment"
+      },
+      {
+       "title": "Sina Finance: 新浪A股热点小时报 2026年12月18日17时",
+       "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xgi4.html"
+      },
+      {
+       "title": "Business Today (Malaysia): China holds key lending rate steady for 18th consecutive month (20 Nov 2026)",
+       "url": "https://www.businesstoday.com.my/2026/11/20/china-holds-key-lending-rate-steady-for-18th-consecutive-month/"
+      }
+     ],
+     "when": "Fri 18 Dec close",
+     "mention": "Ask: when the CSI 300 is flat but the ChiNext is down over 1%, what is rotating into what?"
+    },
+    {
+     "h": "Beijing says the US-China trade truce will be extended, but Washington disputes China's account of what Trump promised on chips",
+     "d": "China's commerce ministry said both sides will work to extend the truce that expires on 10 January 2027, and a spokesperson said China will implement a further extension of the joint plan from the Kuala Lumpur negotiations. US Trade Representative Jamieson Greer said he is confident of an extension and prefers shorter ones. The State Department said US policy on Taiwan and chips has not changed, and no new end date has been announced.",
+     "why": "The truce caps tariffs and eases some mineral export curbs, so whether it is renewed affects Chinese exporters, the yuan and commodity demand that Australia sells into.",
+     "more": [
+      {
+       "h": "What each side says",
+       "p": "Seoul Economic Daily, the Japan Times and NBC News report that after Trump and Xi's dinner at the G20 in Miami, Beijing said Trump had promised to \"cooperate\" on chips and had spoken about Taiwan, while the US disputed Beijing's version. A report cites China's commerce ministry as saying both sides will work to extend the truce, which caps tariffs and includes waivers on some critical mineral exports, and which expires on 10 January 2027. A spokesperson said China will implement a further extension of the joint plan from the Kuala Lumpur negotiations.\n\nThe Trade Representative, Jamieson Greer, expressed confidence that the truce will be extended, adding that he prefers shorter extensions. Trump said he is willing to expand exports of general-purpose semiconductors to China, but not the most advanced chips. The State Department said US policy on Taiwan and chips has not changed. I found no confirmed new end date or length."
+      },
+      {
+       "h": "Why the market cares",
+       "p": "A truce is a pause, not a peace: tariffs stay but do not rise, and both sides keep the option to reimpose. Markets like a pause because it reduces the chance of a shock. A short extension of a few months would keep uncertainty alive, which is the reason Greer's preference for shorter extensions matters. A longer one would let firms plan.\n\nThe chip issue splits opinion. Beijing's version suggests loosening; Washington's says nothing changed; and Congress, according to the reports, has momentum to tighten export controls. If Congress prevails, Chinese tech firms get fewer advanced chips, which affects the growth stocks that were weak on Friday.\n\nFor Australia, China is the top buyer of iron ore and other exports. Trade tension lowers Chinese demand and the yuan, and weakens the Australian dollar, which fell to a 17 to 18 month low this week (next story)."
+      },
+      {
+       "h": "What to watch",
+       "p": "The signal to watch is an official statement with a new expiry date, either from China's commerce ministry or the US Trade Representative, before 10 January. A second signal is any move by Congress on export controls. Until one of these arrives, treat reports of 'extension' as intentions, not a signed deal."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Japan Times: China says Trump vowed to 'cooperate' on chips at dinner with Xi (17 Dec)",
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/"
+      },
+      {
+       "title": "NBC News: US plays down any shift on chips or Taiwan after Trump-Xi dinner",
+       "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119"
+      },
+      {
+       "title": "Seoul Economic Daily: Trump signals wider chip exports; China to extend trade truce",
+       "url": "https://en.sedaily.com/world/2026/12/17/trump-signals-wider-chip-exports-china-to-extend-trade-truce"
+      },
+      {
+       "title": "Star Advertiser: China says Trump vowed chip cooperation, spoke on Taiwan with Xi",
+       "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/china-says-trump-vowed-chip-cooperation-spoke-on-taiwan-with-xi/"
+      }
+     ],
+     "when": "Reported 16-19 Dec",
+     "mention": "Ask: would a three-month truce extension help Australian exporters more than a one-year one?"
+    },
+    {
+     "h": "Background: the Australian dollar at a 17-to-18-month low near US 64 cents, and why one Chinese buyer matters for iron ore (reports vary)",
+     "d": "FXStreet reported AUD/USD at a fresh low near 0.6400 on Wednesday 16 December, described as a 17-month low in one headline and an 18-month low in another. Economies.com had it up 0.29% at 0.6466 on Friday morning, an intraday level. A UTS article of November says China's central iron ore buyer CMRG has targeted Australian sellers one by one since 2025.",
+     "why": "Iron ore is the biggest Australian export to China, so a weaker Chinese buyer or a weaker yuan can move the Australian dollar and the incomes of Western Australian miners and the tax revenue behind the budget.",
+     "more": [
+      {
+       "h": "What was reported",
+       "p": "FXStreet's headlines said AUD/USD made a fresh 17-month low near 0.6400 on 16 December and that the Australian dollar dropped to an 18-month low before Thursday's jobs data; the difference in months is a counting difference between sources. Economies.com, on Friday 18 December, said the Aussie rose 0.29% to 0.6466, between an intraday low of 0.6442 and a high of 0.6479, which is a morning level and not a close. A Kalshi page put it at about 0.65. CBA's newsroom carries a headline that the Aussie is tipped to recover in 2027 after a tough end to 2026; I did not read the article, so I do not give its forecast.\n\nI did not find a reliable AUD/CNY (Australian dollar against yuan) rate for this week, so I give none."
+      },
+      {
+       "h": "Why China and why one buyer",
+       "p": "A UTS article from November 2026 says China's central buying body for iron ore, CMRG (formed in 2022), has since 2025 targeted Australian sellers one by one for concessions. Other sources say iron ore is over half, and by one estimate close to 60%, of Australia's goods exports to China. When one buyer takes most of a product, it has bargaining power on price and terms, and a miner has few other places to sell.\n\nThat explains the link to the currency. Australian dollar demand rises when foreigners buy Australian exports and falls when they buy less or pay less. A weaker Chinese economy (the November data missed, as last week's brief said) and softer iron ore prices (US$89.83 a tonne on 16 December in last week's brief) both pull the Australian dollar down. Much of the move this week was also attributed to a stronger US dollar, so it is not all China.\n\nSettling trade in yuan is part of the story: reports that BHP might settle some sales in renminbi were not officially confirmed (UTS, 2025)."
+      },
+      {
+       "h": "What it means for banks and for you",
+       "p": "A lower A$ raises the cost of imports for Australian businesses buying in US dollars (last week's brief), helps exporters and lifts the A$ value of overseas shares. For Westpac, currency moves matter through its business customers' import costs and its own foreign-currency funding.\n\nA question for your Chinese practice: the word for exchange rate is 汇率 (huìlǜ). What would a lower 汇率 for the Australian dollar mean for a Shanghai student paying Australian rent?"
+      }
+     ],
+     "sources": [
+      {
+       "title": "FXStreet: AUD/USD makes fresh 17-month low as Australian dollar underperforms",
+       "url": "https://www.fxstreet.com/news/06400-aud-usd-makes-fresh-17-month-low-as-australian-dollar-underperforms-202612160914"
+      },
+      {
+       "title": "FXStreet: Australian dollar drops to an 18-month low ahead of Australian jobs data",
+       "url": "https://www.fxstreet.com/news/australian-dollar-drops-to-an-18-month-low-ahead-of-australian-jobs-data-202612162234"
+      },
+      {
+       "title": "Economies.com: Australian dollar extends recovery from 17-month lows",
+       "url": "https://www.economies.com/forex/aud-usd-news/australian-dollar-extends-recovery-from-17-month-lows-51248"
+      },
+      {
+       "title": "UTS: Australia's trade with China, what is too much of a good thing (11 Nov 2026)",
+       "url": "https://www.uts.edu.au/news/2026/11/australias-trade-with-china--what-is-too-much-a-good-thing"
+      }
+     ],
+     "when": "Background, 16-18 Dec",
+     "mention": "Ask: if one buyer takes over half an export, who sets the price?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-china-c1",
+     "q": "The CSI 300 barely moved on Friday while the ChiNext fell 1.19%. What is the most likely explanation?",
+     "options": [
+      "Large defensive stocks held up while growth stocks were sold, so the indexes diverged",
+      "The two indexes hold the same shares",
+      "The CSI 300 only holds technology",
+      "China's exchanges were closed"
+     ],
+     "answer": 0,
+     "explain": "The CSI 300 weights large caps such as banks, the ChiNext weights growth firms, so a rotation can move them in different directions. The indexes hold different companies and both traded."
+    },
+    {
+     "id": "2026-12-21-china-c2",
+     "q": "Beijing says the trade truce will be extended, Washington says its chip policy has not changed. What is the best reading for Chinese tech stocks?",
+     "options": [
+      "Chip exports are now unlimited",
+      "The truce has ended",
+      "Tariffs have been cancelled",
+      "Uncertainty remains on chip supply, so growth stocks stay vulnerable"
+     ],
+     "answer": 3,
+     "explain": "Without agreement on advanced chips, tech firms cannot count on supply, so risk stays priced in. The truce is a pause that caps tariffs; it neither ended nor removed them."
+    },
+    {
+     "id": "2026-12-21-china-c3",
+     "q": "China's iron ore buyer CMRG negotiates for many steel mills at once. Why does this strengthen its hand against a miner such as BHP?",
+     "options": [
+      "The miner owns the buyer",
+      "A miner has few other buyers of that size, so it has less room to refuse concessions",
+      "It lowers the miner's costs",
+      "It raises the Australian dollar"
+     ],
+     "answer": 1,
+     "explain": "Concentrated buying power means the seller risks losing most of its sales if it refuses, so it concedes on price or terms. Lower iron ore receipts then weigh on the Australian dollar, not raise it."
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "Global",
+   "minutes": 10,
+   "items": [
+    {
+     "h": "Wall Street ends the week strongly: S&P 500 up 1.5% to 7,301.33, Dow up about 600 points to 49,574.63 and Nasdaq up 1.9% to 24,888.18 on a record options-expiry day",
+     "d": "US stocks closed higher for a third session on Friday 18 December, with the S&P 500 up 104.73 points to 7,301.33, the Dow up 600.84 to 49,574.63 and the Nasdaq up 468 points to 24,888.18 (reports agree on the levels). Friday was quadruple witching with index rebalances, which Citigroup estimated was the largest options expiry on record. For the week, reports put the S&P 500 up more than 3% and the Nasdaq up about 5%, and volatility fell.",
+     "why": "A strong Friday lifts Monday's Asian and Australian open, but a day swollen by options expiry is not necessarily a sign of new buying.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "AP's table of closing levels (via La Nacion) and The Star's report give: S&P 500 up 104.73 points, or 1.5%, to 7,301.33; Dow Jones Industrial Average up 600.84, or 1.2%, to 49,574.63; Nasdaq Composite up 468 points, or 1.9%, to 24,888.18. Finviz says the Nasdaq moved back out of correction territory (a fall of 10% or more from a peak). The closing levels were consistent across the sources I found; the weekly percentages vary slightly. Xinhua says the Dow gained more than 1%, the S&P 500 more than 3% and the Nasdaq about 5% over the week. The VIX, the market's gauge of expected volatility, had its lowest close since 29 October.\n\nThursday's S&P 500 close of 7,196.6 plus Friday's 104.73 points gives 7,301.33, so the series is consistent."
+      },
+      {
+       "h": "What quadruple witching is",
+       "p": "Four times a year, stock-index futures, index options, single-stock futures and single-stock options all expire on the same day, called quadruple witching. Traders adjust or close positions, volumes are very high and prices can move for technical reasons, not news. On Friday, reports say the S&P 500's quarterly rebalance, the S&P style indexes' annual reconstitution and the Nasdaq-100's annual reshuffle all fell on the same day, and Citigroup estimated it was the largest options expiration on record.\n\nTwo lessons. First, large index funds must buy and sell stocks at the close to match their indexes, which can cause mechanical swings at 4pm in New York. Second, a rise on such a day tells you less about conviction than a rise on a quiet day.\n\nEven so, the week's rally pulled the Nasdaq out of correction territory (Finviz) and volatility fell, which supports risk appetite going into Christmas."
+      },
+      {
+       "h": "What it means for Australia",
+       "p": "Wall Street's lead sets the tone for the ASX's Monday open, though the ASX's banks have their own story. For the Australian dollar, a strong risk mood usually helps it, but this week a stronger US dollar and hawkish Fed talk (next story) pulled the other way. For the Westpac wealth reader, the rally is a reminder that US markets can rise while the local bank sector falls.\n\nWatch Wednesday's US PCE data and the thin trading in Christmas week."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La Nacion (AP): How major US stock indexes fared Friday 12/18/2026",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+      },
+      {
+       "title": "The Star (Malaysia): US stocks close higher, extending rebound for 3rd session",
+       "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+      },
+      {
+       "title": "Finviz: Dow adds 600 points as stocks secure weekly wins",
+       "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+      },
+      {
+       "title": "Stock Market Watch: Nightly market digest, 18 Dec 2026",
+       "url": "https://stockmarketwatch.com/digest/2026-12-18"
+      }
+     ],
+     "when": "Fri 18 Dec close",
+     "mention": "Ask: why is a big up day on quadruple witching a weaker signal than the same move on a quiet day?"
+    },
+    {
+     "h": "New York Fed's Williams says AI-driven demand calls for 'somewhat higher' rates, while the 10-year Treasury yield ends the week near 4.98%",
+     "d": "John Williams told CNBC on Friday that stronger demand, driven by AI spending, implies somewhat higher interest rates to keep demand and supply in balance, according to several summaries; he also expects some further tightening next year and inflation back to 2% in 2029 (one report). Advisor Perspectives has the 10-year Treasury yield at 4.98% and the 2-year at 4.81% at Friday's close. Consumer prices rose 3.7% in the 12 months to November (one summary).",
+     "why": "Higher US rates lift the US dollar and Australian bond yields, which raise bank funding costs and weigh on the Australian dollar.",
+     "more": [
+      {
+       "h": "What Williams said",
+       "p": "Newsquawk, Kitco and StockAnalysis report on Williams' CNBC interview on Friday 18 December. He said: given stronger demand, it implies somewhat higher interest rates to keep demand and supply in balance. The summaries say he sees AI investment as a large, persistent demand shock pushing prices up, expects further tightening to be needed in 2027 and inflation back to 2% only in 2029, and expects US growth of about 2.5% next year, in line with the median of the Fed's projections. He said the AI investment outlook is highly uncertain, so volatility is not surprising. Axios reported on 17 November that he had already said the AI boom could push the Fed to raise rates further next year.\n\nOne summary says consumer prices rose 3.7% in the 12 months to November. The Fed raised its target range by 25 basis points to 4.00%-4.25% on 9 December (last week's briefs)."
+      },
+      {
+       "h": "Demand-pull versus supply shock",
+       "p": "Williams' point is about the kind of inflation. A supply shock, such as an oil spike, raises prices while weakening activity, and central banks often look through it. Demand-driven inflation arises when spending outruns what the economy can produce; here the claim is that AI building (data centres, chips, power) is adding to demand. A central bank fights demand inflation by raising rates to cool borrowing and spending.\n\nThe market numbers are consistent with higher-for-longer. Advisor Perspectives has the 10-year yield at 4.98% and the 2-year at 4.81% on 18 December, a curve that is only slightly upward sloping. Yet stocks rose on the day: an investor can hold both thoughts, that rates may go up and that AI profits are large. The conflict between the two is why AI financing worries bite whenever yields jump.\n\nI did not find a reliable explanation of why futures rallied after the remarks, and one summary's claim of a 3.7% Nasdaq futures jump looks inconsistent with the cash close, so I do not use it."
+      },
+      {
+       "h": "Why Australia and Westpac care",
+       "p": "US yields influence Australian ones. Higher US yields lift global funding costs, which banks pass on through wholesale funding and, eventually, mortgage pricing, and they strengthen the US dollar, which weakens the Australian dollar (as it did this week). They also make it harder for the RBA to cut if it fears imported inflation.\n\nWatch: the PCE inflation report on Wednesday (next story) and whether other Fed officials echo Williams. The next Fed meeting date I did not verify."
+      }
+     ],
+     "sources": [
+      {
+       "title": "StockAnalysis: Fed's Williams sees AI spending pushing prices up for years, calls for 'somewhat higher' rates",
+       "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/"
+      },
+      {
+       "title": "Newsquawk: Fed's Williams (voter) says we are seeing more demand factors hitting inflation, via CNBC interview",
+       "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview"
+      },
+      {
+       "title": "Kitco: Fed's Williams says demand-driven inflation calls for tighter monetary policy (18 Dec)",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/feds-williams-says-demand-driven-inflation-calls-tighter-monetary"
+      },
+      {
+       "title": "Advisor Perspectives: Treasury yields snapshot, December 18, 2026",
+       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026"
+      },
+      {
+       "title": "Axios: Top Fed official, AI boom could fuel more rate hikes in 2027 (17 Nov)",
+       "url": "https://axios.com/2026/11/17/john-williams-new-york-fed-axios-bfd"
+      }
+     ],
+     "when": "Fri 18 Dec",
+     "mention": "Ask: if AI spending is a demand shock, why would the Fed raise rates rather than look through it?"
+    },
+    {
+     "h": "Week ahead: US core PCE inflation on Wednesday and Christmas-thin markets, with the ASX closed on 25 and 28 December",
+     "d": "FXStreet and Litefinance calendars list US November core PCE inflation, the final Q3 GDP estimate and durable goods orders for Wednesday 23 December (I could not open the official calendar). Citi's economists estimated last week that core PCE rose to 3.4% in November. The ASX closes early on Thursday 24 December and is shut on Friday 25 and Monday 28 December (third-party calendars).",
+     "why": "PCE is the Fed's preferred inflation gauge, so a surprise on Wednesday could move US yields, the US dollar and bank shares on thin holiday volumes.",
+     "more": [
+      {
+       "h": "The calendar",
+       "p": "FXStreet's week-ahead column and Litefinance's weekly calendar, as returned by search last week, list for Wednesday 23 December the November personal consumption expenditures (PCE) price report, the final estimate of third-quarter GDP and durable goods orders. I could not open the official US calendar to confirm the times. Christmas Eve, Thursday 24 December, is an early close for the ASX (about 2:10pm Sydney time by most sources; two say 2:00pm, so check the ASX notice) and for US and European exchanges, and Christmas Day is a holiday. The ASX is also closed on Monday 28 December and reopens on Tuesday 29 December (third-party calendars, not the ASX notice).\n\nThe RBA minutes are on Tuesday and China's LPR is due today, so the week has several scheduled catalysts compressed into three trading days in Australia."
+      },
+      {
+       "h": "Why PCE matters",
+       "p": "PCE measures price changes in what households spend on, from a US government statistic produced by the Bureau of Economic Analysis. The Fed targets 2% PCE inflation, and 'core' leaves out food and energy because they swing. Last week's producer prices came in hot, with core PPI up 0.4%, double the forecast, and some PPI components feed PCE, which is why Citi's economists estimated core PCE at 3.4% (reported in the 17 December brief).\n\nIf the actual number matches or exceeds that estimate, it supports Williams' view and keeps rate-hike risk alive; a lower number would ease the pressure. The release would also move the US dollar and, through it, the Australian dollar.\n\nThin holiday volumes can exaggerate the reaction: when fewer traders are active, a given order moves prices more."
+      },
+      {
+       "h": "What to watch, and for your own planning",
+       "p": "Practical points for the week: Westpac's dividend is paid today, the RBA minutes land on Tuesday, PCE on Wednesday, and the ASX has its early close on Thursday. If you hold ASX shares and need to trade, plan around the closures on 25 and 28 December.\n\nA useful exercise: write one sentence on what a 3.4% core PCE reading would mean for the Fed, the US dollar and the Australian dollar, then check it against the market's reaction on Wednesday."
+      }
+     ],
+     "sources": [
+      {
+       "title": "FXStreet: Week ahead, could the US PCE report fuel a last-minute Santa rally",
+       "url": "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934"
+      },
+      {
+       "title": "Litefinance: Forex economic calendar 21.12.2026 to 27.12.2026",
+       "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+      },
+      {
+       "title": "financecalendar.com: Is the stock market open on Christmas Eve 2026? ASX hours",
+       "url": "https://www.financecalendar.com/event/asx-christmas-eve-2026-early-close/"
+      }
+     ],
+     "when": "Wed 23 Dec (calendar)",
+     "mention": "Ask: why do central banks prefer core PCE over headline CPI?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-21-global-c1",
+     "q": "A record options expiry coincided with Friday's 1.5% S&P 500 rise. Why is a rise on such a day a weaker signal of new buying conviction?",
+     "options": [
+      "The market is closed on those days",
+      "Options expiry only lowers prices",
+      "Index funds and options positions must trade mechanically at expiry, which moves prices regardless of news",
+      "Companies announce results on those days"
+     ],
+     "answer": 2,
+     "explain": "Rebalancing and expiring contracts force trades at the close, so price moves partly reflect mechanics rather than new views. Markets are open and the effect is not always downward."
+    },
+    {
+     "id": "2026-12-21-global-c2",
+     "q": "Williams says AI-driven demand implies somewhat higher rates. Which mechanism links higher US rates to a weaker Australian dollar?",
+     "options": [
+      "Higher US rates raise Australian iron ore prices",
+      "Higher US yields attract capital to US dollar assets, lifting the US dollar against the Australian dollar",
+      "The RBA must follow the Fed's rate each day",
+      "Higher US rates reduce US demand for Australian dollars to zero"
+     ],
+     "answer": 1,
+     "explain": "Investors move toward higher-yielding US assets, so demand for US dollars rises and the Aussie falls, all else equal. The RBA sets its own rate and a higher US rate does not lift iron ore."
+    },
+    {
+     "id": "2026-12-21-global-c3",
+     "q": "If US core PCE comes in above Citi's 3.4% estimate, what is the most likely effect on bond yields and bank funding costs?",
+     "options": [
+      "Yields fall and funding costs fall",
+      "Nothing, as PCE is not linked to the Fed",
+      "The RBA cuts the next day",
+      "Yields rise on expectations of tighter Fed policy, lifting global funding costs"
+     ],
+     "answer": 3,
+     "explain": "Hotter inflation raises the odds of more hikes, pushing yields up, and wholesale funding costs follow. PCE is the Fed's target gauge and the RBA does not respond automatically."
+    }
+   ]
+  }
+ ],
+ "primer": [
+  {
+   "term": "Franking credit",
+   "text": "A credit passed to shareholders for company tax already paid, attached to a dividend. At a 30% company tax rate a fully franked 77 cent dividend carries about 33 cents of credit. Whether it is worth that much depends on your tax rate; a pension-phase super fund can have it refunded."
+  },
+  {
+   "term": "Ex-dividend date and record date",
+   "text": "The ex-dividend date is the first day a share trades without the right to the next dividend; the record date is when the registry lists the owners who will be paid. Westpac's were 5 and 6 November, so buying the shares now does not bring today's payment."
+  },
+  {
+   "term": "Quadruple witching",
+   "text": "The day, four times a year, when index futures, index options, single-stock futures and single-stock options all expire together. Volumes are very high and index funds rebalance at the close, so price moves can be mechanical rather than news-driven."
+  },
+  {
+   "term": "Financial Accountability Regime (FAR)",
+   "text": "Rules that require banks (and later insurers and super trustees) to name the senior executives who are accountable for each area, so regulators can examine who took reasonable steps when something goes wrong."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-12-21-q1",
+   "type": "written",
+   "q": "Westpac's shares fell about 7.8% last week even though Wall Street rose more than 3%, and four banks pay about A$9 billion in dividends this week. In 100 to 150 words, explain why a bank-specific warning about bad debts can outweigh both a strong global market and a dividend, which part of the chain runs through unemployment and house prices, and one piece of data you would watch next.",
+   "topic": "westpac"
+  }
+ ],
+ "chinese": {
+  "segments": [
+   {
+    "t": "十二月十八日，A股成交额"
+   },
+   {
+    "t": "缩量",
+    "py": "suōliàng"
+   },
+   {
+    "t": "。"
+   },
+   {
+    "t": "海南",
+    "py": "Hǎinán"
+   },
+   {
+    "t": "自贸区",
+    "py": "zìmàoqū"
+   },
+   {
+    "t": "的"
+   },
+   {
+    "t": "板块",
+    "py": "bǎnkuài"
+   },
+   {
+    "t": "领涨",
+    "py": "lǐngzhǎng"
+   },
+   {
+    "t": "，旅游股也涨了。"
+   }
+  ],
+  "english": "On 18 December the value traded in China's A-share market shrank. Stocks in the Hainan free trade zone sector led the gains, and tourism stocks also rose.",
+  "original": {
+   "title": "A股缩量整固 海南自贸区板块领涨 (同花顺)",
+   "url": "https://stock.10jqka.com.cn/20261219/c683058933.shtml"
+  },
+  "words": [
+   {
+    "hz": "缩量",
+    "py": "suōliàng",
+    "en": "(trading) volume shrinks"
+   },
+   {
+    "hz": "海南",
+    "py": "Hǎinán",
+    "en": "Hainan (island province)"
+   },
+   {
+    "hz": "自贸区",
+    "py": "zìmàoqū",
+    "en": "free trade zone"
+   },
+   {
+    "hz": "板块",
+    "py": "bǎnkuài",
+    "en": "(market) sector"
+   },
+   {
+    "hz": "领涨",
+    "py": "lǐngzhǎng",
+    "en": "to lead the gains"
+   }
+  ]
+ },
+ "markets": {
+  "summary": "On Friday 18 December the ASX 200 rose 63.9 points, or 0.73%, to 8,788.3 after the banks index touched its lowest close since May 2025 the day before (AAP via CommBank; other reports say 8,784.40 or 8,770, so the level varies). The Hang Seng rose 0.61% to 22,006.64 (Bastille Post, one report), the Shanghai Composite rose 0.10% to 3,619.74 and the CSI 300 fell 0.05% to 3,990.70 (FX168 and Chinese market reviews). On Wall Street the S&P 500 rose 1.5% to 7,301.33, the Dow 1.2% to 49,574.63 and the Nasdaq 1.9% to 24,888.18 on a record options-expiry day. The Australian dollar was about 64.7 US cents on Friday morning, up from a 17-to-18-month low near 64.0 on Wednesday (intraday levels, reports vary). I did not find an Australian 10-year yield or an oil close.",
+  "forWestpac": "Westpac's 77 cent final dividend is due to be paid today (investor centre and ASX notice; I cannot confirm receipt). The shares closed Friday at A$32.80 by Morningstar and Yahoo pages (IBTimes had a 1.5% intraday rise), about 7.8% below the previous Friday's A$35.59, and IBTimes says it was heading for its worst week since February 2025. The RBA minutes on Tuesday 22 December will be read for how the board weighed a cut against the stress Westpac flagged.",
+  "extras": [
+   {
+    "name": "RBA cash rate",
+    "sub": "Held 8 Dec, unanimous (NAB); five rises in 2026; minutes Tue 22 Dec",
+    "value": "4.85%"
+   },
+   {
+    "name": "ASX 200",
+    "sub": "Fri 18 Dec close (AAP via CommBank; others 8,784.40 and 8,770)",
+    "value": "8,788.3",
+    "change": "+0.73%"
+   },
+   {
+    "name": "Westpac (WBC)",
+    "sub": "Fri 18 Dec close per Morningstar and Yahoo pages; week -7.8% from A$35.59",
+    "value": "A$32.80",
+    "change": "+1.1%"
+   },
+   {
+    "name": "Hang Seng Index",
+    "sub": "Fri 18 Dec close (Bastille Post, single report)",
+    "value": "22,006.64",
+    "change": "+0.61%"
+   },
+   {
+    "name": "CSI 300",
+    "sub": "Fri 18 Dec close (FX168, Chinese market reviews); Business Recorder rounded to -0.1%",
+    "value": "3,990.70",
+    "change": "-0.05%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "sub": "Fri 18 Dec close (Bastille Post)",
+    "value": "3,619.74",
+    "change": "+0.10%"
+   },
+   {
+    "name": "S&P 500",
+    "sub": "Fri 18 Dec close (AP via La Nacion, The Star)",
+    "value": "7,301.33",
+    "change": "+1.5%"
+   },
+   {
+    "name": "US 10-year Treasury yield",
+    "sub": "Fri 18 Dec close, 2-year 4.81% (Advisor Perspectives)",
+    "value": "4.98%"
+   },
+   {
+    "name": "US Fed funds target",
+    "sub": "Raised 25bp on 9 Dec; Williams says somewhat higher rates needed (CNBC, via summaries)",
+    "value": "4.00%-4.25%"
+   },
+   {
+    "name": "AUD/USD",
+    "sub": "Fri 18 Dec morning, intraday (Economies.com); 17-to-18-month low near 0.6400 on Wed 16 Dec",
+    "value": "about 0.6466",
+    "change": "+0.29%"
+   }
+  ]
+ }
+}
