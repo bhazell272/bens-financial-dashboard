@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7266,6 +7266,34 @@
       "hz": "领涨",
       "py": "lǐngzhǎng",
       "en": "to lead the gains",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-22-1",
+      "hz": "创业板",
+      "py": "chuàngyèbǎn",
+      "en": "ChiNext (growth-company board)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-22-2",
+      "hz": "网络安全",
+      "py": "wǎngluò ānquán",
+      "en": "cybersecurity",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-22-3",
+      "hz": "集体",
+      "py": "jítǐ",
+      "en": "collectively; all together",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-22-4",
+      "hz": "走强",
+      "py": "zǒuqiáng",
+      "en": "to strengthen (of prices)",
       "deck": "Finance words"
     }
   ]
