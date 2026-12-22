@@ -1,0 +1,1263 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T22:50:00Z",
+  "readMinutes": 13,
+  "fullMinutes": 42,
+  "top": [
+    {
+      "h": "RBA minutes keep both hikes and cuts in play for 2027 and offer little support for early cuts",
+      "d": "The board held 4.85% unanimously, judged policy restrictive and said it would probably need to stay so for some time. The Australian dollar edged up to about 64.8 US cents and markets still see a hold in February as very likely."
+    },
+    {
+      "h": "US chip export bill jolts markets and Beijing threatens countermeasures",
+      "d": "China's ChiNext fell 3.4%, the Hang Seng Tech index about 2.7% and the Nasdaq about 1.1%. China says it will respond if Washington goes ahead; the bill awaited the President's decision."
+    },
+    {
+      "h": "US core PCE inflation and Q3 GDP are due tonight, 9:30pm Shanghai time",
+      "d": "Most previews expect core PCE up about 0.2% on the month. A hotter result would add to Fed hike bets and could weigh on the Australian dollar."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Westpac New Zealand says it has fixed a fault that stopped some scheduled payments two days before Christmas",
+          "d": "New Zealand reports say Westpac warned online-banking customers on Tuesday that scheduled payments might not go out, then said the technical issue was resolved and was not cyber-related. The bank had not said what caused it or how many customers were affected. This was the New Zealand bank, not the Australian app.",
+          "why": "Payments are the service customers notice first, and an outage in peak Christmas week is an operational-risk and reputation problem even when no money is lost.",
+          "sources": [
+            {
+              "title": "1News: Westpac glitch resolved, bank says payments issue not cyber-related",
+              "url": "https://www.1news.co.nz/2026/12/23/westpac-glitch-hits-scheduled-payments-two-days-before-christmas/"
+            },
+            {
+              "title": "Stuff: Westpac hit by payment issues two days before Christmas",
+              "url": "https://www.stuff.co.nz/nz-news/361074173/westpac-hit-payment-issues-two-days-christmas"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Stuff reported that Westpac told online-banking customers a technical issue was affecting scheduled payments, meaning payments a customer sets up in advance to go out on a chosen date. 1News then reported a spokesperson saying the issue had been resolved, that balances should be showing correctly and that it was not cyber-related. The bank's notice said customers did not need to reschedule.\n\nOne customer told Stuff that $300 was missing from her account, and call-centre staff reportedly said thousands were affected. The bank has not confirmed any number, so treat that as unverified."
+            },
+            {
+              "h": "Why a scheduled payment matters",
+              "p": "Scheduled payments carry rent, wages, loan repayments and bills between family members. If they do not run, the customer can be charged late fees by someone else, or can spend money they think has already left. Banks usually respond by processing the backlog and then fixing fees or overdrawn balances. In New Zealand, earlier in December, the same bank reported duplicated automatic payments on its business platform and reversed them, so this is the second payments fault reported this month."
+            },
+            {
+              "h": "The wider picture for Westpac",
+              "p": "This comes after a month of cyber news in banking, including a denial-of-service attack that took NAB online banking offline on 9 December. Westpac says the latest fault was not an attack. Regulators care either way: in Australia, APRA's operational-risk standard, CPS 230, expects banks to keep critical operations running and to recover within set tolerances, whatever the cause. Westpac New Zealand is supervised locally, but the group is judged as a whole."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for the bank to say how many payments were delayed and whether it will refund fees. For your grad program, a useful habit is to separate three questions after any outage: was customer money safe, how quickly was service restored, and who bears the cost of the knock-on effects?"
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "What the RBA minutes mean for Westpac: rates restrictive for longer support deposit income but keep pressure on borrowers",
+          "d": "Westpac shares closed at A$33.44 on Tuesday, down 0.07%, on a day the minutes dampened hopes of early rate cuts. For the bank, a longer spell at 4.85% helps what it earns on low-rate deposits but adds to the mortgage and business stress its chief executive has already flagged.",
+          "why": "Westpac is heavily exposed to Australian home loans, so the path of the cash rate runs straight into both its revenue and its bad-debt provisions.",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Westpac (WBC.AX) historical prices",
+              "url": "https://au.finance.yahoo.com/quote/WBC.AX/history/"
+            },
+            {
+              "title": "RBA: Minutes of the Monetary Policy Board meeting, 7-8 December 2026",
+              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+            },
+            {
+              "title": "Investing.com (Reuters): Westpac warns of higher bad-debt charges as mortgage stress rises",
+              "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+            },
+            {
+              "title": "Mortgage Professional Australia: Mortgage arrears to keep climbing, bank chiefs warn",
+              "url": "https://www.mpamag.com/au/news/general/mortgage-arrears-to-keep-climbing-bank-chiefs-warn/597222"
+            }
+          ],
+          "more": [
+            {
+              "h": "How we got here",
+              "p": "At the 16 December AGM, chief executive Anthony Miller warned that rising stress, higher unemployment and weaker property forecasts would push up credit impairment charges (the cost of expected loan losses) this financial year. Shares fell sharply that day. Yesterday's minutes add the central bank's side: the board thinks policy is restrictive and may need to stay so for some time."
+            },
+            {
+              "h": "Two effects that pull apart",
+              "p": "The first effect is margin. Banks pay little or nothing on some transaction deposits, so when rates stay high they earn more on that money than it costs them. The second is credit quality. Borrowers on variable-rate mortgages keep paying higher repayments, and some fall behind. Reporting from a parliamentary inquiry said Westpac's 90-day arrears, 0.67% at the end of September, could reach 0.79% to 0.91%.\n\nProvisions come before losses. A bank sets money aside when its forecasts worsen, so profit can fall even while few loans have actually defaulted."
+            },
+            {
+              "h": "Different views",
+              "p": "Westpac's own economists, as reported earlier this month, expect a first RBA cut only in August 2027, while NAB expects cuts from May. Markets have priced one or two cuts in 2027. A bank planning for cuts that do not arrive would underestimate borrower stress and overestimate the squeeze on its deposit margin."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The quarterly inflation report on 27 January and the RBA meeting that follows in February are the next big tests. Westpac's next trading update will show whether arrears are tracking toward the range the bank described. A share-price move of a few cents on the day, as on Tuesday, is noise; the provisioning trend is the signal."
+            }
+          ],
+          "when": "2026-12-22",
+          "mention": "Ask: how is the team thinking about margin versus arrears if the first cut slips to late 2027?"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-westpac-c1",
+          "q": "Because a payments fault hit in Christmas week, what is the most likely longer-run cost to the bank even if no money is permanently lost?",
+          "options": [
+            "A fall in the RBA cash rate that shrinks margins",
+            "Remediation work, fee refunds and damaged trust that can weigh on customer retention",
+            "An automatic increase in the bank's required dividend",
+            "A loss on the home-loan book because payments were late"
+          ],
+          "answer": 1,
+          "explain": "Failed payments create knock-on costs for customers, so the bank must fix and compensate, and repeated faults erode trust. Late scheduled payments are an operational failure, not a credit loss on the bank's lending."
+        },
+        {
+          "id": "2026-12-23-westpac-c2",
+          "q": "If the RBA holds at 4.85% well into 2027, which combination should Westpac most expect?",
+          "options": [
+            "Fatter deposit margins with no effect on borrowers",
+            "Lower funding costs and falling arrears",
+            "Lower provisions, because higher rates make loans safer",
+            "Some support to deposit income alongside more borrowers falling behind"
+          ],
+          "answer": 3,
+          "explain": "High rates let a bank earn more on cheap deposits, but higher repayments strain borrowers, lifting arrears and provisions. Higher rates do not make existing variable-rate loans safer."
+        },
+        {
+          "id": "2026-12-23-westpac-c3",
+          "q": "What would most weaken the link between 'rates stay high' and 'Westpac's bad debts rise'?",
+          "options": [
+            "Unemployment staying low so most households keep their income",
+            "Westpac's share price rising for a week",
+            "The RBA publishing its minutes earlier",
+            "A lower number of bank branches"
+          ],
+          "answer": 0,
+          "explain": "Arrears mostly follow lost income; if jobs hold up, households can usually keep paying even at high rates. A share-price move reflects expectations and does not change borrowers' cash flow."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Financials add 0.34% as the ASX 200 ekes out a fourth straight gain to 8,890.6, after trading lower for banks earlier in the day",
+          "d": "The ASX 200 rose 15.3 points, or 0.17%, on Tuesday, with most of the gain arriving in the closing auction. Financials finished up 0.34% even though Market Index had banks down about 0.46% during the session; materials fell 0.51%.",
+          "why": "Bank shares swung with rate expectations, which shows that investors are still undecided about whether 'higher for longer' is good or bad for lenders.",
+          "sources": [
+            {
+              "title": "AAP (Michael West): Shares trim gains as RBA minutes rein in rate cut hopes",
+              "url": "https://michaelwest.com.au/australian-share-market-flat-as-miners-lose-ground-aap"
+            },
+            {
+              "title": "S&P/ASX 200 Closes 0.17% Higher as RBA Minutes Curb Hopes",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-17-prozent-higher-as-rba-minutes-curb-hopes/70695007"
+            },
+            {
+              "title": "Market Index: ASX 200 live, Tuesday 22 December",
+              "url": "https://www.marketindex.com.au/news/asx-200-live-today-tuesday-22nd-december"
+            }
+          ],
+          "more": [
+            {
+              "h": "The session",
+              "p": "The index reached 8,890.6, according to AAP and other market reports. Gold miners were a drag, with the gold sub-index down 1.1% as bullion softened, and iron ore weakness hit the big miners. Financials did the offsetting work. I found a reliable closing price only for Westpac (A$33.44), so individual moves for CBA, NAB and ANZ are left out rather than guessed."
+            },
+            {
+              "h": "Why rate news moves banks",
+              "p": "The minutes made early cuts look less likely. That cuts both ways for a lender. Higher rates can widen the net interest margin, the gap between what a bank earns on loans and pays on funding. But they also raise repayments, slow loan growth and raise the risk of arrears. When the market cannot tell which force will win, bank shares can fall in the morning and recover by the close."
+            },
+            {
+              "h": "Where forecasters stand",
+              "p": "NAB recently forecast four quarter-point cuts in 2027 starting in May. CBA expects two, in August and November, ANZ two, and Westpac a first cut in August. These are bank economists' views, not RBA signals. The minutes keep both hikes and cuts possible, which puts more weight on the January inflation figures."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Thin holiday trading means a single large order can move prices more than usual, especially around the closing auction. The ASX is shut on 25 and 28 December. Look at whether financials keep their gain once normal volumes return, and whether the 27 January inflation print shifts rate expectations.\n\nA useful way to read a day like this is to separate the index from its parts. A small rise in the ASX 200 can hide a large rotation between miners, banks and defensive stocks. When a client asks why the market 'did nothing', the honest answer is often that two bigger moves cancelled out. It is also worth noting that the closing auction, where buy and sell orders are matched at one price at the end of the day, can shift the final figure away from where trading sat all afternoon, especially when holiday liquidity is low."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "Background: the ACCC has proposed letting the big four set up a joint cash-distribution venture for five years",
+          "d": "In a draft decision on 23 November, the competition regulator proposed authorising ANZ, CBA, NAB and Westpac to create a shared venture for moving commercial cash. Consultation runs from November 2026 to January 2027, with a final decision expected in February or March.",
+          "why": "It shows how banks cooperate on costly infrastructure that is shrinking in use, and why they need regulator approval to do it.",
+          "sources": [
+            {
+              "title": "ACCC: proposes to authorise banks' joint venture for commercial cash distribution",
+              "url": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-authorise-banks-arrangements-for-joint-venture-for-commercial-cash-distribution"
+            },
+            {
+              "title": "ACCC register: ANZ and others, commercial cash distribution",
+              "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/australia-and-new-zealand-banking-group-limited-and-ors-commercial-cash-distribution"
+            }
+          ],
+          "more": [
+            {
+              "h": "Background",
+              "p": "Cash is used less each year, but shops, ATMs and regional towns still need it moved. The system of vans, depots and counting centres is expensive, and Armaguard (part of Linfox) is the main transport operator. When volumes fall, fixed costs are spread over fewer notes. Westpac has been the sole commercial cash supplier for more than 25 years, according to one report, and would stop once the new venture supplies distributors."
+            },
+            {
+              "h": "What is proposed",
+              "p": "The ACCC's register describes a framework for a new joint cash pool and a joint bailment structure, which is an arrangement where one party holds cash that legally belongs to another. A merger filing records each bank taking a 25% share of the operating entity and of the cash pool. The regulator had already allowed preparatory work through interim authorisation granted in June and extended in July."
+            },
+            {
+              "h": "Why competition law is involved",
+              "p": "Rivals agreeing on how to run a service can breach competition law. Authorisation is the ACCC's way of allowing it when the public benefit, here a reliable cash supply, outweighs the harm to competition. The regulator says it will look at the proposed pricing model, since a shared monopoly could charge others too much. It is shorter than the longer term one report says was first sought; I could not confirm that detail."
+            },
+            {
+              "h": "Why it matters for you",
+              "p": "For a business-banking graduate, cash handling is a real cost for retail and hospitality customers. If supply becomes more concentrated, watch for changes to fees, service areas and delivery times, particularly in regional towns, where the earlier banking-hubs trial is also aimed."
+            }
+          ],
+          "when": "Background: 23 November 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-banks-c1",
+          "q": "Because the minutes reduced hopes of early cuts, why might bank shares not simply rally?",
+          "options": [
+            "Banks lose money whenever the cash rate is above zero",
+            "Higher-for-longer can help margins but also raises arrears risk and slows lending, so the two effects offset",
+            "Rate news never affects bank shares",
+            "Cuts delayed means banks must pay bigger dividends"
+          ],
+          "answer": 1,
+          "explain": "Delayed cuts support interest margins but strain borrowers and damp loan demand, so the net effect on value is uncertain. Treating higher rates as automatically good ignores credit losses."
+        },
+        {
+          "id": "2026-12-23-banks-c2",
+          "q": "Why would the ACCC need to approve four banks sharing a cash-distribution venture?",
+          "options": [
+            "Because cash is illegal without a licence",
+            "Because the RBA sets the price of every banknote",
+            "Because agreements between competitors can reduce competition unless public benefits outweigh the harm",
+            "Because the banks are foreign-owned"
+          ],
+          "answer": 2,
+          "explain": "Competitors coordinating supply or prices can lessen competition, so authorisation is granted only if benefits outweigh detriments. The RBA issues notes but does not approve rivals' commercial agreements."
+        },
+        {
+          "id": "2026-12-23-banks-c3",
+          "q": "If cash use keeps falling, what is the most likely pressure on a cash-transport network?",
+          "options": [
+            "It has no effect because cash is free to move",
+            "Its costs fall to zero automatically",
+            "It becomes more profitable because vans travel less",
+            "Its fixed costs are spread over fewer notes, so cost per note rises"
+          ],
+          "answer": 3,
+          "explain": "Vehicles, depots and security are largely fixed costs, so lower volume raises the average cost and pushes operators toward pooling. Costs do not fall in step with volume."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Hang Seng ends almost flat at 22,230.68 as chip stocks slump on the US export bill and banks and AIA cushion the fall",
+          "d": "The index rose 15 points, or 0.07%, on Tuesday, but the Hang Seng Tech index fell about 2.66%. SMIC and Hua Hong lost roughly 6% to 8%, while ICBC, Bank of China and AIA each gained more than 2%.",
+          "why": "A flat headline can hide a sharp rotation: money left technology and moved into financials with steadier income.",
+          "sources": [
+            {
+              "title": "The Standard: Hong Kong stocks record slight gain at close, SMIC down 6pc",
+              "url": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc"
+            },
+            {
+              "title": "Hang Seng Closes 0.07% Higher at 22,230.68 Amid Tech Selling",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-07-prozent-higher-at-22-230-68-amid-tech-selling/70695672"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The US Congress passed a bill tightening AI-chip exports to China, and Chinese chipmakers listed in Hong Kong fell hardest. Newer AI-model listings also dropped, with MiniMax down about 8.5% and Z.AI about 13.9%. Alibaba lost about 3.5% and Tencent 1.4%. Turnover was reported at about HK$169.8 billion."
+            },
+            {
+              "h": "Why chips fall on an export rule",
+              "p": "Chip makers and AI developers need advanced equipment and processors, much of it from US technology or suppliers. A tighter rule can slow their production plans and raise costs, so investors mark down future profits. Companies that earn from lending and insurance are far less exposed to that channel, which is why they could rise on the same day."
+            },
+            {
+              "h": "Different views",
+              "p": "One market report framed the day as the index treading water, another as a sharp tech sell-off; both are true at different levels. A flat index does not mean investors are calm. A rule that is still awaiting the President's decision could also change before it takes effect, so part of Tuesday's move is a bet on the outcome."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether President Trump signs the bill, and how Beijing responds, matter more than one day's prices. The US-China trade truce is reported to expire on 10 January, and China has threatened countermeasures. For a Hong Kong role, learn to read the sector split (financials, technology, property) before the headline number.\n\nHong Kong's index mixes mainland technology firms, mainland banks, insurers and local property companies, so it rarely moves as one. A technology rule can hit one group while leaving dividend-paying banks as a place to hide. That is why analysts quote the Hang Seng Tech index separately, and why a portfolio that looks diversified by index name may still be concentrated in one theme."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "Hong Kong brokers hit by account hacks: the SFC tells firms to patch servers after unauthorised trades in client accounts",
+          "d": "Several brokers found unauthorised trades in December, and the Securities and Futures Commission said 13 firms handled about HK$35.8 million of Global Strategic Group shares, with most proceeds frozen. The regulator's preliminary view is that attackers may have exploited a Microsoft web-server weakness, and it has told firms to patch quickly.",
+          "why": "This is account takeover used for market manipulation, a risk for any bank or broker that lets clients trade online.",
+          "sources": [
+            {
+              "title": "SCMP: String of Hong Kong brokers suffer unauthorised trades amid cyberattacks",
+              "url": "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc"
+            },
+            {
+              "title": "The Edge Singapore: Hong Kong orders brokers to patch defences after suspected hacks",
+              "url": "https://www.theedgesingapore.com/news/hong-kong/hong-kong-orders-brokers-patch-defences-after-suspected-hacks"
+            },
+            {
+              "title": "N Globe: HKEX monitoring suspected unauthorised trades; SFC figures",
+              "url": "https://nglobenews.com/en/article/hong-kong-hkex-sfc-brokerage-unauthorised-trades-3582-million-2026-12-21"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "According to SCMP and other reports, attackers appear to have reached some brokers' internet trading systems and taken over client accounts. They used the accounts to buy thinly traded shares at inflated prices, while matching sales happened elsewhere. That moves money from the victim to whoever was selling. HKEX suspended one participant's trading rights from 18 December, and Hung Sing Securities said it had suspended online account operations after an intrusion."
+            },
+            {
+              "h": "The weak point",
+              "p": "The SFC's preliminary view is that the attackers may have exploited a vulnerability in Microsoft Internet Information Services, software that runs websites. Some reports say patches were already available but several firms had not installed them. A Hung Sing spokesperson said more than half of the city's brokers use the same outside supplier; that claim has not been confirmed by the regulator."
+            },
+            {
+              "h": "The response",
+              "p": "The SFC told firms to apply patches by Thursday (reports differ slightly on the exact deadline), review their cybersecurity and watch for warning signs: concentrated buying in illiquid stocks, sudden spikes in turnover and unusual withdrawals. It also issued circulars on cyber controls, incident response and protecting client assets."
+            },
+            {
+              "h": "Why it matters and what to watch",
+              "p": "Liability is the open question: who makes a client whole when a broker failed to patch? In Australia, banks face similar pressure to stop scams and account takeovers, and regulators have been briefing firms on AI-assisted attacks. Watch for SFC enforcement against firms and for disclosure of how many accounts were affected.\n\nThe mechanism is worth remembering because it is different from simple theft. The attacker does not need to withdraw cash from the victim's account; buying an illiquid stock at a high price transfers value through the market itself, which can look like ordinary trading until someone checks who sold."
+            }
+          ],
+          "when": "2026-12-21"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-hk-c1",
+          "q": "Because the US bill targets AI chips, why did Chinese chipmakers fall while banks in Hong Kong rose?",
+          "options": [
+            "Banks make chips and benefit from the rule",
+            "The rule hits chip makers' inputs and growth plans, while lenders' earnings depend mainly on rates and credit",
+            "The index rules require banks to rise when tech falls",
+            "The HKMA bought bank shares to support them"
+          ],
+          "answer": 1,
+          "explain": "Export curbs lower expected profits for firms needing advanced US technology, and money rotates to sectors outside that channel. There is no rule that forces one sector up when another falls."
+        },
+        {
+          "id": "2026-12-23-hk-c2",
+          "q": "Why would hackers use a victim's account to buy a thinly traded share at a high price?",
+          "options": [
+            "To earn dividends for the victim",
+            "To increase the broker's capital ratio",
+            "Because thin trading lets them push the price up and sell their own shares to the hijacked account",
+            "Because liquid shares cannot be traded online"
+          ],
+          "answer": 2,
+          "explain": "In illiquid stocks a few orders move the price, so the hijacked account overpays and the attacker's side collects the cash. The victim's account is the source of money, not a beneficiary."
+        },
+        {
+          "id": "2026-12-23-hk-c3",
+          "q": "If many brokers share one trading-system supplier, what follows if that supplier has a flaw?",
+          "options": [
+            "The exchange automatically compensates clients",
+            "Only the largest broker is affected",
+            "Risk falls because the supplier is shared",
+            "Many firms can be exposed at once, turning one weakness into a system-wide risk"
+          ],
+          "answer": 3,
+          "explain": "Shared technology concentrates risk, so one unpatched flaw can reach many firms. Sharing a supplier does not diversify the exposure."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Citi's Australian view before the minutes: hold at 4.85%, with a real chance of another hike as AI investment adds to demand",
+          "d": "Citi's chief Australian economist, Josh Williamson, expects the RBA to keep the cash rate at 4.85% but sees a genuine chance of further tightening, according to a report from late November. He points to an AI-driven investment surge pushing demand past supply.",
+          "why": "It is the more hawkish view to set against a market that has been pricing cuts, and yesterday's minutes left the door open to it.",
+          "sources": [
+            {
+              "title": "BiFu: Citi warns Australian investment boom keeps RBA rate hike on the table",
+              "url": "https://www.bifu.co/news/detail/citi-warns-australian-investment-boom-keeps-rba-rate-hike-on-the-table"
+            },
+            {
+              "title": "RBA: Minutes of the Monetary Policy Board meeting, 7-8 December 2026",
+              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "The argument",
+              "p": "The report says Citi sees private non-mining investment up 12% on the quarter, much of it linked to AI, such as data centres and equipment. Investment adds to spending before it adds to what the economy can produce. If demand runs ahead of supply, prices rise faster, and the central bank may need to lean against it. This comes from one secondary source, so treat the figures with caution."
+            },
+            {
+              "h": "How it compares",
+              "p": "Citi's September call was that the RBA would reach 4.85% by year-end, which is what happened. Other banks now lean to cuts: NAB sees four in 2027 and CBA, ANZ and Westpac expect fewer. The minutes said there were plausible paths both higher and lower, which fits a house view that treats a hike as a live risk rather than the base case."
+            },
+            {
+              "h": "Different views",
+              "p": "The opposite case rests on a cooling labour market, falling house prices and weak consumer and business confidence. Westpac's own nowcast suggested GDP may have shrunk slightly in the December quarter. If that weakness spreads to jobs, inflation could ease and cuts would come sooner."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The 27 January inflation report is the first test. A stronger-than-forecast underlying number would support Citi's caution; a soft one would support the cut forecasts. For client conversations, the lesson is to ask what a borrower's plan looks like under either path, not to pick one and ignore the other.\n\nA note on jargon: a 'hawkish' view means leaning toward higher rates to control inflation, and 'dovish' means leaning toward lower rates to support growth. Citi's view here is hawkish relative to market pricing. Economists' forecasts are useful mainly for their reasoning: if the AI investment figures prove weaker, or households cut back harder than expected, the argument for another hike weakens."
+            }
+          ],
+          "when": "Background: late November 2026"
+        },
+        {
+          "h": "Background: Citi sees China's growth slowing to about 4.1% in 2027 and expects stimulus to come early",
+          "d": "Citi's chief China economist, Yu Xiangrong, expects growth to ease from 4.6% in 2026 to about 4.1% in 2027, The Standard reported about two weeks ago. He expects policymakers to front-load support.",
+          "why": "China is Australia's largest goods customer, so a global bank's China forecast feeds into views on iron ore, the Aussie dollar and Australian exporters.",
+          "sources": [
+            {
+              "title": "The Standard: China's 2027 GDP growth to slow to 4.1% on export, property headwinds, Citi says",
+              "url": "https://www.thestandard.com.hk/finance/article/350740/Chinas-2027-GDP-growth-to-slow-to-41-percent-on-export-property-headwinds-Citi"
+            },
+            {
+              "title": "Caixin Global: Citi warns China growth could slip closer to 4% in 2027",
+              "url": "https://www.caixinglobal.com/2026-10-09/citi-warns-china-growth-could-slip-closer-to-4-in-2027-102491399.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "The forecast",
+              "p": "The Standard and Caixin report that Citi's team sees pressure building from weaker exports and the property sector, even as 2026 growth is on track to meet Beijing's target. One of the details reported is 1.5 trillion yuan of net household debt repayment in the first ten months of 2026. That means households were paying down debt rather than borrowing to spend, a sign of weak confidence."
+            },
+            {
+              "h": "Why front-loading matters",
+              "p": "'Front-loading' means spending or easing early in the year instead of spreading it out. Governments do this when they want activity to hold up before weakness builds, and ahead of major political events such as the 21st Party Congress that Citi mentions. Infrastructure spending would matter for steel, and therefore for Australian iron ore."
+            },
+            {
+              "h": "Different views",
+              "p": "Citi's equity strategists, in other reports, were more upbeat: they upgraded Chinese shares to overweight and set mid-2027 targets above current levels. Forecasting slower growth and backing shares is not a contradiction, because share prices respond to valuations, positioning and policy support as well as to growth."
+            },
+            {
+              "h": "What to watch next",
+              "p": "China's next activity data and any policy announcements early in 2027 will show whether the support arrives. For Australia, the channel to watch is steel output and port inventories of iron ore, which have been high.\n\nWhy this reaches a Sydney desk: Australian miners, universities, tourism operators and farm exporters all sell into China. A slower China does not hit them equally. Steel-related demand responds to property and infrastructure, while education and tourism depend more on household incomes and confidence. A banker reviewing a client's China exposure would ask which of these drives the revenue. Forecasts for 2027 are uncertain, and policy announcements can change them quickly, so treat the 4.1% figure as one house view and not as a fact about next year."
+            }
+          ],
+          "when": "Background: about two weeks ago"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-citi-c1",
+          "q": "Which mechanism best explains how an AI investment boom could lead the RBA to hike?",
+          "options": [
+            "Investment raises demand before it raises capacity, so prices face upward pressure",
+            "Investment always lowers prices immediately",
+            "AI firms set the cash rate",
+            "Higher investment reduces the money supply"
+          ],
+          "answer": 0,
+          "explain": "Building data centres adds spending now, while the extra output comes later, so demand can outrun supply and lift inflation. Productivity gains may lower costs eventually, but not at once."
+        },
+        {
+          "id": "2026-12-23-citi-c2",
+          "q": "If Chinese households keep repaying debt instead of borrowing, what is the most likely effect?",
+          "options": [
+            "Spending surges as debt falls",
+            "Inflation accelerates sharply",
+            "Iron ore demand rises because households buy more steel",
+            "Weaker consumption, which adds to the case for government stimulus"
+          ],
+          "answer": 3,
+          "explain": "Money used to repay debt is not spent, so consumption softens and policymakers have more reason to support demand. Lower debt is healthy long term but restrains spending now."
+        },
+        {
+          "id": "2026-12-23-citi-c3",
+          "q": "Why can a bank forecast slower China growth yet still rate Chinese shares a buy?",
+          "options": [
+            "Share prices only depend on GDP",
+            "It means one forecast must be wrong",
+            "Valuations, investor positioning and policy support can lift prices even as growth slows",
+            "Slower growth always raises company profits"
+          ],
+          "answer": 2,
+          "explain": "Prices reflect what is already expected plus valuations and policy, so a slowdown that is priced in can coexist with gains. GDP and share returns often diverge."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 3,
+      "items": [
+        {
+          "h": "RBA minutes: board held 4.85% unanimously, saw plausible cases for both higher and lower rates in 2027, and judged policy restrictive",
+          "d": "Minutes of the 7-8 December meeting, released Tuesday, show members agreed there were plausible scenarios where policy would need to be tighter and others where it may need to be looser. They judged policy restrictive and said returning inflation to target would probably require staying there for some time. They offered little support for early 2027 cuts.",
+          "why": "The cash rate drives mortgage repayments, deposit pricing and bank margins, and the RBA is not yet joining markets in planning for cuts.",
+          "sources": [
+            {
+              "title": "RBA: Minutes of the Monetary Policy Board meeting, 7-8 December 2026",
+              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+            },
+            {
+              "title": "ABC: ASX battles to keep gains as RBA minutes warn of challenging outlook for 2027",
+              "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+            },
+            {
+              "title": "AAP (Michael West): Shares trim gains as RBA minutes rein in rate cut hopes",
+              "url": "https://michaelwest.com.au/australian-share-market-flat-as-miners-lose-ground-aap"
+            },
+            {
+              "title": "RBA: Monetary Policy Decision, 8 December 2026",
+              "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "What the board said",
+              "p": "The board voted unanimously to hold at 4.85%, described in reports as the highest since 2008, after five rises in 2026. Members judged financial conditions restrictive and were hopeful that higher rates were working, while stressing that certainty was not available. Inflation and wages growth had been stronger than expected, and the RBA's November forecasts keep inflation above 3% until late 2027. Members also found household spending hard to read, citing changing patterns, sales events and mixed indicators. The unemployment rate was 4.8% in November; the December decision statement said it had risen a bit more than expected and was forecast to rise further.\n\nI could not open the RBA's page directly, so this relies on search extracts and news coverage of it."
+            },
+            {
+              "h": "Market reaction",
+              "p": "The Australian dollar was about 64.82 US cents, against 64.73 late on Monday, according to AAP, and the 10-year government yield sat around 4.76% to 4.8%. ABC reported that markets put about a 91% chance on no change in February and priced one or two cuts in 2027. The minutes leaned against early cuts, which gives the dollar and short-term yields some support, but the moves were small."
+            },
+            {
+              "h": "Different views",
+              "p": "Readings differ. One outlet said the tone put a February hike back on the table, while market pricing points to a hold. NAB forecasts four cuts from May; Westpac expects the first in August; Citi's economist has warned a hike is possible."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The December-quarter inflation report on 27 January is the key number, followed by the February meeting (9 February in reports). If underlying inflation beats the forecast, talk of hikes returns. If jobs weaken quickly, cuts move closer."
+            }
+          ],
+          "when": "2026-12-22",
+          "mention": "Ask a colleague: did the minutes change how you explain rate risk to clients for 2027?"
+        },
+        {
+          "h": "Background: ASIC opens consultation on tougher guidance for private credit funds, saying 'time is up' for poor practice",
+          "d": "On 14 December ASIC proposed rewriting seven regulatory guides covering fund operators, to tighten governance, valuation, liquidity and disclosure. Submissions close on 16 March 2027.",
+          "why": "Private credit is lending done outside banks, and it is where some riskier business and property borrowing has moved.",
+          "sources": [
+            {
+              "title": "ASIC: consults on refreshed managed fund guidance (26-314MR)",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses"
+            },
+            {
+              "title": "ASIC: CS 77 consultation",
+              "url": "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
+            },
+            {
+              "title": "Fixed Income News Australia: ASIC proposes overhaul of seven fund guides",
+              "url": "https://www.fixedincomenews.com.au/asic-proposes-overhaul-of-seven-fund-guides-telling-private-credit-time-is-up/"
+            }
+          ],
+          "more": [
+            {
+              "h": "Background",
+              "p": "Private credit funds raise money from investors and lend it, often to property developers and businesses that banks turn down or that want faster terms. ASIC's surveillance, reported in November, found that many weaknesses in fees, disclosure, distribution and conflicts of interest identified a year earlier remained. Some managers had improved."
+            },
+            {
+              "h": "What is proposed",
+              "p": "The guidance known as RG 45 would be retitled and extended from mortgage schemes to unlisted private credit funds that meet a new definition. Other changes cover what operators must do, specific expertise for the people responsible, reading product disclosure statements together with marketing, and examples about liquidity claims and comparisons with bank deposits. The old mortgage-scheme guide, RG 144, would be withdrawn. Summaries differ on the exact list of seven guides."
+            },
+            {
+              "h": "Why liquidity claims matter",
+              "p": "A fund may promise that investors can withdraw, while its money is tied up in loans that cannot be sold quickly. If many ask at once, it must freeze withdrawals. Comparing such a fund with a term deposit can mislead, because deposits carry protections that fund units do not."
+            },
+            {
+              "h": "What it means for banks and you",
+              "p": "Stricter disclosure and valuation rules may make private credit slower or more expensive, which can send some borrowers back toward banks or leave them without funding. Wealth advisers will need to explain risks clearly. A sensible question for any income product: how is each loan valued, and how quickly can I get my money out?\n\nThe consultation is long, running about three months, which gives funds, advisers and investor groups time to argue about cost and definitions. Nothing changes until ASIC publishes final guidance, but firms often start adjusting early because the draft signals how the regulator already reads the existing law."
+            }
+          ],
+          "when": "Background: 14 December 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-regulation-c1",
+          "q": "Because the minutes kept both hikes and cuts plausible, what is the most likely effect on short-term yields and the Australian dollar compared with a clear signal of cuts?",
+          "options": [
+            "Both fall sharply",
+            "Both get some support, because traders cannot bank on early cuts",
+            "Neither can respond to central-bank words",
+            "The dollar falls because a hold is always negative"
+          ],
+          "answer": 1,
+          "explain": "Less certainty about cuts means a higher expected path for rates, which supports short yields and the currency. A hold is not negative in itself; what matters is the expected path versus what was priced."
+        },
+        {
+          "id": "2026-12-23-regulation-c2",
+          "q": "What would most likely bring RBA hike talk back in early 2027?",
+          "options": [
+            "Underlying inflation coming in above the RBA's forecast",
+            "A sharp jump in unemployment",
+            "A fall in house prices",
+            "A lower US dollar"
+          ],
+          "answer": 0,
+          "explain": "Stronger underlying inflation suggests policy is not restraining demand enough, raising the case for tighter policy. Higher unemployment and falling house prices point toward cuts."
+        },
+        {
+          "id": "2026-12-23-regulation-c3",
+          "q": "Why is a fund that lends for years but offers quick withdrawals risky?",
+          "options": [
+            "It pays too much tax",
+            "It cannot earn interest",
+            "Its investors are protected like bank depositors",
+            "Its loans cannot be sold fast, so a wave of withdrawals can force it to freeze redemptions"
+          ],
+          "answer": 3,
+          "explain": "A mismatch between long loans and short redemption promises means cash runs out when many investors want to leave. Fund units do not carry deposit protections."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 3,
+      "items": [
+        {
+          "h": "Former Telstra Super trustee ordered to pay A$5.41 million for answering members' complaints too late",
+          "d": "The Federal Court penalised the former trustee, now Tetra Servicing, for failing to respond to 97 complaints within the 45-day limit between October 2021 and January 2023. ASIC called it the first civil penalty case under the mandatory complaint-handling rules.",
+          "why": "Complaint handling is now an enforceable legal duty with a price, not just good service.",
+          "sources": [
+            {
+              "title": "ASIC: Federal Court orders Telstra Super to pay $5.41 million (26-320MR)",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-320mr-federal-court-orders-telstra-super-to-pay-541-million-for-complaints-handling-failures"
+            },
+            {
+              "title": "Financial Newswire: Telstra Super former trustee hit with penalty",
+              "url": "https://financialnewswire.com.au/superannuation/telstra-super-former-trustee-hit-with-5-42m-penalty/"
+            }
+          ],
+          "more": [
+            {
+              "h": "What the court found",
+              "p": "ASIC's release of 18 December says the trustee failed to answer 97 complaints within 45 days. Each overdue day counted separately, adding up to 4,398 contraventions of the Corporations Act. About 30% of the late replies took more than 100 days. The court noted that senior management knew responses were overdue and the board received reports on the growing backlog, and it declined to excuse the breaches. The trustee must also pay ASIC's costs for the penalty stage and 75% of costs for the liability stage."
+            },
+            {
+              "h": "The rule",
+              "p": "ASIC's Regulatory Guide 271 sets time limits for internal dispute resolution, the process a firm runs before a complaint can go to the external ombudsman, AFCA. Super complaints mostly have a 45-day limit. The fund has since merged into Aware Super (30 April 2026)."
+            },
+            {
+              "h": "Lessons for any financial firm",
+              "p": "A backlog that leaders can see is worse, legally, than one they cannot, because it is harder to argue the failure was reasonable. ASIC's Commissioner Simone Constant said in a related report that too many trustees do not treat complaints as an early warning signal. Complaint data can show a broken process, a confusing product or a system fault long before a regulator does."
+            },
+            {
+              "h": "Why it matters for you",
+              "p": "In a graduate role you may log or route complaints. Know the clock, escalate early and record what you did. For your own super, note that you can complain to your fund and, if the reply is late or unsatisfactory, take it to AFCA for free."
+            }
+          ],
+          "when": "Background: 18 December 2026"
+        },
+        {
+          "h": "Draft law would let super trustees weigh family violence when paying death benefits; consultation runs to 29 January",
+          "d": "Treasury released draft legislation in mid-December that would empower trustees to consider evidence of family violence when deciding who receives a member's super after death, and would make clear that people convicted of murder cannot receive their victim's benefit.",
+          "why": "Super often sits outside a will, so who the trustee pays is a real estate-planning question.",
+          "sources": [
+            {
+              "title": "Treasury consultation: superannuation death benefits",
+              "url": "https://consult.treasury.gov.au/c2026-747658"
+            },
+            {
+              "title": "Mirage News: Cracking down on financial abuse",
+              "url": "https://www.miragenews.com/cracking-down-on-financial-abuse-1795202/"
+            },
+            {
+              "title": "Lexology: Super Alert, 18 December 2026",
+              "url": "https://www.lexology.com/library/detail.aspx?g=8935ce4b-0af3-411d-8777-875a3aa849e3"
+            }
+          ],
+          "more": [
+            {
+              "h": "Background",
+              "p": "When a super member dies, the fund's trustee pays the balance, plus any insurance, to dependants or the estate. Unless a valid binding death benefit nomination exists, the trustee has discretion. Today a perpetrator of family violence may still qualify as a spouse or dependant. A consultation paper in March explored options, and the government has now released an exposure draft, a version of a bill published for comment before it goes to Parliament."
+            },
+            {
+              "h": "What would change",
+              "p": "According to the government release, trustees could take family violence into account in deciding how to distribute death benefits, and convicted murderers would be barred from their victim's super. A republished release gives the consultation window as 18 December to 29 January 2027. Other summaries refer to a 16 December release date, so check the Treasury hub for the exact timing."
+            },
+            {
+              "h": "Open questions",
+              "p": "Trustees would need to judge evidence, which raises questions about what counts, how to protect privacy and how long disputes would take. Funds and law bodies have made submissions on the earlier paper."
+            },
+            {
+              "h": "What to do for yourself",
+              "p": "Check your own super fund's beneficiary nomination. A non-binding nomination is only a guide to the trustee, and many binding nominations lapse after three years unless the fund offers a non-lapsing one. It takes a few minutes and avoids a fight for people you care about.\n\nThe numbers can be large. Many members hold insurance inside super, so a death benefit can be far bigger than the savings balance alone. That is one reason disputes are bitter and why trustees need a clear process. Note that this is draft law: details, including the standard of evidence, may change after consultation, and it has not passed Parliament."
+            }
+          ],
+          "when": "Background: mid-December 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-wealth-c1",
+          "q": "Why did knowledge of the backlog by senior management and the board make the trustee's position weaker?",
+          "options": [
+            "It showed the failure was foreseeable and not fixed, so it was harder to excuse",
+            "It meant the complaints were invalid",
+            "It reduced the number of contraventions",
+            "It moved the case to the ombudsman"
+          ],
+          "answer": 0,
+          "explain": "If leaders saw the problem and did not fix it, a court is less likely to treat the breach as reasonable. Awareness does not reduce the count of late responses."
+        },
+        {
+          "id": "2026-12-23-wealth-c2",
+          "q": "If a member has no binding nomination, what is most likely to happen to their super when they die?",
+          "options": [
+            "It always goes to the government",
+            "The trustee decides among dependants or the estate",
+            "It is split equally among all relatives automatically",
+            "It stays invested forever"
+          ],
+          "answer": 1,
+          "explain": "Without a binding nomination the trustee has discretion within the law and fund rules. It does not follow the will automatically, because super is held in trust outside the estate."
+        },
+        {
+          "id": "2026-12-23-wealth-c3",
+          "q": "What would make a new family-violence rule harder for funds to apply in practice?",
+          "options": [
+            "Members paying fees",
+            "Uncertainty about what evidence is enough to act on",
+            "A rise in the cash rate",
+            "Super balances growing"
+          ],
+          "answer": 1,
+          "explain": "A trustee must weigh evidence fairly, so unclear standards invite disputes and delay. Balance size and rates do not determine eligibility."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "Rescue of fashion chains Cue and Veronika Maine collapses, with more than 370 staff facing job losses and stores winding down by 31 January",
+          "d": "A consortium that had agreed a deal of about A$6 million to keep part of the business could not secure funding, according to reports. The receivers say the brands will now be wound down in an orderly way.",
+          "why": "It shows that a signed rescue plan is only as good as the buyer's funding, something a business banker checks before relying on it.",
+          "sources": [
+            {
+              "title": "The Nightly: Cue Clothing rescue bid falls through",
+              "url": "https://thenightly.com.au/business/cue-clothing-co-rescue-bid-falls-through-for-womenswear-brand-including-veronika-maine-c-23330229"
+            },
+            {
+              "title": "SmartCompany: Australian retailer Cue to close stores",
+              "url": "https://smartcompany.com.au/retail/australian-retailer-cue-to-close-all-stores-axe-350-staff"
+            }
+          ],
+          "more": [
+            {
+              "h": "Background",
+              "p": "Cue, a family-founded womenswear business of more than 60 years, and its sister brand Veronika Maine went into receivership in September. A receiver is appointed, usually by a secured lender, to take control of assets and recover the debt. In late November a deal under a deed of company arrangement (a creditor-approved plan to settle debts) was agreed to keep 13 Cue stores and 66 concessions inside other stores."
+            },
+            {
+              "h": "What happened now",
+              "p": "The Nightly and News24 report that staff were told the buyers could not fund the purchase, so it could not proceed. About 373 jobs would have been kept under it. Reports differ on store numbers: one says almost 80 stores will close on 31 January, another says a few outlets are being sold separately."
+            },
+            {
+              "h": "The lender's view",
+              "p": "A banker looking at a rescue asks: where does the buyer's money come from, is it committed, and what security is behind the loan? Retail stock loses value quickly in a wind-down, especially after Christmas, so recoveries can be well below book value. Employee entitlements also rank ahead of many unsecured creditors."
+            },
+            {
+              "h": "What it means for small business",
+              "p": "Suppliers and landlords owed money by the chains may not be paid in full. A business that sells to one large customer should watch its receivables, the money customers owe it, and ask whether it could survive if one of them failed. With consumer confidence weak and rates restrictive, more retail stress would not be surprising.\n\nThe order of payment in an insolvency matters. Secured lenders are paid from the assets they hold security over, certain employee entitlements have priority, and unsecured suppliers usually wait at the back of the queue and often recover only part of what they are owed."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "Sunscreen manufacturer Wild Child faces about A$20 million in creditor claims as liquidators question whether it traded while insolvent",
+          "d": "ABC reports that Wild Child Laboratories faces claims of about A$20 million, including from 11 sunscreen brands and the tax office. Liquidators say it may have been trading while insolvent for more than a year before it collapsed.",
+          "why": "Insolvent trading can make directors personally liable, and late signals are exactly what lenders try to catch early.",
+          "sources": [
+            {
+              "title": "ABC: Sunscreen maker behind 20 recalls may have traded while insolvent, liquidator says",
+              "url": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730"
+            }
+          ],
+          "more": [
+            {
+              "h": "What is reported",
+              "p": "The company made sunscreen for other brands. ABC says it was behind 20 recalls and that liquidators are looking at whether it kept trading after it could no longer pay its debts when they fell due, which is the legal test of insolvency. This is a single-outlet account and the liquidators' view is not a court finding."
+            },
+            {
+              "h": "Why insolvent trading matters",
+              "p": "Australian law requires directors to stop a company taking on new debts when it is insolvent. If they do not, they can be personally liable, subject to defences such as the safe-harbour rules, which protect directors who are pursuing a credible plan that is likely to lead to a better outcome than liquidation."
+            },
+            {
+              "h": "The supply-chain effect",
+              "p": "When one maker serves many brands, its failure can stop several businesses at once, and brands may also carry recall costs. The ATO's position as a creditor is a common sign: businesses under cash pressure often delay tax first. CreditorWatch data reported earlier this week showed a record number with large tax defaults."
+            },
+            {
+              "h": "Banker's checklist",
+              "p": "Watch for tax arrears, stretched supplier payments, overdrafts always at the limit and financial statements that arrive late. Ask early, and document the answer. For a lender, a customer that is quietly insolvent means losses that grow while new credit keeps flowing.\n\nThe warning signs often appear months before a formal collapse. A lender's advantage is that it sees the account every day: falling deposits, bounced payments and rising overdraft use can show trouble before the annual accounts do. The harder judgement is when to support a business through a bad patch and when further lending only deepens the hole. Good practice is to agree a clear plan with dates, ask for up-to-date figures, and involve the credit risk team early rather than hoping the next month improves."
+            }
+          ],
+          "when": "2026-12-22"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-business-c1",
+          "q": "Why did a signed rescue plan still fail for Cue?",
+          "options": [
+            "A plan approved by creditors removes the need for money",
+            "The buyer could not secure the funding needed to complete it",
+            "The RBA blocked the sale",
+            "Staff refused to be paid"
+          ],
+          "answer": 1,
+          "explain": "Approval sets terms, but completion needs the cash, so a funding gap ends the deal and leads to wind-down. Creditor approval does not create money."
+        },
+        {
+          "id": "2026-12-23-business-c2",
+          "q": "If a business delays paying the tax office to keep trading, why should a lender worry?",
+          "options": [
+            "Tax debt lowers the lender's interest rate",
+            "The ATO then guarantees the bank's loan",
+            "It improves the business's profit",
+            "It is a sign of cash shortfall that may mean the business cannot pay debts when due"
+          ],
+          "answer": 3,
+          "explain": "Using tax as an informal overdraft signals stress, raising default risk for every creditor. The ATO is a competing creditor, not a guarantor."
+        },
+        {
+          "id": "2026-12-23-business-c3",
+          "q": "When one contract manufacturer supplies many brands and fails, what is the most likely knock-on effect?",
+          "options": [
+            "Only the manufacturer's owners are affected",
+            "Demand for its brands rises",
+            "Several customers lose supply at once and may face cash-flow strain",
+            "Their debts to other lenders disappear"
+          ],
+          "answer": 2,
+          "explain": "Concentrated supply means one failure disrupts many firms' sales and cash flow together. Other debts remain payable."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Beijing says it will take countermeasures if the US goes ahead with its new chip export law",
+          "d": "China's Commerce Ministry said on Tuesday that the US Export Controls Modernization Act of 2026 stretches national security and will disrupt supply chains, and that China will resolutely take countermeasures if Washington insists. The bill awaited the US President's decision.",
+          "why": "Retaliation could involve rare earths and other materials, where Australia is an alternative supplier and also an exposed exporter.",
+          "sources": [
+            {
+              "title": "中新网: 商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml"
+            },
+            {
+              "title": "Washington Times: China vows retaliation for new US curbs on advanced chips",
+              "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+            }
+          ],
+          "more": [
+            {
+              "h": "What was said",
+              "p": "A Commerce Ministry spokesperson said the bill puts commercial chips, computing power and normal AI research under a national-security label and uses long-arm jurisdiction to push other countries into matching US controls. Long-arm jurisdiction means applying your law to foreign firms or transactions. A Foreign Ministry spokesman also opposed the restrictions. No specific countermeasure was announced."
+            },
+            {
+              "h": "Possible responses",
+              "p": "Analysts quoted by news reports mention rare earth export limits, which China dominates, and extending Chinese controls to chip-making equipment made abroad. A Chinese industry association urged reassessing tariffs on US chips. The US-China trade truce is reported to expire on 10 January, so both sides have reasons to bargain."
+            },
+            {
+              "h": "Australia's angle",
+              "p": "Australia mines rare earths and has the Lynas processing business, which some see as a beneficiary if China restricts supply. But Australia sells far more to China, mainly iron ore, and a wider trade fight that slows Chinese industry would hit export income. I found no Australian government response."
+            },
+            {
+              "h": "Different views",
+              "p": "Beijing has said the trade truce will be extended, though Washington has disputed parts of China's account, so bargaining rather than escalation is possible. Others see the chip bill as a lasting step that neither side can easily undo. Watch the President's signature decision, any Chinese control list and whether talks ahead of the next leaders' meeting are confirmed.\n\nFor a Sydney graduate, the practical point is that trade policy now moves markets in the same way data does. A client with supply chains through China may need to know whether a part or material falls under a control list, how long licences take and whether there is a second supplier. None of that is visible in a share price until a disruption happens."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "China's tech shares sink: ChiNext down 3.4% and CSI 300 down 0.78% to 3,956.55, while bank stocks rise",
+          "d": "The Shanghai Composite lost 0.59% to 3,603.06 and the Shenzhen Component 1.95% on Tuesday, with turnover up to about 1.44 trillion yuan and more than 4,000 stocks falling by one count. Banks and liquor makers held up.",
+          "why": "The sell-off shows how quickly crowded technology trades can unwind, and it puts the CSI 300 below the level it closed at last Friday.",
+          "sources": [
+            {
+              "title": "国际金融报: 科技股集体杀跌",
+              "url": "https://www.ifnews.com/article/2026/12/22/896583.html"
+            },
+            {
+              "title": "中金在线: 放量大跌 发生了什么？",
+              "url": "https://news.cnfol.com/zhengquanyaowen/20261222/32452441.shtml"
+            },
+            {
+              "title": "中新网: 12月22日人民币对美元中间价报6.7060",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752711.shtml"
+            }
+          ],
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The CSI 300, the index of large mainland companies, closed at 3,956.55, against 3,990.70 last Friday. The tech-heavy ChiNext fell 3.40% and the STAR 50 3.73%. Chip, optical-module and electronic-component names led the losses. Figures vary slightly by source, including how many stocks fell."
+            },
+            {
+              "h": "Why it fell",
+              "p": "Chinese reports give several reasons: the US export-control bill, worries that future AI hardware may face less scarcity (and therefore lower prices), and a rumour of order cuts that several companies denied. When many investors hold the same popular stocks, bad news can trigger selling together. Heavy turnover on a falling day shows many shares changing hands, not proof of new money coming in."
+            },
+            {
+              "h": "Support and doubts",
+              "p": "Turnover in the biggest CSI 300 exchange-traded funds jumped late in the day, which some read as large buyers stepping in. Others warned that the heavy volume shows deep disagreement. I could not verify either reading."
+            },
+            {
+              "h": "The currency",
+              "p": "The People's Bank of China set the yuan's daily midpoint at 6.7060 per US dollar, 23 points stronger. The midpoint is the reference around which the onshore rate may trade. The Australian dollar's fix was 4.3511 yuan. A firmer yuan against the US dollar gives Chinese buyers a little more power to pay for dollar-priced goods such as iron ore, but the Australian dollar fix also rose, by 134 points, so the two moves pull in different directions for Australian sellers.\n\nDo not read one day as a trend. Mainland markets have a large share of individual investors and popular themes can swing sharply. Watch whether turnover stays high and whether the selling spreads beyond technology into the rest of the index. For the weekly prediction on this site, Friday's close against 3,990.70 is what counts."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "Iron ore falls to its lowest in more than four years as China's port stocks swell",
+          "d": "The benchmark January contract in Singapore slid 1.7% to about US$85 a tonne on Monday, its lowest since November 2022, Reuters reported. Analysts expect stocks at Chinese ports to keep rising as miners push out shipments before year-end.",
+          "why": "Iron ore is Australia's largest export, so a sustained fall hits miners' profits, government tax revenue and the Australian dollar.",
+          "sources": [
+            {
+              "title": "Kitco (Reuters): Iron ore hits over 4-year low on swelling stocks",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/iron-ore-price-hits-over-4-year-low-concerns-over-swelling-stocks"
+            },
+            {
+              "title": "Proactive Investors: Iron ore tumbles to four-year low as Chinese stockpiles mount",
+              "url": "https://www.proactiveinvestors.com.au/a/f96b8f75/iron-ore-tumbles-to-four-year-low-as-chinese-stockpiles-mount"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Reuters reported the drop, with one low of US$85.25 before a partial recovery to about US$86. Two forces work together: miners increase shipments to meet annual targets, while Chinese steel mills are producing less and margins are thin. More supply with weaker demand means unsold ore piles up at ports, and large stocks make buyers less willing to pay up."
+            },
+            {
+              "h": "The bargaining side",
+              "p": "China has set up a state buyer, China Mineral Resources Group, to purchase for many mills at once, which strengthens its hand in price talks with BHP, Rio Tinto and others. In November Australia's Resources Minister warned that any manipulation of the iron ore trade would break international rules."
+            },
+            {
+              "h": "Why the Aussie dollar cares",
+              "p": "Exporters earn US dollars and convert them to Australian dollars to pay costs and taxes. Lower prices mean fewer dollars to convert, so demand for the currency falls. The effect can be offset when Australian interest rates are expected to stay high, as yesterday's minutes suggested, so the dollar may not move one for one with ore."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Steel output, port inventories and China's early-2027 stimulus plans. The government expects the value of iron ore exports to fall over the next five years, according to one report. For bank clients, mining services firms are the ones to watch if prices stay low.\n\nFor context, the price matters to Australia through three routes: company profits and dividends from the big miners, company tax and royalty revenue for federal and state governments, and the exchange rate. A lower price over months would affect all three. A single week mostly affects share prices. Iron ore contracts differ by exchange and grade, so compare like with like when you see two different figures quoted."
+            }
+          ],
+          "when": "2026-12-21"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-china-c1",
+          "q": "If China restricted rare earth exports in retaliation, what is the most likely effect on a non-Chinese producer such as Lynas?",
+          "options": [
+            "Its output becomes worthless",
+            "Buyers look for alternative supply, which can lift demand and prices for its product",
+            "It must stop mining",
+            "Nothing, because rare earths are not traded"
+          ],
+          "answer": 1,
+          "explain": "Cutting the dominant supplier's exports pushes buyers to others, supporting their pricing. A broader trade slowdown could still hurt other Australian exports."
+        },
+        {
+          "id": "2026-12-23-china-c2",
+          "q": "Why can iron ore prices fall even while miners ship more?",
+          "options": [
+            "Higher shipments always raise prices",
+            "Extra supply meets weaker Chinese steel demand, so port stocks rise and buyers pay less",
+            "The RBA sets the ore price",
+            "Ore is priced in yuan only"
+          ],
+          "answer": 1,
+          "explain": "When supply outruns demand, inventories build and weaken sellers' bargaining power. Shipping more does not create demand."
+        },
+        {
+          "id": "2026-12-23-china-c3",
+          "q": "Which would most weaken the link between falling iron ore prices and a weaker Australian dollar?",
+          "options": [
+            "Miners shipping less profitably",
+            "More Chinese port stocks",
+            "Weaker steel margins",
+            "Expectations that Australian interest rates stay higher than peers' for longer"
+          ],
+          "answer": 3,
+          "explain": "Higher expected rates attract money into Australian assets and support the currency against a falling export price. The other options reinforce the weakness."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 3,
+      "items": [
+        {
+          "h": "Wall Street breaks its four-day rally as chip stocks sink: Nasdaq down about 1.1%, S&P 500 down 0.4%",
+          "d": "The S&P 500 closed at 7,318.07 on Tuesday, the Nasdaq at 24,745.98 and the Dow nearly flat at 49,781.23. The US 10-year yield held around 5.02%, and Nvidia fell about 4% to 5% after Congress sent the chip-curb bill to the President.",
+          "why": "A few very large technology companies now move the whole index, so one policy story can change global risk appetite.",
+          "sources": [
+            {
+              "title": "CNBC: Stock market news for 22 December 2026",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Invezz: Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+              "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+            },
+            {
+              "title": "Shattered.io: Wall St falls as chip export curbs jolt AI trade",
+              "url": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Semiconductors led the fall; a popular chip fund lost about 4.7%. S&P Global cut Nvidia's credit rating one notch to AA- from AA, citing risks linked to possible export-control violations and oversight. Figures differ a little between outlets; Nasdaq is also reported at 24,737.66."
+            },
+            {
+              "h": "Why yields matter",
+              "p": "A 10-year Treasury yield near 5% means investors can earn that from a US government bond with little credit risk. Growth companies are valued on profits far in the future, and a higher yield makes those future dollars worth less today. That is why technology shares often fall more when yields are high."
+            },
+            {
+              "h": "Also in the day",
+              "p": "One outlet reported the Conference Board's consumer confidence index at 92.2, well below a forecast of 101.8; I could not confirm it elsewhere. Oil was reported higher after tanker attacks in the Gulf, though sources disagree on the size of the move."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "US tech weakness can spill into Australian technology and data-centre names and into super funds' global share options. Funds that are unhedged also feel the currency effect, which can soften or add to the move. A single day does not change a long-term plan.\n\nA concentrated index also matters for how you describe risk. When a handful of companies make up a large slice of the S&P 500, an investor in a simple index fund owns more of one theme, AI hardware and software, than the number of holdings suggests. Checking the top ten weights of any global share option is a quick way to see what you really hold."
+            }
+          ],
+          "when": "2026-12-22"
+        },
+        {
+          "h": "Preview for tonight: US core PCE inflation and the final Q3 GDP estimate, due 8:30am New York time (9:30pm Shanghai)",
+          "d": "Most previews expect the core PCE price index, the Fed's preferred underlying inflation gauge, to rise about 0.2% on the month, with the annual rate at 3.2% to 3.4% depending on the forecaster. Third-quarter growth is expected to be left at 4.3%. Neither had been released when this was written.",
+          "why": "A hot number would strengthen the case for more Fed hikes, which lifts US yields and tends to pressure the Aussie dollar and Hong Kong borrowing costs.",
+          "sources": [
+            {
+              "title": "InvestingLive: US PCE preview",
+              "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+            },
+            {
+              "title": "Admirals: US PCE and GDP preview, 23 December",
+              "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+            }
+          ],
+          "more": [
+            {
+              "h": "What the data are",
+              "p": "PCE stands for personal consumption expenditures. Core PCE strips out food and energy, which jump around, to show the underlying trend. The GDP figure is the third and final estimate for the September quarter, so it usually moves markets less than the inflation number."
+            },
+            {
+              "h": "The forecasts",
+              "p": "Trading Economics expects 0.2% after 0.3% in October. Bank forecasts cluster a little higher, around 0.21% to 0.26%. For the annual rate, a Reuters poll reportedly looks for 3.3%, other estimates say 3.2% or 3.4%. Headline PCE is forecast roughly flat on the month, with the annual rate easing to about 3.7%."
+            },
+            {
+              "h": "How to read a surprise",
+              "p": "Markets react to the gap between the result and what was expected, not to the level. A monthly core reading of 0.3% or higher would suggest inflation is not cooling and could raise bets on a January hike; 0.1% would do the opposite. The Fed's target range is 4.00%-4.25% after its 9 December hike, and futures recently priced about 83-85% for another in January."
+            },
+            {
+              "h": "Chains to Australia and Hong Kong",
+              "p": "Higher US yields tend to strengthen the US dollar, pushing the Australian dollar down. Hong Kong's currency is pegged to the US dollar, so the HKMA follows Fed rate moves. With Christmas-thin trading, moves could be larger than the news justifies.\n\nFor your own practice, write down your expectation before the release, then compare: what did the number do to the 2-year yield, the US dollar and the Aussie dollar, and did the move last? The 2-year yield is the most sensitive to the expected path of the Fed's policy rate, so it usually gives the clearest reading of how traders interpreted the surprise."
+            }
+          ],
+          "when": "preview"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-23-global-c1",
+          "q": "Why do high long-term bond yields tend to hit technology shares harder?",
+          "options": [
+            "Tech firms pay no tax",
+            "Much of their value rests on distant profits, which are discounted more heavily at higher yields",
+            "Bonds are made of chips",
+            "Higher yields reduce the number of shares"
+          ],
+          "answer": 1,
+          "explain": "A higher discount rate shrinks the present value of far-off earnings, which dominate growth-company valuations. Near-term earners are less sensitive."
+        },
+        {
+          "id": "2026-12-23-global-c2",
+          "q": "If core PCE comes in well above forecast tonight, what is the most likely chain?",
+          "options": [
+            "Nothing changes because PCE is backward-looking",
+            "Fed cuts immediately and the Aussie dollar falls",
+            "US yields fall and the Aussie dollar falls",
+            "Fed hike bets rise, US yields and the dollar firm, and the Aussie dollar faces pressure"
+          ],
+          "answer": 3,
+          "explain": "Hotter inflation raises the expected US rate path, lifting yields and the US dollar, which weighs on AUD. Markets do react to surprises even though the data describe the past."
+        },
+        {
+          "id": "2026-12-23-global-c3",
+          "q": "Why would a PCE number that exactly matches forecasts usually move markets little?",
+          "options": [
+            "Forecasts are never published",
+            "Markets have already priced the expected result, so there is no new information",
+            "PCE has no link to interest rates",
+            "Traders are not allowed to act on data"
+          ],
+          "answer": 1,
+          "explain": "Prices embed expectations, so only a surprise changes the outlook. The level matters less than its difference from what was priced."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Exposure draft",
+      "text": "A version of a proposed law released for public comment before it goes to Parliament, so details can still change."
+    },
+    {
+      "term": "Receivership",
+      "text": "A secured lender (or a court) appoints a receiver to take control of a company's assets and recover what is owed."
+    },
+    {
+      "term": "Insolvent trading",
+      "text": "Taking on new debts when a company cannot pay its debts as they fall due. Directors can become personally liable."
+    },
+    {
+      "term": "Daily yuan midpoint (fix)",
+      "text": "The reference rate China's central bank sets each morning; the onshore yuan may only trade within a band around it."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-23-q1",
+      "type": "written",
+      "q": "Explain why the RBA minutes' message that both hikes and cuts are plausible, with policy staying restrictive for some time, can support the Australian dollar, and why that same message is a mixed result for Westpac.",
+      "topic": "RBA rate path, exchange rates and bank earnings"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "中国"
+      },
+      {
+        "t": "商务部",
+        "py": "shāngwùbù"
+      },
+      {
+        "t": "说：要是美国一定要这样做，中国会"
+      },
+      {
+        "t": "采取",
+        "py": "cǎiqǔ"
+      },
+      {
+        "t": "措施",
+        "py": "cuòshī"
+      },
+      {
+        "t": "进行"
+      },
+      {
+        "t": "反制",
+        "py": "fǎnzhì"
+      },
+      {
+        "t": "。"
+      }
+    ],
+    "english": "China's Commerce Ministry says: if the United States insists on doing this, China will take measures to counter it.",
+    "original": {
+      "title": "中新网：商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml"
+    },
+    "words": [
+      {
+        "hz": "商务部",
+        "py": "shāngwùbù",
+        "en": "Ministry of Commerce"
+      },
+      {
+        "hz": "采取",
+        "py": "cǎiqǔ",
+        "en": "to take (action, measures)"
+      },
+      {
+        "hz": "措施",
+        "py": "cuòshī",
+        "en": "measure, step"
+      },
+      {
+        "hz": "反制",
+        "py": "fǎnzhì",
+        "en": "to counter, retaliate"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "Tuesday: the ASX 200 rose 0.17% while China's tech-heavy ChiNext fell 3.4% and the Nasdaq about 1.1% on the US chip export bill. The RBA minutes leaned against early cuts; US inflation data are due tonight.",
+    "forWestpac": "A later first cut supports deposit income but keeps repayment pressure on borrowers. Westpac closed at A$33.44, down 0.07%.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec; market about 91% for no change in Feb and one or two cuts in 2027 (ABC, as reported)",
+        "value": "4.85%"
+      },
+      {
+        "name": "Australia 10-year yield",
+        "sub": "Tue 22 Dec, approximate; sources 4.76-4.8%",
+        "value": "about 4.8%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Tue 22 Dec close",
+        "value": "8,890.6",
+        "change": "+0.17%"
+      },
+      {
+        "name": "Hang Seng",
+        "sub": "Tue 22 Dec close; Tech index -2.66%",
+        "value": "22,230.68",
+        "change": "+0.07%"
+      },
+      {
+        "name": "CSI 300",
+        "sub": "Tue 22 Dec close",
+        "value": "3,956.55",
+        "change": "-0.78%"
+      },
+      {
+        "name": "Shanghai Composite",
+        "sub": "Tue 22 Dec close; ChiNext -3.40%",
+        "value": "3,603.06",
+        "change": "-0.59%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Tue 22 Dec US close",
+        "value": "7,318.07",
+        "change": "-0.42%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "Tue 22 Dec",
+        "value": "about 5.02%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "Tue 22 Dec, AAP snapshot",
+        "value": "0.6482"
+      },
+      {
+        "name": "USD/CNY fix",
+        "sub": "PBoC midpoint, 22 Dec; AUD/CNY fix 4.3511",
+        "value": "6.7060"
+      },
+      {
+        "name": "Iron ore (Singapore)",
+        "sub": "Mon 21 Dec, Reuters; lowest since Nov 2022",
+        "value": "about US$85",
+        "change": "-1.7%"
+      }
+    ]
+  }
+}
