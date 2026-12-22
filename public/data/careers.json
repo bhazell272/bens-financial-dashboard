@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-15T00:00:00Z",
+ "checked": "2026-12-22T00:17:00Z",
  "soon": [
   {
    "name": "Standard Chartered Hong Kong 2027 graduate programmes (Wealth & Retail, Transaction Services, Treasury)",
-   "sub": "Posting seen in search on 1 Dec showed a 31 Dec 2026 close and July 2027 start; not re-confirmed on 15 Dec and the page could not be opened. Final-year targeting, so check eligibility and work rights",
+   "sub": "Closes in 9 days. Official posting pages (seen in search 22 Dec) show a 31 Dec 2026 end date, July 2027 start. Final-year students graduating by July 2027 with a permanent right to work in Hong Kong only; one application per six months",
    "closes": "2026-12-31",
-   "confirmed": false,
-   "url": "https://jobs.standardchartered.com/job/Wealth-&-Retail-Banking-Graduate-Hong-Kong-2027/63827-en_GB/"
+   "confirmed": true,
+   "url": "https://jobs.standardchartered.com/job/Treasury-Graduate-Programme-Hong-Kong-2027/65440-en_GB/"
   }
  ],
  "watch": [
@@ -27,40 +27,45 @@
   },
   {
    "name": "ANZ graduate program",
-   "sub": "For comparison, 2028 intake. Expression of interest open on ANZ site; applications open date not published (a third-party listing shows 1 Mar 2027, unconfirmed)",
+   "sub": "For comparison, 2028 intake. Expression of interest open on ANZ site; ANZ says it will make contact when applications open early in the new year (a third-party listing shows 1 Mar 2027, unconfirmed)",
    "status": "EOI open"
   },
   {
    "name": "Citi Hong Kong analyst programs",
-   "sub": "Citigold summer analyst closed 30 Nov; Corporate/Commercial Banking and Capital Markets closed 30 Oct. Markets Sales and Trading summer analyst 2027 listing still seen with no deadline (rolling, penultimate year). Full-time Markets analyst 2027 is final-year only. Citi Hong Kong Open Day and Asia Career Insights Series have passed; no new Citi events found",
-   "status": "Open"
+   "sub": "2027 summer analyst listings are closed: Markets, Corporate, Capital Markets and Private Bank 30 Oct, Citigold 30 Nov. Full-time Markets analyst 2027 posting seen with no deadline (final-year only); not confirmed still open. No new Citi events found",
+   "status": "Check"
   },
   {
    "name": "HSBC Hong Kong graduate programmes",
-   "sub": "2027 intake, July 2027 start. Posted close 30 to 31 Oct 2026; HSBC says roles open periodically, so check for any remaining",
+   "sub": "2027 intake, July 2027 start. Posted close 30 to 31 Oct 2026; HSBC says roles open periodically, so check for any remaining. Hang Seng management trainee 2027 listings showed a 30 Nov close",
    "status": "Closed"
   },
   {
    "name": "Standard Chartered Hong Kong",
-   "sub": "2027 graduate programmes reportedly close 31 Dec 2026 (see Closing soon); not re-confirmed. SC says internships are the route into its graduate programme",
+   "sub": "2027 graduate programmes (Treasury, Transaction Services, Wealth & Retail) close 31 Dec 2026, see Closing soon",
    "status": "Open"
   },
   {
    "name": "BOCHK management trainee",
-   "sub": "No 2027 listing found",
-   "status": "Not announced"
+   "sub": "BOCHK's programme page shows applications closed",
+   "status": "Closed"
   },
   {
    "name": "BNP Paribas APAC graduate programme, Hong Kong",
    "sub": "Global Markets 2027 closed 4 Oct 2026. Wealth Management and Investment Services, July 2027 start: closing date not found",
    "status": "Check"
+  },
+  {
+   "name": "J.P. Morgan Hong Kong Private Bank full-time analyst 2027",
+   "sub": "Third-party listings disagree on the close (9 Dec or 31 Dec 2026); no official date found. If interested, check J.P. Morgan's careers site now",
+   "status": "Check"
   }
  ],
  "events": [
   {
-   "date": "2026-12-16",
-   "text": "Westpac 2026 AGM, 10:00am Sydney time (Penrith); live webcast for those not attending, no online voting. Shareholder event, not a graduate recruiting event",
-   "url": "https://www.westpac.com.au/about-westpac/investor-centre/events-and-presentations/latest-agm"
+   "date": "2027-01-26",
+   "text": "Asian Financial Forum, 26 to 27 January, Hong Kong Convention and Exhibition Centre. Industry conference with paid passes, not a graduate recruiting event",
+   "url": "https://www.asianfinancialforum.com/conference/aff/en/about-aff"
   }
  ]
 }
