@@ -7323,6 +7323,27 @@
       "py": "fǎnzhì",
       "en": "to counter, retaliate",
       "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-24-1",
+      "hz": "财政部长",
+      "py": "cáizhèng bùzhǎng",
+      "en": "finance minister, Treasury Secretary",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-24-2",
+      "hz": "休战",
+      "py": "xiūzhàn",
+      "en": "truce; to stop fighting",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-24-3",
+      "hz": "延长",
+      "py": "yáncháng",
+      "en": "to extend, lengthen",
+      "deck": "Finance words"
     }
   ]
 }

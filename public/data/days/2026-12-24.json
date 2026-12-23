@@ -1,0 +1,1316 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T22:50:00Z",
+  "readMinutes": 13,
+  "fullMinutes": 55,
+  "top": [
+    {
+      "h": "US core inflation hits a three-year high of 3.4%, and a January Fed hike looks more likely",
+      "d": "Core PCE rose from 3.3% and headline PCE was 3.8%, with Q3 growth unchanged at 4.3%. One reading of market pricing put the odds of a 27 January rise at about 85%, and Wall Street still rallied."
+    },
+    {
+      "h": "US says its trade truce with China is extended to 10 July 2027, as China reportedly weighs rare-earth curbs",
+      "d": "The extension removes a 10 January deadline but leaves the chip and rare-earth dispute open. Lynas shares jumped on the Reuters report about possible Chinese restrictions."
+    },
+    {
+      "h": "ASX 200 closes at 8,968.5 for a fifth straight gain, ahead of a short Christmas Eve session",
+      "d": "The index rose 0.88% on Wednesday with CBA up about 1.1%. The ASX closes around 2:10pm today and is shut on 25 and 28 December; Hong Kong trades a half day."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Westpac sets the March distribution on its newest capital notes at A$1.4408 and lists HK$1 billion of covered bonds in London",
+          "d": "Westpac announced a fully franked distribution of A$1.4408 on each Westpac Capital Note 9 for the period from 23 December 2026 to 22 March 2027, a rate of 5.8432% a year. Separately, HK$1 billion of Westpac covered bonds were admitted to trading in London from 23 December. Neither notice says anything new about profit, capital or guidance.",
+          "why": "These two routine notices show the different layers a bank uses to fund itself, and who gets paid first if something goes wrong.",
+          "sources": [
+            {
+              "title": "TipRanks: Westpac announces AUD 1.4408 WCN9 distribution for period ending 22 March 2027",
+              "url": "https://www.tipranks.com/news/company-announcements/westpac-announces-aud-1-4408-wcn-9-distribution-for-period-ending-march-22-2027"
+            },
+            {
+              "title": "Investegate (RNS): Westpac Banking Corporation, admission to trading",
+              "url": "https://www.investegate.co.uk/announcement/rns/westpac-banking-corporation--50as/admission-to-trading/9940962"
+            },
+            {
+              "title": "APRA: APRA finalises changes to phase out Additional Tier 1 capital instruments",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-finalises-changes-to-phase-out-additional-tier-1-capital-instruments"
+            }
+          ],
+          "more": [
+            {
+              "h": "The two notices",
+              "p": "A capital note is what Australians usually call a bank hybrid. It trades on the ASX and pays a regular distribution like a bond, but it counts toward the bank's regulatory capital because payments can be stopped and the note can be turned into shares, or written off, if the bank gets into serious trouble. Westpac Capital Notes 9 will pay A$1.4408 per note, fully franked, for the quarter to 22 March 2027, at a stated rate of 5.8432% a year.\n\nThe covered bond notice is a different animal. Westpac listed HK$1 billion of them on the London market, with trading effective on 23 December. A listing is an administrative step, and the announcement does not describe new funding needs."
+            },
+            {
+              "h": "Who gets paid first",
+              "p": "Think of a bank's funding as a queue. Covered bonds stand near the front: investors have a claim on the bank and also on a ring-fenced pool of home loans, so they are very safe and the bank pays them a low rate. Deposits also rank high, and household deposits up to the government guarantee limit have extra protection. Senior unsecured bonds come next, then subordinated debt called Tier 2, then hybrids, and shareholders last.\n\nThe lower you stand in the queue, the more you should be paid. That is why a hybrid yields more than a term deposit at the same bank: the extra income is payment for the chance of losing money, not a free upgrade."
+            },
+            {
+              "h": "The hybrid sunset",
+              "p": "APRA, the banking regulator, has finalised rules that remove this kind of capital, called Additional Tier 1, from the bank capital framework. The changes start on 1 January 2027, a little over a week from now, and APRA expects all bank Additional Tier 1 to be gone by 2032. Existing notes keep their legal terms and can count as Tier 2 capital until their first call date, which is the first date the bank may repay them.\n\nAPRA's concern was that hybrids held by ordinary investors might not absorb losses smoothly in a crisis, because forcing losses on retail holders is politically and legally hard. For investors, the practical result is that the familiar ASX hybrid market will shrink as notes mature."
+            },
+            {
+              "h": "What it means for you at Westpac",
+              "p": "In wealth and business roles you are likely to meet clients, especially retirees, who hold hybrids for franked income. As each note is repaid, they will need somewhere else to put the money. The honest conversation is about what risk they were taking and what the replacement takes: a term deposit is safer but pays no franking credit, while shares pay franked dividends but can fall a long way.\n\nOn the bank side, replacing hybrids changes the mix of capital and therefore the cost of funding, which feeds into the net interest margin, the gap between what the bank earns on loans and pays for money."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Background: Westpac's own Leading Index says growth will stay below trend into 2027",
+          "d": "Published on 16 December, the Westpac-Melbourne Institute Leading Index showed its six-month annualised growth rate at -0.21% in November, up slightly from -0.25% in October. A negative number points to growth below the long-run trend over the next three to nine months. Westpac expects growth of 1.3% for 2026 and a low of 1% in mid-2027.",
+          "why": "A slower economy means slower loan growth and more customers under strain, which is exactly what Westpac warned investors about at its AGM.",
+          "sources": [
+            {
+              "title": "Westpac IQ: Leading Index remains soft (December 2026)",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/leading-index-december-2026"
+            },
+            {
+              "title": "Finwire: Australia set for slower growth into 2027 as Westpac Leading Index stays below trend",
+              "url": "https://finwire.io/news/stock-markets-news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend"
+            }
+          ],
+          "more": [
+            {
+              "h": "What the index is",
+              "p": "Official GDP figures arrive about two months after a quarter ends, so economists build leading indicators that try to see turns earlier. The Westpac index combines several series that tend to move before the economy does, such as consumer expectations, unemployment expectations, commodity prices and building and labour measures. It is then expressed as a six-month growth rate relative to trend, which is the economy's normal cruising speed.\n\nSo -0.21% does not mean the economy is shrinking by 0.21%. It means the signals point to growth a bit slower than usual in the next three to nine months."
+            },
+            {
+              "h": "What the latest reading says",
+              "p": "The November figure improved a little from October, and it is better than the -0.31% recorded in May. According to the report, consumer expectations have been a smaller drag since then, and commodity prices and unemployment expectations have also weighed less. Westpac describes the signal as soft but not overly weak, with some resilience to recent outside shocks but some weakening in domestic conditions.\n\nThis sits beside the bank's gloomier December-quarter nowcast, which estimated a small fall in GDP with a wide range that included growth. Two tools built on different data can disagree on the exact number while agreeing on the direction."
+            },
+            {
+              "h": "Why it matters for the bank",
+              "p": "Slower growth works on a bank through several channels. Businesses delay investment, so demand for new loans cools. Households cut spending and some lose hours or jobs, which raises arrears, meaning late repayments. The bank then sets aside more money as provisions for loans that may not be repaid, and that charge comes straight out of profit, often well before any loan is actually written off.\n\nThere is an offset. A weak economy makes RBA rate cuts more likely in time, which eases repayments. But cuts also tend to narrow the margin banks earn on low-rate deposits.\n\nConsider a small builder who is a Westpac customer. Fewer new projects mean thinner cash flow months before any loan is missed, so relationship bankers often see strain in overdraft use and late tax payments before the arrears figures do."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The next Leading Index is due at 11am Sydney time on 20 January 2027. Before then, the January inflation figures on 27 January will matter most for the RBA's February meeting. For your own preparation, practise explaining one indicator in thirty seconds: what goes into it, what it has said, and how much you would trust it. Interviewers and managers often care more about that last part than the number itself, because every forecast tool has misses, and a good banker says where the uncertainty is."
+            }
+          ],
+          "when": "2026-12-16"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-westpac-c1",
+          "q": "Westpac's hybrid notes pay more than a term deposit at the same bank. Which mechanism best explains this?",
+          "options": [
+            "Hybrids are guaranteed by the government, which lets the bank afford a higher rate",
+            "Hybrid holders rank near the back of the queue and can lose money or be converted into shares if the bank is in serious trouble",
+            "The RBA sets a separate, higher cash rate for securities listed on the ASX",
+            "A longer history of payments means investors can demand a bonus for loyalty"
+          ],
+          "answer": 1,
+          "explain": "Lower ranking -> greater chance of loss -> investors require a higher return. The government guarantee applies to deposits, not hybrids, and it would lower the required return rather than raise it."
+        },
+        {
+          "id": "2026-12-24-westpac-c2",
+          "q": "APRA is phasing out bank hybrids. What is the most likely effect on a retiree who holds them for franked income?",
+          "options": [
+            "Existing notes are cancelled on 1 January 2027 and holders lose their money",
+            "The distribution rate on existing notes is automatically raised to compensate",
+            "Nothing changes because banks must issue an identical product to replace them",
+            "As notes are repaid, they must choose a replacement that changes either the risk they take or the income they receive"
+          ],
+          "answer": 3,
+          "explain": "Phase-out -> existing notes run to call dates and are repaid -> the money must be reinvested with a different risk and income mix. APRA said legal terms of existing notes do not change, so there is no sudden loss."
+        },
+        {
+          "id": "2026-12-24-westpac-c3",
+          "q": "The Leading Index stays below trend. What would most weaken the link between that signal and higher bad-debt charges at Westpac?",
+          "options": [
+            "Unemployment stays stable and borrowers keep meeting repayments because they built up buffers",
+            "Westpac's share price rises for a week",
+            "The bank lists more covered bonds in London",
+            "Wall Street rallies after US data"
+          ],
+          "answer": 0,
+          "explain": "Slow growth hurts banks mainly through jobs and cash flow -> arrears -> provisions; if jobs and buffers hold, the chain breaks. Share prices and listings do not change borrowers' ability to repay."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 8,
+      "items": [
+        {
+          "h": "Banks join a fifth straight ASX gain: the index closes at 8,968.5 and CBA adds about 1.1%",
+          "d": "The ASX 200 rose 77.9 points, or 0.88%, on Wednesday to 8,968.5, its highest close since 10 December, with all 11 sectors higher. Energy and miners helped, and ABC News said banks continued their recent solid run, with CBA up about 1.1%. The ASX closes early today, around 2:10pm Sydney time, and is shut on 25 and 28 December.",
+          "why": "Bank shares have been rebuilding after the sell-off that followed Westpac's bad-debt warning, so the mood has improved without the underlying credit question being answered.",
+          "sources": [
+            {
+              "title": "ABC News: ASX jumps despite Wall Street retreat, as it happened (23 December)",
+              "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+            },
+            {
+              "title": "Market Index: ASX 200 rises as oil price surge lifts energy stocks",
+              "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-rises-as-oil-price-surge-lifts-energy-stocks-rare"
+            },
+            {
+              "title": "Morningstar Australia: Commonwealth Bank (CBA) share price",
+              "url": "https://www.morningstar.com.au/investments/security/asx/CBA"
+            },
+            {
+              "title": "ASX: cash market trading calendar",
+              "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+            }
+          ],
+          "more": [
+            {
+              "h": "The session",
+              "p": "The gain took the ASX 200 to 8,968.5. Energy was the standout, up about 2% after oil jumped on Tuesday, with Whitehaven Coal leading the gainers. That is worth noticing because oil fell sharply again overnight in the US, so some of Wednesday's energy strength may reverse today.\n\nAmong the banks, CBA closed at about A$160.47, up from A$158.74, on the figures I found; another data page shows a slightly different adjusted number. I did not find reliable closing prices for Westpac, NAB or ANZ for Wednesday, so they are left out rather than guessed."
+            },
+            {
+              "h": "Why banks matter so much to the index",
+              "p": "The big four and other financial companies are a very large share of the ASX 200. When they rise together, the index usually rises, and when they fall together, as they did on 16 December, it is hard for miners or retailers to offset them. This concentration matters for anyone with an Australian shares option in super: a fund tracking the index owns a lot of bank exposure, often more than the member realises.\n\nIt also means a single bank's news can move the others, as investors ask whether one lender's problem is really everyone's problem."
+            },
+            {
+              "h": "Different views",
+              "p": "One reading is that the sell-off went too far: banks remain well capitalised, and the latest regulator stress test (below) supports that. Another is that nothing fundamental has changed, because mortgage arrears are still expected to rise through 2027 and valuations are not cheap, with CBA in particular trading on a high multiple of earnings, meaning investors pay a lot for each dollar of profit.\n\nBoth can be true at once. A bank can be very unlikely to fail and still be an ordinary investment if the price already assumes good news."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Today's half session will have thin volume, so moves can be exaggerated by a few large orders. The exchange reopens on Tuesday 29 December. Then watch for the January inflation figures and the bank results season in February, when lenders will update the market on arrears and provisions. CBA reports a half-year result then, while the other three have different financial year ends and will give quarterly updates.\n\nIf someone asks you why banks rallied this week, the careful answer is that no single piece of bank news explains it. The market as a whole was rising, and the banks went with it."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Banks cancel holiday leave as the cyber wave runs into Christmas",
+          "d": "Commonwealth Bank chief executive Matt Comyn said on an AFR podcast that the bank had to cancel leave for many staff, and NAB has added resources over the holidays. The Australian Signals Directorate (ASD) has said the banks have not been hacked, and attributes the attacks to criminal groups rather than foreign governments.",
+          "why": "Cyber defence is now a running cost and an operational risk that regulators expect banks to manage around the clock.",
+          "sources": [
+            {
+              "title": "Yahoo Finance (Bloomberg): Banks and pensions work overtime to fight Australia's hacking wave",
+              "url": "https://sg.finance.yahoo.com/news/banks-pensions-overtime-fight-australias-182459287.html"
+            },
+            {
+              "title": "SBS News: Who's behind Australia's cyber attacks? New details amid warning of second wave",
+              "url": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn"
+            }
+          ],
+          "more": [
+            {
+              "h": "What the banks are doing",
+              "p": "According to the reports, Mr Comyn said CBA had cancelled leave and that its cyber team of about 900 people is concentrating on patching software weaknesses quickly. Patching means installing fixes for known flaws before attackers use them. NAB has said it increased resources so the right people are available during the holiday period. Superannuation funds, including AustralianSuper, have also strengthened security leadership and are sharing threat information.\n\nMost of this reporting traces back to one news agency story, so treat the detail as reported rather than confirmed by the banks' own releases."
+            },
+            {
+              "h": "Why the holidays are risky",
+              "p": "Attackers like long weekends because fewer people are watching systems, approvals take longer and customers are distracted. ASD warned that reduced staffing can leave organisations more exposed, and that criminals may use AI tools that imitate voices, for example to pretend to be a help desk. The agency's director general, Abigail Bradshaw, said the banks have not been hacked.\n\nThe wave has already affected other companies, most visibly Woolworths, which took online shopping offline after two attacks in early December."
+            },
+            {
+              "h": "What it costs a bank",
+              "p": "Even when nobody steals money, defence is expensive: overtime, outside specialists, new systems and time taken away from other projects. An outage can stop customers paying bills, and the bank may have to compensate them. Regulators treat this as operational risk, the risk of loss from failed processes, people or systems, and APRA's standard on it (CPS 230) expects banks to keep critical services running and to manage the outside providers they depend on.\n\nFor investors, watch the expense line in bank results. Higher security spending is a drag on the cost-to-income ratio, which measures how many cents a bank spends to earn a dollar.\n\nThere is also a strategic side. Customers may move toward banks they see as safer and faster at fixing problems, so reliability becomes a selling point, while a long outage can damage trust that took years to build."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for any outage over the break, and for the February results, where banks may quantify extra cyber spending. For your own start at Westpac, expect strict rules on passwords, devices and verifying callers. A useful habit in wealth and business work is to confirm any unusual payment instruction through a second channel you already trust, such as a phone number on file, never the number in the message itself. That one step defeats many scams, including convincing voice copies."
+            }
+          ],
+          "when": "2026-12-23",
+          "mention": "How is your team handling payment verification with customers while the cyber wave is on?"
+        },
+        {
+          "h": "Background: APRA's toughest stress test leaves all five tested banks above minimum capital",
+          "d": "In results published on 18 December, a severe made-up scenario took the banks' combined CET1 capital ratio from 12.2% to a low of 8.3% before any management action. The scenario included a 6% fall in real GDP, 10.5% unemployment, a 46% fall in house prices and a major cyber attack. It was the first joint test with New Zealand's regulator since 2017.",
+          "why": "It tells you how much room the banks have before a bad recession becomes a capital problem, which is different from how much it would hurt shareholders.",
+          "sources": [
+            {
+              "title": "APRA: Australia's banking system remains resilient in APRA's most severe bank stress test",
+              "url": "https://www.apra.gov.au/news-and-publications/australias-banking-system-remains-resilient-apras-most-severe-bank-stress"
+            },
+            {
+              "title": "RBNZ: APRA and RBNZ complete joint bank stress test",
+              "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/apra-and-rbnz-complete-joint-bank-stress-test-to-promote-trans-tasman-resilience"
+            }
+          ],
+          "more": [
+            {
+              "h": "How a stress test works",
+              "p": "A stress test asks what would happen to each bank if the economy went badly wrong. The regulator writes the scenario, the banks model their losses, and APRA checks the results. It is not a forecast. The point is to push far beyond what anyone expects, so weak spots show up while there is time to fix them.\n\nThe key measure is Common Equity Tier 1, or CET1: mainly shareholders' money and retained profit, compared with assets weighted by how risky they are. It is the first cushion that absorbs losses."
+            },
+            {
+              "h": "The numbers",
+              "p": "Across the banks, the ratio fell from 12.2% to 8.3% at its worst, before management actions such as cutting dividends, raising capital or slowing lending. All five stayed above their minimum requirements. New Zealand's central bank reported separately in October that its four largest banks would also stay above minimums with house prices down 35% and unemployment at 10.5%, although their buffers would be significantly run down.\n\nCompare the scenario with today: unemployment was 4.8% in November, so 10.5% would be a far worse downturn than the slowdown Westpac is forecasting.\n\nA rough way to feel the size: CET1 of 8.3% means about 8.30 dollars of top-quality capital for every 100 dollars of risk-weighted assets, down from about 12.20. That is still a real cushion, but roughly a third of it would have been used."
+            },
+            {
+              "h": "What it does not tell you",
+              "p": "Passing does not mean shareholders would be comfortable. A fall of almost four percentage points in the capital ratio would probably mean lower dividends, falling share prices and tighter lending, because banks protect capital first. Tighter lending can then deepen the downturn, which regulators try to avoid by keeping buffers that can be drawn on.\n\nModels also have limits. They depend on assumptions about how borrowers behave and how fast losses arrive, and the next crisis may not look like the scenario."
+            },
+            {
+              "h": "What to watch next",
+              "p": "APRA says it will use the results to guide supervision, its priorities and its review of banks' recovery plans. More detailed Australian findings were reported as due later. In a meeting, a clean way to put it is this: the system looks able to survive a very severe recession, but survival is a lower bar than earning a good return through one. That distinction helps with the client who says a bank share is as safe as a bank deposit. It is not: the deposit has a fixed value, while the share absorbs losses first."
+            }
+          ],
+          "when": "2026-12-18"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-banks-c1",
+          "q": "The ASX 200 rose with banks on Wednesday. Why does a move in the big banks matter more for the index than a similar percentage move in a small retailer?",
+          "options": [
+            "Banks are regulated by APRA, so the index gives them a legal priority",
+            "The index counts every company equally, but banks trade more often",
+            "Banks make up a much larger share of the index by market value, so their price changes carry more weight",
+            "Bank dividends are added to the index price each day"
+          ],
+          "answer": 2,
+          "explain": "Larger market value -> larger weight -> bigger effect on the index. The ASX 200 is weighted by size, not equal weighted."
+        },
+        {
+          "id": "2026-12-24-banks-c2",
+          "q": "Banks cancel holiday leave during a cyber wave. What is the most likely effect on their results over the next year?",
+          "options": [
+            "Higher operating expenses, which push up the cost-to-income ratio unless revenue grows as fast",
+            "Higher net interest margins, because customers move money into the safest banks",
+            "Lower credit losses, because security staff also check loan applications",
+            "No effect, since costs from criminal activity are refunded by the government"
+          ],
+          "answer": 0,
+          "explain": "Extra staff and systems -> expenses -> cost-to-income rises. Security work does not set lending margins or loan quality."
+        },
+        {
+          "id": "2026-12-24-banks-c3",
+          "q": "The stress test shows banks staying above minimum capital. Why could shareholders still do badly in such a recession?",
+          "options": [
+            "Passing a stress test requires banks to pay all profits to the government",
+            "A CET1 ratio above the minimum means the shares can't fall",
+            "Banks would likely protect capital by cutting dividends and lending, and profits would be hit by large loan losses",
+            "Losses fall on depositors first, so shares become more expensive"
+          ],
+          "answer": 2,
+          "explain": "Losses -> lower profit and capital -> dividend cuts and weaker share prices. Solvency is a different question from return; shareholders absorb losses before depositors."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Hang Seng jumps 1.63% to 22,593 as Tencent leads internet shares and chip names lag",
+          "d": "The Hang Seng closed up 362.81 points at 22,593.49 on Wednesday, with turnover of HK$182.6 billion. The Tech index gained 1.32%, while chip and AI-hardware shares fell on export-control worries. Hong Kong trades only a half day today, until noon, and is closed for Christmas, reopening on Monday 28 December according to a third-party calendar.",
+          "why": "The same news pushed Hong Kong's software giants up and its chip makers down, which shows why one index can hide two very different bets.",
+          "sources": [
+            {
+              "title": "The Standard: Hong Kong shares close higher on tech rally",
+              "url": "https://www.thestandard.com.hk/finance/article/352165/Hong-Kong-shares-close-higher-on-tech-rally"
+            },
+            {
+              "title": "FX168: Hong Kong index closes, 23 December",
+              "url": "https://www.fx168news.com/express/fastnews/1490565"
+            },
+            {
+              "title": "Guandian: Hang Seng midday report, 23 December",
+              "url": "https://www.guandian.hk/article/20261223/10105949.html"
+            },
+            {
+              "title": "HKEX: circular on 2026 Christmas Eve half-day trading",
+              "url": "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/20261201_MO_DT_247_26?sc_lang=en"
+            }
+          ],
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The Hang Seng China Enterprises Index, which tracks large mainland companies listed in Hong Kong, rose 1.65% to 7,706.27. At the midday break the Hang Seng was up 2.15%, and it reached about 22,858 during the day, so roughly a quarter of the gain had faded by the close. Tencent rose more than 4% according to one report, with NetEase and Meituan also among the leaders.\n\nSouthbound investors, meaning mainland money buying Hong Kong shares through the Stock Connect link, were net sellers of about HK$1.9 billion on the day, so the rally was not driven by them."
+            },
+            {
+              "h": "Why software rose and chips fell",
+              "p": "The US Congress has passed a bill that would restrict exports of advanced AI chips to China, and Reuters reported that China is weighing rare-earth restrictions in response. Companies that make chips and hardware sit directly in the path of that fight. Internet platforms earn most of their money from Chinese consumers through games, advertising and delivery, so they are less exposed, and investors may also see them as users of AI who can adapt.\n\nThat is one explanation that fits the price action, not a proven cause. Thin holiday trading can also exaggerate moves.\n\nFor a portfolio, this matters because a fund labelled Hong Kong or China can hold very different mixes of chips, internet and banks. Two such funds can show opposite results on the same day, so look at the holdings, not the label."
+            },
+            {
+              "h": "Why it matters for a future Hong Kong role",
+              "p": "Hong Kong is where global money meets mainland companies. Index weights are concentrated in a handful of giants, so a few names can decide the day. Mainland China's own market fell on Wednesday, especially its tech-heavy boards, so Hong Kong and Shanghai went in opposite directions.\n\nThe difference matters for clients. A Hong Kong listing is priced in Hong Kong dollars, which are pegged to the US dollar, and it is open to international investors, while mainland A-shares trade in yuan under tighter access rules."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Today's half session is likely to be very quiet. After Christmas, watch whether the US President signs the chip bill, whether Beijing announces any rare-earth measures, and how the chip names trade. When you read a Hang Seng headline, check the Tech index and the China Enterprises index too. If they disagree with the main index, the story is usually about which sector moved rather than about Hong Kong as a whole."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Background: HKEX and the HKMA let brokers post overnight margin in digital Hong Kong dollars",
+          "d": "Around 15 December, Hong Kong's exchange and central bank launched a way for eligible clearing members to post advance margin outside banking hours using e-HKD, the wholesale digital currency. It comes before a planned extension of after-hours derivatives trading from March 2027, which still needs approval.",
+          "why": "It is a practical example of what a central bank digital currency is for: moving money when ordinary bank payments are closed.",
+          "sources": [
+            {
+              "title": "The Standard: HKEX, HKMA launch e-HKD payment tool for after-hours derivatives",
+              "url": "https://www.thestandard.com.hk/finance/article/351447/HKEX-HKMA-launch-e-HKD-payment-tool-for-after-hours-derivatives"
+            },
+            {
+              "title": "Hong Kong government: HKEX and HKMA pilot project announcement (June 2026)",
+              "url": "https://www.info.gov.hk/gia/general/202606/18/P2026061800728.htm"
+            },
+            {
+              "title": "TokenPost: HKEX and HKMA launch e-HKD margin payments for after-hours trading",
+              "url": "https://www.tokenpost.com/news/business/75441"
+            }
+          ],
+          "more": [
+            {
+              "h": "The problem it solves",
+              "p": "A derivative is a contract whose value depends on something else, such as a share index. Because prices move, the clearing house, which stands between buyer and seller, asks traders to post margin, a deposit that covers possible losses. Hong Kong's derivatives market trades into the night, but the banking system that moves cash does not run in the same way.\n\nThat creates a gap: a broker may want to take a larger position in the evening but cannot deliver more cash until morning. Position limits linked to capital can then stop the trade."
+            },
+            {
+              "h": "How e-HKD helps",
+              "p": "e-HKD is a digital form of the Hong Kong dollar issued by the central bank. The wholesale version is used between financial institutions, not by shoppers, and it can move around the clock. Eligible participants of the futures clearing house can now post advance margin in it outside banking hours.\n\nThe idea began as a joint pilot announced in June, followed by trial transactions using real value. One report names Bank of China (Hong Kong), HSBC and Standard Chartered as settlement banks in those trials.\n\nFor example, imagine a broker whose client wants to add to a futures position at 9pm after US data. Without extra margin in place, the broker may have to refuse the trade, or have kept spare cash idle at the clearing house all day just in case."
+            },
+            {
+              "h": "Why it matters",
+              "p": "Faster settlement lowers the risk that a market move leaves someone unable to pay. It can also let exchanges lengthen trading hours, which helps Hong Kong compete for global investors who trade in other time zones. The cost is that margin calls can also arrive at any hour, so firms need people and liquid funds ready, not just during the day.\n\nFor banks, this is a preview of a world where payments and collateral move constantly. Treasury teams that manage liquidity, meaning cash available to meet obligations, would need to plan for nights and weekends."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The planned extension of after-hours derivatives trading is from March 2027, subject to regulatory approval and market readiness. Also watch whether other exchanges copy the model and whether the HKMA widens e-HKD to other uses. Australia has been running its own research on wholesale digital money, so this is a topic you may hear about in Sydney too. A good one-line explanation is that it is central bank money in digital form that lets institutions settle when the usual rails are shut."
+            }
+          ],
+          "when": "2026-12-15"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-hk-c1",
+          "q": "Chip shares fell while internet platforms rose. Which mechanism best explains the split after the US chip bill?",
+          "options": [
+            "Internet companies are exempt from all US laws because they list in Hong Kong",
+            "Chip shares always fall on days the Hang Seng rises",
+            "The Hong Kong dollar peg raises costs only for chip makers",
+            "Chip makers depend directly on restricted equipment and technology, while platforms earn mostly from domestic consumers"
+          ],
+          "answer": 3,
+          "explain": "Export controls -> direct hit to suppliers of hardware; platforms' revenue is less exposed -> different price reactions. The peg affects all Hong Kong-dollar listings equally."
+        },
+        {
+          "id": "2026-12-24-hk-c2",
+          "q": "Why can a broker be stopped from trading at night without a tool like e-HKD margin?",
+          "options": [
+            "Derivatives are illegal to trade after banks close",
+            "It cannot deliver extra margin while ordinary bank payment systems are closed, so capital-based limits bind",
+            "The cash rate rises at night, making all trades unprofitable",
+            "Exchanges do not record prices after business hours"
+          ],
+          "answer": 1,
+          "explain": "No payment -> no extra margin -> position limit stops the trade. A 24/7 central bank money rail removes the gap."
+        },
+        {
+          "id": "2026-12-24-hk-c3",
+          "q": "If after-hours trading is extended, what new risk should a bank's treasury team expect?",
+          "options": [
+            "The disappearance of all market risk because settlement is faster",
+            "A guaranteed fall in trading volumes",
+            "Margin calls that need cash outside normal hours, requiring liquid funds to be ready",
+            "Customer deposits losing their value in Hong Kong dollar terms"
+          ],
+          "answer": 2,
+          "explain": "Longer trading -> prices move at any hour -> collateral needed at any hour. Faster settlement reduces some counterparty risk but does not remove market risk."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Citi's mid-month estimate of 3.4% US core inflation matched the official figure",
+          "d": "On 15 December, after producer price data, Citi's economists estimated that core PCE inflation for November would be 3.4%. The official figure released on Wednesday was 3.4%, up from 3.3%. Some forecasters had expected 3.3%.",
+          "why": "It shows how a bank's economics team turns early data into a view that clients can act on before the official number arrives.",
+          "sources": [
+            {
+              "title": "roic.ai: Core producer inflation runs hot in November",
+              "url": "https://www.roic.ai/news/core-producer-inflation-runs-hot-in-november-challenging-feds-rate-path-12-15-2026"
+            },
+            {
+              "title": "CNBC: Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+              "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "How you forecast a number before it exists",
+              "p": "The US releases several price reports each month. The consumer price index (CPI) and producer price index (PPI) come first, and the personal consumption expenditures (PCE) index, the Federal Reserve's preferred gauge, comes later. Many of the ingredients of PCE are taken directly from CPI and PPI. Once those are out, an economist can rebuild most of the PCE calculation and arrive at an estimate that is usually close.\n\nThat is what happened here: core producer prices rose 0.4% in November against a 0.2% forecast, and Citi's estimate of core PCE followed."
+            },
+            {
+              "h": "What the official data showed",
+              "p": "Core PCE, which leaves out food and energy because their prices jump around, rose 0.2% in the month and 3.4% from a year earlier. That is the highest annual rate in three years. CNBC reported the consensus as 3.3%, while other outlets said 3.4% was in line with forecasts, so how big a surprise it was depends on which survey you use.\n\nThe lesson is that one correct call does not prove a forecaster is better than others. It was also a case where the inputs were largely already public."
+            },
+            {
+              "h": "Why a global bank invests in this",
+              "p": "Citi's clients include fund managers, companies and governments, who position ahead of data releases. A research team earns trust by explaining the chain, not only by giving a number: which components moved, what the Fed is likely to do, and how that affects bonds and currencies. Trading desks and relationship bankers then use that view in conversations.\n\nAn Australian bank does the same. Westpac's economists publish previews of inflation and jobs data for exactly this reason.\n\nThere is a commercial side too. Research helps a bank start conversations: a corporate treasurer deciding when to fix a borrowing rate wants to know what inflation may mean for the next Fed meeting, and a bank that explains it well is more likely to get the hedging business."
+            },
+            {
+              "h": "What it means and what to watch",
+              "p": "A stickier core rate strengthens the case for the Fed to raise rates again at its 26 to 27 January meeting. Citi's published view earlier this month was that Fed tightening would peak in the first quarter of 2027. The next tests are the December jobs and CPI reports in January.\n\nFor your own practice, pick one release each month, write your expectation and the reason before it comes out, then check yourself. That habit builds market literacy faster than reading results afterwards, and it gives you a real story to tell."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Background: Citi sees the S&P 500 at 8,300 by the end of 2027, with a bumpy first half",
+          "d": "Citi strategist Scott Chronert set a year-end 2027 target of 8,300 in early December, about 12% above the level at the time. The call assumes Fed tightening peaks in the first quarter of 2027 and turns to easing in the second half. Citi's bull and bear cases are 8,800 and 6,900.",
+          "why": "A target is only as good as its assumptions, and this one leans on the Fed changing direction, which today's inflation data pushes further away.",
+          "sources": [
+            {
+              "title": "Seeking Alpha: Citi's Chronert sets S&P 500 target at 8,300, with peak Fed hawkishness in Q1",
+              "url": "https://seekingalpha.com/news/4685712-citi-s-chronert-sets-s-and-p-500-pt-at-8300-with-peak-fed-hawkishness-in-q1"
+            },
+            {
+              "title": "Yahoo Finance: Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+              "url": "https://sg.finance.yahoo.com/news/citi-resets-2027-p-500-010300873.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "How the target is built",
+              "p": "A strategist's index target is usually earnings multiplied by a valuation. Citi expects S&P 500 companies to earn US$415 per index share in 2027 and applies a multiple of 20 times, meaning investors pay 20 dollars for each dollar of yearly profit. 20 times 415 is 8,300.\n\nNotably, Citi's earnings figure is below the Wall Street consensus of about US$430. So the target is not based on unusually rosy profits. It depends more on investors staying willing to pay a high price for them."
+            },
+            {
+              "h": "The assumptions",
+              "p": "The first is that the Fed stops raising rates early in 2027 and begins cutting later in the year. Lower expected rates usually support valuations, because future profits are worth more when discounted at a lower rate. The second is that semiconductor shares, a large driver of this year's market, still have room to rise even as their earnings growth slows, because investors already expect the slowdown.\n\nCiti's strategists expect the first half to be bumpy before a second-half shift.\n\nA simple sensitivity check shows how much rides on the multiple. At the same US$415 of earnings, a multiple of 18 times would give about 7,470, barely above today's level, while 21 times would give about 8,700. A small change in what investors will pay moves the answer a lot."
+            },
+            {
+              "h": "Different views",
+              "p": "Other banks disagree widely. Bank of America was reported at 7,800 for the end of 2027, and Deutsche Bank at 9,000 on the back of AI-driven productivity. A range from 7,800 to 9,000 is a good reminder that these numbers are informed opinions.\n\nAgainst Wednesday's close of 7,378.44, Citi's target would be a gain of roughly 12.5%, but the bear case of 6,900 would be a fall of about 6.5%."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The link to watch is between inflation and the Fed. If core inflation stays at 3.4% or higher into spring, the pivot Citi expects would likely come later, and the valuation multiple would be harder to hold. If inflation fades and earnings hold, the case strengthens.\n\nFor wealth conversations, avoid repeating a target as if it were a promise. Say what it assumes, what would break it, and why a client's time horizon and tolerance for a fall matter more than any single year-end number."
+            }
+          ],
+          "when": "2026-12-03"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-citi-c1",
+          "q": "Citi estimated core PCE before it was released. Why could it do so fairly accurately?",
+          "options": [
+            "Many PCE components are built from CPI and PPI data that had already been published",
+            "The Fed sends PCE results to large banks in advance",
+            "Core PCE is set by the Fed at the start of each month",
+            "Stock prices reveal the exact inflation figure"
+          ],
+          "answer": 0,
+          "explain": "CPI and PPI released first -> they feed PCE -> the estimate can be rebuilt. There is no advance copy and the Fed does not set the index."
+        },
+        {
+          "id": "2026-12-24-citi-c2",
+          "q": "Citi's S&P 500 target relies on a Fed pivot to cuts. If core inflation stays high, what is the most likely effect on that target?",
+          "options": [
+            "Earnings automatically rise by the same amount, so nothing changes",
+            "The valuation multiple comes under pressure as rates stay higher for longer",
+            "The target rises, because inflation makes shares safer than bonds in every case",
+            "Only Australian shares are affected, since the target uses US dollars"
+          ],
+          "answer": 1,
+          "explain": "Sticky inflation -> later cuts -> higher discount rate -> lower willingness to pay per dollar of earnings. Higher prices can lift nominal earnings, but not automatically by enough to offset this."
+        },
+        {
+          "id": "2026-12-24-citi-c3",
+          "q": "Why is a single correct forecast weak evidence that a research team is better than its rivals?",
+          "options": [
+            "Forecasts are only judged by how many words they use",
+            "A correct forecast always moves markets the wrong way",
+            "Banks are not allowed to publish forecasts that turn out right",
+            "One result can be luck or the use of widely available inputs, so a record over many releases is needed"
+          ],
+          "answer": 3,
+          "explain": "One hit -> could be chance or common information -> skill shows only across many calls."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "ASIC takes its registers and online services offline until 4 January as a cyber precaution",
+          "d": "From 5pm on Wednesday until 9am on 4 January, ASIC's registers, portals and transaction services are unavailable, following advice from the Australian Signals Directorate. ASIC has not reported a breach. It says it will not take action or charge late fees for deadlines missed because of the shutdown.",
+          "why": "A regulator choosing to switch services off shows how seriously the current attacks are taken, and it removes tools that banks and advisers use to check who they are dealing with.",
+          "sources": [
+            {
+              "title": "ABC News: ASIC, government agencies to go offline to avoid cyber attack over holiday period",
+              "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+            },
+            {
+              "title": "The Adviser: ASIC pulls registers offline until January amid heightened cyber threats",
+              "url": "https://www.theadviser.com.au/broker/49460-asic-pulls-registers-offline-until-january-amid-heightened-cyber-threats"
+            },
+            {
+              "title": "iTnews: ASIC, Finance to pause some online services for over a week",
+              "url": "https://www.itnews.com.au/news/asic-finance-to-pause-some-online-services-for-over-a-week-631249"
+            }
+          ],
+          "more": [
+            {
+              "h": "What is switched off",
+              "p": "The affected services include company search, the professional registers search, the financial advisers register and the licensee portal. ASIC's main website and its consumer site, Moneysmart, stay available, and ASIC says it continues to supervise markets. ASIC describes the move as reducing its attack surface, meaning the number of places a hacker could try to get in.\n\nOther bodies are doing the same. The tax office is pausing some services from 24 December to 4 January, and the government tender site AusTender is offline from 24 December to 3 January."
+            },
+            {
+              "h": "Why now",
+              "p": "The Australian Signals Directorate received 1,089 reports of domestic cyber incidents between 1 July and 21 December, compared with 639 a year earlier, a rise of about 70%. Holiday staffing is thin, and recent attacks on businesses have been linked to criminal groups possibly using AI tools to move faster.\n\nSwitching a service off is a blunt but effective defence: what is not connected cannot be attacked through the internet. The price is that legitimate users cannot use it either."
+            },
+            {
+              "h": "What it means for banks and advisers",
+              "p": "Banks, brokers and advisers normally use ASIC registers to confirm that a company exists, who its directors are, or whether an adviser is licensed. For eleven days they must rely on records they already hold or other sources, or wait. One report says ASIC suggested people who cannot complete a licence check consider delaying the transaction.\n\nFor business banking, expect settlements or new-account work that needs a company search to slow. Scammers may also exploit the gap by claiming to be licensed when nobody can check, so caution matters more, not less.\n\nThink through a practical case. A company wants to sign a loan on 29 December and the bank needs to confirm who its directors are. If the bank cannot search, it may rely on an extract obtained earlier, ask for extra documents or delay settlement. Which of these is acceptable is a matter for each bank's own policy."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch whether services return on schedule on 4 January and whether other agencies extend their pauses. In the longer run, the episode will feed debate about whether key public registers need stronger systems rather than holiday shutdowns. If a client asks, the accurate line is that this is precautionary, no breach of ASIC has been reported, and deadlines missed only because of the pause will not be penalised by ASIC. Do not assume the same relief from other agencies without checking their own notices."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "ACCC lets rival businesses coordinate during major cyber attacks, with conditions",
+          "d": "The competition regulator has granted a temporary class exemption after the Treasurer declared exceptional circumstances over the rise in cyber attacks. Businesses can work together on urgent responses, but must give the ACCC 24 hours' notice of meetings, and non-government meetings normally need its approval.",
+          "why": "Competitors sharing plans would usually risk breaking competition law, so the exemption changes what banks, retailers and utilities are allowed to do in a crisis.",
+          "sources": [
+            {
+              "title": "Mirage News: ACCC grants class exemption for cyber attack responses",
+              "url": "https://www.miragenews.com/accc-grants-class-exemption-for-cyber-attack-1799549/"
+            },
+            {
+              "title": "News24: ACCC allows rival businesses to unite during major cyber attacks",
+              "url": "https://www.news24.com.au/latest/rival-companies-granted-unprecedented-legal-approval-to-unite-against-major-cyber-attacks/news-story/00a0582fff1e5314cdbe09c9f651bc4c"
+            }
+          ],
+          "more": [
+            {
+              "h": "Why competitors need permission",
+              "p": "Competition law stops rival firms from agreeing things among themselves, such as prices, who serves which customers or how much to supply. That protects consumers. But in a crisis, firms may need to coordinate, for example to keep food or payments flowing when one company's systems are down. Without legal cover, their lawyers might tell them not to talk at all.\n\nA class exemption is permission given to a whole category of conduct, so each group does not have to apply separately."
+            },
+            {
+              "h": "The conditions",
+              "p": "The ACCC requires 24 hours' notice of meetings, approval for non-government meetings, and a report on outcomes as soon as practicable. Over the Christmas and New Year window, from noon on 24 December to 9am on 18 January 2027 according to one report, urgent meetings and agreed plans can go ahead without prior approval, though notice and reporting still apply. Sources differ on how long the exemption lasts overall, so check the ACCC notice.\n\nChair Gina Cass-Gottlieb said safeguards keep coordination to what is necessary and limit effects on competition."
+            },
+            {
+              "h": "Where it comes from",
+              "p": "It rests on a new law, the Competition and Consumer Amendment (Responding to Exceptional Circumstances) Bill 2026, which has received royal assent and gives the ACCC a faster process in declared emergencies. It follows the Woolworths outage, which disrupted deliveries to supermarkets and left suppliers looking for other outlets.\n\nThe design question is the usual one for emergency powers: wide enough to be useful, narrow enough that firms cannot use a crisis as cover for ordinary collusion.\n\nFor retailers, the practical example is Coles and others absorbing demand when a rival's systems fail. Coordinating how to move food to affected towns could help households, while agreeing what to charge for it would still be unlawful."
+            },
+            {
+              "h": "What it means for a bank",
+              "p": "Banks already share some threat information, but coordinating a response, such as agreeing how to keep cash or payments moving if one bank is hit, is closer to the line. The exemption lowers legal risk for that. Staff should still understand it is limited: it does not permit discussing prices, fees or customers for commercial advantage.\n\nIf you join meetings with competitors at work, the safe habit is to have an agenda, stick to it, and leave and report it if the talk drifts into commercial matters. Competition breaches carry serious penalties for firms and individuals."
+            }
+          ],
+          "when": "2026-12-23"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-regulation-c1",
+          "q": "ASIC switched its registers off. What is the most likely short-term effect on a business banker opening a company account over the break?",
+          "options": [
+            "The company no longer legally exists until 4 January",
+            "The banker can skip identity checks because the regulator has waived them",
+            "Loan rates rise because ASIC sets them",
+            "Checks that rely on a live company search may be delayed or need other evidence"
+          ],
+          "answer": 3,
+          "explain": "Register offline -> verification harder -> delays or alternative proof. ASIC's relief covers its own late fees, not a bank's duty to verify customers."
+        },
+        {
+          "id": "2026-12-24-regulation-c2",
+          "q": "Why does switching a system off protect it, and what is the cost?",
+          "options": [
+            "It makes stolen data disappear, with no cost to anyone",
+            "It forces attackers to pay fines, which funds better security",
+            "It removes the online route attackers would use, but legitimate users lose access too",
+            "It only hides the website while the registers stay fully open"
+          ],
+          "answer": 2,
+          "explain": "Fewer connected services -> smaller attack surface; the same disconnection blocks honest users."
+        },
+        {
+          "id": "2026-12-24-regulation-c3",
+          "q": "Why is an exemption needed for rivals to coordinate in a cyber crisis?",
+          "options": [
+            "Companies are normally banned from having any cyber security",
+            "Without it, agreements between competitors could breach competition law even if the aim is to help consumers",
+            "The ACCC must approve every price change in Australia",
+            "Banks cannot hold meetings without the RBA's permission"
+          ],
+          "answer": 1,
+          "explain": "Competitor coordination -> possible collusion under law -> exemption gives limited legal cover with safeguards."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Lynas jumps about 6% on China rare-earth fears, and it was the most shorted stock on the ASX",
+          "d": "Shares in rare-earth producer Lynas rose on Wednesday after Reuters reported that China is weighing broad new export curbs. One report puts the close at A$16.32, up 5.7%, and others give larger intraday moves. Short interest in Lynas had risen from 9.9% in September to 17.2%.",
+          "why": "It is a live lesson in how news, crowded short positions and concentration can move one share far more than the market.",
+          "sources": [
+            {
+              "title": "ad-hoc-news: Lynas rallies on China export fears as Meteoric deal clears two hurdles",
+              "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/lynas-rallies-on-china-export-fears-as-meteoric-deal-clears-two-hurdles/70697702"
+            },
+            {
+              "title": "Canadian Mining Report: China rare earth export curbs, Reuters report and ASX rally",
+              "url": "https://www.canadianminingreport.com/blog/china-rare-earth-export-curbs-reuters-says-beijing-weighs-broader-restrictions-including-a-possible-ban-over-the-us-chip-bill-as-asx-rare-earths-stocks-jump"
+            },
+            {
+              "title": "Yahoo Finance: Asia rare earth stocks jump as China retaliation fears grow",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-jump-053521652.html"
+            }
+          ],
+          "more": [
+            {
+              "h": "The news and the move",
+              "p": "Rare earths are a group of metals used in powerful magnets for electric vehicles, wind turbines, electronics and weapons. China dominates their processing. Lynas, an Australian company, is one of the few large producers outside China, so investors tend to buy it when supply from China looks threatened. Iluka, which is building rare-earth processing, was also reported up, about 5.3%.\n\nThe Reuters report cited unnamed sources and said it was not clear whether Beijing had decided anything."
+            },
+            {
+              "h": "What short selling is",
+              "p": "A short seller borrows shares, sells them, and hopes to buy them back more cheaply later. If the price falls, they keep the difference. If it rises, they lose, and there is no limit to how high a price can go. When many investors are short and good news arrives, some rush to buy back to limit losses. That buying pushes the price up further, which is called a short squeeze.\n\nWith 17.2% of Lynas shares reported as sold short, a squeeze may have added to Wednesday's move, although I found no data proving how much."
+            },
+            {
+              "h": "What it means for a client portfolio",
+              "p": "A single resources stock can rise or fall by several percent in a day on a geopolitical headline. That is fine as a small part of a diversified portfolio and risky as a large part. A client who says they bought it because China and the US are fighting should be asked what happens if the trade truce holds and curbs are never introduced.\n\nSuper funds holding the ASX 200 already own some Lynas, so direct buying adds to existing exposure.\n\nPosition size is the simplest protection. If one share is 2% of a portfolio, a 20% fall costs 0.4% of the total; if it is 25%, the same fall costs 5%. Asking a client to say what loss they could live with often settles the size better than any forecast."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch whether the US President signs the chip bill, whether China's Commerce Ministry announces any measures, and whether short interest falls, which would suggest bearish investors are closing positions. The US-China truce extension announced on Wednesday cuts against the fear, because it keeps the broader deal alive until July, although it does not settle the chip dispute.\n\nFor your study, short interest is published for Australian shares with a delay, so treat it as a snapshot of the past, not a live measure."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Super funds tighten cyber defences for the holidays: how members can protect their own money",
+          "d": "Reports say super funds including AustralianSuper have strengthened security leadership and are sharing threat information, and AMP's investment team has taken extra precautions. With ASIC's adviser register offline until 4 January and warnings about AI voice imitation, members should be more careful than usual about calls and messages.",
+          "why": "Retirement savings are large and rarely checked, which makes them attractive to criminals and makes simple habits worth more than usual.",
+          "sources": [
+            {
+              "title": "Yahoo Finance (Bloomberg): Banks and pensions work overtime to fight Australia's hacking wave",
+              "url": "https://sg.finance.yahoo.com/news/banks-pensions-overtime-fight-australias-182459287.html"
+            },
+            {
+              "title": "The Adviser: ASIC pulls registers offline until January",
+              "url": "https://www.theadviser.com.au/broker/49460-asic-pulls-registers-offline-until-january-amid-heightened-cyber-threats"
+            },
+            {
+              "title": "SBS News: Who's behind Australia's cyber attacks?",
+              "url": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn"
+            }
+          ],
+          "more": [
+            {
+              "h": "Why super is a target",
+              "p": "Super accounts can hold hundreds of thousands of dollars, and many people log in only once or twice a year. Criminals who get personal details from one breach may try them on another service, especially if the same password is reused. This is called credential stuffing. The recent wave of attacks on retailers and others means more personal information is circulating.\n\nMoney in super is hard to take out before retirement age, but accounts in pension phase and switches to fraudulent funds or advisers are real risks."
+            },
+            {
+              "h": "Habits that help",
+              "p": "Use a different password for your fund and turn on multi-factor authentication, a second check such as a code on your phone. Check that your contact details and bank account on file are correct. Treat any call pushing you to move money urgently as suspicious, even if the voice sounds familiar, and ring back on a number from the official website.\n\nASD has warned that criminals may use AI to imitate voices and pose as help desks, so a convincing voice is no longer proof of identity."
+            },
+            {
+              "h": "Checking advice during the pause",
+              "p": "Normally you can look up an adviser on ASIC's financial advisers register to confirm they are licensed and see their history. That is unavailable until 4 January. Moneysmart, ASIC's consumer site, stays online. A sensible rule over the break is to avoid starting any new advice arrangement or transferring super until you can verify who you are dealing with.\n\nThe same applies to offers promising high returns from self-managed super, which ASIC has warned about before."
+            },
+            {
+              "h": "What it means for your future role",
+              "p": "Wealth teams spend much of their time protecting clients from mistakes, not just choosing investments. A good adviser explains why a delay is sensible, documents it and follows up. If you help a family member this Christmas, walk through password, second factor and contact details with them. It takes ten minutes and is one of the few financial actions with almost no downside.\n\nFor your own super, the check is also a chance to see which investment option you are in and what fees you pay, two settings that often matter more over decades than short-term market news.\n\nAlso tell them what a real fund will not do. It will not ask for your password over the phone or pressure you to act within minutes. If in doubt, end the call; a genuine matter will still be there after you ring back."
+            }
+          ],
+          "when": "2026-12-23"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-wealth-c1",
+          "q": "Lynas had high short interest and then rose on news. Which mechanism could make the rise bigger?",
+          "options": [
+            "Short sellers buying shares back to limit their losses adds demand",
+            "Short sellers are required to sell more shares when the price rises",
+            "High short interest means the company pays a bigger dividend",
+            "The ASX halts all selling of shorted stocks"
+          ],
+          "answer": 0,
+          "explain": "Price rises -> short losses -> buy-backs -> more demand -> further rise. Short sellers close a position by buying, not selling."
+        },
+        {
+          "id": "2026-12-24-wealth-c2",
+          "q": "A client holds an index super fund and buys extra Lynas shares. What is the second-order effect?",
+          "options": [
+            "Their risk falls, because owning a stock twice diversifies it",
+            "Their super fund must sell its Lynas holding",
+            "Their exposure to one company and one geopolitical risk is higher than it looks",
+            "Their tax rate on all income increases"
+          ],
+          "answer": 2,
+          "explain": "Index already includes the stock -> extra direct purchase concentrates risk. Buying more of the same thing does not diversify."
+        },
+        {
+          "id": "2026-12-24-wealth-c3",
+          "q": "Why is reusing one password across a retailer and a super fund dangerous after data breaches?",
+          "options": [
+            "Retailers legally own the password once you use it",
+            "Super funds publish passwords to the ASIC register",
+            "Reusing passwords raises your super fees",
+            "Details stolen from the retailer can be tried on the super account"
+          ],
+          "answer": 3,
+          "explain": "Breach -> credentials leak -> criminals try them elsewhere -> account takeover. A unique password and a second factor break the chain."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Coles says it picked up about A$360 million in extra sales while Woolworths fought a cyber attack",
+          "d": "Coles told the ASX it made about A$360 million of extra supermarket sales from 8 to 22 December and now expects first-half supermarket earnings above last year's. Its shares rose about 2%. One ABC report gives A$320 million, so treat the exact figure with care.",
+          "why": "One company's outage became another's windfall, and the suppliers, lenders and insurers behind both feel it differently.",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Coles' bumper sales boost amid Woolworths hack",
+              "url": "https://au.finance.yahoo.com/news/coles-bumper-sales-boost-amid-235207610.html"
+            },
+            {
+              "title": "Investing.com: Coles sees sales boost from rival Woolworths' cyber disruption",
+              "url": "https://investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569"
+            },
+            {
+              "title": "Proactive: Coles gains $360 million in sales as Woolworths cyber crisis reshapes Christmas trading",
+              "url": "https://www.proactiveinvestors.com.au/a/537d0746/coles-gains-360-million-in-sales-as-woolworths-cyber-crisis-reshapes-chr"
+            },
+            {
+              "title": "ABC News: ASX jumps despite Wall Street retreat, as it happened (23 December)",
+              "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+            }
+          ],
+          "more": [
+            {
+              "h": "What happened",
+              "p": "Woolworths suffered two cyber attacks on 4 and 8 December that exposed about 14 million customer records, halted online shopping and disrupted deliveries to stores. It has said online services will not return until 2027. Shoppers went elsewhere, and Coles withdrew its earlier guidance on first-half supermarket earnings, saying they should now be above the same period a year earlier.\n\nColes also said that a higher than usual share of the extra sales was online, and that handling the sudden demand added costs."
+            },
+            {
+              "h": "Sales are not the same as profit",
+              "p": "An extra dollar of sales does not mean an extra dollar of profit. Coles must buy the goods, pay staff overtime, move more stock and fulfil online orders, which are costly to pick and deliver. The useful number is the margin on the additional sales after those costs, which the market will see in February's results.\n\nOne broker estimate, from UBS as cited in reports, puts Woolworths' total lost sales for the December quarter at about A$1.1 billion.\n\nTiming also matters. Christmas is when food retailers sell the most, so a disruption now is worth more than the same outage in March, both to the company that loses sales and to the one that gains them."
+            },
+            {
+              "h": "The business banking angle",
+              "p": "Think about who sits behind each retailer. Suppliers who sell mainly to Woolworths may have stock they cannot move, especially fresh food, so their cash flow tightens at the time of year when they expect to be paid. A banker might see requests to extend an overdraft or delay a repayment. Suppliers to Coles may need more working capital, the money tied up in stock and unpaid invoices, to meet extra orders.\n\nBoth situations create lending needs, for opposite reasons."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch how quickly Woolworths restores online services and whether shoppers come back. Customer habits can stick after a forced switch, but they can also reverse once the usual option returns. Watch for insurance claims and any regulator findings on the data exposed.\n\nA good question to ask a business customer in this situation is how much of their revenue depends on a single buyer. Customer concentration, meaning reliance on one or two buyers, is one of the first things a lender checks, and this month shows why even a very large, healthy buyer can suddenly stop ordering."
+            }
+          ],
+          "when": "2026-12-23",
+          "mention": "Are any of our food suppliers feeling the shift from Woolworths to Coles in their cash flow?"
+        },
+        {
+          "h": "Background: Canberra Strata's collapse leaves apartment owners unable to reach their own funds",
+          "d": "ABC reported on 17 December that owners' corporations say they cannot access money after the strata manager's parent company was ordered to be wound up. Canberra Strata went into liquidation in November, and the liquidator is investigating former directors. The funds are reportedly held at Macquarie Bank.",
+          "why": "It shows the difference between money that is yours and money you can get to, which matters whenever a business holds client funds.",
+          "sources": [
+            {
+              "title": "ABC News: Canberra apartment owners frozen out of funds after Canberra Strata collapse",
+              "url": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988"
+            }
+          ],
+          "more": [
+            {
+              "h": "What a strata manager does",
+              "p": "Apartment buildings are usually owned collectively through an owners' corporation, which collects levies from each owner to pay for insurance, repairs, lifts and cleaning. Many hire a strata manager to run the accounts and pay bills. The manager is an agent: the money belongs to the owners, but the manager often controls the payment system.\n\nThat arrangement is convenient until the manager fails."
+            },
+            {
+              "h": "What went wrong",
+              "p": "According to the report, the Federal Court ordered RHCF Proprietary Limited, the parent company, to be wound up, and Canberra Strata was placed into liquidation last month. The liquidator, Circuit Restructuring, is looking into the former directors. Owners' corporations say they cannot reach their funds, which leaves some unable to pay contractors.\n\nThe investigation is not finished, so nothing about wrongdoing has been established."
+            },
+            {
+              "h": "Why access matters",
+              "p": "Cash flow problems are about timing. A building can have enough money on paper and still be unable to pay an electrician if the account is frozen. The same is true for a small business whose funds are held by a payment provider, a solicitor or a platform that fails. Trust accounts and accounts held in the client's own name are designed to reduce that risk, but disputes over who controls them can still cause delay.\n\nFor banks, holding pooled client money brings duties to identify who it belongs to.\n\nInsurance and audits may help later, but they are slow. In the meantime owners may have to raise a special levy, an extra one-off payment from each owner, to keep essential services such as lifts and fire safety running."
+            },
+            {
+              "h": "What a banker should take from it",
+              "p": "When a business customer handles other people's money, ask how it is separated from the firm's own, who can authorise payments and whether records are reconciled, meaning checked line by line against bank statements. Weak answers are a warning sign well before insolvency.\n\nFor owners, the practical lesson is to have the building's accounts in the owners' corporation's name, with more than one person able to see them. Watch for the liquidator's next report, which should say more about where the money is and how quickly access can be restored."
+            }
+          ],
+          "when": "2026-12-17"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-business-c1",
+          "q": "Coles gained sales from Woolworths' outage. Why might profit rise by much less than sales?",
+          "options": [
+            "The extra goods, labour and online delivery all cost money, so only the margin after costs adds to profit",
+            "Supermarkets are not allowed to earn profit on sales caused by cyber attacks",
+            "Every extra sale lowers the price of all other goods by law",
+            "Sales are recorded only when the rival reopens"
+          ],
+          "answer": 0,
+          "explain": "Higher volume -> higher cost of goods and handling -> profit is the margin left over, especially on costly online orders."
+        },
+        {
+          "id": "2026-12-24-business-c2",
+          "q": "A fresh-food supplier sells mostly to Woolworths. What is the most likely effect on its bank relationship during the outage?",
+          "options": [
+            "Its loans are automatically written off because the buyer was hacked",
+            "A cash-flow squeeze that may lead it to seek extra short-term credit",
+            "Its borrowing costs fall because it now sells less",
+            "It can no longer hold a bank account"
+          ],
+          "answer": 1,
+          "explain": "Fewer orders -> less cash coming in while bills continue -> need for working capital. A buyer's problem does not cancel the supplier's debts."
+        },
+        {
+          "id": "2026-12-24-business-c3",
+          "q": "An owners' corporation has money in the bank but cannot pay contractors after its manager fails. What explains this?",
+          "options": [
+            "The money has automatically become the liquidator's own income",
+            "Contractors are banned from accepting payments from strata buildings",
+            "The cash rate is too high for buildings to pay bills",
+            "Control and access to the funds are disrupted, so liquidity fails even if the money exists"
+          ],
+          "answer": 3,
+          "explain": "Manager fails -> accounts and authority frozen or disputed -> timing problem. Client funds do not become the liquidator's income."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 7,
+      "items": [
+        {
+          "h": "Washington says the US-China trade truce is extended by six months, to 10 July 2027",
+          "d": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on Wednesday that the two sides agreed to extend the truce, which had been due to end on 10 January. No new concessions were announced. Chinese officials had not immediately confirmed it in the reports I found, though Beijing said on 17 December that an extension was being arranged.",
+          "why": "A truce lowers the chance of sudden tariffs on Australia's biggest customer, which supports sentiment toward the Australian dollar and commodity demand.",
+          "sources": [
+            {
+              "title": "CNBC: Trump's US-China trade truce extended by six months, Bessent says",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "title": "NBC News: US and China extend trade truce by 6 months in surprise announcement",
+              "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+            },
+            {
+              "title": "FXStreet: The US and China give their trade truce another six months",
+              "url": "https://www.fxstreet.com/news/the-us-and-china-give-their-trade-truce-another-six-months-202612232209"
+            },
+            {
+              "title": "ETtoday: US Treasury chief says truce extended to 10 July",
+              "url": "https://www.ettoday.net/news/20261224/3293891.htm"
+            }
+          ],
+          "more": [
+            {
+              "h": "Background",
+              "p": "The truce began with an agreement reached in Busan. Its core was that the US would ease steep tariffs on Chinese goods and China would ease restrictions on exports of rare earths, and China would buy more American farm products. It was due to run out on 10 January 2027. Only a week ago the US trade representative was reported as not expecting an extension, so the announcement came as a surprise to some.\n\nBessent said it avoids unnecessary disruption to the economy while the US works to rebuild critical industries."
+            },
+            {
+              "h": "What it does not fix",
+              "p": "The two sides still disagree. US officials say Chinese supplies of rare earths and critical minerals still do not fully meet American companies' needs. The chip export bill, passed unanimously by Congress, is awaiting the President, who has not committed to signing it. And Reuters reported that China is considering new rare-earth curbs in response.\n\nSo the truce is a floor under the relationship, not a settlement. Either side can still use other tools."
+            },
+            {
+              "h": "How it reaches Australia",
+              "p": "China buys a large share of Australia's iron ore, coal and other commodities. If tariffs on China rose sharply, its factories would make less and need less steel and energy, which would hurt Australian exporters and tend to weaken the Australian dollar. A truce removes that risk for longer.\n\nThe effect is not all one way: Australian rare-earth producers can benefit from tension, because buyers look for supply outside China. That helps explain why Lynas rose on Wednesday.\n\nCurrency markets react to changes in expectations. Because the US President had already said in December he would extend the truce, part of this news was probably expected, so do not assume a large move in the Australian dollar follows."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Watch for formal confirmation from China's Commerce Ministry, the fate of the chip bill and any rare-earth announcement. The new date of 10 July 2027 is the next point where the truce could lapse, and negotiations usually heat up in the weeks before such dates.\n\nFor Australian business clients who import from or export to China, this buys planning time, but contracts should still consider what happens if tariffs or export licences change. A sensible question is whether they have a second supplier or market."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "China is reportedly weighing tougher rare-earth export limits, possibly a ban, over the US chip bill",
+          "d": "Reuters reported, citing two people familiar with the matter, that Beijing is considering broad new restrictions, which could also cover chip-making equipment made abroad that contains Chinese rare earths. Reuters could not tell whether any decision had been made or which markets would be targeted.",
+          "why": "It is China's strongest lever against US technology controls, and supply disruption would ripple into industries far from the two governments.",
+          "sources": [
+            {
+              "title": "MINING.COM (Reuters): China weighs broader rare earth export curbs in showdown over US chip bill",
+              "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+            },
+            {
+              "title": "Forbes: China considers rare earth export ban as Trump declines to commit to signing chip restrictions",
+              "url": "https://forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill"
+            }
+          ],
+          "more": [
+            {
+              "h": "Why rare earths are leverage",
+              "p": "Mining rare earths is only part of the job. Separating and refining them is difficult and polluting, and China built that capacity over decades. The International Energy Agency estimate cited in reporting is that China produced 91% of the world's refined rare earths used in magnets in 2024. Without magnets, electric motors, many electronics and defence systems are hard to make.\n\nA supplier with that share can cause shortages quickly, while building replacements takes years."
+            },
+            {
+              "h": "What exists now",
+              "p": "China's current controls are narrower: they require export licences for seven of the 17 rare-earth elements and some related products. Since April 2025, exports of yttrium, dysprosium and terbium have fallen by about 50%. Broader rules covering foreign-made goods with Chinese content were announced but suspended under the truce.\n\nSo the reported options would widen an existing system rather than create one.\n\nFor a sense of timing, a factory that keeps only a few weeks of magnets in stock would feel a licence delay very quickly, while one with months of stock or a second supplier would have room to adjust. That is a useful question to ask any manufacturing client."
+            },
+            {
+              "h": "The counter-argument",
+              "p": "Using the lever has costs. China earns from these exports, and a ban pushes customers to fund alternatives, including in Australia, which over time weakens China's position. Washington also announced a truce extension on the same day, which suggests it may be keeping options open rather than acting now. Reports of options under study are common in trade disputes and can be a signal aimed at the other side.\n\nThat is analysis; no decision has been announced."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Australian miners and processors such as Lynas and Iluka could see more interest and government support. Manufacturers that import magnets or parts containing them could face delays and higher prices. For a bank, that means both new project finance opportunities in critical minerals and new supply-chain risk for some borrowers.\n\nWatch China's Commerce Ministry, which has already said it would take countermeasures if the US goes ahead with the chip law, and whether the US President signs it."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Mainland shares slide as tech drops: ChiNext down 2.5%, CSI 300 down about 0.7%",
+          "d": "On Wednesday the Shanghai Composite fell 0.68% to 3,578.63, the Shenzhen Component 1.73% and the ChiNext 2.52%. A market summary put the CSI 300 down 0.68% at 3,929.45. Banks and insurers rose while communications and electronics shares led the falls.",
+          "why": "Money moved from growth stocks into dividend payers, and the CSI 300 ended Wednesday below the 3,990.70 reference for this week's prediction.",
+          "sources": [
+            {
+              "title": "21jingji: A-share close, ChiNext and STAR 50 fall more than 2%, banks lead",
+              "url": "https://m.21jingji.com/article/20261223/herald/af3f02a18d1ef293149379e724063c22.html"
+            },
+            {
+              "title": "Sohu: 23 December broad index summary",
+              "url": "https://www.sohu.com/a/1118774076_114984"
+            },
+            {
+              "title": "Guandian: A-share close, turnover 1.31 trillion yuan",
+              "url": "https://www.guandian.hk/article/20261223/10105948.html"
+            },
+            {
+              "title": "China News Service: yuan midpoint 6.7081 on 23 December",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753286.shtml"
+            }
+          ],
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Turnover on the Shanghai and Shenzhen exchanges was about 1.31 trillion yuan, roughly 120 billion less than the day before. More than 4,800 stocks fell and about 715 rose, so the weakness was much broader than the headline indexes suggest. The STAR 50, which tracks Shanghai's science and technology board, also fell more than 2%.\n\nThe central bank set the yuan midpoint at 6.7081 per US dollar, slightly weaker than Tuesday's 6.7060."
+            },
+            {
+              "h": "Why banks held up",
+              "p": "Chinese banks and insurers pay relatively high dividends, so investors often move into them when they want safety. Tech companies are valued on hopes of fast future growth, which makes their prices more sensitive to bad news, such as export restrictions, and to any doubt about AI spending.\n\nThis pattern is called rotation: money stays in the market but shifts between kinds of shares. It can make an index look calm while most stocks are falling.\n\nThere is also a calendar effect to keep in mind. Near year-end, some fund managers lock in gains in the year's winners, which can add to selling in technology. That is a possible contributor, not something I saw confirmed for Wednesday."
+            },
+            {
+              "h": "Why it matters from Australia",
+              "p": "Mainland share prices are not the same as the Chinese economy, but they reflect confidence. Australia's exports depend more on China's construction, manufacturing and policy support than on its stock market. Iron ore had fallen to its lowest since late 2022 earlier this week, a more direct signal for Australian export earnings.\n\nFor a client with a China or emerging markets fund, the point is that tech-heavy and dividend-heavy indexes can move very differently on the same day."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The weekly prediction asks about the CSI 300, and there are two more sessions this week, today and Friday, since mainland China does not close for Christmas. Holiday-thinned global markets may reduce foreign activity. Watch turnover: a rebound on low volume is less convincing than one on rising volume.\n\nWhen you describe a market day, give the index, the breadth, meaning how many stocks rose against fell, and the leading sectors. Those three facts tell a much clearer story than one percentage."
+            }
+          ],
+          "when": "2026-12-23"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-china-c1",
+          "q": "The US-China truce is extended. What is the most likely effect on the outlook for Australian commodity exporters?",
+          "options": [
+            "It raises Australian tariffs on iron ore",
+            "It reduces the near-term risk that tariffs sharply cut Chinese production and demand for inputs",
+            "It guarantees iron ore prices will rise until July",
+            "It has no possible link, because Australia is not a party to the truce"
+          ],
+          "answer": 1,
+          "explain": "Truce -> less risk of a tariff shock to Chinese factories -> steadier demand for inputs. It lowers a risk but does not guarantee prices, which also depend on supply and construction."
+        },
+        {
+          "id": "2026-12-24-china-c2",
+          "q": "Why could China tightening rare-earth exports help an Australian producer like Lynas?",
+          "options": [
+            "Buyers look for supply outside China, raising demand and possibly prices for non-Chinese producers",
+            "Lynas would be forced to sell its output to China at any price",
+            "A Chinese ban lowers world demand for magnets to zero",
+            "Australian interest rates fall automatically when China restricts exports"
+          ],
+          "answer": 0,
+          "explain": "Less Chinese supply -> buyers seek alternatives -> stronger position for producers elsewhere."
+        },
+        {
+          "id": "2026-12-24-china-c3",
+          "q": "Mainland tech shares fell while banks rose. Which explanation fits best?",
+          "options": [
+            "Banks rose because tech companies transferred their profits to them",
+            "A weaker yuan midpoint always lifts banks and lowers tech",
+            "Investors rotated from growth stocks with uncertain futures to dividend payers seen as safer",
+            "Turnover fell, which mechanically moves money into banks"
+          ],
+          "answer": 2,
+          "explain": "More risk aversion -> sell highly valued growth -> buy steady dividend shares. A small midpoint change and lower turnover don't by themselves create the split."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "US core inflation hits 3.4%, a three-year high, and a January Fed hike looks more likely",
+          "d": "The core PCE price index rose 0.2% in November and 3.4% from a year earlier, up from 3.3%, while headline PCE inflation was 3.8%. Third-quarter growth was left at 4.3%. Market pricing for a quarter-point rise on 27 January moved to about 85% from about 83%, by one reading.",
+          "why": "A Fed that keeps raising rates lifts global borrowing costs and tends to support the US dollar against the Australian dollar.",
+          "sources": [
+            {
+              "title": "CNBC: Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+              "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+            },
+            {
+              "title": "Econotimes: US core PCE inflation rises to 3.4% in November as spending rebounds",
+              "url": "https://econotimes.com/US-Core-PCE-Inflation-Rises-to-3-4-in-November-as-Spending-Rebounds-1789321"
+            },
+            {
+              "title": "Startup Fortune: core PCE hits 3.4% and January hike odds climb",
+              "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"
+            },
+            {
+              "title": "FinWire: US core PCE 3.4% as Q3 GDP holds at 4.3%",
+              "url": "https://finwire.io/news/forex-news/us-core-pce-nov-2026-rose-to-34-yy-q3-gdp-holds-at-43"
+            }
+          ],
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "Headline PCE rose 0.1% on the month after 0.3% in October, and 3.8% on the year, above the 3.7% economists surveyed by Dow Jones had expected. Core PCE, without food and energy, rose 0.2% and 3.4%. CNBC gave the core forecast as 3.3%; other outlets said 3.4% matched expectations.\n\nConsumers kept spending: nominal spending rose 0.4% and disposable income 0.3%. After inflation, spending grew 0.3% following a 0.1% fall in October. The saving rate was 4.2%."
+            },
+            {
+              "h": "Why the Fed cares",
+              "p": "The Fed aims for 2% inflation and watches core PCE to see the underlying trend. At 3.4% it is well above target and rising. Combined with 4.3% growth and spending that is still increasing, it suggests demand is strong enough for companies to keep raising prices. The Fed raised its target range to 4.00% to 4.25% on 9 December and signalled at least two more rises in 2027.\n\nCME FedWatch, which infers probabilities from futures prices, showed 85.0% for a January rise shortly after the data, from 82.7% the day before."
+            },
+            {
+              "h": "Different views and the market",
+              "p": "Pantheon Macroeconomics said the figure is still too high for the Fed to pause in January, but that November probably marks the peak for core PCE. That is the optimistic case: if monthly readings stay near 0.2% or lower, the annual rate can start to fall.\n\nThe 10-year Treasury yield was around 5.02% to 5.03%, up from about 4.84% a week earlier by one account. Shares still rose, helped by a chip rebound and cheaper oil. The small change in hike odds shows much of the news was already expected."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Higher US rates and yields tend to pull money toward US dollar assets and can weigh on the Australian dollar, although the RBA's 4.85% cash rate is still above the Fed's range. A weaker Australian dollar makes imports dearer, which adds to local inflation and makes the RBA's job harder. Higher global bond yields also raise what Australian banks pay when they borrow offshore.\n\nThe next checks are the December jobs and inflation reports before the Fed meets on 26 and 27 January.\n\nA simple chain to remember for meetings: stronger inflation leads markets to expect higher policy rates, which lifts bond yields, which raises borrowing costs for governments, companies and banks, which eventually slows spending. Each link takes time and can be interrupted."
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Wall Street rebounds as chips recover and oil falls: Dow back above 50,000",
+          "d": "The S&P 500 gained 0.8% to 7,378.44, the Dow 0.7% to 50,106.46 and the Nasdaq 1.1% to 25,028.96 on Wednesday, the last full US session before Christmas. Chipmakers bounced a day after steep falls, and crude oil dropped by more than 3%.",
+          "why": "Shares rose even as inflation came in high, which shows that other forces can outweigh a single data release.",
+          "sources": [
+            {
+              "title": "AP via Washington Times: Wall Street drifts in its last full day of trading this week",
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/wall-street-drifting-last-full-day-trading-week/"
+            },
+            {
+              "title": "AP via WTOP: How major US stock indexes fared Wednesday 23 December",
+              "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
+            },
+            {
+              "title": "Motley Fool: Dow tops 50,000, Nasdaq surges as falling oil prices fuel a rebound",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+            }
+          ],
+          "more": [
+            {
+              "h": "The session",
+              "p": "Chip companies led, with Nvidia recovering part of Tuesday's loss (reported gains range from under 3% to over 4%). Tuesday's fall had followed Congress passing the chip export bill. Airline shares rose with cheaper fuel. Reports of the Brent price differ, from about US$88 to US$91 a barrel, but all show a fall of roughly 3% or more.\n\nThe S&P 500's gain more than made up Tuesday's 0.4% fall."
+            },
+            {
+              "h": "Why cheaper oil helps",
+              "p": "Oil feeds into petrol, freight, flights and many products. A lower price reduces costs for companies and leaves households more to spend elsewhere, and it lowers headline inflation in coming months. That can ease pressure on the central bank, although the Fed focuses on core measures that exclude energy.\n\nThe losers are oil producers. Australian energy shares rose on Wednesday after oil's Tuesday jump, so they may give some back today.\n\nCheaper oil matters for Australia too. It can lower petrol prices here, which helps the January and February inflation readings, although a weaker Australian dollar offsets part of the saving because oil is priced in US dollars."
+            },
+            {
+              "h": "Reading the move carefully",
+              "p": "Holiday weeks have fewer traders, so prices can swing more on less money, and some moves reverse when volumes return. A single-day rebound after a single-day fall often says more about positioning than about a change in the outlook.\n\nIt is also a good example of why equities and bonds can disagree. Bond yields stayed high, implying rates stay high, while shares rose, implying investors expect profits to hold up. Over time, one view usually has to give."
+            },
+            {
+              "h": "What to watch next",
+              "p": "US markets close early on Christmas Eve and are shut on Christmas Day. After the break, watch whether the President signs the chip bill, where oil settles and whether the 10-year yield holds above 5%.\n\nFor a client call, a concise summary would be: inflation is still high, the Fed will probably raise again, shares bounced on technology and cheaper oil, and thin holiday trading means do not read too much into one day. Then ask whether their goals or time horizon have changed, because if not, a week of noise rarely justifies a change."
+            }
+          ],
+          "when": "2026-12-23"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-24-global-c1",
+          "q": "Because US core inflation rose to 3.4%, what is the most likely effect on the Australian dollar, all else equal?",
+          "options": [
+            "A sharp rise, because higher US inflation makes all other currencies worth more",
+            "Downward pressure, as expected higher US rates make US dollar assets more attractive",
+            "No effect, since only the RBA cash rate determines the exchange rate",
+            "Upward pressure, because Australian banks borrow in US dollars"
+          ],
+          "answer": 1,
+          "explain": "Higher inflation -> more Fed hikes expected -> higher US yields -> capital favours USD -> AUD pressured. The cash rate is one side of the gap; the other side matters too."
+        },
+        {
+          "id": "2026-12-24-global-c2",
+          "q": "Why did market odds of a January hike move only a little after the inflation release?",
+          "options": [
+            "Much of the information had already been expected and priced in",
+            "Futures markets close on the day of data releases",
+            "The Fed had already announced the January decision",
+            "Core inflation has no influence on the Fed"
+          ],
+          "answer": 0,
+          "explain": "Prices react to surprises; an outcome close to expectations changes little. The Fed has not announced January's decision."
+        },
+        {
+          "id": "2026-12-24-global-c3",
+          "q": "Oil fell and shares rose. Which channel best explains why cheaper oil can help the market overall?",
+          "options": [
+            "Oil companies pay their profits to all other companies",
+            "Cheaper oil forces the Fed to cut rates immediately",
+            "Lower oil raises the price of every other commodity",
+            "Lower fuel and input costs help many companies and households, and ease headline inflation"
+          ],
+          "answer": 3,
+          "explain": "Lower oil -> lower costs and more spending power -> helps most firms. It does not force an immediate rate cut because the Fed looks at core inflation."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Covered bond",
+      "text": "A bank bond backed both by the bank and by a ring-fenced pool of home loans. Because investors have two sources of repayment, the bank can borrow more cheaply than with ordinary unsecured bonds."
+    },
+    {
+      "term": "Additional Tier 1 (bank hybrid)",
+      "text": "A security that pays regular income but can be converted into shares or written off if the bank gets into serious trouble. APRA is removing it from the bank capital framework from 2027, with existing notes running off by 2032."
+    },
+    {
+      "term": "Short squeeze",
+      "text": "When a heavily shorted share rises, short sellers may rush to buy it back to limit losses, which pushes the price up further."
+    },
+    {
+      "term": "Class exemption",
+      "text": "A regulator's advance permission for a whole category of conduct that might otherwise break the law, subject to conditions, so firms do not each need to apply."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-24-q1",
+      "type": "written",
+      "q": "US core inflation rose to 3.4% and markets see a January Fed hike as very likely. In 100 to 150 words, explain why this can weigh on the Australian dollar and raise costs for Australian banks, why the US-China truce extension might pull the other way, and one thing you would watch to decide which force is winning.",
+      "topic": "Fed policy, exchange rates and bank funding"
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "美国"
+      },
+      {
+        "t": "财政部长",
+        "py": "cáizhèng bùzhǎng"
+      },
+      {
+        "t": "说：美国和中国同意把贸易"
+      },
+      {
+        "t": "休战",
+        "py": "xiūzhàn"
+      },
+      {
+        "t": "延长",
+        "py": "yáncháng"
+      },
+      {
+        "t": "到明年7月10日。"
+      }
+    ],
+    "english": "The US Treasury Secretary says the United States and China have agreed to extend the trade truce to 10 July next year.",
+    "original": {
+      "title": "富途资讯：特朗普政府将与中国贸易休战延长6个月以避免经济干扰 美股指数上升",
+      "url": "https://news.futunn.com/post/1008182456/update-trump-administration-extends-trade-truce-with-china-by-six"
+    },
+    "words": [
+      {
+        "hz": "财政部长",
+        "py": "cáizhèng bùzhǎng",
+        "en": "finance minister, Treasury Secretary"
+      },
+      {
+        "hz": "休战",
+        "py": "xiūzhàn",
+        "en": "truce; to stop fighting"
+      },
+      {
+        "hz": "延长",
+        "py": "yáncháng",
+        "en": "to extend, lengthen"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "Wednesday: the ASX 200 rose 0.88% and the Hang Seng 1.63%, while mainland China fell, led by tech. In the US, core inflation hit 3.4% and Wall Street still rose 0.8% as chips bounced and oil fell. Today is a short session in Sydney and Hong Kong.",
+    "forWestpac": "Higher US yields can raise offshore funding costs, while the RBA's hold at 4.85% keeps pressure on borrowers. Sydney's early close and thin volumes mean bank share moves today say little.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec; market about 91% for no change in Feb (ABC, as reported 22 Dec)",
+        "value": "4.85%"
+      },
+      {
+        "name": "Australia 10-year yield",
+        "sub": "Wed 23 Dec, Trading Economics",
+        "value": "about 4.82%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Wed 23 Dec close",
+        "value": "8,968.5",
+        "change": "+0.88%"
+      },
+      {
+        "name": "Hang Seng",
+        "sub": "Wed 23 Dec close; Tech index +1.32%",
+        "value": "22,593.49",
+        "change": "+1.63%"
+      },
+      {
+        "name": "CSI 300",
+        "sub": "Wed 23 Dec close, one market summary",
+        "value": "3,929.45",
+        "change": "-0.68%"
+      },
+      {
+        "name": "Shanghai Composite",
+        "sub": "Wed 23 Dec close; ChiNext -2.52%",
+        "value": "3,578.63",
+        "change": "-0.68%"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Wed 23 Dec US close",
+        "value": "7,378.44",
+        "change": "+0.82%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "Wed 23 Dec",
+        "value": "about 5.02-5.03%"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "Wed 23 Dec, intraday readings",
+        "value": "about 0.650"
+      },
+      {
+        "name": "USD/CNY fix",
+        "sub": "PBoC midpoint, 23 Dec",
+        "value": "6.7081"
+      },
+      {
+        "name": "Holiday hours",
+        "sub": "ASX early close 24 Dec, shut 25 and 28; HK half day 24, shut 25",
+        "value": "ASX ~2:10pm Sydney"
+      }
+    ]
+  }
+}
