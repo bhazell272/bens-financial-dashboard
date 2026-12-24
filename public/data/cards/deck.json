@@ -7344,6 +7344,27 @@
       "py": "yáncháng",
       "en": "to extend, lengthen",
       "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-25-1",
+      "hz": "汇率",
+      "py": "huìlǜ",
+      "en": "exchange rate",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-25-2",
+      "hz": "中间价",
+      "py": "zhōngjiānjià",
+      "en": "central parity rate (the daily fix)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-25-3",
+      "hz": "升值",
+      "py": "shēngzhí",
+      "en": "to appreciate, rise in value",
+      "deck": "Finance words"
     }
   ]
 }

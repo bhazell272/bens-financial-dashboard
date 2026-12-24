@@ -1,0 +1,1380 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-24T22:50:00Z",
+ "readMinutes": 11,
+ "fullMinutes": 44,
+ "top": [
+  {
+   "h": "Beijing confirms the trade truce to July 2027, while Trump says he will sign the chip bill",
+   "d": "China's commerce ministry confirmed the six-month extension on Thursday. The chip export bill is a separate fight, and China has promised countermeasures if it becomes law."
+  },
+  {
+   "h": "ASX 200 closes above 9,000 on Christmas Eve, and Wall Street rises too",
+   "d": "The ASX 200 rose 0.65% to 9,026.9, its sixth straight gain, and the S&P 500 added 0.71% to 7,430.93. Both were short, thinly traded sessions."
+  },
+  {
+   "h": "Fortescue settles its standoff with China's state iron ore buyer",
+   "d": "The miner announced the talks had concluded, kept its shipment guidance and did not disclose terms. Its shares rose about 6.5%."
+  }
+ ],
+ "sections": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Background: Westpac's year in four numbers, to read before you start",
+     "d": "In its year to September 2026 (reported 2 November) Westpac made a statutory profit of $6,813 million. Its net interest margin fell from 1.94% to 1.87%, net interest income rose 1% to $19,687 million, and impairment charges rose 104% to $864 million.",
+     "why": "These four numbers are the quickest way to talk sensibly about your new employer: what it earns, how thin the spread is, and what is starting to go wrong.",
+     "when": "2026-11-02",
+     "sources": [
+      {
+       "title": "Westpac: FY26 media release",
+       "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-media-release-2026.pdf"
+      },
+      {
+       "title": "Westpac: 2026 full year financial results",
+       "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-full-year-financial-results-2026.pdf"
+      },
+      {
+       "title": "Middle News: $6.813 billion FY26 profit and 77-cent final dividend",
+       "url": "https://www.middle.news/articles/2026/11/01/westpac-holds-dividend-at-77-cents-as-fy26-profit-slips-and-credit-costs-rise"
+      },
+      {
+       "title": "MajorCycle: Westpac 2026 results",
+       "url": "https://www.majorcycle.com/articles/westpac-fy26-results"
+      }
+     ],
+     "more": [
+      {
+       "h": "Background",
+       "p": "Westpac's financial year ends on 30 September, so its \"FY26\" covers October 2025 to September 2026. That window took in the RBA's rate rises of February, March, May and late September 2026. The November rise, to 4.85%, came after the year had closed, so its effect belongs to FY27.\n\nA bank's main income is net interest income: what it charges on loans minus what it pays for deposits and other funding. Net interest margin (NIM) is that income divided by the interest-earning assets. Think of NIM as the profit rate on each dollar lent, and the size of the loan book as the number of dollars."
+      },
+      {
+       "h": "The numbers",
+       "p": "Statutory net profit was $6,813 million. NIM was 1.87%, against 1.94% a year earlier, and the second half (1.86%) was slightly below the first (1.89%). Net interest income still rose 1% to $19,687 million, which tells you the loan book grew enough to make up for the thinner spread. Impairment charges, the cost booked for loans that may not be repaid, rose 104% to $864 million. The final dividend was 77 cents a share."
+      },
+      {
+       "h": "Why the margin fell",
+       "p": "Westpac attributed the drop to competition in mortgages and business lending, the mix of deposits and lower Treasury income. Each is a different mechanism. Competition lowers the rate a bank can charge. A shift by savers from transaction accounts into term deposits raises what it pays. Treasury income comes from managing the bank's own funds and interest rate risk, and moves with markets."
+      },
+      {
+       "h": "What it means for you",
+       "p": "A common interview-room shortcut is \"rates went up, so banks made more\". Westpac's year shows why that is incomplete. In wealth and business roles you will meet both sides: a business customer negotiating a sharper loan rate (which narrows the margin) and a saver moving cash into a term deposit (which also narrows it)."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Watch whether the margin steadies in the first half of FY27, and whether impairment charges keep climbing. Westpac's chief executive told the December AGM that he expects bad debt charges to rise this financial year."
+      }
+     ],
+     "mention": "Ask a future colleague: which mattered more to the FY26 margin, mortgage competition or the deposit mix?"
+    },
+    {
+     "h": "Background: what Westpac told the market in December, a watch list for 2027",
+     "d": "Across the December AGM and later notes, Westpac flagged higher bad debt charges this financial year, unemployment heading towards 5.5% and continued business credit growth of 6-7% a year. It has also pointed to heavy spending on cyber and scam defences.",
+     "why": "This is the short list of themes your managers are likely to be working on when you arrive.",
+     "when": "2026-12-16",
+     "sources": [
+      {
+       "title": "Investing.com: Westpac warns of higher bad debt charges",
+       "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557"
+      },
+      {
+       "title": "SRN News: Westpac flags mortgage stress and business credit growth",
+       "url": "https://srnnews.com/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises/"
+      },
+      {
+       "title": "Westpac: a message from Anthony Miller",
+       "url": "https://www.westpac.com.au/news/in-depth/2026/12/a-message-from-anthony-miller/"
+      },
+      {
+       "title": "MPA: Westpac deepens its house price call",
+       "url": "https://www.mpamag.com/au/news/general/westpac-deepens-house-price-slump-call-with-rba-cuts-the-only-exit/600681"
+      }
+     ],
+     "more": [
+      {
+       "h": "Credit quality",
+       "p": "At the AGM the chief executive, Anthony Miller, warned that bad debt charges will rise this financial year as mortgage stress grows and unemployment heads towards 5.5%. A charge is booked when the bank expects losses, often well before any loan is written off. Banks have also said arrears are likely to keep rising through 2027, with Westpac projecting 90-day mortgage arrears between 0.79% and 0.91%."
+      },
+      {
+       "h": "Growth",
+       "p": "Westpac expects business credit to grow 6-7% a year in FY27 and FY28, and said its own business lending grew 12%. Both can be true at once: firms can borrow more while some of them struggle. Growth and quality are separate questions, and a good banker asks both."
+      },
+      {
+       "h": "Security and scams",
+       "p": "In December the chief executive emailed customers about tougher security checks after AI-enabled attacks, and the bank said it had spent over $600 million on cyber and scam prevention in a year. For a new graduate this shows up as extra verification steps and customers who are annoyed by them. Being able to explain why a check exists is part of the job."
+      },
+      {
+       "h": "The economy view",
+       "p": "Westpac's own economists have tipped a 13% peak-to-trough fall in house prices, with no RBA cut before August 2027 (the date of that forecast was not confirmed in the report we saw). These are forecasts, not facts, and other banks differ: NAB, for example, expects cuts to start in May 2027."
+      },
+      {
+       "h": "How to use this",
+       "p": "Do not memorise the figures. Learn the chain: higher rates lift repayments, weaker demand lifts unemployment, job losses lift arrears, expected losses lift provisions, and provisions reduce profit. Then ask where in that chain the latest data sits."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-westpac-c1",
+     "q": "Westpac's margin fell in FY26 even though the RBA raised rates during the year. Which mechanism best explains this?",
+     "options": [
+      "A higher cash rate automatically lowers the rate a bank can charge on loans",
+      "Competition on loan pricing and a shift towards costlier deposits outweighed any benefit from higher rates",
+      "Impairment charges are deducted directly from the net interest margin",
+      "The loan book shrank, which lowers the margin percentage"
+     ],
+     "answer": 1,
+     "explain": "Sharper loan pricing and dearer deposits → narrower spread per dollar. Impairments are a separate line below net interest income, so they do not move NIM."
+    },
+    {
+     "id": "2026-12-25-westpac-c2",
+     "q": "Net interest income rose 1% while the margin fell. If margins keep narrowing next year, what would Westpac need for net interest income to keep rising?",
+     "options": [
+      "Higher impairment charges",
+      "A bigger final dividend",
+      "A higher share price",
+      "A loan book that grows fast enough to offset the thinner spread"
+     ],
+     "answer": 3,
+     "explain": "Income = margin x assets → if the margin falls, assets must grow more. Dividends and the share price do not create interest income."
+    },
+    {
+     "id": "2026-12-25-westpac-c3",
+     "q": "Because Westpac expects unemployment to head higher, why would its impairment charge rise before most of the loans involved have failed?",
+     "options": [
+      "Accounting rules require provisions for expected losses, so a weaker outlook raises the charge in advance",
+      "Banks write off every loan as soon as one repayment is late",
+      "The RBA orders banks to book a charge whenever it lifts rates",
+      "Unemployment lowers the value of the bank's own shares, which is booked as a loan loss"
+     ],
+     "answer": 0,
+     "explain": "Weaker jobs outlook → higher expected default probability → bigger provision now → lower profit. A missed payment is arrears, not an automatic write-off."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "name": "Big four banks",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "ASX 200 closes above 9,000 on Christmas Eve after a sixth straight gain",
+     "d": "The index rose 0.65% to 9,026.9 in Thursday's shortened session (ABC reported 9,032), its first close above 9,000 since 10 December. Miners and gold led and utilities lagged; we could not confirm closing moves for the four big banks.",
+     "why": "A rally led by miners rather than banks says different things about the economy, and you should check which sectors moved before drawing conclusions about Westpac.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "ABC News: ASX live blog, Thursday 24 December",
+       "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+      },
+      {
+       "title": "Stockhead: ASX notches sixth straight gain",
+       "url": "https://stockhead.com.au/news/closing-bell-santa-raises-the-bat-as-asx-notches-sixth-straight-gain-marvellous-effort-that/"
+      },
+      {
+       "title": "Ticker News: ASX closes above 9,000 before Christmas",
+       "url": "https://tickernews.co/the-asx-is-back-above-9000-on-christmas-eve/"
+      }
+     ],
+     "more": [
+      {
+       "h": "What happened",
+       "p": "Trading ended at about 2:10pm Sydney time. Seven of the 11 sectors closed higher, materials led, and the All Ordinaries Gold index jumped 2.89%. Fortescue was a large contributor after announcing it had settled sales talks with China's state iron ore buyer (see the China section). Utilities was the weakest sector. The lead came from Wall Street, which had risen the night before."
+      },
+      {
+       "h": "How an index works",
+       "p": "The ASX 200 is weighted by market value, so big companies move it most. Banks and miners are the two heaviest groups. That means the index can rise strongly on a mining day even if banks do very little, and the reverse. A headline index number is therefore a poor guide to how any single bank traded."
+      },
+      {
+       "h": "Why holiday sessions mislead",
+       "p": "On a half day, many investors and fund managers are away. With fewer buyers and sellers, a normal-sized order can move a price further than usual. This is called thin liquidity. A six-day winning run into Christmas is sometimes called the \"Santa rally\", but it is a seasonal pattern, not a mechanism, and it says little about 2027."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Recall that the sector fell sharply mid-month after Westpac's bad debt warning. A broader market recovery does not remove that concern, which is about future loan losses. For a shareholder, the price reflects expected profit and dividends, and the discount rate applied to them."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The ASX is closed on Friday 25 and Monday 28 December and reopens on Tuesday 29 December. The next big domestic data point for rates is the December quarter CPI, expected on 27 January."
+      }
+     ]
+    },
+    {
+     "h": "Background: what five RBA rate rises did to bank margins and arrears in 2026",
+     "d": "The cash rate went from 3.60% to 4.85% over five rises. Margins did not simply widen: Westpac's fell to 1.87% in its year to September. Arrears have edged up, but the RBA's October review said housing loans more than three months late were still around pre-pandemic levels.",
+     "why": "It is the single most useful cause-and-effect story for a new banker.",
+     "when": "2026-12-25",
+     "sources": [
+      {
+       "title": "RBA: Financial Stability Review, resilience of households and businesses (October 2026)",
+       "url": "https://www.rba.gov.au/publications/fsr/2026/oct/resilience-of-australian-households-and-businesses.html"
+      },
+      {
+       "title": "RBA: monetary policy decision, November 2026",
+       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
+      },
+      {
+       "title": "Westpac: FY26 media release",
+       "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-media-release-2026.pdf"
+      }
+     ],
+     "more": [
+      {
+       "h": "How rate rises reach a bank",
+       "p": "When the cash rate rises, variable loan rates usually follow quickly. So do many deposit rates, though not all. Some transaction accounts pay close to nothing, and money left there becomes more valuable to the bank as rates rise. This is the first, positive effect on margins.\n\nThe offsets take longer. Savers move into higher-paying accounts, borrowers shop around, and banks cut prices to keep them. Wholesale funding, money borrowed from investors, is also repriced as old debt matures."
+      },
+      {
+       "h": "The arrears lag",
+       "p": "A rate rise does not create arrears the next day. Households first cut spending and use savings. Some ask for hardship help. Only after months do more loans fall 90 days behind, and the link is much stronger when people also lose work. Unemployment was 4.8% in November, after 4.9% in October."
+      },
+      {
+       "h": "The numbers",
+       "p": "The RBA rose in February, March, May, September and November. The November decision was split six votes to three. The October review found borrowers broadly resilient, with little evidence of a deterioration since March, while warning that higher repayments could wear down the buffers of low-income and highly indebted households."
+      },
+      {
+       "h": "Different views",
+       "p": "Optimists point to arrears near pre-pandemic levels and savings buffers. The cautious view, shared by bank chiefs this month, is that arrears keep rising through 2027 because the last rises have not fully reached household budgets. Both can be right: low today and still climbing."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Westpac is a large mortgage lender, so the path of home loan arrears matters more to it than to a bank weighted towards institutional business. Cuts in 2027 would ease repayments but could also squeeze the income earned on low-rate deposits."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-banks-c1",
+     "q": "Because holiday trading is thin, what should you expect about price moves on a day like Christmas Eve?",
+     "options": [
+      "Prices cannot move much because few people are trading",
+      "Moves are more reliable because only professional investors remain",
+      "A given order can move prices more than usual, so one day's move carries less information",
+      "The index is calculated differently on half days"
+     ],
+     "answer": 2,
+     "explain": "Fewer participants → less depth → each order shifts the price more → weaker signal. Low volume does not freeze prices."
+    },
+    {
+     "id": "2026-12-25-banks-c2",
+     "q": "When the cash rate rises, which mechanism can initially widen a bank's margin?",
+     "options": [
+      "Loan rates reprice up while some low- or zero-interest deposits stay almost unchanged",
+      "The bank pays the RBA less for its reserves",
+      "Arrears rise, which adds penalty interest income large enough to lift the margin",
+      "Wholesale funding becomes cheaper as rates rise"
+     ],
+     "answer": 0,
+     "explain": "Higher asset yields with sticky deposit costs → wider spread. The effect fades as savers switch and competition bites; wholesale funding gets dearer, not cheaper."
+    },
+    {
+     "id": "2026-12-25-banks-c3",
+     "q": "Which would most weaken the link between 2026's rate rises and a large jump in mortgage arrears in 2027?",
+     "options": [
+      "Banks reporting higher profits",
+      "The ASX 200 rising in December",
+      "Banks competing harder for new mortgages",
+      "Unemployment staying low so borrowers keep their income"
+     ],
+     "answer": 3,
+     "explain": "Arrears mostly follow lost income plus higher repayments. With jobs intact, households can cut spending instead of missing payments."
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Hang Seng adds 103 points to 22,697 in a Christmas Eve half day",
+     "d": "Hong Kong opened 81 points lower, then recovered to close up about 0.5% on turnover of HK$93.4 billion. The Hang Seng Tech index rose about 0.8% and Lenovo led blue chips with a 4.5% gain, while Tencent slipped.",
+     "why": "The session followed news that the US-China trade truce will run to July 2027, which matters for a market full of Chinese companies.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "The Standard: Hong Kong stocks close higher in half-day trading",
+       "url": "https://www.thestandard.com.hk/finance/article/352237/Hong-Kong-stocks-close-higher-in-half-day-trading"
+      },
+      {
+       "title": "Dim Sum Daily: Hang Seng closes 103 points higher at 22,697",
+       "url": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/"
+      }
+     ],
+     "more": [
+      {
+       "h": "What happened",
+       "p": "The index finished at the day's high of 22,697. It had jumped 1.63% the day before, led by internet shares, so Thursday added to that move on much lighter trading. Reports link the gains to the extension of the trade truce. Some figures we saw were labelled as noon readings; because this was a half day, noon was the close."
+      },
+      {
+       "h": "Why Hong Kong reacts to US-China news",
+       "p": "Many of the largest Hang Seng companies earn most of their money in mainland China but trade in a market open to global investors. When trade tension eases, investors demand less extra return for holding these shares (a lower \"risk premium\"), so prices can rise before any company's profit changes."
+      },
+      {
+       "h": "Why the Hong Kong dollar matters",
+       "p": "The Hong Kong dollar is pegged to the US dollar, so local interest rates tend to follow the Fed. That means Hong Kong shares can be squeezed by US rates and China's economy at the same time. This month the city's big banks raised their prime rate to 5.125% after the Fed hike."
+      },
+      {
+       "h": "Caveat",
+       "p": "Turnover on a half day is naturally low, and the move is modest. We could not confirm closing moves for HSBC or AIA."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Hong Kong is shut on 25 December for Christmas. Watch whether mainland investors keep buying through Southbound Stock Connect, the link that lets them trade Hong Kong shares, and how China responds if the US chip bill becomes law."
+      }
+     ]
+    },
+    {
+     "h": "Hong Kong's 2026 in data: record turnover and a fast-growing fund market",
+     "d": "The Securities and Futures Commission (SFC) says average daily turnover on the Main Board was HK$260.3 billion to 30 November, above 2025's full-year record of HK$249.8 billion. Southbound Stock Connect made up 21.4% of turnover, and Hong Kong-domiciled retail fund assets grew 4% to HK$2.4 trillion in ten months.",
+     "why": "If you later apply for Hong Kong roles, being able to name what drove the market this year will set you apart.",
+     "when": "2026-12-19",
+     "sources": [
+      {
+       "title": "SFC: latest data on Hong Kong's 2026 markets",
+       "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR214"
+      }
+     ],
+     "more": [
+      {
+       "h": "Background",
+       "p": "The SFC is Hong Kong's markets regulator, roughly the counterpart of ASIC. The Hong Kong Monetary Authority supervises banks, a bit like APRA combined with parts of the RBA. Its year-end release is a useful scorecard, and these figures come from it as summarised in search results."
+      },
+      {
+       "h": "The numbers",
+       "p": "Retail funds domiciled in Hong Kong numbered 1,147, up 25% over three years, with HK$159 billion of net inflows over that time. Exchange-traded products (funds and similar securities that trade like shares) rose 22% to 279 and now make up 18% of Main Board turnover, against 5% five years ago. Assets in authorised gold-related products rose 124% over three years to HK$61 billion at the end of October. Cumulative net southbound buying reached HK$5.5 trillion."
+      },
+      {
+       "h": "What is driving it",
+       "p": "Two forces stand out. Mainland money arriving through Stock Connect adds a steady pool of buyers. And investors everywhere have been shifting towards cheap, tradable funds, which raises activity in exchange-traded products. Gold's growth fits a year in which investors wanted protection."
+      },
+      {
+       "h": "The other side",
+       "p": "Turnover is not the same as returns. The Hang Seng has had a difficult December, and the IPO boom slowed sharply in the fourth quarter, with many new listings trading below their offer price. A busy market can still be a losing one for investors."
+      },
+      {
+       "h": "For a Hong Kong application",
+       "p": "Link each trend to a bank's business: turnover earns brokerage, fund growth earns management and custody fees, and cross-border flows need currency services. That is a stronger answer than saying Hong Kong is a financial hub."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-hk-c1",
+     "q": "Because the US-China trade truce was extended, why might Hong Kong shares rise before company profits change?",
+     "options": [
+      "The truce immediately lowers Hong Kong's interest rates",
+      "Companies must revalue their assets when a truce is signed",
+      "The HKMA buys shares whenever trade tension eases",
+      "Investors see less risk, so they accept a lower expected return and pay a higher price today"
+     ],
+     "answer": 3,
+     "explain": "Less uncertainty → smaller risk premium → higher present value. The truce does not change the pegged rate, which follows the Fed."
+    },
+    {
+     "id": "2026-12-25-hk-c2",
+     "q": "Hong Kong's currency is pegged to the US dollar. If the Fed keeps raising rates, what is the most likely effect on Hong Kong?",
+     "options": [
+      "The Hong Kong dollar floats higher against the US dollar",
+      "Local borrowing costs drift up even if Hong Kong's own economy would prefer lower rates",
+      "Hong Kong rates fall to offset the Fed",
+      "Only mainland China's loan rates are affected"
+     ],
+     "answer": 1,
+     "explain": "Peg → money flows toward the higher rate → HKMA keeps the currency in its band → local rates follow. A peg prevents the free float."
+    },
+    {
+     "id": "2026-12-25-hk-c3",
+     "q": "Record turnover in 2026 would most directly raise income for which activity?",
+     "options": [
+      "Mortgage lending",
+      "The margin on transaction deposits",
+      "Brokerage and other transaction-based services",
+      "Loan provisions"
+     ],
+     "answer": 2,
+     "explain": "Fees are charged per trade or on value traded → more turnover → more fee income. Turnover does not mean share prices rose, or that lending grew."
+    }
+   ]
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Background: Citi marked 100 years in Australia this year, as a very different bank",
+     "d": "Citi held a centenary week from 19 to 23 October 2026, including an economic forum in Sydney with super funds, global investors, chief executives and federal ministers. Its consumer banking business in Australia was sold to NAB in 2022, leaving the institutional side.",
+     "why": "It shows how a global bank chooses where to compete, and Citi is both a competitor and a service provider to Australian banks and super funds.",
+     "when": "2026-10-23",
+     "sources": [
+      {
+       "title": "Citi: Citi celebrates 100 years in Australia",
+       "url": "https://www.citigroup.com/global/news/press-release/2026/citi-celebrates-centenary-week-100-years-in-australia"
+      },
+      {
+       "title": "Wikipedia: Citibank Australia (history of the consumer sale)",
+       "url": "https://en.wikipedia.org/wiki/Citibank_Australia"
+      }
+     ],
+     "more": [
+      {
+       "h": "Background",
+       "p": "Retail banking needs branches or large marketing budgets, deposits from many households, and heavy technology and compliance spending. A foreign bank with a small share struggles to earn enough on that. Citi chose to sell its Australian consumer operations to National Australia Bank in 2022, and Citi-branded cards moved to a \"MyCard\" brand in November 2025."
+      },
+      {
+       "h": "What remains",
+       "p": "The institutional business serves large companies, governments and investors rather than households. In general that means things like moving money across borders, foreign exchange, helping clients issue shares and bonds, advising on takeovers, and holding investments safely for funds (called custody). These rely on a global network, which is where a bank like Citi has an edge over a domestic lender."
+      },
+      {
+       "h": "The centenary",
+       "p": "The press release describes the Citi A50 Australian Economic Forum, with Treasurer Jim Chalmers among the speakers, and Citi's Australia chief executive, Mark Woodruff, presenting the anniversary as a chance to bring business leaders, policymakers and global investors together. An investment conference was also held on 20 and 21 October."
+      },
+      {
+       "h": "Different view",
+       "p": "Selling a retail business is sometimes read as retreat. The other reading is focus: capital is scarce, so a bank should put it where its return is highest. Citi's global targets are framed around return on tangible common equity, a measure of profit on shareholders' own money."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Westpac takes the opposite shape: mostly households and businesses in Australia and New Zealand. Global banks compete with it for large corporate and institutional clients, while super funds' growing overseas holdings create demand for the currency and custody services global banks sell."
+      }
+     ],
+     "mention": "Good opener: Citi's centenary shows a bank can be 100 years old in a market and still change what it does there."
+    },
+    {
+     "h": "Background: Citi's ASX MINI warrants, leverage with a built-in stop",
+     "d": "Citigroup Global Markets Australia issued a disclosure document dated 2 December covering 25 series of CitiFirst index MINIs. These are exchange-traded leveraged products, and the filing notes Citi is not an authorised deposit-taking institution here.",
+     "why": "It is a clean lesson in leverage, and in why a bank's name on a product does not make it a protected deposit.",
+     "when": "2026-12-02",
+     "sources": [
+      {
+       "title": "Kalkine: new CitiFirst Index MINIs PDS, 2 December",
+       "url": "https://kalkinemedia.com/au/news/announcements/citigroup-global-markets-australia-releases-new-citifirst-index-minis-pds-for-25-series-dated-december-2-2026"
+      },
+      {
+       "title": "CitiFirst: an introduction to index MINIs",
+       "url": "https://au.citifirst.com/siteassets/australia/product-descriptions/citifirst-international-index-minis.pdf"
+      }
+     ],
+     "more": [
+      {
+       "h": "How it works",
+       "p": "A MINI lets an investor get the price movement of an index while putting up only part of the value. The issuer effectively funds the rest; that funded part is called the strike. For a \"long\" MINI (a bet that the index rises), its value is roughly the index level minus the strike, times a multiplier."
+      },
+      {
+       "h": "A worked illustration",
+       "p": "Made-up numbers, to show the mechanism only: an index at 100 and a strike of 80 means the MINI is worth about 20. If the index rises 10% to 110, the MINI is worth about 30, a 50% gain. If it falls 10% to 90, it is worth about 10, a 50% loss. Leverage multiplies both directions, and financing costs also reduce the value over time."
+      },
+      {
+       "h": "The stop loss",
+       "p": "Each MINI has a stop loss trigger level set a distance from the strike: above it for longs, below it for shorts. If the index touches that level, the MINI is terminated and bought back for whatever value remains. This is designed to stop investors losing more than they put in, so there are no margin calls. It also means you can be closed out on a brief dip and miss the recovery."
+      },
+      {
+       "h": "Protection, or not",
+       "p": "A bank deposit in Australia can be covered by the government's deposit guarantee. A MINI is not a deposit. The investor relies on the issuer paying, and on the product's terms. That is why the statement that the issuer is not an authorised deposit-taking institution (a licensed bank supervised by APRA) matters."
+      },
+      {
+       "h": "For your own investing",
+       "p": "Ask three questions of any leveraged product: what moves its value, what ends it, and who owes you the money. If you cannot answer all three, do not buy it. This is general education, not advice."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-citi-c1",
+     "q": "Which mechanism best explains why a foreign bank might sell its Australian consumer business but keep institutional services?",
+     "options": [
+      "Its global network gives it an edge with large clients, while small-scale retail banking carries high fixed costs",
+      "Australian law bans foreign banks from lending to households",
+      "Institutional banking carries no risk",
+      "Retail deposits are always more expensive than wholesale funding"
+     ],
+     "answer": 0,
+     "explain": "Fixed technology and compliance costs need scale → weak retail returns; cross-border networks → institutional advantage. No ban exists, and institutional work has its own risks."
+    },
+    {
+     "id": "2026-12-25-citi-c2",
+     "q": "An index MINI is funded partly by the issuer. If the index falls 5%, what happens to the MINI's value?",
+     "options": [
+      "It falls by exactly 5%",
+      "It falls by less than 5% because the issuer shares the loss",
+      "It falls by much more than 5%, because the investor's smaller stake absorbs the whole price change",
+      "It does not move until the stop loss is hit"
+     ],
+     "answer": 2,
+     "explain": "The strike is fixed → the full index change comes out of the investor's thin slice → a larger percentage loss. The issuer's funded part does not share losses above the stop."
+    },
+    {
+     "id": "2026-12-25-citi-c3",
+     "q": "Why can a stop loss leave a MINI holder worse off than holding the index through a brief dip?",
+     "options": [
+      "The stop loss doubles the leverage",
+      "The product ends when the trigger is touched, so the holder is no longer in when the index recovers",
+      "The issuer must buy the index at the low point for the holder",
+      "The stop loss removes the investor's dividends from all their other shares"
+     ],
+     "answer": 1,
+     "explain": "Temporary fall → trigger → position closed at a low value → no recovery. The stop limits the loss but locks it in."
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "name": "Regulation",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Background: the RBA's 2026, five rises and then a pause at 4.85%",
+     "d": "The Reserve Bank raised the cash rate in February, March, May, September and November, from 3.60% to 4.85%, then held unanimously on 8 December. It judged policy restrictive and saw plausible cases for rates going either way in 2027.",
+     "why": "Every conversation with a borrower or saver in early 2027 starts from this path.",
+     "when": "2026-12-08",
+     "sources": [
+      {
+       "title": "RBA: minutes of the 8 December 2026 meeting",
+       "url": "https://rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+      },
+      {
+       "title": "RBA: monetary policy decision, November 2026",
+       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
+      },
+      {
+       "title": "NAB: RBA leaves the cash rate unchanged",
+       "url": "https://www.nab.com.au/news/interest-rates/rba-leaves-the-cash-rate-unchanged-as-expected"
+      }
+     ],
+     "more": [
+      {
+       "h": "The path",
+       "p": "February took the rate to 3.85%, March to 4.10% and May to 4.35%. After holds in June and August, late September took it to 4.60% and early November to 4.85%. October's annual inflation was 4.9%, well above the RBA's 2-3% target."
+      },
+      {
+       "h": "How a rate rise is meant to work",
+       "p": "The cash rate is the rate banks charge each other overnight. Lifting it raises borrowing costs across the economy and rewards saving. Spending slows, firms find it harder to raise prices, wage pressure eases and inflation falls. The exchange rate is another channel: higher local rates can support the Australian dollar, which makes imports cheaper."
+      },
+      {
+       "h": "Why \"restrictive\" matters",
+       "p": "A policy setting is restrictive when it is high enough to slow the economy, not just to stop adding fuel. Holding at a restrictive level is still a form of tightening pressure, because more borrowers roll onto higher repayments as time passes."
+      },
+      {
+       "h": "Different views",
+       "p": "Forecasters are split. NAB sees four cuts in 2027 starting in May, while CBA, ANZ and Westpac see two, and Westpac has pointed to nothing before August. The RBA itself has not ruled out another rise. Staff expect inflation to stay above 3% for most of 2027."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The December quarter CPI is expected on 27 January and the next RBA decision follows its 8 and 9 February meeting. As reported on 22 December, markets put about a 91% chance on no change."
+      }
+     ]
+    },
+    {
+     "h": "Background: the $35 million HSBC scam ruling that every bank is reading",
+     "d": "In June the Federal Court ordered HSBC Bank Australia to pay $35 million after it admitted failing to protect customers from scams. The case covered more than 1,000 reports of unauthorised transactions, worth $34.6 million in total, between January 2020 and August 2024.",
+     "why": "It makes weak scam controls a licence-obligation issue, which affects how every bank, including Westpac, designs payments.",
+     "when": "2026-06-18",
+     "sources": [
+      {
+       "title": "ASIC: 26-127MR, Federal Court orders $35 million penalty against HSBC",
+       "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-127mr-federal-court-orders-35-million-penalty-against-hsbc-for-scam-protection-failures"
+      },
+      {
+       "title": "Lawyers Weekly: court accepts HSBC's apology",
+       "url": "https://www.lawyersweekly.com.au/biglaw/44506-court-accepts-hsbc-s-sincere-apology-for-scam-failures-despite-evidence-gaps"
+      }
+     ],
+     "more": [
+      {
+       "h": "What the bank admitted",
+       "p": "HSBC admitted it had not done all things necessary to ensure its financial services and credit activities were provided efficiently, honestly and fairly. That phrase is a general duty attached to holding a licence. The court found the main gaps in one of its transfer channels, where most of the losses occurred and key controls were missing."
+      },
+      {
+       "h": "The outcome",
+       "p": "Justice Bennett described the breaches as serious and accepted the agreed penalty as appropriate. HSBC must publish notices about its failures, and has paid about $21.5 million in compensation with more to come. ASIC's chair called the case one of the first of its kind globally."
+      },
+      {
+       "h": "Penalty versus compensation",
+       "p": "These are different things. A penalty goes to the government and is meant to deter. Compensation goes back to customers to repair their loss. A bank can face both, plus the cost of fixing systems and the damage to its reputation, so the true cost is larger than the headline fine."
+      },
+      {
+       "h": "Why it matters at the counter",
+       "p": "Controls mean friction: payment holds, call-backs, questions about why money is being sent. Customers may dislike them. The ruling shows the cost of having too little friction. It also sits beside December's cyber wave, which led regulators to brief hundreds of finance firms."
+      },
+      {
+       "h": "For Westpac and you",
+       "p": "Expect training on scam red flags early: urgency, a new payee, a request to keep things secret. When you escalate something that looks wrong, you are doing what the licence obligation requires, not being difficult."
+      }
+     ],
+     "mention": "Ask: how did the HSBC judgment change the way payment teams think about friction?"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-regulation-c1",
+     "q": "The RBA holds the cash rate at a restrictive level for several months. Why can households still feel tighter conditions over that time?",
+     "options": [
+      "A hold adds a new rate rise every month",
+      "Past rises keep flowing through as more borrowers move to higher repayments and buffers run down",
+      "Banks are required to raise loan rates during any pause",
+      "Holding rates makes inflation rise, which raises the cash rate automatically"
+     ],
+     "answer": 1,
+     "explain": "Policy works with lags: earlier increases → higher repayments spreading → less spending. No new rise is needed for pressure to build."
+    },
+    {
+     "id": "2026-12-25-regulation-c2",
+     "q": "Which development would most strengthen the case for an earlier rate cut in 2027?",
+     "options": [
+      "The Australian dollar falling sharply",
+      "Stronger wage and spending growth",
+      "A rise in bank share prices",
+      "Inflation falling faster than the RBA expects while unemployment climbs"
+     ],
+     "answer": 3,
+     "explain": "Lower inflation plus more spare capacity → less need for restriction. A weaker dollar lifts import prices, which argues the other way."
+    },
+    {
+     "id": "2026-12-25-regulation-c3",
+     "q": "Because the court treated HSBC's weak scam controls as a breach of its licence duties, what should other banks expect?",
+     "options": [
+      "Fewer controls, because penalties are cheaper than prevention",
+      "No change, because scams are solely the customer's responsibility",
+      "More checks and delays on risky payments, since failing to add them now carries legal cost",
+      "A government guarantee covering scam losses"
+     ],
+     "answer": 2,
+     "explain": "Legal exposure → investment in controls → more payment friction. The admission shows responsibility does not rest only with customers."
+    }
+   ]
+  },
+  {
+   "id": "wealth",
+   "name": "Wealth & super",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Background: Diversa pays $1,009,800 to APRA over slow super rollovers",
+     "d": "APRA said in November that Diversa Trustees had paid an infringement notice over allegedly missing legal timeframes on 10 member rollovers and transfers. Delays began in January 2026 after members of two funds moved to a new technology system.",
+     "why": "Super is judged on service as well as returns, and system migrations are where service often breaks.",
+     "when": "2026-11-23",
+     "sources": [
+      {
+       "title": "APRA: Diversa pays $1 million penalty under infringement notice",
+       "url": "https://www.apra.gov.au/news-and-publications/diversa-pays-1-million-penalty-under-infringement-notice-issued-apra"
+      },
+      {
+       "title": "Financial Standard: Diversa pays $1m APRA penalty",
+       "url": "https://www.financialstandard.com.au/news/diversa-pays-1m-apra-penalty-179814670"
+      }
+     ],
+     "more": [
+      {
+       "h": "What a trustee does",
+       "p": "A super fund is run by a trustee, a company legally bound to act for members. Administration, technology and investment work are often outsourced, but the trustee stays accountable. A rollover is moving your balance from one fund to another, and the law sets a deadline for it."
+      },
+      {
+       "h": "What happened",
+       "p": "The affected members were in YourChoice Super, a sub-plan of OneSuper, and the Australian Expatriate Superannuation Fund, both under Diversa's trusteeship. Reports differ slightly on the count of daily breaches (152 or 153). Paying an infringement notice is not an admission of guilt or liability."
+      },
+      {
+       "h": "Context",
+       "p": "APRA had already placed extra conditions on Diversa's licence in December 2025. Diversa disputed APRA's conclusions about its onboarding, investment monitoring and conflicts management, and said it did not consider the conditions necessary."
+      },
+      {
+       "h": "Why delay costs members",
+       "p": "While money is stuck it may be invested differently from what you chose, insurance can be confused, and a retiree may wait for income. In December a court also ordered the former Telstra Super trustee to pay A$5.41 million for answering complaints too late, so timeliness is clearly on regulators' list."
+      },
+      {
+       "h": "Your own checklist",
+       "p": "If you move funds: check any insurance cover before closing the old account, note the date you asked, and follow up if the money has not arrived. Keep in mind that consolidating accounts can cut duplicate fees. This is general information, not personal advice."
+      }
+     ]
+    },
+    {
+     "h": "Background: ANZ's staff super trustee to move to UniSuper",
+     "d": "ANZ announced on 2 December that ownership of the trustee of ANZ Staff Super, with about $8 billion and more than 27,000 members, will pass to UniSuper. Completion is expected in the first half of 2027, subject to approvals, and ANZ says members stay in their fund.",
+     "why": "It is another step in super consolidation, and a prompt to check what your own workplace fund offers.",
+     "when": "2026-12-02",
+     "sources": [
+      {
+       "title": "ANZ: ANZ Staff Superannuation to transfer to UniSuper",
+       "url": "https://www.anz.com.au/newsroom/media/2026/december/anz-staff-superannuation-australia-pty-ltd-to-transfer-to-unisuper/"
+      },
+      {
+       "title": "Super Review: ANZ transfers $8bn staff super to UniSuper",
+       "url": "https://www.superreview.com.au/anz-transfers-8bn-staff-super-to-unisuper/"
+      },
+      {
+       "title": "Financial Standard: ANZ Staff Super transfers trusteeship",
+       "url": "https://www.financialstandard.com.au/news/anz-staff-super-transfers-trusteeship-after-four-decades-179814812"
+      }
+     ],
+     "more": [
+      {
+       "h": "What is changing",
+       "p": "Only the owner of the trustee company changes. ANZ's own questions and answers say members' money stays in ANZ Staff Super, the trustee remains the same company and insurance, provided through Zurich, is unaffected. ANZ does not expect a material financial or capital impact on itself. Super Guide noted the release does not spell out whether anything will later change for members."
+      },
+      {
+       "h": "Why corporate funds are disappearing",
+       "p": "A super fund has large fixed costs: technology, compliance, investment staff and cyber defence. A small or single-employer fund spreads them over fewer members. APRA data showed industry spending rose in 2025-26, with risk and compliance costs up 37.7%, which makes scale more valuable. Coverage describes ANZ Staff Super, founded in 1987, as a last survivor among corporate funds."
+      },
+      {
+       "h": "The wider picture",
+       "p": "APRA's annual figures to June 2026 showed 53 licensed trustees, down from 58, in a system of about A$4.7 trillion."
+      },
+      {
+       "h": "Different view",
+       "p": "Bigger is not automatically better. Scale can lower fees and widen investment options, but a large fund can give less tailored service, and merging systems can cause the kind of delays seen at Diversa."
+      },
+      {
+       "h": "For you",
+       "p": "When you join Westpac you will usually be able to choose your fund. Compare fees as a percentage of your balance, long-run net returns for a similar risk level, and default insurance. A young worker with a long horizon usually cares most about fees and asset mix. This is general education only."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-wealth-c1",
+     "q": "Why can a move to a new technology system lead to a super trustee breaching rollover deadlines?",
+     "options": [
+      "The law suspends deadlines during migrations, which confuses members",
+      "Investment markets fall whenever systems change",
+      "Records and processes may not transfer cleanly, creating backlogs while the legal deadline keeps running",
+      "Outsourcing removes the trustee's duty, so no one processes requests"
+     ],
+     "answer": 2,
+     "explain": "Migration errors → manual work and backlog → missed timeframes. The trustee stays accountable and deadlines do not pause."
+    },
+    {
+     "id": "2026-12-25-wealth-c2",
+     "q": "Because super funds carry large fixed costs, what is the likely effect of a small fund joining a larger group?",
+     "options": [
+      "Costs are spread over more members, which can lower the cost per member",
+      "Members' investment returns are guaranteed",
+      "All fees disappear",
+      "The total risk of share markets falls"
+     ],
+     "answer": 0,
+     "explain": "Fixed cost / more members → lower unit cost. Scale does nothing to remove market risk or guarantee returns."
+    },
+    {
+     "id": "2026-12-25-wealth-c3",
+     "q": "Which would most weaken the case that consolidation is good for members?",
+     "options": [
+      "The combined fund managing more money",
+      "Service problems and no fall in fees after the merger",
+      "Fewer trustee licences across the industry",
+      "The employer reporting no capital impact"
+     ],
+     "answer": 1,
+     "explain": "The benefit is meant to reach members through lower costs or better service; size alone does not prove it."
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business banking",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Boxing Day spending forecast at a record $1.64 billion, but growth trails inflation",
+     "d": "The Australian Retail Council and Roy Morgan forecast Boxing Day sales up 3.6% on last year, below the 4.9% inflation rate. From Christmas Day to New Year's Eve they expect more than $4 billion, up 4.2%. These are forecasts, not sales results.",
+     "why": "A record in dollars can still mean shoppers are buying less, which matters to any retailer's lender.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "Xinhua: Australian Boxing Day sales forecast",
+       "url": "https://english.news.cn/20261224/3c0eebb5f36f46e9a505b823b71aecef/c.html"
+      },
+      {
+       "title": "Yahoo Finance Australia: how much Australians will spend",
+       "url": "https://au.finance.yahoo.com/news/boxing-day-much-aussies-spend-045033212.html"
+      },
+      {
+       "title": "Kalkine: record spending forecast trails inflation",
+       "url": "https://kalkine.com.au/news/consumer/boxing-day-2026-macro-record-spending-forecast-trails-inflation"
+      }
+     ],
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "The one-day forecast is $57 million above last year. Household goods are the biggest slice at $499 million (up $10 million), then food at $394 million (up $16 million), clothing at $232 million and department stores at $125 million. A separate forecast for Christmas gifts is $12.2 billion, up 1.7%."
+      },
+      {
+       "h": "Nominal versus real",
+       "p": "Nominal spending is the dollars paid. Real spending strips out price rises and tracks the volume of goods. With spending up 3.6% and prices up about 4.9%, the basket is likely smaller. It is only an approximation, because Boxing Day prices are discounted and category price changes differ."
+      },
+      {
+       "h": "Timing",
+       "p": "Many retailers brought discounts forward after a lull that followed Black Friday. Spending pulled forward or pushed back can make one day look strong or weak without changing the season's total. Confidence has also been near record lows."
+      },
+      {
+       "h": "Why a lender cares",
+       "p": "Retailers buy stock months ahead, often with borrowed money. Good sales turn stock into cash and repay the loan. Weak sales leave unsold goods, force deeper discounts and squeeze the margin, and January and February then bring rent, wages and tax bills. Household goods sellers, whose customers can delay big purchases, are sensitive to mortgage costs."
+      },
+      {
+       "h": "What a banker would ask",
+       "p": "How did sales compare in volume, not just dollars? How much stock is left? Is there a tax debt? Record numbers of businesses carry large ATO defaults this year, so the last question is not a formality."
+      }
+     ],
+     "mention": "Small-talk opener: a record Boxing Day in dollars may be a smaller one in goods."
+    },
+    {
+     "h": "COSOL resets its Westpac loans: a smaller limit, a longer term",
+     "d": "ASX-listed COSOL said on 24 December it had refinanced its Westpac facilities out to December 2029. Reports say the total limit falls from $38.9 million to $28.75 million, and the term loan from $25 million to $20 million, interest-only until the end.",
+     "why": "It is a real, recent example of the business lending decisions you may help prepare.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "Kalkine: COSOL refinances Westpac facilities",
+       "url": "https://kalkine.com.au/news/announcements/cosol-refinances-westpac-facilities-reduces-aggregate-limit-to-2875-million-through-december-2029"
+      },
+      {
+       "title": "Kalkine Media: COSOL secures refinancing from Westpac",
+       "url": "https://kalkinemedia.com/au/news/announcements/cosol-secures-refinancing-from-westpac-lowers-total-limit-to-2875-million-until-december-2029"
+      }
+     ],
+     "more": [
+      {
+       "h": "The terms",
+       "p": "A \"facility\" is an agreed line of credit. A total limit is the most that can be drawn or used across all of them. A term loan is a fixed sum for a set period. The announcement, as reported, extends the term to December 2029 and keeps the term loan interest-only until then. We did not see the price of the loan or its conditions."
+      },
+      {
+       "h": "Refinancing",
+       "p": "Refinancing means replacing or renegotiating debt before it falls due. A later maturity lowers the risk that the company has to find a large repayment at a bad moment, such as during a credit squeeze."
+      },
+      {
+       "h": "Why a smaller limit can be good",
+       "p": "Banks often charge a fee on undrawn limits, so a company that does not need the headroom can save money by cutting it. For the bank, a smaller commitment uses less capital. A cut can also signal caution on either side; the report does not say which applies here, so we do not guess."
+      },
+      {
+       "h": "Interest-only",
+       "p": "With interest-only terms, the borrower's regular payments are lower and the principal (the amount borrowed) is repaid at the end. That helps cash flow but leaves a large sum due in 2029, so the bank will watch whether the business can repay or refinance it."
+      },
+      {
+       "h": "The banker's view",
+       "p": "Lenders look at cash flow against interest costs, total debt against earnings, and covenants (promises in the loan contract, such as a maximum debt ratio). At a 4.85% cash rate, interest cover matters more than it did a year ago."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-business-c1",
+     "q": "Boxing Day spending is forecast to rise 3.6% while inflation is 4.9%. What is the most likely effect on the volume of goods sold?",
+     "options": [
+      "It rises by 3.6%",
+      "It rises by 8.5%",
+      "It cannot be related to inflation at all",
+      "It is roughly flat to lower, since price rises account for more than the growth in dollars"
+     ],
+     "answer": 3,
+     "explain": "Real growth is about nominal growth minus price growth → slightly negative. Adding the two numbers gets the direction wrong."
+    },
+    {
+     "id": "2026-12-25-business-c2",
+     "q": "Why would weak holiday sales raise a lender's concern about a retailer in February rather than only in December?",
+     "options": [
+      "Unsold stock and lower cash meet fixed bills and loan payments in the quieter months that follow",
+      "Banks only look at accounts in February",
+      "Weak sales raise the cash rate",
+      "Retailers cannot discount stock after December"
+     ],
+     "answer": 0,
+     "explain": "Stock not converted to cash → thinner buffer → harder to pay rent, wages, tax and interest later."
+    },
+    {
+     "id": "2026-12-25-business-c3",
+     "q": "Because COSOL's term loan is interest-only to 2029, which risk grows towards the end of the term?",
+     "options": [
+      "The risk of the cash rate being abolished",
+      "The risk of deposit withdrawals from COSOL",
+      "Refinancing risk, because the principal is still owed in one large sum",
+      "No risk, since interest-only loans never need repaying"
+     ],
+     "answer": 2,
+     "explain": "No amortisation → full balance due at maturity → depends on cash or new lending then. Lower payments now do not reduce what is owed."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "name": "Australia–China",
+   "minutes": 6,
+   "items": [
+    {
+     "h": "Beijing confirms the trade truce to 10 July 2027, as Trump says he will sign the chip bill",
+     "d": "China's commerce ministry confirmed on Thursday the six-month extension Washington announced. Separately, President Trump told NBC News he will sign the AI chip export bill despite warning it could cause a large trade war; China has promised countermeasures.",
+     "why": "A truce on tariffs and a fight over technology can run at the same time, and both affect demand from Australia's biggest customer.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "SCMP: China confirms six-month US trade truce extension",
+       "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+      },
+      {
+       "title": "Daily Maverick: US and China agree to extend trade truce",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
+      },
+      {
+       "title": "NBC News: Trump will sign export controls bill",
+       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+      }
+     ],
+     "more": [
+      {
+       "h": "What is new",
+       "p": "The ministry said the two sides would each announce how they implement the extension, which moves the expiry from 10 January to 10 July 2027, and that it would bring more certainty and stability. On the chip bill, the foreign ministry spokesperson warned the US against enacting it and said China would take \"resolute countermeasures\"."
+      },
+      {
+       "h": "The bill",
+       "p": "The Export Controls Modernization Act passed the House 331-0 and also cleared the Senate unanimously. It was not yet law when we last checked. One report says the President has until 1 January to sign or veto. A senior US official said the bill was not a factor in the truce extension, and that the earlier Busan agreement does not cover export controls."
+      },
+      {
+       "h": "How the two tracks differ",
+       "p": "Tariffs are taxes on imports and can be paused by agreement. Export controls ban or license the sale of particular technology. Because the truce does not cover controls, one side can tighten them without formally breaking it, and the other may answer with its own controls."
+      },
+      {
+       "h": "What China could do",
+       "p": "A report cited Reuters in saying Beijing is weighing broader limits on rare earth exports. No specific response has been announced. Rare earths are used in magnets, electronics and defence, and Australian producers such as Lynas often move on such news."
+      },
+      {
+       "h": "What it means for Australia",
+       "p": "The truce lowers the risk of a sudden tariff shock that would hurt Chinese factories and therefore demand for Australian commodities. A technology fight adds uncertainty that can weigh on shares and the Australian dollar, which investors often trade as a China proxy."
+      }
+     ]
+    },
+    {
+     "h": "Fortescue ends its long sales standoff with China's state iron ore buyer",
+     "d": "Fortescue announced on 24 December that it had concluded sales contract talks with China Mineral Resources Group (CMRG), and kept its full-year shipment guidance. It did not disclose terms; its shares rose about 6.5% to $14.40.",
+     "why": "Iron ore is Australia's biggest link to China, and this shows how much pricing power a single coordinated buyer can have.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "MarketScreener: Fortescue concludes iron ore contract talks",
+       "url": "https://www.marketscreener.com/news/fortescue-concludes-iron-ore-contract-talks-with-china-maintains-2027-guidance-ce7959dad18ef326"
+      },
+      {
+       "title": "SteelOrbis: Fortescue concludes negotiations with CMRG",
+       "url": "https://www.steelorbis.com/steel-news/latest-news/fortescue-concludes-iron-ore-sales-negotiations-with-cmrg-maintains-shipment-guidance-1500320.htm"
+      },
+      {
+       "title": "ABC News: ASX live blog, 24 December",
+       "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+      }
+     ],
+     "more": [
+      {
+       "h": "Background",
+       "p": "China buys most of the world's seaborne iron ore. CMRG was set up so that Chinese steel mills could negotiate together rather than one by one. The dispute with Fortescue sharpened in July, when CMRG coordinated traders, mills and port operators to hold up deliveries of one of its lower-grade products, and Fortescue built up stock at ports while talking."
+      },
+      {
+       "h": "The numbers",
+       "p": "For the half year to December, Fortescue expects shipments of about 97 million tonnes but sales of about 82 million tonnes, so stock has accumulated. Full-year guidance is 197-207 million tonnes. ABC's snapshot had iron ore up about 1.2% at US$85.65 a tonne, while another report said Singapore futures had hit their lowest since 2022. Readings differ by contract and time."
+      },
+      {
+       "h": "Why shares rose",
+       "p": "The market was pricing a risk that sales would stay blocked. Removing it lets stockpiles turn into cash. The share price can rise even if the iron ore price stays weak, because volume and certainty matter too. Since terms are unknown, the settlement could include a discount."
+      },
+      {
+       "h": "The longer view",
+       "p": "The government forecasts iron ore export earnings to fall about 25% over five years. New supply from West Africa is one reason some forecasters expect lower prices."
+      },
+      {
+       "h": "What it means for banks",
+       "p": "Miners' cash flow feeds state and federal tax revenue, contractors, and regional businesses that borrow from banks. Weaker ore prices reach a lender like Westpac mostly indirectly, through incomes and the dollar, rather than through direct mining loans."
+      }
+     ],
+     "mention": "Ask: does a single state buyer change how a bank should assess a miner's revenue risk?"
+    },
+    {
+     "h": "China's shares edge up on the thinnest turnover of the year as the yuan fix strengthens",
+     "d": "On Thursday the Shanghai Composite rose 0.14% to 3,583.72 and the ChiNext 0.48% to 2,238.04, while the CSI 300 was flat at 3,929.5. Turnover was about 1.2 trillion yuan, a low for the year, and the central bank set the yuan at 6.7040 per US dollar.",
+     "why": "The yuan's strength feeds into what Chinese buyers can afford and into AUD/CNY, the rate you now live with.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "新浪财经: 三大股指集体收涨 成交额仅1.2万亿",
+       "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkffnea7359496.shtml"
+      },
+      {
+       "title": "中新网: 人民币对美元中间价报6.7040",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml"
+      },
+      {
+       "title": "FXStreet: Australian dollar above 0.6500 as trade truce lifts mood",
+       "url": "https://fxstreet.com/news/australian-dollar-picks-up-above-06500-as-us-china-trade-truce-lifts-mood-202612240714"
+      }
+     ],
+     "more": [
+      {
+       "h": "The session",
+       "p": "The Shenzhen Component rose 0.39% to 10,478.06 and the STAR 50 rose 1.35%. More than 2,900 stocks gained, led by humanoid robots and cyber security, while consumer and tungsten-related shares fell. Turnover was about 112.7 billion yuan lower than the day before. One data page showed the CSI 300 down 0.30% at 3,917.51 instead; most reports had it flat."
+      },
+      {
+       "h": "What the fix is",
+       "p": "Each morning the People's Bank of China sets a midpoint rate for the yuan against the US dollar, and trading is allowed to move only within a band around it. Thursday's 6.7040 was 41 points stronger than Wednesday's, and reports called it the strongest since July 2022. Fewer yuan per dollar means a stronger yuan."
+      },
+      {
+       "h": "Why it matters",
+       "p": "A stronger yuan makes imports, including Australian goods priced in US dollars, cheaper for Chinese buyers, but makes Chinese exports dearer. Authorities therefore tend to prefer gradual moves. One broker, CITIC Securities, said the currency may be in a range policymakers are comfortable with, though it saw room to appreciate over time."
+      },
+      {
+       "h": "The Aussie",
+       "p": "The Australian dollar was about 65.16 US cents on Thursday, off a 21-month low below 64.40. As a rough cross using intraday readings (our own calculation), one Australian dollar bought about 4.35 yuan. The mainland trades normally on Christmas Day."
+      },
+      {
+       "h": "For your budget",
+       "p": "While you study in Shanghai, a weak Australian dollar against a firm yuan means savings brought from home go less far. Exchange rates can swing, so splitting conversions over time reduces the risk of picking a bad day."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-china-c1",
+     "q": "Why can the US tighten chip export rules without formally ending the trade truce?",
+     "options": [
+      "Export controls are a type of tariff reduction",
+      "The truce covers agreed measures such as tariffs, not this kind of export control",
+      "China has already approved the bill",
+      "A truce only applies on public holidays"
+     ],
+     "answer": 1,
+     "explain": "Different instrument → outside the truce's scope → both can happen together, though China may still retaliate."
+    },
+    {
+     "id": "2026-12-25-china-c2",
+     "q": "Fortescue's shares jumped although it disclosed no price terms. Which mechanism best explains this?",
+     "options": [
+      "The agreement guarantees a higher iron ore price",
+      "CMRG bought Fortescue shares under the contract",
+      "Removing the risk of blocked sales raised the expected value of its future cash flow",
+      "Iron ore no longer depends on Chinese demand"
+     ],
+     "answer": 2,
+     "explain": "Less disruption risk → stockpiles can be sold → more certain cash. No price was disclosed, so a price guarantee cannot be assumed."
+    },
+    {
+     "id": "2026-12-25-china-c3",
+     "q": "If the yuan keeps strengthening against the US dollar, what would you expect for Chinese buyers of US-dollar-priced iron ore?",
+     "options": [
+      "Each tonne costs them fewer yuan, which supports their ability to buy, other things equal",
+      "Each tonne costs them more yuan",
+      "The US-dollar price must double",
+      "Chinese demand for steel automatically rises"
+     ],
+     "answer": 0,
+     "explain": "Fewer yuan per dollar → lower local cost. Demand still depends on construction and factory activity, so a currency move alone does not create it."
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "Global",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Wall Street rises in a short Christmas Eve session to cap a second weekly gain",
+     "d": "The S&P 500 gained 0.71% to 7,430.93, the Dow 0.86% to 50,539.15 and the Nasdaq 0.63% to 25,187.15, with all 11 sectors higher. Volume was 10.42 billion shares against a 20-day average of 18.6 billion.",
+     "why": "US shares set the tone for Australian trading when it resumes on 29 December, and make up a large part of most super funds' overseas holdings.",
+     "when": "2026-12-24",
+     "sources": [
+      {
+       "title": "InvestingLive: US stocks close early on Christmas Eve",
+       "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+      },
+      {
+       "title": "GSM Global News: Wall Street ends higher",
+       "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+      },
+      {
+       "title": "History of Market: S&P 500 in 2026",
+       "url": "https://historyofmarket.com/sp500/years/2026/"
+      },
+      {
+       "title": "Lead-Lag Report: equal weight against cap weight in 2026",
+       "url": "https://www.leadlagreport.com/equal-weight-sp500-beat-spy-731-bps-2026-credit-defensive-rotation/"
+      }
+     ],
+     "more": [
+      {
+       "h": "The week",
+       "p": "The S&P 500 rose 1.78% over the week, the Dow 1.95% and the Nasdaq 1.2%. Markets closed at 1pm New York time, are shut on Friday and reopen on Monday 28 December."
+      },
+      {
+       "h": "The year so far",
+       "p": "One measure had the S&P 500 up 7.8% to 23 December, from 6,845.50 at the end of 2025. Getting there was rough, with an AI-driven rally in the first half giving way to doubts and a sharp fall late in the year."
+      },
+      {
+       "h": "Concentration",
+       "p": "An ordinary index weights companies by size, so a few giants dominate. An equal-weight version gives each of the 500 the same say. To 15 December, one report had the equal-weight fund (RSP) up 8.29% for the year against 0.98% for the size-weighted fund (SPY), meaning the typical company did much better than the headline suggested at that point."
+      },
+      {
+       "h": "Different views",
+       "p": "Optimists see a broader market and easing trade tension. Sceptics point to long-term yields around 5%, which raise the bar for share valuations, and to a likely January rate rise. Gains on low volume are weak evidence for either side."
+      },
+      {
+       "h": "For your investing",
+       "p": "A broad index fund is not automatically diversified across themes: if a handful of companies are a large share of it, you own a concentrated bet on them. Check the top ten holdings. This is education, not advice."
+      }
+     ]
+    },
+    {
+     "h": "US jobless claims hold at 181,000 and the 10-year yield sits near 5.03%",
+     "d": "New unemployment claims were unchanged at 181,000 in the week to 19 December, below forecasts of about 190,000, and the four-week average was the lowest since 1969. The 10-year Treasury yield ended Thursday near 5.03%.",
+     "why": "A tight US labour market gives the Fed less reason to stop raising rates, which lifts funding costs well beyond America.",
+     "when": "2026-12-23",
+     "sources": [
+      {
+       "title": "Yahoo Finance: US weekly jobless claims unchanged at 181,000",
+       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unexpectedly-151835892.html"
+      },
+      {
+       "title": "StockAnalysis: claims hold at 181,000",
+       "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+      },
+      {
+       "title": "Longbridge: Treasury yields rise this week",
+       "url": "https://longbridge.com/en/news/309711150"
+      }
+     ],
+     "more": [
+      {
+       "h": "What claims measure",
+       "p": "Initial claims count people newly applying for unemployment benefits. It is a weekly, early signal of layoffs, but it says little about hiring. The report came out a day early because of Christmas. Continuing claims, people still receiving benefits, fell to 1.652 million."
+      },
+      {
+       "h": "A caution",
+       "p": "Earlier this month analysts warned that cyberattacks on state systems may have led to claims being undercounted. So a very low number deserves some doubt until it is confirmed over several weeks."
+      },
+      {
+       "h": "Why the 10-year matters",
+       "p": "The US government's 10-year borrowing rate is a reference price for money around the world. It reflects expected short-term rates over ten years plus extra compensation for risk and inflation. When it rises, company borrowing gets dearer and future profits are worth less today, which weighs on share prices."
+      },
+      {
+       "h": "The path to Australia",
+       "p": "Australian banks raise part of their funding offshore. Higher global yields can raise that cost even while the RBA holds, which is one reason mortgage rates are not set by the cash rate alone."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The Fed's next decision is on 27 January. Wednesday's core PCE inflation, its preferred gauge, was 3.4%, and one reading of market pricing put the odds of a rise at about 85%."
+      }
+     ]
+    },
+    {
+     "h": "Background: Japan's rate is now 1.5%, yet the yen stayed weak",
+     "d": "The Bank of Japan raised its policy rate by 0.25 points to 1.5% on 18 December in a 7-2 vote, its third rise of 2026. The dollar still traded around 161.5 yen that day.",
+     "why": "It is a textbook case of why a rate rise does not always strengthen a currency.",
+     "when": "2026-12-18",
+     "sources": [
+      {
+       "title": "Al Jazeera: Japan hikes interest rates to highest since 1995",
+       "url": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+      },
+      {
+       "title": "MarketPulse: yen still weak after the BOJ rise",
+       "url": "https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/"
+      }
+     ],
+     "more": [
+      {
+       "h": "What happened",
+       "p": "The new rate took effect on 21 December. Two board members preferred to hold. Governor Kazuo Ueda would not say when the next rise would come. Most watchers expect March 2027, though January is possible."
+      },
+      {
+       "h": "Expectations move prices",
+       "p": "Markets trade on what they expect. If a rise is widely forecast, the currency has often already moved before the announcement. What shifts it on the day is a surprise, such as a hint of faster rises to come. Here the governor gave no such hint."
+      },
+      {
+       "h": "The rate gap",
+       "p": "Money tends to flow to where it earns more. Japan at 1.5% is still far below the US range of 4.00-4.25%, so investors can borrow in yen cheaply and invest in dollars. This is the \"carry trade\". It pays steadily while the exchange rate is stable and can lose heavily if the yen suddenly jumps."
+      },
+      {
+       "h": "Why Australians should care",
+       "p": "A sharp unwinding of carry trades can hit the Australian dollar and share markets at once, because investors sell what they bought with borrowed yen. Japan is also a major buyer of Australian exports."
+      },
+      {
+       "h": "The general lesson",
+       "p": "When someone says \"the central bank raised rates so the currency should rise\", ask two questions: was it expected, and what did other central banks do? The same test applies to the Australian dollar, which has been weak despite an RBA cash rate above the US rate."
+      }
+     ]
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-25-global-c1",
+     "q": "An equal-weight index has beaten the usual size-weighted index this year. What does that most likely indicate?",
+     "options": [
+      "The largest companies did worse than the typical company",
+      "Every company rose by the same amount",
+      "The largest companies drove all the gains",
+      "Trading volume was higher"
+     ],
+     "answer": 0,
+     "explain": "Size weighting amplifies giants → if it lags equal weight, the giants underperformed the average stock."
+    },
+    {
+     "id": "2026-12-25-global-c2",
+     "q": "If US layoffs stay very low and inflation stays high, what would you expect for long-term US yields, other things equal?",
+     "options": [
+      "A sharp fall, because strong jobs means rate cuts",
+      "No link, because the 10-year yield is set by law",
+      "A fall, because higher yields only follow recessions",
+      "Upward pressure, as markets expect the Fed to keep rates higher for longer"
+     ],
+     "answer": 3,
+     "explain": "Tight labour + high inflation → higher expected policy rates → higher long yields. Strong jobs argue against cuts."
+    },
+    {
+     "id": "2026-12-25-global-c3",
+     "q": "The Bank of Japan raised rates but the yen stayed weak. Which explanation fits best?",
+     "options": [
+      "Rate rises always weaken a currency",
+      "The rise was expected and Japan's rate remains far below US rates",
+      "The yen is pegged to the US dollar",
+      "Japan's rise was larger than markets expected"
+     ],
+     "answer": 1,
+     "explain": "Priced-in move plus wide rate gap → money still favours dollars. A larger-than-expected rise would tend to strengthen the yen."
+    }
+   ]
+  }
+ ],
+ "primer": [
+  {
+   "term": "Real versus nominal spending",
+   "text": "Nominal spending counts dollars; real spending removes price rises to show how much was actually bought. Roughly, real growth is dollar growth minus inflation."
+  },
+  {
+   "term": "Stop loss trigger (MINI warrants)",
+   "text": "A preset price that ends a leveraged product early and returns whatever value is left, so the holder cannot lose more than they put in."
+  },
+  {
+   "term": "Infringement notice",
+   "text": "A regulator's notice asking a firm to pay a set penalty for an alleged breach without a court case. Paying it is not an admission of liability."
+  },
+  {
+   "term": "Interest-only term loan",
+   "text": "A fixed-period loan where regular payments cover interest only, and the amount borrowed is repaid or refinanced at the end."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-12-25-q1",
+   "type": "written",
+   "q": "The RBA raised the cash rate during Westpac's 2026 financial year, yet Westpac's net interest margin fell from 1.94% to 1.87%. Explain why higher rates did not simply mean a wider margin, and how the same rate rises could affect the bank's profit again in 2027.",
+   "topic": "Bank margins and arrears"
+  }
+ ],
+ "chinese": {
+  "segments": [
+   {
+    "t": "12月24日，人民币"
+   },
+   {
+    "t": "汇率",
+    "py": "huìlǜ"
+   },
+   {
+    "t": "的"
+   },
+   {
+    "t": "中间价",
+    "py": "zhōngjiānjià"
+   },
+   {
+    "t": "是：1美元，6.7040元人民币。人民币比昨天贵了一点儿，这叫"
+   },
+   {
+    "t": "升值",
+    "py": "shēngzhí"
+   },
+   {
+    "t": "。"
+   }
+  ],
+  "english": "On 24 December the yuan's central parity rate was 6.7040 yuan per US dollar. The yuan became a little more expensive than the day before; this is called appreciation.",
+  "original": {
+   "title": "12月24日人民币对美元中间价报6.7040 上调41个基点 (中新网)",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml"
+  },
+  "words": [
+   {
+    "hz": "汇率",
+    "py": "huìlǜ",
+    "en": "exchange rate"
+   },
+   {
+    "hz": "中间价",
+    "py": "zhōngjiānjià",
+    "en": "central parity rate (the daily fix)"
+   },
+   {
+    "hz": "升值",
+    "py": "shēngzhí",
+    "en": "to appreciate, rise in value"
+   }
+  ]
+ },
+ "markets": {
+  "summary": "Christmas Eve: the ASX 200 rose 0.65% in a short session, the Hang Seng gained about 0.5% on a half day, mainland China was little changed on very low turnover, and Wall Street closed early and higher. Australia, Hong Kong and the US are shut today; mainland China trades.",
+  "forWestpac": "US 10-year yields near 5% keep offshore funding dear while the RBA's 4.85% keeps pressure on borrowers. Thin holiday trading means single-day moves say little about bank shares.",
+  "extras": [
+   {
+    "name": "RBA cash rate",
+    "sub": "Held 8 Dec; market about 91% for no change in Feb (ABC, as reported 22 Dec)",
+    "value": "4.85%"
+   },
+   {
+    "name": "ASX 200",
+    "sub": "Thu 24 Dec close (short session); ABC reported 9,032",
+    "value": "9,026.9",
+    "change": "+0.65%"
+   },
+   {
+    "name": "Hang Seng",
+    "sub": "Thu 24 Dec half day",
+    "value": "22,697",
+    "change": "+0.46%"
+   },
+   {
+    "name": "CSI 300",
+    "sub": "Thu 24 Dec; one data page shows -0.30%",
+    "value": "3,929.5",
+    "change": "0.00%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "sub": "Thu 24 Dec close",
+    "value": "3,583.72",
+    "change": "+0.14%"
+   },
+   {
+    "name": "S&P 500",
+    "sub": "Thu 24 Dec US early close",
+    "value": "7,430.93",
+    "change": "+0.71%"
+   },
+   {
+    "name": "US 10-year Treasury yield",
+    "sub": "Thu 24 Dec, provisional",
+    "value": "about 5.03%"
+   },
+   {
+    "name": "AUD/USD",
+    "sub": "Thu 24 Dec, intraday (FXStreet)",
+    "value": "about 0.652"
+   },
+   {
+    "name": "USD/CNY fix",
+    "sub": "PBoC midpoint, 24 Dec",
+    "value": "6.7040"
+   }
+  ]
+ }
+}
