@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "summary": "Four weeks scored: Claude was right three times (AUD/USD below 0.67, the ASX 200 higher, the Hang Seng lower) and wrong on Westpac closing higher on 18 December, when the bank's own bad-debt warning at the AGM drove the shares down. Reasoning scores were 5/9, 7/9, 7/9 then 6/9. Your calls weren't recorded, so nothing is counted for you yet.",
+ "summary": "Five weeks scored: Claude was right three times (AUD/USD below 0.67, the ASX 200 higher, the Hang Seng lower) and wrong twice (Westpac closing higher on 18 December, and the CSI 300 closing higher on 25 December, when chip shares sold off on a US export bill). Reasoning scores were 5/9, 7/9, 7/9, 6/9 then 5/9. Your calls weren't recorded, so nothing is counted for you yet.",
  "streak": 0,
  "opened30": 0,
  "quizAccuracy": null,
@@ -30,6 +30,11 @@
    "week": "2026-12-14",
    "you": null,
    "claude": 6
+  },
+  {
+   "week": "2026-12-21",
+   "you": null,
+   "claude": 5
   }
  ],
  "weakest": []

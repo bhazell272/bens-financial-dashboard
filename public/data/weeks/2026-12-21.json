@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-21",
+ "range": "21–25 December",
+ "readMinutes": 7,
+ "paragraph": "Christmas week split the region: Australian banks recovered while mainland China sold off. The ASX 200 rose every session it traded, from 8,788.3 on Friday 18 December to 9,026.9 at Christmas Eve's early close (about 2.7%, my arithmetic), with Westpac up about 2% on Monday to A$33.46 and banks joining the run without any single piece of bank news to explain it. The RBA's December minutes kept both hikes and cuts in play for 2027 and offered little support for early cuts, and US core PCE inflation came in at 3.4%, a three-year high, with one reading of market pricing putting a January Fed rise at about 85%. Washington and Beijing extended their trade truce to 10 July 2027, but Congress passed a chip export bill that Trump said he would sign, and China promised countermeasures. Chinese tech shares sank, and on Christmas Day, with Australia, Hong Kong and the US shut, the CSI 300 fell 0.68% to 3,902.84, down 2.2% on the week. In the background, cyber attacks kept banks and regulators on alert through the holidays.",
+ "changes": [
+  {
+   "topic": "Westpac",
+   "text": "The 77 cent final dividend was due for payment on Monday 21 December. The shares bounced about 2% that day to A$33.46 and were A$33.44 on Tuesday; Morningstar's page showed A$33.90 at the 24 December early close (one source, seen in search), against A$32.80 a week earlier. Westpac's economists estimated December-quarter GDP may have fallen 0.1%. The bank also set a distribution on its newest capital notes and listed HK$1 billion of covered bonds in London, neither with news on profit or guidance. Westpac New Zealand fixed a payments fault it said was not cyber-related."
+  },
+  {
+   "topic": "Big four banks",
+   "text": "Banks recovered with the market after falling to their lowest close since May 2025 the week before, with CBA up about 1.1% on Wednesday. Commonwealth Bank's CEO said the bank had cancelled leave for many staff because of the cyber wave, and NAB added holiday resources. NAB's forced redundancies were deferred to 27 January 2027. APRA's severe stress test, published on 18 December, left all five tested banks above minimum capital."
+  },
+  {
+   "topic": "Rates & RBA",
+   "text": "The minutes of the 8 December meeting, released Tuesday, judged policy restrictive, said it would probably need to stay so for some time and saw plausible cases for both higher and lower rates in 2027. The cash rate is 4.85% and, as reported on 22 December, markets put about a 91% chance on no change in February. The next CPI is on 27 January."
+  },
+  {
+   "topic": "US & global markets",
+   "text": "US core PCE rose to 3.4% from 3.3% and Q3 growth was left at 4.3%. The 10-year Treasury yield ended Thursday near 5.03%. The S&P 500 rose to 7,430.93 at Thursday's early close from 7,301.33 a week earlier, despite a chip-led fall on Tuesday."
+  },
+  {
+   "topic": "Australia–China",
+   "text": "The trade truce was extended to 10 July 2027 and Beijing confirmed it. Fortescue concluded its long sales talks with China's state iron ore buyer without disclosing terms, days after iron ore hit a more than four-year low and the government forecast iron ore export earnings to fall about 25% over five years. China was reportedly weighing tougher rare-earth curbs over the chip bill."
+  },
+  {
+   "topic": "China markets",
+   "text": "China held its loan prime rates for a 19th month. The Shanghai Composite ended Friday at 3,557.74, down about 1.7% on the week, and the CSI 300 at 3,902.84, down 2.2%, as chip shares led the falls after the US export bill. Bank and insurance shares held up better."
+  },
+  {
+   "topic": "Hong Kong",
+   "text": "The Hang Seng rose from 22,006.64 to 22,697 at Thursday's half-day close, about 3.1% (my arithmetic), helped by Tencent and other internet names, although the Tech index fell about 2.7% on Tuesday when chip shares slumped. Several brokers reported unauthorised trades in client accounts and the securities regulator told firms to patch their servers."
+  },
+  {
+   "topic": "Regulation & cyber",
+   "text": "ASIC took its registers and online services offline until 4 January as a precaution, without reporting a breach, and the ACCC gave businesses a temporary, conditional exemption to coordinate during major cyber attacks."
+  },
+  {
+   "topic": "Wealth & super",
+   "text": "A former Telstra Super trustee was ordered to pay A$5.41 million for answering member complaints late, and Treasury is consulting until 29 January on letting super trustees weigh family violence when paying death benefits."
+  },
+  {
+   "topic": "Business banking",
+   "text": "A record 39,130 businesses had ATO tax defaults above A$100,000 in November, per CreditorWatch. Coles reported about A$360 million in extra sales while Woolworths dealt with its cyber attack, and the rescue of fashion chain Cue fell through."
+  },
+  {
+   "topic": "Citi",
+   "text": "Citi's mid-month estimate of 3.4% core inflation matched the official figure. Citi named Alex To co-head of Asia banking, with Australia in his remit."
+  }
+ ],
+ "dots": "First, the bank rally did not remove the problem Westpac flagged a week earlier. Shares rose with the whole market, while the drivers of bank earnings pointed the same way as before: the RBA signalled restrictive rates for some time and US inflation pushed up the case for another Fed rise. High rates support what Westpac earns on low-rate deposits, but keep borrowers stretched (more arrears and bigger provisions), and a 10-year US yield near 5% keeps offshore wholesale funding dear. A rise on thin holiday volume says little about which effect is winning. Second, China now reaches Australia on two tracks. The truce extension and Fortescue's settlement lower the near-term risk to trade, which matters to Westpac's exporter and resources customers, while the chip fight and possible rare-earth curbs raise a different risk, and iron ore's slide would squeeze mining cash flows and government revenue whatever happens to tariffs. The CSI 300 falling while the ASX rose shows that a shock aimed at Chinese tech need not hit Australian bank shares directly. Third, cyber resilience has become a running cost for the whole system: cancelled leave at banks, ASIC switching off services and the ACCC relaxing coordination rules all say that keeping payments working is now as much a test for a bank as its capital ratio.",
+ "next": [
+  {
+   "day": "Mon 28",
+   "text": "The ASX is closed for the Boxing Day holiday. US October house price data (FHFA index) are listed by CNBC for this day."
+  },
+  {
+   "day": "Tue 29",
+   "text": "The ASX reopens. The US S&P Cotality Case-Shiller home price index for October is listed for this day."
+  },
+  {
+   "day": "Wed 30",
+   "text": "Minutes of the US Federal Reserve's 8–9 December meeting are expected around now: one search of CNBC's preview gave Thursday 31 December at 2pm New York time and another listing gave Wednesday 30, and the Fed's own calendar did not yet show a date."
+  },
+  {
+   "day": "Thu 31",
+   "text": "China's official December PMIs are listed for 9:30am Shanghai time (a third-party calendar; the statistics bureau's schedule could not be opened). The ASX closes early at about 2:10pm Sydney time and Hong Kong trades a half day. US weekly jobless claims are due."
+  },
+  {
+   "day": "Fri 1 Jan",
+   "text": "The ASX, Hong Kong, mainland China and US markets are closed for New Year's Day; mainland trading resumes Monday 4 January. This is also about when Trump must sign or veto the chip export bill (most reports say 1 January, CNBC says 2 January). He told NBC News on 24 December he will sign it; no signing had been confirmed when checked."
+  }
+ ],
+ "sources": [
+  {
+   "title": "FX168: China index closes, 25 December",
+   "url": "https://www.fx168news.com/express/fastnews/1491380"
+  },
+  {
+   "title": "同花顺: A股每日行情复盘（12月25日）",
+   "url": "http://news.10jqka.com.cn/20261225/c683276397.shtml"
+  },
+  {
+   "title": "Business Recorder: China stocks end lower despite US trade truce extension",
+   "url": "https://www.brecorder.com/news/40455267/china-stocks-end-lower-despite-us-trade-truce-extension"
+  },
+  {
+   "title": "ABC News: ASX live, Thursday 24 December",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+  },
+  {
+   "title": "Morningstar Australia: Westpac (ASX:WBC) share price",
+   "url": "https://www.morningstar.com.au/investments/security/ASX/WBC"
+  },
+  {
+   "title": "RBA: Minutes of the December 2026 Monetary Policy Board meeting",
+   "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+  },
+  {
+   "title": "CNBC: PCE inflation, November",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+  },
+  {
+   "title": "SCMP: China confirms 6-month US trade truce extension",
+   "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+  },
+  {
+   "title": "ABC News (US): Trump says he'll sign chip export control bill",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+  },
+  {
+   "title": "CNBC: Trump weighs chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+  },
+  {
+   "title": "CNBC: Stock market next week, 28 December to 1 January",
+   "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
+  },
+  {
+   "title": "ASX: Trade calendar",
+   "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+  },
+  {
+   "title": "financecalendar.com: ASX New Year's Eve 2026 early close",
+   "url": "https://www.financecalendar.com/event/asx-new-year-s-eve-2026-early-close/"
+  },
+  {
+   "title": "HKEX: 2026 holiday schedule (half day 31 December)",
+   "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf"
+  },
+  {
+   "title": "HKEX: circular on 2027 market holidays",
+   "url": "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SEHK_CT_077_2026Jun01162846?sc_lang=en"
+  },
+  {
+   "title": "每日经济新闻: 上交所发布2027年部分节假日休市安排",
+   "url": "https://www.nbd.com.cn/articles/2026-12-23/4685537.html"
+  },
+  {
+   "title": "financecalendar.com: China official PMI, 31 December 2026",
+   "url": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+  }
+ ]
+}
