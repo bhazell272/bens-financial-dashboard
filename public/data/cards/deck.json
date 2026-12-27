@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7364,6 +7364,34 @@
       "hz": "升值",
       "py": "shēngzhí",
       "en": "to appreciate, rise in value",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-28-1",
+      "hz": "财政",
+      "py": "cáizhèng",
+      "en": "public finance, fiscal",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-28-2",
+      "hz": "积极",
+      "py": "jījí",
+      "en": "active, proactive",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-28-3",
+      "hz": "有效",
+      "py": "yǒuxiào",
+      "en": "effective",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-28-4",
+      "hz": "居民",
+      "py": "jūmín",
+      "en": "resident, household",
       "deck": "Finance words"
     }
   ]
