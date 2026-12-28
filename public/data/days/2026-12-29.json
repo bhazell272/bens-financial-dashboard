@@ -1,0 +1,1356 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-28T22:50:00Z",
+ "readMinutes": 10,
+ "fullMinutes": 50,
+ "top": [
+  {
+   "h": "Chip law fallout hits Asian technology shares",
+   "d": "Hong Kong’s tech index fell 3.48% on Monday and China attacked the US law, but had announced no new countermeasure."
+  },
+  {
+   "h": "US strikes Cuba; Wall Street slips only a little",
+   "d": "The S&P 500 fell 0.16%. With no clear threat to oil supply or earnings, investors stayed fairly calm."
+  },
+  {
+   "h": "ASX reopens today after the Christmas break",
+   "d": "It last closed at 9,026.9. Thin year-end trading, weaker oil and gold, and no fresh futures guide make the open hard to call."
+  }
+ ],
+ "sections": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "minutes": 6,
+   "items": [
+    {
+     "h": "Westpac's rate map goes past the first cut: 100 points of cuts by May 2028",
+     "d": "Westpac's 18 December weekly note expects 100 basis points of RBA cuts between August 2027 and May 2028, with unemployment peaking at 5.4% during 2027. It also expects one more US Federal Reserve hike in January and then a long pause.",
+     "why": "The size and timing of the cuts shape both Westpac's lending margin and its bad debts.",
+     "more": [
+      {
+       "h": "The view",
+       "p": "Westpac Economics, the bank's own research team, expects the RBA to start cutting in August 2027 and to deliver 100 basis points by May 2028. A basis point is one hundredth of a percentage point, so 100 of them is one full percentage point. From today's cash rate of 4.85%, that would mean about 3.85% (our arithmetic).\n\nThe same note says unemployment should peak at 5.4% during 2027, and that how fast the economy recovers depends on when and how far the RBA cuts. Its first estimate for the December quarter of 2026 points to GDP falling 0.1%, with a wide range around it, from a 0.5% fall to a 0.3% rise."
+      },
+      {
+       "h": "Overseas",
+       "p": "For the US, Westpac expects a third rate rise in a row in January, after which the Federal Reserve can stay on hold for the rest of the year. If that is right, US rates would stay high while Australian rates fall in late 2027, which narrows Australia's interest rate advantage and could weigh on the Australian dollar, all else equal."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Banks do not simply win or lose from lower rates. A lower cash rate shrinks what the bank earns on money it gets almost for free, such as transaction accounts, and on its own capital. That squeezes the net interest margin, the gap between what it earns on loans and pays for funding. Many banks smooth this with hedges, which are contracts that lock in earnings for a few years, so the effect arrives slowly.\n\nOn the other side, lower rates reduce repayments. Fewer borrowers fall behind, bad debt provisions can ease, and demand for new loans usually improves. In 2027 the bad debt effect may come first, because unemployment is expected to rise before the cuts arrive."
+      },
+      {
+       "h": "Different views",
+       "p": "NAB expects cuts to start much earlier, in May, and ANZ in June. AMP's Shane Oliver also sees May. CommBank is with Westpac on August. These are forecasts, not decisions, and several depend on energy prices calming."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The next consumer price figures are due on 27 January and the RBA's next decision is on 9 February. A soft inflation number would make an earlier start more likely."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Cliff Notes: caution into year end (Westpac IQ)",
+       "url": "https://www.westpaciq.com.au/economics/2026/12/cliff-notes-18-december-2026"
+      }
+     ],
+     "when": "2026-12-18",
+     "mention": "Ask a mentor: do Westpac's hedges mean a rate cut in August 2027 shows up in margins mainly in 2028?"
+    },
+    {
+     "h": "Westpac's farm outlook: a strong 2026, with cattle and grain prices easing through 2027",
+     "d": "Westpac's December agriculture report expects its farm commodity price index to end 2026 about 13% up on a year earlier. It sees prices for cattle, wheat and canola easing over 2027, partly because China's beef quota is likely to fill sooner.",
+     "why": "Farm cash flow drives repayments and new lending in Westpac's regional business book.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "The report expects the Eastern Young Cattle Indicator, a benchmark price for young cattle, to be A$10.29 a kilogram of carcass weight at the end of 2026 and A$9.96 at the end of 2027. It sees Australian wheat going from about A$318 a tonne to about A$296, and canola from A$843 to A$752."
+      },
+      {
+       "h": "Why prices might ease",
+       "p": "Each market has its own reason. Heavier cattle are expected to reach the market, and China's limit on low-tariff beef should be used up earlier in 2027 than it was in 2026. Wheat should stay firm in the first half because trade through the Black Sea is constrained, then soften. Canola faces ample world supply. Lamb prices are also expected to come off high levels as flocks grow.\n\nWestpac has still lifted its outlook for the farm sector after a better harvest than expected. It calls for modest growth next year, because herds and flocks are rebuilding and trade access is tighter than in 2025."
+      },
+      {
+       "h": "The banker's view",
+       "p": "A farm lender cares about income, costs and timing. Income arrives in lumps at harvest or sale, while interest and input costs run all year. Gently falling prices matter less than a drought or a closed market, but they reduce the buffer. A business banker would test a farm's cash flow at the forecast lower prices, not at today's, and would ask how much of the herd or crop depends on one buyer."
+      },
+      {
+       "h": "For Westpac",
+       "p": "Agribusiness is a specialist area with its own bankers, and a graduate in business banking may meet it early. The useful habit is to link a global event, such as a Chinese tariff rule, to a particular customer's cash flow."
+      },
+      {
+       "h": "What to watch next",
+       "p": "China's beef quota resets on 1 January. Watch how quickly Australia uses it, and whether exporters slow shipments later in the year."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Quarterly Agriculture Report, 8 December (Westpac IQ)",
+       "url": "https://www.westpaciq.com.au/economics/2026/12/quarterly-agriculture-report-8-december-2026"
+      },
+      {
+       "title": "Beef exports build ahead of quota reset (MLA)",
+       "url": "https://www.mla.com.au/news-and-events/industry-news/beef-exports-build-ahead-of-quota-reset/"
+      }
+     ],
+     "when": "2026-12-08"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-westpac-c1",
+     "q": "Westpac expects 100 points of RBA cuts from August 2027. All else equal, which effect on its net interest margin is most likely?",
+     "options": [
+      "It widens, because cheaper money always means bigger bank profits",
+      "It is squeezed gradually, because earnings on low-cost deposits and capital fall, with hedges delaying the effect",
+      "It is unaffected, because margins depend only on the number of loans",
+      "It collapses at once, because every loan and hedge reprices the day of the first cut"
+     ],
+     "answer": 1,
+     "explain": "Lower cash rate → less earned on near-zero-rate deposits and capital → margin pressure, spread out by hedges. The instant collapse ignores that hedges roll off slowly."
+    },
+    {
+     "id": "2026-12-29-westpac-c2",
+     "q": "If unemployment rises toward Westpac's forecast peak before the first cut arrives, what is the most likely order of effects for the bank in 2027?",
+     "options": [
+      "Margins fall first and bad debts never change",
+      "Bad debts fall because people expect future cuts",
+      "Credit stress builds first, and relief from lower repayments comes later",
+      "Deposits stop earning interest, so arrears fall"
+     ],
+     "answer": 2,
+     "explain": "Job losses → missed repayments → higher provisions, while rate relief reaches borrowers only after the cuts. Expectations of cuts do not pay this month's mortgage."
+    },
+    {
+     "id": "2026-12-29-westpac-c3",
+     "q": "Westpac sees cattle prices easing partly because China's beef quota will fill earlier. Which mechanism explains this?",
+     "options": [
+      "Once the quota is full, extra beef faces a high tariff, so demand for Australian cattle weakens",
+      "A full quota means China bans all beef imports from every country",
+      "The quota raises the RBA cash rate, which lowers cattle prices",
+      "An earlier fill means China pays more for each tonne afterwards"
+     ],
+     "answer": 0,
+     "explain": "Quota used up → over-quota tariff → less attractive to ship to China → weaker demand for cattle. It is a tariff step, not a ban."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "name": "Big four banks",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "ASX reopens today with little to guide it: what matters for the banks",
+     "d": "The ASX 200 last traded on 24 December, closing at 9,026.9 after a sixth straight rise. Since then Wall Street has slipped, gold and oil have fallen, and local futures had not resumed trading when the early previews were written.",
+     "why": "The big four are a large slice of the index, so their first hour will largely set its tone.",
+     "more": [
+      {
+       "h": "Where things stand",
+       "p": "This is a preview: there is no Tuesday close yet. The market was shut on Friday for Christmas and on Monday for Boxing Day. It finished the Thursday before up 0.65%.\n\nOvernight the US S&P 500 fell 0.16%. Early previews point to pressure on energy producers after oil fell and on gold miners after the gold price dropped about 1.1%, and suggest defence stocks and Rio Tinto may draw attention."
+      },
+      {
+       "h": "Why futures matter",
+       "p": "Traders usually guess the opening direction from SPI futures, contracts on the index that trade almost around the clock. They had not reopened after the break when the morning previews appeared. One website showed futures up 0.8%, but that figure dated from Monday afternoon, before Wall Street's session, so it should not be relied on."
+      },
+      {
+       "h": "What it means for banks",
+       "p": "Three things could move bank shares today. First, year-end trading is thin, meaning few buyers and sellers, so small orders can shift prices more than usual. Second, the offshore mood: a US military strike on Cuba and a chip dispute with China have made investors more cautious, though the US fall was small. Third, banks are often treated as steadier than technology shares, so money can move towards them on a nervous day, although that is a tendency and not a rule."
+      },
+      {
+       "h": "A useful habit",
+       "p": "When a headline says the market rose or fell, ask which sectors did the work. Banks and miners together dominate the Australian index, so it can move quite differently from the US market, where technology has far more weight. Also separate the index level from the reason: a small move on low volume often has no single cause."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Trading runs from 10am to 4pm Sydney time. Thursday 31 December is the last trading day of the year, with markets closed on 1 January."
+      }
+     ],
+     "sources": [
+      {
+       "title": "5 things to watch on the ASX 200 on Tuesday (Motley Fool Australia)",
+       "url": "https://www.fool.com.au/2026/12/29/5-things-to-watch-on-the-asx-200-on-tuesday-29-december-2026/"
+      },
+      {
+       "title": "ASX reopens after S&P 500 slips 0.16% (Swingfolio)",
+       "url": "https://swingfolio.com/daily/2026-12-29/morning"
+      }
+     ],
+     "when": "2026-12-29"
+    },
+    {
+     "h": "NAB cuts fixed home loan rates again as banks disagree on when the RBA will move",
+     "d": "NAB cut its fixed home loan rates by up to 0.38 percentage points on 18 December, its second round in a month. Macquarie had trimmed by up to 0.35 points earlier in December, while the cash rate is still 4.85%.",
+     "why": "Fixed rates show where lenders think funding costs are heading, before the RBA acts.",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "The biggest NAB reductions were on four and five year terms, after cuts to two and three year rates on 20 November. A Switzer rate sheet dated 21 December showed a three year fixed rate of 6.44% for owner-occupiers paying principal and interest with a deposit of at least 20%."
+      },
+      {
+       "h": "How fixed rates are set",
+       "p": "A variable rate moves with the RBA and the bank's own choices. A fixed rate is priced off wholesale markets, mainly swap rates, which are what banks pay to lock in money for a set term. Swap rates reflect where traders expect the cash rate to be over that period. If markets expect cuts, swap rates fall and fixed loans can be repriced lower while variable rates stay put."
+      },
+      {
+       "h": "The forecasts differ",
+       "p": "NAB's economists expect the first cut in May and four cuts in 2027, taking the cash rate to 3.85%. ANZ expects June. CommBank and Westpac expect August. A bank that expects earlier cuts may be more willing to price fixed loans keenly, although competition for customers is also a reason."
+      },
+      {
+       "h": "What it means for borrowers and Westpac",
+       "p": "A borrower who fixes swaps flexibility for certainty. If the cash rate then falls faster than priced in, the fixed borrower misses out, and leaving early can bring break costs. For Westpac, a rival cutting rates puts pressure on margins: match the price and earn less on new loans, or hold it and risk losing business."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Watch whether the other big banks follow, and the 27 January inflation figures, which could move swap rates quickly. Check each bank's current rates before quoting them, because these change often."
+      }
+     ],
+     "sources": [
+      {
+       "title": "NAB further cuts fixed home loan rates (Savings.com.au)",
+       "url": "https://www.savings.com.au/news/nab-cuts-fixed-rate-home-loans-again"
+      },
+      {
+       "title": "NAB cuts fixed rates as its economists tip big 2027 cuts (Switzer)",
+       "url": "https://switzer.com.au/nab-cuts-fixed-rates-as-its-economists-tip-big-2027-rba-cuts/"
+      }
+     ],
+     "when": "2026-12-18",
+     "mention": "Say that fixed rates are a market forecast wearing a price tag, then ask how Westpac decides when to reprice."
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-banks-c1",
+     "q": "Why can a bank cut fixed home loan rates while the RBA leaves the cash rate unchanged?",
+     "options": [
+      "Fixed rates are set by the government each month",
+      "Banks must cut fixed rates whenever unemployment rises",
+      "Fixed rates depend on the price of bank shares",
+      "Fixed rates follow swap rates, which move on expected future cash rates"
+     ],
+     "answer": 3,
+     "explain": "Expected cuts → lower term funding rates → cheaper fixed loans. The current cash rate is only one part of the expected path."
+    },
+    {
+     "id": "2026-12-29-banks-c2",
+     "q": "A borrower fixes for three years today and the RBA then cuts sooner and further than markets expected. What is the most likely result?",
+     "options": [
+      "The fixed borrower pays more than a variable borrower would have, and may face a cost to leave early",
+      "The fixed rate drops automatically with the cash rate",
+      "The bank must refund the difference",
+      "The borrower gains, because fixed loans rise in value when rates fall"
+     ],
+     "answer": 0,
+     "explain": "Rate locked → cuts pass to variable loans only → the fixed borrower misses them, and break costs can apply."
+    },
+    {
+     "id": "2026-12-29-banks-c3",
+     "q": "On a thin year-end trading day, why might a modest sell order move a bank's share price more than usual?",
+     "options": [
+      "Banks are forbidden to trade in December",
+      "Fewer buyers are waiting, so the price must travel further to find them",
+      "Low volume raises the bank's funding cost that day",
+      "The index is not calculated during holidays"
+     ],
+     "answer": 1,
+     "explain": "Low liquidity → shallow order book → larger price move for the same order. It says nothing about the bank's health."
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Hang Seng falls 1.38% to 22,384 as the US chip law hits technology shares",
+     "d": "Hong Kong's market reopened after Christmas with the Hang Seng down 1.38% at 22,383.55, ending a five-day rise. The Hang Seng Tech index lost 3.48%, led by chip and AI names.",
+     "why": "It shows how a US law can reprice Hong Kong-listed companies in a single day.",
+     "more": [
+      {
+       "h": "The session",
+       "p": "Turnover was about HK$157.7 billion. The China Enterprises Index, which tracks large mainland companies listed in Hong Kong, fell 1.79%. Chipmakers Hua Hong fell 6.4% and SMIC 5.6%. Xiaomi dropped 5.3%, Alibaba 3% and Tencent 2%. Among newer AI model companies, Zhipu fell more than 19% and MiniMax more than 11%."
+      },
+      {
+       "h": "Why it fell",
+       "p": "Reports tie the sell-off to the US chip export law, which is set to take effect without the President's signature from 1 January, and to expectations of another US rate rise. Chipmakers are hit directly, because tighter controls can cut off equipment and servicing. AI firms are hit because they need advanced chips to grow. Higher US rates matter too: because the Hong Kong dollar is pegged to the US dollar, local borrowing costs follow US ones, and they weigh most on companies whose profits lie far in the future."
+      },
+      {
+       "h": "Money flows",
+       "p": "Southbound Stock Connect is the channel that lets mainland investors buy Hong Kong shares. On Monday they were net sellers of about HK$403 million, a small figure against the day's turnover, so it does not look like a rush for the exit by mainland money.\n\nOne down day after five up days is not a trend. Holiday-week trading is thin, which can exaggerate moves. Zhipu and MiniMax had already fallen a long way from their 2026 highs before Monday."
+      },
+      {
+       "h": "For your applications",
+       "p": "If you interview for a Hong Kong role, be ready to explain the Hang Seng in three parts: Chinese earnings drive much of what companies make, US rates drive the discount applied to those earnings, and politics between the two can change both at once."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Watch for any Chinese countermeasure and whether technology shares steady after the law takes effect on 1 January."
+      }
+     ],
+     "sources": [
+      {
+       "title": "香港恒生指数收跌1.38% (财闻网)",
+       "url": "https://www.caiwennews.com/article/1767280.shtml"
+      },
+      {
+       "title": "Hong Kong tech stocks slide as trading resumes (The Standard)",
+       "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday"
+      }
+     ],
+     "when": "2026-12-28"
+    },
+    {
+     "h": "Where could the Hang Seng be in 2027? Targets run from 24,000 to 30,000",
+     "d": "Banks and investors disagree widely about next year. Standard Chartered has a 12-month target of 24,600 and Bank of East Asia 25,800, while HSBC Private Bank has suggested as high as 30,000.",
+     "why": "Comparing the reasons behind targets is a better skill than remembering any one number.",
+     "more": [
+      {
+       "h": "The spread",
+       "p": "A South China Morning Post report on a survey of about 1,900 investors gave a range of 21,000 to 27,000 by the end of 2027, with a middle estimate of 24,000. Standard Chartered's wealth team targets 24,600 over 12 months and Bank of East Asia 25,800. KGI sees a peak of 24,000 to 25,000. HSBC Private Bank is the outlier at up to 30,000, citing better company earnings and money flowing in. The dates and time frames differ, so they are not strictly like for like."
+      },
+      {
+       "h": "Gap from today",
+       "p": "Monday's close was 22,383.55. Reaching 24,600 would be a rise of about 10%, and 30,000 about 34% (our arithmetic). Many survey respondents said they plan to hold more cash and wait for a fall before buying."
+      },
+      {
+       "h": "How a target is built",
+       "p": "An index target is usually two guesses multiplied together: how much company profits will grow, and what price investors will pay for each dollar of profit, called the price-to-earnings multiple. A bull case can rest on either. If someone raises a target, ask which part changed. Profit upgrades tend to last longer than a change in mood."
+      },
+      {
+       "h": "Risks, and how to use a target",
+       "p": "High US rates, a worse chip dispute or weak Chinese consumption would hurt both halves. Lower US rates or a real recovery in Chinese spending would help both.\n\nTreat targets as a map of what each firm believes, not a promise. In a meeting, saying which assumption you doubt is more impressive than quoting the highest or lowest number."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Mainland factory survey data for December is due on 31 December, an early test of the profit half of the story."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Hang Seng expected to hit up to 27,000 by end of 2027: survey (SCMP)",
+       "url": "https://scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey"
+      },
+      {
+       "title": "Stanchart sets HSI at 24,600 (The Standard)",
+       "url": "https://www.thestandard.com.hk/finance/article/351613/Stanchart-sets-HSI-at-24600-flags-global-soft-landing-theme-for-2027"
+      },
+      {
+       "title": "HSBC Private Bank 2027 view (China Daily HK)",
+       "url": "https://www.chinadailyhk.com/hk/article/643361"
+      },
+      {
+       "title": "BEA sets HSI target at 25,800 (The Standard)",
+       "url": "https://www.thestandard.com.hk/finance/article/351429/BEA-sees-HK-economy-growing-3pc-in-2027-sets-HSI-target-at-25800"
+      }
+     ],
+     "when": "2026-12"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-hk-c1",
+     "q": "Why did a US chip export law hit Hong Kong technology shares harder than the market as a whole?",
+     "options": [
+      "It taxes every Hong Kong share trade",
+      "Those companies depend on chips and equipment the law can restrict, so expected profits fall",
+      "It ends the Hong Kong dollar peg",
+      "Banks are barred from lending to any Hong Kong company"
+     ],
+     "answer": 1,
+     "explain": "Tighter controls → harder to make or buy advanced chips → lower expected earnings for chip and AI firms. The peg is not affected by this law."
+    },
+    {
+     "id": "2026-12-29-hk-c2",
+     "q": "If the US Federal Reserve raises rates again, what would you expect for Hong Kong's high-growth shares, all else equal?",
+     "options": [
+      "They rise, because Hong Kong rates move opposite to US rates",
+      "No effect, because Hong Kong has its own independent interest rate policy",
+      "Downward pressure, because the peg imports higher rates and future profits are worth less today",
+      "Upward pressure, because higher rates lower borrowing costs"
+     ],
+     "answer": 2,
+     "explain": "US hike → HKMA follows because of the peg → higher discount rate → distant profits worth less. Hong Kong cannot set rates independently while pegged."
+    },
+    {
+     "id": "2026-12-29-hk-c3",
+     "q": "Two banks raise their Hang Seng target by the same amount. One cites higher company profits, the other a higher price-to-earnings multiple. Which is generally more fragile, and why?",
+     "options": [
+      "The profit case, because profits never change",
+      "Both are identical, because the number is the same",
+      "The profit case, because investors ignore earnings",
+      "The multiple case, because it relies on mood and interest rates, which can reverse quickly"
+     ],
+     "answer": 3,
+     "explain": "Multiple expansion → depends on sentiment and rates → can unwind fast. Earnings upgrades rest on cash the companies actually make."
+    }
+   ]
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "Citi's 2027 commodity call: more cautious on gold, still upbeat on copper",
+     "d": "In early December Citi cut its short-term gold target to US$3,700 an ounce from US$4,500 and lowered its 2027 average to US$4,275. Separately, its base case has copper reaching US$13,000 a tonne in 2027, despite near-term caution.",
+     "why": "Commodity views from global banks feed into forecasts for Australia's exports and currency.",
+     "more": [
+      {
+       "h": "Gold",
+       "p": "The cut applies to the next three months. The six to twelve month target went to US$4,200 from US$5,000, and the 2027 average from US$4,700. The central case, which Citi gives a 60% chance, assumes Middle East tensions ease by the end of March and the Federal Reserve becomes less aggressive. Gold was trading around US$3,603 on Monday, according to one market report."
+      },
+      {
+       "h": "Copper",
+       "p": "Citi's base case is US$13,000 a tonne, with a stronger scenario at US$15,500 and a weaker one at US$11,000. The long-term argument is electrification: power grids, electric cars and data centres all use a lot of copper. The path depends on US inflation cooling enough for the Fed to cut."
+      },
+      {
+       "h": "Why rates matter to metals",
+       "p": "Gold pays no interest. When yields on safe government bonds are high, holding gold means giving up more income, so it tends to weaken. A stronger US dollar also makes dollar-priced metals dearer for other buyers. Copper is more about factories and building, so growth matters more.\n\nAustralia exports both gold and copper, so prices affect miners' profits, government tax revenue and, to a degree, the Australian dollar. A bank lending to resource companies or their suppliers would stress-test loans at prices below the base case, not only at it."
+      },
+      {
+       "h": "Different views",
+       "p": "Banks' commodity forecasts differ widely and are revised often, as Citi's own cuts show. Treat scenario ranges as the message, and the single point estimate as the headline. A useful check is to ask what a forecast assumes about interest rates, supply and demand. If one of those assumptions breaks, the price target goes with it, however precise it looked."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The Fed's December meeting minutes on Wednesday US time, and any change in Middle East supply risk."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Citi cuts its short-term gold price target to $3,700 (Reuters via TradingView)",
+       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0AJ:0-citi-cuts-its-short-term-gold-price-target-by-800-to-3-700-oz/"
+      },
+      {
+       "title": "Citi sees copper at $13,000 in 2027 (Proactive Investors)",
+       "url": "https://www.proactiveinvestors.com/companies/news/1103822/citi-sees-copper-hitting-13-000-in-2027-but-urges-caution-in-december-1103822.html"
+      }
+     ],
+     "when": "2026-12-03"
+    },
+    {
+     "h": "Background: Citi's London capital model error, and why 'risk-weighted assets' matter",
+     "d": "Reports in late November said Citi's UK unit had understated its risk-weighted assets by about US$35 billion, and Citi added about US$3 billion of capital to it. Citi said its overall capital and financial results were not affected.",
+     "why": "It is a real example of how the rules decide how much capital a bank must hold.",
+     "more": [
+      {
+       "h": "What happened",
+       "p": "According to the reports, an internal model for measuring risk was applied to a European trading desk without the needed approval from the Bank of England. As a result the unit's risk-weighted assets were too low, by about a fifth of its reported total. Citi says it found and fixed the modelling issue over the summer. Several managing directors in regulatory reporting reportedly left, and the group's chief risk officer moved from New York to London."
+      },
+      {
+       "h": "The concept",
+       "p": "Banks do not hold capital against the face value of assets. Each loan or trade gets a risk weight: safe items count for little and risky items for more. Add them up and you have risk-weighted assets, or RWA. Minimum capital is a percentage of RWA. If RWA is understated, the bank looks stronger than it is."
+      },
+      {
+       "h": "What US$35 billion is not",
+       "p": "It was not a loss, missing cash or a payment of that size. It was a change to a measured risk number. The cash-like part was the roughly US$3 billion of capital moved into the UK unit, which the parent said it could fund from its own resources."
+      },
+      {
+       "h": "Why it matters for Australia",
+       "p": "APRA also lets large banks, including Westpac, use internal models for some risk weights once approved. The lesson is that model approval and data quality are not paperwork. A mistake can force capital to be raised or moved, and can bring in regulators.\n\nIf you hear that a loan is capital heavy or capital light, this is what it means. It changes the return a bank earns on a deal, and so the price it charges."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Any UK regulatory action, which had not been reported in what we saw."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Citigroup's $35B RWA error forces UK capital injection (FinanceFeeds)",
+       "url": "https://financefeeds.com/citigroups-35-billion-risk-asset-error-forces-capital-injection/"
+      },
+      {
+       "title": "Citigroup faces executive shake-up after bookkeeping error (WSJ via Investing.com)",
+       "url": "https://www.investing.com/news/company-news/citigroup-faces-executive-shakeup-after-35-billion-bookkeeping-error--wsj-5054160"
+      }
+     ],
+     "when": "2026-11"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-citi-c1",
+     "q": "If US government bond yields stay high for longer than expected, what is the most likely effect on the gold price?",
+     "options": [
+      "It rises, because gold pays the same yield as bonds",
+      "It faces pressure, because holding gold means giving up more interest",
+      "No effect, because gold is not traded in US dollars",
+      "It rises, because high yields always signal inflation and nothing else"
+     ],
+     "answer": 1,
+     "explain": "Higher yields → bigger opportunity cost of an asset with no income → weaker demand. Inflation fear can offset this, but 'always' is too strong."
+    },
+    {
+     "id": "2026-12-29-citi-c2",
+     "q": "A bank discovers its risk-weighted assets were understated. Why might it need to add capital even though it lost no money?",
+     "options": [
+      "Capital rules are set against measured risk, so a higher risk figure raises the amount required",
+      "The error means customers have withdrawn that amount",
+      "Regulators fine banks an amount equal to the whole error",
+      "Risk-weighted assets are the cash the bank keeps in its vault"
+     ],
+     "answer": 0,
+     "explain": "Higher RWA → same capital gives a lower ratio → capital must be added to restore it. No cash had to disappear."
+    },
+    {
+     "id": "2026-12-29-citi-c3",
+     "q": "Which change would most weaken Citi's upbeat 2027 copper case?",
+     "options": [
+      "A faster rollout of power grids",
+      "US inflation cooling so the Fed cuts",
+      "A sharp slowdown in global factory and data centre investment",
+      "A weaker US dollar"
+     ],
+     "answer": 2,
+     "explain": "Less building and investment → less copper demand → lower price. The other three support the case."
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "name": "Regulation",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "ASIC finds lenders and debt buyers pushing people in hardship",
+     "d": "ASIC's review of 11 firms, released on 10 December, found repeated automated contact, repayment plans that looked unaffordable and weak handling of hardship. It says lenders stay responsible when they outsource collection or sell a debt.",
+     "why": "Collections conduct is a live regulatory risk for every bank with customers falling behind.",
+     "more": [
+      {
+       "h": "What ASIC looked at",
+       "p": "The review, Report 850, covered six lenders and five debt buyers, with a close look at 62 files from seven of them and research with 25 people who had been through collection."
+      },
+      {
+       "h": "What it found",
+       "p": "One borrower received more than 40 contact attempts in a month. Some firms kept automated messages going without checking whether they worked or caused distress. Some pushed repayment plans that did not fit what the customer had said about their finances. Some debt buyers could not quickly prove the amount they were chasing, and lenders did not always know how their former customers were being treated."
+      },
+      {
+       "h": "The legal idea",
+       "p": "Holders of a credit licence must act efficiently, honestly and fairly and respond properly to hardship requests. Hardship means a customer who cannot meet repayments, for example after illness or job loss, and asks for a change. Outsourcing the calls does not outsource the duty. The report is a warning and a set of expectations, not a new rule or a penalty."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Economists expect unemployment to rise in 2027, which means more customers in arrears. A bank needs enough trained staff, systems that spot vulnerability and proper checks on any outside collector. Courts have already penalised Australian banks over hardship handling, so this is not theoretical.\n\nBanks must still recover money they are owed, because unpaid loans raise costs for other borrowers. The issue is how: early contact and a realistic plan often recover more than pressure."
+      },
+      {
+       "h": "What to watch next",
+       "p": "ASIC has said it is considering further measures. Watch for enforcement action or new guidance in 2027."
+      }
+     ],
+     "sources": [
+      {
+       "title": "26-315MR Harmful debt collection practices (ASIC)",
+       "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-315mr-harmful-debt-collection-practices-are-hitting-vulnerable-australians"
+      },
+      {
+       "title": "ASIC debt collection review (NewsCop)",
+       "url": "https://newscop.com.au/2026/12/14/asic-debt-collection-review-vulnerable/"
+      }
+     ],
+     "when": "2026-12-10"
+    },
+    {
+     "h": "AUSTRAC's new anti-money laundering era: more changes and fines for firms that did not enrol",
+     "d": "Further amendments became law on 26 November, with stages starting through to July 2027. AUSTRAC has also begun fining newly covered businesses that failed to enrol, months after lawyers, accountants and real estate agents came under the rules on 1 July.",
+     "why": "Banks rely on their business customers to meet these duties, and Westpac knows the cost of failing them.",
+     "more": [
+      {
+       "h": "What changed",
+       "p": "AML/CTF means anti-money laundering and counter-terrorism financing. AUSTRAC is the agency that supervises it. Reporting entities must check who their customers are, watch for unusual activity and report certain transactions.\n\nThe extension known as tranche 2 brought new professions into the system from 1 July 2026. The latest amendments add changes to customer checks and to rules for politically exposed persons from 27 November, a wider definition of terrorism financing from 24 December, and a new power for the Home Affairs Minister from 1 July 2027."
+      },
+      {
+       "h": "Enforcement",
+       "p": "Infringement notices for failing to enrol are $21,840 for a company and $4,368 for an individual, and can build up daily. An infringement notice is a fine issued without a court case."
+      },
+      {
+       "h": "The Westpac lesson",
+       "p": "In 2020 the Federal Court ordered Westpac to pay A$1.3 billion, after failures that included more than 19.5 million international transfer instructions not reported. It was a systems and oversight failure, not one bad employee. That history is why the bank's risk and compliance teams matter so much, and why graduates are taught early to escalate anything odd."
+      },
+      {
+       "h": "For business customers",
+       "p": "A small accounting or property firm may now ask its clients for identity documents it never asked for before. A banker can help by explaining that this is law, not distrust. A customer that handles other people's money and has weak controls is also a risk to the bank. In practice that means budgeting for staff time and software, and writing down who in the firm is responsible for reporting. Banks may also ask these customers more questions about where funds come from."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The first full-year compliance reports cover 1 July 2026 to 30 June 2027 and are lodged later in 2027."
+      }
+     ],
+     "sources": [
+      {
+       "title": "New AML/CTF amendments: what you need to know (AUSTRAC)",
+       "url": "https://www.austrac.gov.au/news-and-media/article/new-amlctf-amendments-what-you-need-know"
+      },
+      {
+       "title": "AUSTRAC begins issuing infringement notices (AUSTRAC)",
+       "url": "https://www.austrac.gov.au/news-and-media/media-release/austrac-begins-issuing-infringement-notices-non-enrolled-businesses"
+      },
+      {
+       "title": "Westpac ordered to pay $1.3 billion penalty (AUSTRAC)",
+       "url": "https://www.austrac.gov.au/news-and-media/media-release/westpac-ordered-pay-13-billion-penalty"
+      }
+     ],
+     "when": "2026-12"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-regulation-c1",
+     "q": "A lender sells overdue debts to a buyer that then harasses customers. Why can the lender still face regulatory trouble?",
+     "options": [
+      "Selling a debt is illegal",
+      "Its licence duties on hardship and fair conduct are not removed by outsourcing or selling",
+      "The buyer is automatically part of the RBA",
+      "Customers must keep paying the lender twice"
+     ],
+     "answer": 1,
+     "explain": "Duty stays with the licensee → poor oversight of the buyer → breach and reputation risk. Selling debts itself is legal."
+    },
+    {
+     "id": "2026-12-29-regulation-c2",
+     "q": "If unemployment rises in 2027, why would this ASIC report become more important for banks?",
+     "options": [
+      "More people in arrears means more collection contact, and more chances for poor conduct",
+      "Higher unemployment removes hardship rules",
+      "Banks stop lending entirely, so nothing is collected",
+      "ASIC only supervises banks during recessions"
+     ],
+     "answer": 0,
+     "explain": "Job losses → more arrears → heavier use of collections → higher conduct risk if systems are weak."
+    },
+    {
+     "id": "2026-12-29-regulation-c3",
+     "q": "Why does an accountant's weak anti-money laundering controls matter to the bank that holds the firm's accounts?",
+     "options": [
+      "The bank must pay the accountant's fines",
+      "It lowers the cash rate",
+      "Suspicious money can pass through the bank, adding to its own monitoring and legal risk",
+      "Accountants are not allowed to have bank accounts"
+     ],
+     "answer": 2,
+     "explain": "Weak gatekeeper → dirty money enters the system → it flows through bank accounts → the bank must detect and report it."
+    }
+   ]
+  },
+  {
+   "id": "wealth",
+   "name": "Wealth & super",
+   "minutes": 5,
+   "items": [
+    {
+     "h": "AMP's Oliver: super may return about 6% in 2027, with a mild recession on the way",
+     "d": "AMP chief economist Shane Oliver's mid-December outlook expects the average balanced super fund to return 6.0% in 2027 before fees and tax. He puts the chance of a mild Australian recession at 55%.",
+     "why": "It is a concrete planning case to compare with the banks' more hopeful forecasts.",
+     "more": [
+      {
+       "h": "The forecast",
+       "p": "Oliver has balanced funds at 6.0% for 2027, after 5.7% in 2026 and 8.9% in 2025. He expects unemployment to rise to 5.75%, home prices to fall a further 7%, and the Australian dollar to stay around 64 US cents. He sees the ASX 200 ending 2027 near 9,000, about where it is now, but with a fall of 15 to 20% or so possible along the way."
+      },
+      {
+       "h": "Rates",
+       "p": "His call is for RBA cuts from May, taking the cash rate to 3.85% by the end of 2027. Note that another AMP note referred to cuts from around August, so check the date of whichever you quote."
+      },
+      {
+       "h": "How a flat index can still mean positive returns",
+       "p": "Share returns come from price changes and dividends. If the index ends where it started, investors still collect dividends. A balanced fund also holds bonds and cash, which now pay more than they did a few years ago. Oliver's figures put Australian bonds at 4.8% and cash at 4.5%.\n\nThis is one economist using one model. Westpac and CommBank expect slower cuts, and CommBank says recession is probably avoided. A forecast return is a central guess with a wide range around it."
+      },
+      {
+       "h": "Your own money",
+       "p": "For someone starting work in 2027, decades from retirement, a bad year early on matters less than fees, staying invested and choosing an investment option that fits your time frame. Switching to cash after a fall locks in the loss and risks missing the recovery.\n\nWeaker markets slow growth in wealth balances, and so the fees charged on them. Customers also seek more advice when nervous."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Super research firms publish final 2026 calendar year returns in January."
+      }
+     ],
+     "sources": [
+      {
+       "title": "What red flags made AMP's chief economist predict a 2027 recession? (Motley Fool Australia)",
+       "url": "https://www.fool.com.au/2026/12/17/what-red-flags-just-made-amps-chief-economist-predict-a-2027-recession/"
+      },
+      {
+       "title": "2026 was messy, what about 2027? Shane Oliver (Livewire)",
+       "url": "https://www.livewiremarkets.com/wires/2026-was-messy-and-saw-slower-returns-but-what-about-2027"
+      }
+     ],
+     "when": "2026-12-16",
+     "mention": "Ask: if the recession call is right, which would you worry about first for your clients, shares or jobs?"
+    },
+    {
+     "h": "Background: tax changes due from July 2027 that leave super funds out",
+     "d": "May's federal budget proposed replacing the 50% capital gains discount and limiting negative gearing from 1 July 2027, with a minimum tax on discretionary trusts from 2028. Complying super funds are excluded.",
+     "why": "Excluding super changes the relative appeal of investing inside and outside it, a likely topic for advice clients.",
+     "more": [
+      {
+       "h": "The proposals",
+       "p": "From 1 July 2027 the 50% discount on capital gains would give way to indexation, which lifts the original cost for inflation, plus a minimum 30% tax on net gains. Only gains arising from that date would be caught. Negative gearing on established homes bought after 12 May 2026 would be restricted, while new builds are treated differently. A 30% minimum tax on discretionary trusts would start on 1 July 2028."
+      },
+      {
+       "h": "Check the status",
+       "p": "These were announced on 12 May 2026. We did not confirm in today's sources that every part has passed Parliament, so verify the current law before advising anyone.\n\nA capital gain is the profit from selling an asset. Negative gearing means a property's costs exceed its rent, and the loss is deducted against other income. A discretionary trust lets a trustee decide each year who receives income."
+      },
+      {
+       "h": "Why super matters",
+       "p": "Super is taxed under its own, generally lower, rates. If tax on gains rises for individuals but not for super funds, the same investment looks relatively better inside super. The trade-off is that super is locked away until retirement and has limits on how much you can put in."
+      },
+      {
+       "h": "What it means for Westpac",
+       "p": "Wealth and business customers with trusts may want to restructure. Property investors may borrow differently, which touches mortgage demand. A banker should not give tax advice without authority, but should know when to send a customer to someone who can.\n\nStarting out, the simple points are to know your marginal tax rate, keep records of what you pay for assets, and not to choose an investment only for its tax treatment."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Treasury and Parliament updates on the bills, and the three year window from July 2027 for restructuring out of discretionary trusts."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Three tax changes reshaping investment, trusts and business planning (Holding Redlich)",
+       "url": "https://www.holdingredlich.com/federal-budget-2026-27-three-tax-changes-reshaping-investment-trust-structures-and-business-planning"
+      },
+      {
+       "title": "Budget 2027 and SMSFs (SuperCentral)",
+       "url": "https://supercentral.com.au/resource-centre/newsletters/supercentral-news/budget-2027-smsfs-eight-comments"
+      }
+     ],
+     "when": "2026-05-12"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-wealth-c1",
+     "q": "AMP sees the ASX 200 ending 2027 near today's level. How can a balanced fund still post a positive return?",
+     "options": [
+      "Funds are paid a guaranteed return by the government",
+      "Dividends and income from bonds and cash add to returns even if share prices are flat",
+      "A flat index means share prices must have doubled",
+      "Fees turn into income when markets are flat"
+     ],
+     "answer": 1,
+     "explain": "Flat prices → dividends still paid, plus bond and cash interest → positive total return. No return is guaranteed."
+    },
+    {
+     "id": "2026-12-29-wealth-c2",
+     "q": "If tax on capital gains rises for individuals but not for super funds, what is the most likely effect on saving decisions?",
+     "options": [
+      "Super becomes relatively more attractive, within its contribution limits and access rules",
+      "Everyone must move all savings into super",
+      "Super becomes less attractive because it is excluded",
+      "Share prices stop changing"
+     ],
+     "answer": 0,
+     "explain": "Higher tax outside, unchanged inside → better relative after-tax return in super → more incentive, limited by caps and lock-up."
+    },
+    {
+     "id": "2026-12-29-wealth-c3",
+     "q": "Why can switching a young member's super to cash after a market fall hurt them?",
+     "options": [
+      "Cash is taxed at 100%",
+      "Cash always loses money every year",
+      "It turns a paper loss into a real one and risks missing the rebound",
+      "It stops employer contributions"
+     ],
+     "answer": 2,
+     "explain": "Sell low → loss locked in → recovery happens without them → smaller balance compounding for decades."
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business banking",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "David Jones closes stores through the holidays: the lesson for suppliers and lenders",
+     "d": "David Jones has been in voluntary administration since 5 November, owes at least A$459 million and is closing many of its stores over the Christmas period. Its chief executive told suppliers trade was strong.",
+     "why": "A large retailer's failure spreads to the small suppliers who bank with firms like Westpac.",
+     "more": [
+      {
+       "h": "Where it stands",
+       "p": "Receivers said they would close 19 of 38 stores, and later reports named further closures. Store closing dates published on 11 December ran through late December, including 28 December. Three binding offers for the business were reported in late November. We did not confirm the outcome of the sale."
+      },
+      {
+       "h": "Who gets paid",
+       "p": "In voluntary administration, an independent administrator takes control to see whether the company can be saved. A receiver is appointed by a secured lender to recover what it is owed. A creditor is anyone owed money.\n\nSecured lenders and employees rank ahead of ordinary suppliers, who are unsecured creditors. The retailer has more than 1,000 suppliers, so many could receive only part of what they are owed, and late."
+      },
+      {
+       "h": "The chain",
+       "p": "A supplier that sells on credit has already paid for materials and wages. If the customer fails, the invoice may not be paid, cash runs short, and the supplier struggles to meet its own loan and tax bills. A bad debt at one large firm can become stress at many small ones."
+      },
+      {
+       "h": "The banker's view",
+       "p": "A good business banker asks which customers depend heavily on one buyer, checks what they are owed and by whom, and may look at trade credit insurance or an adjusted facility before cash runs out. Retention of title clauses, which let a supplier keep ownership of goods until paid, can also help if properly registered.\n\nStrong sales during a closing-down period can reflect discounting, which clears stock at thin margins. Sales are not profit."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The creditors' vote on the company's future: a rescue agreement or liquidation."
+      }
+     ],
+     "sources": [
+      {
+       "title": "David Jones creditors owed at least $459 million (ABC)",
+       "url": "https://www.abc.net.au/news/2026-11-17/david-jones-creditors-owed-almost-half-a-billion-dollars/107389716"
+      },
+      {
+       "title": "David Jones receiver lists stores to close (ABC)",
+       "url": "https://www.abc.net.au/news/2026-11-11/david-jones-to-close-stores/107372854"
+      },
+      {
+       "title": "As it happened: final store closure dates (ABC)",
+       "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+      }
+     ],
+     "when": "2026-12"
+    },
+    {
+     "h": "Background: Payday Super's first summer and small-business cash flow",
+     "d": "Since 1 July, employers must get super to funds within seven business days of each payday rather than quarterly. The holiday season, when sales and staff hours swing, is its first big test.",
+     "why": "It moves cash out of businesses sooner, which can show up as demand for short-term credit.",
+     "more": [
+      {
+       "h": "The rule",
+       "p": "Super must reach the employee's fund within seven business days of payday. New staff, or a first payment to a new fund, get longer, 20 business days. The ATO's free clearing house for small businesses has closed, so employers use payroll software or a commercial service."
+      },
+      {
+       "h": "A simple example",
+       "p": "An employer pays no more super in total. What changes is timing. Before, a business could hold the money for up to three months and use it in the meantime. Now it leaves with every pay run.\n\nImagine a cafe paying staff weekly. Its super once built up over a quarter and was paid in one lump. Now a slice goes out every week, including the busy December weeks when wages are high, and into a quieter January when takings often drop."
+      },
+      {
+       "h": "The banker's view",
+       "p": "Ask for a week by week cash forecast rather than a quarterly one. A firm that was relying on the super money as a free buffer may need an overdraft, or may need to collect from customers faster. Rising use of an overdraft in January is worth a conversation before it becomes a problem."
+      },
+      {
+       "h": "Different views",
+       "p": "Supporters say workers are paid sooner and unpaid super is found faster, and their money starts earning earlier. Employers point to the extra administration and the loss of a cash buffer. Both can be true.\n\nPayments volumes, payroll services and short-term lending are all touched. It is also a chance to offer cash flow tools to business customers."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Late payment and insolvency figures for the March quarter will help show whether some firms are struggling with the new timing."
+      }
+     ],
+     "sources": [
+      {
+       "title": "What small businesses need to know about Payday Super (CommBank)",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/05/what-small-businesses-need-to-know-about-payday-super.html"
+      },
+      {
+       "title": "Payday Super guide (Rippling)",
+       "url": "https://www.rippling.com/en-AU/blog/payday-super-guide"
+      }
+     ],
+     "when": "2026-07-01"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-business-c1",
+     "q": "A large retailer fails owing suppliers. Why can this cause stress at small firms that were profitable last month?",
+     "options": [
+      "Profit is counted on sales made, but the cash may now never arrive to pay their own bills",
+      "Administration cancels the suppliers' own loans",
+      "Profitable firms cannot go short of cash",
+      "The RBA raises rates for suppliers only"
+     ],
+     "answer": 0,
+     "explain": "Sold on credit → customer fails → invoice unpaid → cash gap. Profit on paper is not cash in the bank."
+    },
+    {
+     "id": "2026-12-29-business-c2",
+     "q": "Payday Super does not raise the total super owed. Why might an employer still need more short-term credit?",
+     "options": [
+      "Because the tax rate on wages doubled",
+      "Because money leaves sooner, so it can no longer fund other costs in the meantime",
+      "Because super is now paid by the customer",
+      "Because banks must lend it to every employer"
+     ],
+     "answer": 1,
+     "explain": "Quarterly → per pay run → less cash held in the business → a gap to fill."
+    },
+    {
+     "id": "2026-12-29-business-c3",
+     "q": "Which clause or step would best protect a supplier of goods if a customer fails?",
+     "options": [
+      "Relying on the customer's past good name",
+      "Selling more on longer credit terms",
+      "A properly registered retention of title clause",
+      "Waiting until administration to check what is owed"
+     ],
+     "answer": 2,
+     "explain": "Title kept until paid, and registered → a claim to the goods → better than queuing as an unsecured creditor."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "name": "Australia–China",
+   "minutes": 8,
+   "items": [
+    {
+     "h": "China hits out at the US chip law but has announced no new countermeasure",
+     "d": "On Monday China's foreign ministry urged the US to stop politicising and weaponising trade and technology, noting objections from the Netherlands and the EU. The commerce ministry vowed countermeasures on 25 December, and reports say rare earth limits are being weighed.",
+     "why": "Rare earths are the pressure point that could drag Australian miners and the A$ into the fight.",
+     "more": [
+      {
+       "h": "Extraterritorial reach",
+       "p": "President Trump said on Sunday he would neither sign nor veto the bill, so it becomes law without him, with reports pointing to 1 January. It tightens controls on chip technology to China and presses allies to match US rules within 150 days or face wider US jurisdiction.\n\nThat is what upsets Europe and China: a US law that applies to firms in other countries. The EU said it regretted the adoption, and Dutch Prime Minister Rob Jetten called it unnecessary and unwise. The Netherlands matters because ASML, a key maker of chip machines, is Dutch."
+      },
+      {
+       "h": "The rare earth lever",
+       "p": "Rare earths are a group of metals used in magnets for cars, wind turbines and weapons. China dominates their processing. Reuters reported on 23 December that Beijing is considering broad new limits, possibly a ban. That is a report, not a decision. China's pause on its wider October 2025 rules runs out on 10 January 2027."
+      },
+      {
+       "h": "For Australia",
+       "p": "Australia has miners such as Lynas that supply rare earths from outside China, so a squeeze can lift their shares. The wider economy could still lose if a trade fight slows Chinese growth, which affects iron ore demand and the currency. For a bank, the things to check are which customers sell into Chinese factories, how long they could cope with delayed orders or licences, and whether a weaker Australian dollar would help or hurt them. Exporters can gain from a lower dollar, while importers pay more."
+      },
+      {
+       "h": "Different views",
+       "p": "Washington says the trade truce has been extended to July 2027, which argues for restraint. China's strong words argue some response is coming."
+      },
+      {
+       "h": "What to watch next",
+       "p": "1 January, when the law takes effect, and 10 January, when the rare earth pause ends."
+      }
+     ],
+     "sources": [
+      {
+       "title": "2026年12月28日外交部发言人毛宁主持例行记者会",
+       "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm"
+      },
+      {
+       "title": "Asian stocks sink as Trump to allow US chip bill to become law (France 24)",
+       "url": "https://www.france24.com/en/live-news/20261228-asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law"
+      },
+      {
+       "title": "EU and Netherlands push back (Korea Times)",
+       "url": "https://www.koreatimes.co.kr/world/20261223/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute"
+      },
+      {
+       "title": "China considers rare earth export ban (EUobserver)",
+       "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/"
+      }
+     ],
+     "when": "2026-12-28",
+     "mention": "Ask which clients would be hurt first if rare earth licences slowed: miners, carmakers or their lenders?"
+    },
+    {
+     "h": "China's markets on Monday: thinnest trading of the year, yuan steady at 6.684",
+     "d": "The Shanghai Composite slipped 0.11% to 3,553.67 while the tech-heavy STAR 50 fell 1.83% and turnover hit a low for the year. The onshore yuan closed at 6.68425 per US dollar at 4:30pm, almost unchanged.",
+     "why": "Thin volume and a steady yuan suggest caution rather than panic.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "Shenzhen's component index fell 0.34% to 10,274.88. The ChiNext, a board for growth companies, rose 0.23% to 2,194.40. Total turnover was about 1.1 trillion yuan. Glass fibre and communications equipment shares rose, while lighting, fishing and precious metals fell."
+      },
+      {
+       "h": "The currency",
+       "p": "The central bank set the daily midpoint, or fix, at 6.7017, 13 points weaker than Friday. The yuan may trade only within a band around that fix. The 4:30pm close of 6.68425 was stronger than the fix, meaning the market priced the yuan above the official starting point. This is the level to compare with our weekly prediction line of 6.6840 at Thursday's close: it is just on the weaker side."
+      },
+      {
+       "h": "Why Australia cares",
+       "p": "A higher number means more yuan per dollar, so a weaker yuan. It confuses many people, so say it aloud before you write it.\n\nThe yuan often moves with the Australian dollar, because traders see both as tied to Asian trade. A steady yuan removes one source of pressure on the A$, which was about 65 US cents on Monday."
+      },
+      {
+       "h": "Mind the volume",
+       "p": "When few shares change hands, price moves carry less information. Year-end also brings fund managers adjusting positions before books close. A practical example is a fall on very low turnover: it may only show that buyers stayed home. The same fall on heavy turnover would suggest many holders actively wanted out. Ask about volume before drawing a conclusion from any single day. The STAR 50, which holds many chip and science firms, was the weak spot, which fits the chip story elsewhere in Asia."
+      },
+      {
+       "h": "What to watch next",
+       "p": "China's official factory and services surveys on 31 December, and the yuan's 4:30pm close the same day."
+      }
+     ],
+     "sources": [
+      {
+       "title": "A股成交额再创年内新低 (每日经济新闻)",
+       "url": "https://www.nbd.com.cn/articles/2026-12-28/4689064.html"
+      },
+      {
+       "title": "A股收评 (21财经)",
+       "url": "https://www.21jingji.com/article/20261228/herald/5688316c5555bf41227fc816e3a8c4df.html"
+      },
+      {
+       "title": "在岸人民币兑美元收盘报6.68425 (界面新闻)",
+       "url": "https://www.jiemian.com/article/15495956.html"
+      },
+      {
+       "title": "12月28日人民币对美元中间价报6.7017 (中新网)",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755753.shtml"
+      }
+     ],
+     "when": "2026-12-28"
+    },
+    {
+     "h": "China will cut tariffs on 936 items from 1 January",
+     "d": "China's tariff commission will apply temporary import rates below its standard rates to 936 products in 2027, including key minerals, medical products and fuel cell parts. Some other earlier discounts will end.",
+     "why": "It shows Beijing using tariffs to lower input costs for industries it wants to grow.",
+     "more": [
+      {
+       "h": "What was announced",
+       "p": "The plan is dated 25 December and was published on Monday. It takes effect on 1 January. Besides the 936 lower rates, standard rates will be restored on some goods that had been discounted, and new tariff codes are being added for products such as sodium-ion batteries. Agreed rates continue under 25 trade agreements covering 35 countries or regions."
+      },
+      {
+       "h": "Why do it",
+       "p": "The standard rate here is the most-favoured-nation rate, which China applies to fellow members of the World Trade Organization. A provisional rate is a temporary lower one that can be changed each year.\n\nCheaper imported materials and parts lower costs for Chinese factories and can make medicines cheaper for households. It also signals openness at a time of trade disputes."
+      },
+      {
+       "h": "For Australia",
+       "p": "Australian goods already get preferential rates under the China-Australia Free Trade Agreement, so a cut to the standard rate can narrow Australia's price advantage over other suppliers on some items. We did not see the product list, so we cannot say which Australian exports, if any, are affected."
+      },
+      {
+       "h": "A banker's check",
+       "p": "An exporting customer should compare the rate they pay now with what competitors will pay from January. The answer depends on the exact product code, not the headline. For an importer of Chinese goods the change does nothing directly, since these are China's own import taxes. The people affected are sellers into China and the Chinese firms that buy from them. A useful question for any export customer is how much of their margin depends on the gap between their preferential rate and everyone else's."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The detailed annex listing the items, and any commentary from Australian trade officials or industry groups."
+      }
+     ],
+     "sources": [
+      {
+       "title": "China to adjust import tariff rates from 2027 (gov.cn)",
+       "url": "https://english.www.gov.cn/news/202612/28/content_WS6b32577cc6d00ca5f9a0f1e1.html"
+      },
+      {
+       "title": "China to lower tariffs on 936 products (BusinessToday)",
+       "url": "https://www.businesstoday.com.my/2026/12/28/china-to-lower-tariffs-on-936-products-from-jan-1-2027-maintain-preferential-rates-with-asean/"
+      }
+     ],
+     "when": "2026-12-28"
+    },
+    {
+     "h": "Australia's China beef quota resets on Friday, and exporters are lining up",
+     "d": "Australia can send 209,000 tonnes of beef to China at the lower tariff in 2027, up from 205,000 in 2026, before a 55% tariff applies. This year's allowance was used up by June.",
+     "why": "It is a clear case of how a trade rule shapes farm cash flow and timing.",
+     "more": [
+      {
+       "h": "The rule",
+       "p": "A safeguard is a temporary trade barrier meant to protect local producers from a surge of imports. China's measures run for three years from 1 January 2026. Australia's quota rises to 213,000 tonnes in 2028. Beef within the quota pays the usual rate, and beef above it pays 55%.\n\nProcessors shipped heavily early in the year to get in under the limit, and the quota was filled in June. Shipments to mainland China in the year to date fell about 18% compared with 2025, according to industry data."
+      },
+      {
+       "h": "Why a rush now",
+       "p": "With the counter back to zero on 1 January, exporters have been preparing to send product early. Industry bodies warn the 2027 quota could be used even faster, followed by another sharp drop. Cold storage in China is also reported to be full, and South American suppliers will be arriving at the same time."
+      },
+      {
+       "h": "For producers and lenders",
+       "p": "A front-loaded year means strong cash early and a test later. Processors and farmers may need other markets, such as the US, Japan or Korea, for the second half. A lender would ask how much of a customer's sales depend on China and when that cash arrives. Cash timing matters here: a processor may buy more cattle and hold more stock to beat the limit, which needs working capital before any sale is paid for."
+      },
+      {
+       "h": "Why it is not just politics",
+       "p": "The tariff applies to other supplying countries too, each with its own quota. It is about protecting Chinese cattle farmers, so a warmer diplomatic mood does not by itself remove it."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Monthly export data in January and February, which will show how quickly the new quota is filling."
+      }
+     ],
+     "sources": [
+      {
+       "title": "China safeguard measures on beef (Trade and Investment Queensland)",
+       "url": "https://www.tiq.qld.gov.au/news-and-events/insights-hub/articles/china-announced-safeguard-measures-on-beef-imports"
+      },
+      {
+       "title": "Beef exports build ahead of quota reset (MLA)",
+       "url": "https://www.mla.com.au/news-and-events/industry-news/beef-exports-build-ahead-of-quota-reset/"
+      }
+     ],
+     "when": "2026-12"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-china-c1",
+     "q": "Why could Chinese limits on rare earth exports help an Australian rare earth miner while hurting the wider economy?",
+     "options": [
+      "Buyers seek supply outside China, but a wider trade fight can slow Chinese demand for other Australian goods",
+      "Rare earths are Australia's only export",
+      "The limits lower world prices for all metals",
+      "Miners pay the tariff on behalf of other exporters"
+     ],
+     "answer": 0,
+     "explain": "Restricted Chinese supply → higher value for alternatives. Separately, trade conflict → slower growth → weaker demand for iron ore and others."
+    },
+    {
+     "id": "2026-12-29-china-c2",
+     "q": "The onshore USD/CNY number rises from 6.68 to 6.72. What does it mean?",
+     "options": [
+      "The yuan strengthened, because the number is bigger",
+      "The yuan weakened, because one US dollar now buys more yuan",
+      "The Australian dollar was devalued",
+      "China raised its tariffs"
+     ],
+     "answer": 1,
+     "explain": "More yuan per dollar → each yuan is worth less. Reading a bigger number as a stronger yuan is the common slip."
+    },
+    {
+     "id": "2026-12-29-china-c3",
+     "q": "Australia's beef quota resets and exporters rush to ship. What is the most likely pattern for 2027?",
+     "options": [
+      "Steady shipments all year, because quotas smooth trade",
+      "No shipments until the second half",
+      "Heavy early volumes, then a sharp fall once the quota is filled",
+      "A permanent end to the tariff"
+     ],
+     "answer": 2,
+     "explain": "First come, first served → rush → quota filled early → 55% tariff → shipments drop. A quota does the opposite of smoothing."
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "Global",
+   "minutes": 4,
+   "items": [
+    {
+     "h": "Wall Street slips after US strikes on Cuba and a tech pullback",
+     "d": "The S&P 500 fell 0.16% to 7,418.97 on Monday, the Nasdaq 0.38% and the Dow 0.11%. Investors weighed US air strikes on Havana and the chip export law, but the moves were small.",
+     "why": "It shows markets separate alarming news from news that changes profits or oil supply.",
+     "more": [
+      {
+       "h": "What happened in Cuba",
+       "p": "US forces struck military sites at Havana's port overnight. President Trump said the aim was to end Cuba's drone and missile programme. Cuban President Díaz-Canel reported one person wounded and said Cuba would not negotiate under coercion. Officials said no further strikes were planned, while Mr Trump warned of a much harsher response if Cuba retaliates. Accounts of the number of strikes differ."
+      },
+      {
+       "h": "The market",
+       "p": "The Dow closed at 50,481.92 and the Nasdaq at 25,090.63. The VIX, a measure of expected swings often called the fear gauge, rose about 4% to 15.43, still a calm level. The 10-year US government bond yield was about 5.03%, and oil eased after an early jump."
+      },
+      {
+       "h": "Why the calm",
+       "p": "An analyst quoted by CBS pointed to the very unequal military strength of the two sides and the absence of risk to energy supply. Markets react most when an event can change inflation, interest rates or company earnings. Cuba is not a significant oil exporter, so the channel that usually moves prices is weak here.\n\nChip and technology shares, because the export law can affect sales and supply chains. Cruise companies also fell."
+      },
+      {
+       "h": "The risks",
+       "p": "A longer conflict, involvement by other powers or disruption to shipping would change the picture. Thin year-end trading can also exaggerate the next move. It helps to separate a shock that changes the world economy from one that mainly changes headlines. The first tends to show up in oil, bond yields and company forecasts, so watch those three before concluding that a fall has a geopolitical cause.\n\nLocal energy and gold shares start the day under pressure from lower prices overnight."
+      },
+      {
+       "h": "What to watch next",
+       "p": "Cuba's response, and the Fed's December meeting minutes on Wednesday afternoon US time."
+      }
+     ],
+     "sources": [
+      {
+       "title": "U.S. stocks lower at close of trade (Investing.com)",
+       "url": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189"
+      },
+      {
+       "title": "US launches military strike against Cuba (Al Jazeera)",
+       "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      },
+      {
+       "title": "Stock market sinks after airstrikes against Cuba (CBS)",
+       "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks"
+      }
+     ],
+     "when": "2026-12-28"
+    },
+    {
+     "h": "Wall Street's 2027 S&P targets split from 7,700 to 9,000",
+     "d": "JPMorgan cut its year-end 2027 target to 7,700 from 8,200 on 15 December, citing the risk of more Fed rate rises. Goldman Sachs and Morgan Stanley sit at 8,700 and Deutsche Bank at 9,000.",
+     "why": "The disagreement is mostly about interest rates and whether AI spending turns into profit.",
+     "more": [
+      {
+       "h": "The numbers",
+       "p": "Bank of America is near the bottom at 7,800. From Monday's close of 7,418.97, 7,700 is a rise of about 4% and 8,700 about 17% (our arithmetic). Morgan Stanley expects S&P 500 earnings to grow 14% in 2027. JPMorgan also expects 13% growth but cannot rule out a mild fall in earnings in 2028. Goldman has raised its odds of a US recession to 20%, citing AI financing and higher rates."
+      },
+      {
+       "h": "Same profits, different price",
+       "p": "Notice that JPMorgan and Morgan Stanley expect similar profit growth yet reach very different targets. The difference is mostly the multiple, meaning what investors will pay for each dollar of profit. Higher rates make safe bonds more attractive, so that multiple tends to fall."
+      },
+      {
+       "h": "The Fed, and your own investing",
+       "p": "US core inflation was 3.4% on the latest official reading, above the Fed's 2% goal. With a 10-year yield near 5%, shares have to offer more to compete.\n\nTargets cluster above the current level almost every year, so their existence is not evidence that shares will rise. Spread across many companies and countries, and invest money you will not need soon."
+      },
+      {
+       "h": "For Westpac",
+       "p": "Global market moods affect wealth balances and the cost of the money Australian banks borrow overseas. A worked example shows the gap. If a company earns one dollar a share and investors pay 20 times earnings, the share is worth 20 dollars. If they will only pay 18 times, it is worth 18, with no change at all in the business. An index works the same way, and higher interest rates are the usual reason investors pay less."
+      },
+      {
+       "h": "What to watch next",
+       "p": "The Fed's January meeting, where markets have been expecting another rise, and US company results from mid-January."
+      }
+     ],
+     "sources": [
+      {
+       "title": "S&P 500 2027 forecasts: 7,700 to 9,000 (FinanceFeeds)",
+       "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+      },
+      {
+       "title": "23 price targets for 2027 (aktiencheck)",
+       "url": "https://aktiencheck.de/en/artikel/sp-500-prognose-2027-22-12-2026"
+      }
+     ],
+     "when": "2026-12"
+    }
+   ],
+   "check": [
+    {
+     "id": "2026-12-29-global-c1",
+     "q": "Why did US shares fall only slightly after military strikes on Cuba?",
+     "options": [
+      "Stock markets ignore all military events",
+      "The strikes raised profits at most companies",
+      "Trading was suspended",
+      "The event had little clear path to oil supply, inflation or company profits"
+     ],
+     "answer": 3,
+     "explain": "No energy or earnings channel → little repricing. Markets do react to conflicts that threaten supply."
+    },
+    {
+     "id": "2026-12-29-global-c2",
+     "q": "Two banks forecast similar profit growth but very different index targets. What most likely explains the gap?",
+     "options": [
+      "They use different currencies",
+      "One assumes a lower price-to-earnings multiple, for example because rates stay high",
+      "Profits do not matter to share prices",
+      "One forecasts a different number of trading days"
+     ],
+     "answer": 1,
+     "explain": "Higher rates → bonds compete → investors pay less per dollar of profit → lower target from the same earnings."
+    },
+    {
+     "id": "2026-12-29-global-c3",
+     "q": "If US inflation fell faster than expected, what would most likely happen to the case for the higher S&P targets?",
+     "options": [
+      "It strengthens, because fewer rate rises would support higher multiples",
+      "It weakens, because lower inflation always cuts profits",
+      "No change, because the Fed ignores inflation",
+      "It weakens, because bond yields would jump"
+     ],
+     "answer": 0,
+     "explain": "Lower inflation → less tightening expected → lower yields → higher valuations, unless it comes with a recession."
+    }
+   ]
+  }
+ ],
+ "primer": [
+  {
+   "term": "Tariff-rate quota",
+   "text": "A set amount of a good can be imported at a low tariff. Anything above that amount pays a much higher rate."
+  },
+  {
+   "term": "Extraterritorial law",
+   "text": "A country’s law that reaches companies or conduct outside its borders, for example foreign firms that use its technology."
+  },
+  {
+   "term": "Index price target",
+   "text": "A forecast level for a share index at a future date, usually built from expected profits multiplied by the price investors will pay for them."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-12-29-q1",
+   "type": "written",
+   "topic": "Trade, technology and markets",
+   "q": "Hong Kong technology shares fell 3.48% on Monday as a US chip export law headed into force. In 100 to 150 words, explain why a US law can lower the value of companies listed in Hong Kong, how the dispute could then reach the Australian dollar or an Australian miner, and one thing that would limit the damage."
+  }
+ ],
+ "chinese": {
+  "segments": [
+   {
+    "t": "中国股市"
+   },
+   {
+    "t": "成交",
+    "py": "chéngjiāo"
+   },
+   {
+    "t": "很少，是今年的"
+   },
+   {
+    "t": "新低",
+    "py": "xīndī"
+   },
+   {
+    "t": "。创业板先"
+   },
+   {
+    "t": "停止",
+    "py": "tíngzhǐ"
+   },
+   {
+    "t": "下跌。"
+   }
+  ],
+  "english": "Trading in China's share market was very light, a new low for this year. The ChiNext board was the first to stop falling.",
+  "original": {
+   "title": "A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了 (每日经济新闻)",
+   "url": "https://www.nbd.com.cn/articles/2026-12-28/4689064.html"
+  },
+  "words": [
+   {
+    "hz": "成交",
+    "py": "chéngjiāo",
+    "en": "to trade, completed deals"
+   },
+   {
+    "hz": "新低",
+    "py": "xīndī",
+    "en": "new low"
+   },
+   {
+    "hz": "停止",
+    "py": "tíngzhǐ",
+    "en": "to stop"
+   }
+  ]
+ },
+ "markets": {
+  "summary": "The ASX reopens today after four days shut and has no close yet. On Monday Hong Kong fell 1.38%, Shanghai slipped 0.11% and Wall Street eased, with technology weakest as the US chip law and strikes on Cuba unsettled investors.",
+  "forWestpac": "US yields near 5% keep offshore funding dear. A chip and rare earth fight is the main new risk to the Australian dollar, while fixed mortgage cuts show competition is building.",
+  "extras": [
+   {
+    "name": "RBA cash rate",
+    "sub": "Held 8 Dec; market about 91% for no change in Feb (ABC, as reported 22 Dec)",
+    "value": "4.85%"
+   },
+   {
+    "name": "ASX 200",
+    "sub": "Thu 24 Dec close; reopens Tue 29 Dec",
+    "value": "9,026.9",
+    "change": "+0.65%"
+   },
+   {
+    "name": "Hang Seng",
+    "sub": "Mon 28 Dec close",
+    "value": "22,383.55",
+    "change": "-1.38%"
+   },
+   {
+    "name": "Hang Seng Tech",
+    "sub": "Mon 28 Dec close",
+    "value": "3,495.72",
+    "change": "-3.48%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "sub": "Mon 28 Dec close",
+    "value": "3,553.67",
+    "change": "-0.11%"
+   },
+   {
+    "name": "USD/CNY",
+    "sub": "Mon 28 Dec onshore 16:30 close; PBoC fix 6.7017",
+    "value": "6.68425"
+   },
+   {
+    "name": "AUD/USD",
+    "sub": "28 Dec, approximate (FXStreet, Xe)",
+    "value": "about 0.650"
+   },
+   {
+    "name": "S&P 500",
+    "sub": "Mon 28 Dec US close",
+    "value": "7,418.97",
+    "change": "-0.16%"
+   },
+   {
+    "name": "US 10-year Treasury yield",
+    "sub": "Mon 28 Dec, approximate",
+    "value": "about 5.03%"
+   },
+   {
+    "name": "Iron ore",
+    "sub": "28 Dec, Trading Economics benchmark",
+    "value": "about US$88.70/t"
+   }
+  ]
+ }
+}

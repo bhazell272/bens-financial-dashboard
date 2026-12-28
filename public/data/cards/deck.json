@@ -7393,6 +7393,27 @@
       "py": "jūmín",
       "en": "resident, household",
       "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-29-1",
+      "hz": "成交",
+      "py": "chéngjiāo",
+      "en": "to trade, completed deals",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-29-2",
+      "hz": "新低",
+      "py": "xīndī",
+      "en": "new low",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-29-3",
+      "hz": "停止",
+      "py": "tíngzhǐ",
+      "en": "to stop",
+      "deck": "Finance words"
     }
   ]
 }
