@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7413,6 +7413,27 @@
       "hz": "停止",
       "py": "tíngzhǐ",
       "en": "to stop",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-30-1",
+      "hz": "以旧换新",
+      "py": "yǐ jiù huàn xīn",
+      "en": "trade in old for new",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-30-2",
+      "hz": "新能源",
+      "py": "xīn néngyuán",
+      "en": "new energy (electric and hybrid)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-30-3",
+      "hz": "补贴",
+      "py": "bǔtiē",
+      "en": "subsidy",
       "deck": "Finance words"
     }
   ]

@@ -1,0 +1,1415 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T22:50:00Z",
+  "readMinutes": 12,
+  "fullMinutes": 49,
+  "top": [
+    {
+      "h": "Banks lead the ASX to 9,078 after Christmas",
+      "d": "The ASX 200 rose 0.57% with all four big banks higher; Westpac gained 0.94% to A$34.22."
+    },
+    {
+      "h": "Yuan strengthens to 6.6722 as China renews trade-in subsidies",
+      "d": "The 4:30pm close is below this week's 6.6840 line, with Thursday still to go. No new countermeasure to the US chip law was seen."
+    },
+    {
+      "h": "Wall Street falls and US yields push higher ahead of Fed minutes",
+      "d": "The S&P 500 lost 0.3%. Minutes arrive at 3am Thursday Shanghai time."
+    }
+  ],
+  "sections": [
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Westpac now sees home prices falling 13% from their peak, with sales down more sharply",
+          "d": "Westpac's December Housing Pulse deepens its forecast to a 13% national fall from peak to trough, with turnover (the number of sales) down 28%. It sees an uneasy first half of 2027 and RBA easing possibly starting in August.",
+          "why": "Home loans are Westpac's biggest business, so prices and sales volumes affect both new lending and the safety of existing loans.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "Westpac Economics publishes Housing Pulse, its regular review of the property market. In September it expected a peak-to-trough fall of about 7%. The December edition puts it at 13%. 'Peak to trough' means from the highest point to the lowest, whenever each happens. It is not a one-year forecast."
+            },
+            {
+              "h": "The numbers",
+              "p": "Westpac expects turnover to fall 28% over the cycle. It reports that its Housing Sentiment Index lifted 3.9% to 87 in December, although fewer people plan to transact. A reading below 100 generally means pessimism outweighs optimism.\n\nFor context, Cotality's Home Value Index fell 1.7% in November, leaving values 8.5% below their peak and taking about A$81,000 off the median dwelling. Cotality calls it the largest downturn in records going back to the mid-1980s."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Two separate channels matter. The first is volume: fewer sales mean fewer new loans, so banks compete harder for the borrowers who remain, which tends to squeeze margins. The second is risk: a mortgage is secured on the house. If prices fall, more recent borrowers can end up owing more than the home is worth (negative equity). That does not cause a default by itself. People usually stop paying because they lose income. But when both happen together, the bank loses more on each bad loan.\n\nWestpac's chief executive told the December annual meeting that he expects mortgage stress to keep rising."
+            },
+            {
+              "h": "Different views",
+              "p": "Forecasts differ widely. One report says CommBank expects a much deeper fall of nearly 20%. Much depends on when interest rates start to fall, and forecasters do not agree on that."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The December-quarter consumer price figures on 27 January and the RBA decision on 9 February will shape whether a mid-2027 rate cut still looks likely."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Westpac Housing Pulse December 2026 (Westpac IQ)",
+              "url": "https://www.westpaciq.com.au/economics/2026/12/westpac-housing-pulse-december-2026"
+            },
+            {
+              "title": "Cotality: home values post largest decline in at least 40 years",
+              "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years"
+            },
+            {
+              "title": "Westpac now tips 7.3% peak-to-trough fall (Broker News)",
+              "url": "https://www.brokernews.com.au/news/breaking-news/westpac-now-tips-7-3-peaktotrough-fall-in-house-prices-290063.aspx"
+            },
+            {
+              "title": "CommBank cuts house price forecasts (The Nightly)",
+              "url": "https://thenightly.com.au/politics/australia/commonwealth-bank-slashes-house-price-growth-forecasts-nationwide-in-largest-expected-downturn-on-record-c-23109377"
+            },
+            {
+              "title": "Westpac warns mortgage stress will worsen (The Adviser)",
+              "url": "https://www.theadviser.com.au/lender/49425-westpac-warns-mortgage-stress-will-worsen-as-arrears-climb-2"
+            }
+          ],
+          "when": "December 2026",
+          "mention": "Ask a mentor: in this downturn, does Westpac worry more about fewer new loans or about losses on existing ones?"
+        },
+        {
+          "h": "From Friday, Westpac's Capital Notes start living under APRA's new capital rules",
+          "d": "On 1 January APRA removes Additional Tier 1 (AT1) capital, the category bank hybrids such as Westpac's Capital Notes belong to. Existing notes keep their legal terms and count as Tier 2 capital until their first call date, which is 2032 at the latest.",
+          "why": "It changes how Westpac funds its safety buffer and, over time, removes an investment many wealth clients hold.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "Banks must hold capital, money that can absorb losses. The strongest layer is Common Equity Tier 1 (CET1): shares and retained profit. AT1 came next, usually as hybrids listed on the ASX. A hybrid pays regular distributions like a bond but can be converted into shares or written off if the bank gets into serious trouble. APRA decided hybrids would not work cleanly in a crisis, partly because many are held by small investors, and is phasing them out."
+            },
+            {
+              "h": "The numbers",
+              "p": "APRA's earlier proposal let large banks replace 1.5% of AT1 with 1.25% of Tier 2 capital (mostly subordinated debt) and 0.25% of CET1, a split Westpac has also described in its releases. APRA's final framework also sets a minimum leverage ratio of 3.25% measured with CET1, and lifts the CET1 minimum for advanced banks from 4.50% to 6.00%.\n\nWestpac's Capital Notes 7 and 9 each paid A$1.4179 a note on 22 December. For Notes 7 that reflects an annual rate of 5.6872%: the three-month bank bill rate plus a 3.40% margin."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Tier 2 debt is generally cheaper to issue than hybrids, but the extra CET1 is shareholders' money, which is the most expensive kind. The net effect on Westpac's costs is likely to be small. APRA's stated aim is a simpler, more reliable buffer, not a higher total requirement."
+            },
+            {
+              "h": "For wealth clients",
+              "p": "Someone who holds hybrids for income will need somewhere to put the money when each series is called or reaches its end. Alternatives such as term deposits, bonds or shares carry different risks, so this is a conversation about goals and risk, not a like-for-like swap. Check each series' prospectus and the bank's ASX notices for dates."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The new standards start on 1 January 2027. APRA expects all outstanding AT1 to reach a first call date by 2032."
+            }
+          ],
+          "sources": [
+            {
+              "title": "APRA finalises changes to phase out Additional Tier 1 capital instruments",
+              "url": "https://www.apra.gov.au/news-and-publications/apra-finalises-changes-phase-out-additional-tier-1-capital-instruments"
+            },
+            {
+              "title": "Westpac sets December 2026 distribution for Capital Notes 7 (TipRanks)",
+              "url": "https://www.tipranks.com/news/company-announcements/westpac-sets-december-2026-distribution-for-capital-notes-7"
+            },
+            {
+              "title": "Westpac ASX release on the AT1 changes (LSE RNS)",
+              "url": "https://www.rns-pdf.londonstockexchange.com/rns/9632P_1-2026-8-10.pdf"
+            }
+          ],
+          "when": "2027-01-01"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-westpac-c1",
+          "q": "Westpac expects house prices to fall and sales to drop sharply. What is the most likely effect of fewer sales on competition between lenders?",
+          "options": [
+            "Lenders raise margins because each new loan is now scarce",
+            "Lenders compete harder on price for the smaller pool of new borrowers, which pressures margins",
+            "Competition stops because existing borrowers cannot refinance",
+            "Margins are unaffected because only the RBA sets loan prices"
+          ],
+          "answer": 1,
+          "explain": "Fewer purchases → less new loan demand → banks chase the same borrowers with discounts → thinner margins. The cash rate is only one input into loan pricing."
+        },
+        {
+          "id": "2026-12-30-westpac-c2",
+          "q": "Why would falling house prices hurt a bank much more if unemployment also rose?",
+          "options": [
+            "Falling prices automatically put borrowers into default",
+            "Unemployment lowers the value of the bank's deposits",
+            "The RBA would have to raise the cash rate, which cancels the loan security",
+            "Job losses cause missed repayments, and lower prices mean the sale of the home may not cover the loan"
+          ],
+          "answer": 3,
+          "explain": "Income loss → default; price fall → weaker security → bigger loss per default. Price falls alone usually do not make people stop paying."
+        },
+        {
+          "id": "2026-12-30-westpac-c3",
+          "q": "As Westpac's hybrids are replaced mostly with Tier 2 debt plus a little extra CET1, what trade-off is at work?",
+          "options": [
+            "Cheaper subordinated debt offsets the higher cost of holding slightly more shareholder capital",
+            "Tier 2 debt is stronger than share capital, so less capital is needed",
+            "Removing hybrids removes all need for loss-absorbing money",
+            "The change makes term deposits count as CET1"
+          ],
+          "answer": 0,
+          "explain": "Hybrids out → mostly debt (cheaper) plus some equity (dearer) → small net cost effect. CET1, not Tier 2, is the strongest layer."
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Big four banks",
+      "minutes": 4,
+      "items": [
+        {
+          "h": "ASX 200 rises 0.57% to 9,078 as all four big banks gain after Christmas",
+          "d": "The index added 51 points on Tuesday, a seventh straight rise. CommBank gained 1.19% to A$163.02, Westpac 0.94% to A$34.22, NAB 0.64% to A$36.10 and ANZ 0.21% to A$38.15, while the big iron ore miners fell.",
+          "why": "Banks are a large slice of the index, so money moving into them can lift the whole market even when miners fall.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The market reopened after four days shut despite a weaker lead from Wall Street. Reports say nine or ten of the 11 sectors rose, with materials (miners) the main drag. BHP slipped 0.41% to A$58.42. Technology stocks did well, and rare earths producer Lynas gained as traders weighed possible Chinese supply curbs. One report gives a slightly different Westpac close of A$34.13; the ASX and Morningstar figure is A$34.22."
+            },
+            {
+              "h": "Why banks can rise while miners fall",
+              "p": "The ASX 200 is weighted by company size, and banks and miners are its two biggest groups. They respond to different things. Miners depend on commodity prices and Chinese demand. Banks depend on the Australian economy, interest rates and credit quality. When investors want to stay in shares but are wary of China or commodities, money often rotates into banks.\n\nThin holiday trading matters too. With fewer buyers and sellers, a modest order can move a price further than usual, so one session says little about fundamentals."
+            },
+            {
+              "h": "Also on the day",
+              "p": "Data centre company NextDC rejected a proposal from a vehicle owned equally by Goodman Group and Digital Realty, which holds 19.9%. The NextDC board said any bid for control should go to all shareholders at a premium."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "A higher share price does not change Westpac's loans or margins. It does affect the cost of raising equity and how investors judge the bank against peers. The bigger tests remain arrears and margins in 2027."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The ASX closes early on Thursday 31 December, with normal trading ending at 2:10pm Sydney time (11:10am in Shanghai). It is shut on Friday 1 January and reopens on Monday 4 January."
+            }
+          ],
+          "sources": [
+            {
+              "title": "ASX 200 climbs 51 points as banks and tech drive post-Christmas rally (news.com.au)",
+              "url": "https://www.news24.com.au/latest/asx-200-climbs-51-points-as-banks-and-tech-drive-postchristmas-rally/news-story/a1e5b1d351e02f548cf695d956fae3b5"
+            },
+            {
+              "title": "Australian shares close higher for a seventh straight session (QNC)",
+              "url": "https://qncnews.com/2026/12/29/australian-shares-close-higher-for-a-seventh-straight-session-as-banks-offset-iron-ore-falls/"
+            },
+            {
+              "title": "ASX trading calendar",
+              "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+            },
+            {
+              "title": "NextDC rejects takeover proposal (Rask)",
+              "url": "https://www.raskmedia.com.au/2026/12/29/are-nextdc-asxnxt-shares-a-buy-after-rejecting-the-takeover-offer/"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "Brokers head into 2027 wary of the big four, and most negative on CommBank",
+          "d": "A Motley Fool Australia tally finds no big-four bank with a majority of buy ratings. It reports 14 of 16 analysts rating CommBank a sell, 9 of 16 Westpac a sell, and most rating ANZ and NAB around hold.",
+          "why": "It shows that a strong bank and a good share to buy are different questions, a distinction you will need in wealth conversations.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The article uses analyst ratings and price targets collected by market data services. The average targets imply CommBank about 21.5% lower, Westpac about 3.8% lower, ANZ about 4.5% lower and NAB about 1.5% higher over 12 months. NAB's average target is A$36.65. CommBank trades on a price-to-earnings ratio of around 25 and ANZ around 15. Figures differ between data providers, and this is one outlet's summary."
+            },
+            {
+              "h": "Reading a price-to-earnings ratio",
+              "p": "The P/E ratio is the share price divided by annual profit per share. A P/E of 25 means investors pay A$25 for each A$1 of current yearly profit. They usually do that only if they expect faster growth or lower risk. If profit growth is weak, a high P/E leaves little room for disappointment, which is why analysts can admire a bank and still rate its shares a sell."
+            },
+            {
+              "h": "Why caution now",
+              "p": "Bank earnings are expected to be roughly flat in FY27 by at least one broker, Jefferies. The reasons are familiar: fewer home loans in a falling property market, competition on price, and rising bad debt charges. NAB shares fell 18% this year in a Motley Fool review after impairment charges nearly doubled."
+            },
+            {
+              "h": "Different views",
+              "p": "Ratings are opinions with a mixed record. CommBank has often traded above targets because many Australian investors and super funds hold it for dividends and stability. A sell rating does not tell a client what to do: tax, income needs and concentration matter. This is general information, not advice."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Half-year and quarterly results early in 2027 will test whether arrears and margins are tracking as banks guided."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Which ASX 200 bank stocks are a buy for 2027? (Motley Fool Australia)",
+              "url": "https://www.fool.com.au/2026/12/30/which-asx-200-bank-stocks-are-a-buy-for-2027/"
+            },
+            {
+              "title": "Down 18%, are NAB shares a bargain for 2027? (Motley Fool Australia)",
+              "url": "https://www.fool.com.au/2026/12/23/down-18-are-nab-shares-the-asxs-biggest-bank-bargain-for-2027/"
+            },
+            {
+              "title": "Australian banks face growing credit risks (Yahoo Finance)",
+              "url": "https://au.finance.yahoo.com/news/australian-banks-face-growing-credit-003300837.html"
+            }
+          ],
+          "when": "2026-12-30"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-banks-c1",
+          "q": "Iron ore miners fell but the ASX 200 rose. Which mechanism best explains this?",
+          "options": [
+            "The index ignores mining shares on days of thin trading",
+            "Lower iron ore prices raise bank lending margins directly",
+            "Banks carry a large index weight and their gains outweighed the miners' falls",
+            "Every share in the index moved up by the same amount"
+          ],
+          "answer": 2,
+          "explain": "Big weight in banks → their rise adds more points than miners subtract. No direct link runs from iron ore prices to bank margins on the day."
+        },
+        {
+          "id": "2026-12-30-banks-c2",
+          "q": "A bank is profitable and well run, yet analysts rate its shares a sell. What most likely explains this?",
+          "options": [
+            "The price already assumes more growth than analysts expect the bank to deliver",
+            "Profitable banks cannot pay dividends",
+            "A sell rating means analysts expect the bank to fail",
+            "A high P/E ratio proves profits will soon rise quickly"
+          ],
+          "answer": 0,
+          "explain": "High price relative to earnings → high expectations → weak growth disappoints → lower expected share price. Business quality and value are separate."
+        },
+        {
+          "id": "2026-12-30-banks-c3",
+          "q": "What would most weaken the case that a high bank P/E is too expensive?",
+          "options": [
+            "A further rise in bad debt charges",
+            "Evidence that profit growth will be much faster than currently expected",
+            "A fall in the number of home sales",
+            "Tougher price competition for new loans"
+          ],
+          "answer": 1,
+          "explain": "Faster earnings → the same price buys more future profit → the valuation looks reasonable. The other three would strengthen the bearish case."
+        }
+      ]
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Hang Seng recovers 0.5% to 22,496, led by a jump in Lenovo",
+          "d": "Hong Kong's benchmark rose 112 points on Tuesday after Monday's 1.38% fall, and the Hang Seng Tech index gained 0.48% to 3,512.56. Lenovo jumped 7.41%, but turnover shrank to HK$138.6 billion.",
+          "why": "A small bounce on light volume suggests investors have not yet decided what the US chip law means for Chinese technology.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The index traded higher earlier in the day, up more than 1% around midday, before giving back much of the gain. Optical communications, circuit board and chip shares did well. Lenovo led the large companies, with one report linking the rise to expected demand for AI servers."
+            },
+            {
+              "h": "The numbers",
+              "p": "Turnover fell about 12% from Monday. Southbound money, meaning mainland investors buying Hong Kong shares through the Stock Connect link, showed a net outflow of HK$2.4 billion, according to Ming Pao. Southbound buying has been an important support for Hong Kong, so a day of net selling is worth noticing, though one day is not a trend.\n\nThe two indexes measure different things. The Hang Seng covers the largest companies across banks, insurers, property, energy and internet firms. The Tech index holds only technology names, so it swings more. On Monday it fell far further than the main index, and on Tuesday it recovered only a small part of that loss: 0.48% after a 3.48% drop."
+            },
+            {
+              "h": "How to read it",
+              "p": "A bounce after a sharp fall is common as short sellers take profits and bargain hunters step in. Volume helps judge conviction: a rally on heavy trading says many investors changed their view, while one on thin year-end trading may reflect only a few. The fading of the midday gain points the same way.\n\nArithmetic also matters. After a fall, a rise of the same percentage does not get you back to the start, because it is calculated on a smaller number. A client who sees 'down 1.38%, then up 0.5%' is still well behind where the week began."
+            },
+            {
+              "h": "For your Hong Kong interest",
+              "p": "Hong Kong sits between Chinese companies and global money. Chinese earnings and policy drive many listed firms, while the Hong Kong dollar's peg to the US dollar means local interest rates tend to follow the Fed. Interview answers that name both forces are stronger than ones that mention only China."
+            },
+            {
+              "h": "What to watch next",
+              "p": "China's official purchasing managers' indexes on Thursday 31 December at 9:30am will give the first read on December activity."
+            }
+          ],
+          "sources": [
+            {
+              "title": "港股收盘：恒生指数涨0.5% 恒生科技指数涨0.48% (天天基金)",
+              "url": "https://fund.eastmoney.com/a/202612293966789880.html"
+            },
+            {
+              "title": "恒指收市升112点 成交不足1400亿 (明报财经)",
+              "url": "https://finance.mingpao.com/fin/instantf/20261229/1798531846181/%E6%81%92%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87112%E9%BB%9E-%E6%88%90%E4%BA%A4%E4%B8%8D%E8%B6%B31400%E5%84%84-%E5%8C%97%E6%B0%B4%E6%B5%81%E5%87%BA24%E5%84%84%E5%85%83"
+            },
+            {
+              "title": "恒生指数上涨0.5%，集成电路板块表现强势 (21经济网)",
+              "url": "https://www.21jingji.com/article/20261229/herald/ab6fce0ba1a16b9d242b07bd6556686e.html"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "Hong Kong banks borrow a record HK$35.3 billion from the HKMA after a payment delay",
+          "d": "Banks used the Hong Kong Monetary Authority's discount window for HK$35.3 billion on Monday, the most in data back to 1998. The HKMA cited payment delays at one unnamed bank; media link it to a Standard Chartered service outage the same day.",
+          "why": "It shows how a computer failure at one bank can quickly become a cash shortage at others.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "Banks pay each other all day through a real-time gross settlement (RTGS) system, where each payment is settled one by one in central bank money. Each bank counts on incoming payments to fund its outgoing ones. If a large bank is slow to send, others can finish the day short of cash. The discount window lets them borrow overnight from the HKMA against high-quality collateral.\n\nThe window is designed to be used. Borrowing costs more than normal market funding in ordinary times, so banks turn to it when they need money quickly at the end of the day. The HKMA lends only against securities it accepts, so a bank needs to hold those assets before trouble arrives."
+            },
+            {
+              "h": "What happened",
+              "p": "The HKMA said operational delays at a certain bank on 28 December affected the flow of interbank funds, and that the settlement system itself was working normally. It did not name the bank. Standard Chartered had a service disruption that day in Hong Kong, Singapore and Malaysia and says it was not cyber-related. The HKMA has asked the bank to explain."
+            },
+            {
+              "h": "Why it is not a run",
+              "p": "The borrowing reflects timing, not doubts about whether banks are sound. But it came at a tight time: one-month HIBOR, the rate Hong Kong banks charge each other, had risen above 4% in late December on year-end cash demand.\n\nA run is different: depositors or lenders pull money because they fear losses, and the pressure keeps building. A payment delay ends once the late payments arrive and the overnight loans are repaid."
+            },
+            {
+              "h": "What it means for banks",
+              "p": "Operational resilience is now a balance sheet matter. Banks hold liquid assets partly so they can survive a day when expected money does not arrive. The same logic applies to Westpac in Australia, where regulators have pressed banks on cyber and outage planning after NAB's December attack."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Whether the HKMA publishes findings, and whether HIBOR falls back once the year-end passes. Neither has a confirmed date."
+            }
+          ],
+          "sources": [
+            {
+              "title": "HKMA overnight lending to banks hits record after lender outage (The Edge Singapore)",
+              "url": "https://www.theedgesingapore.com/news/news/hkma-overnight-lending-banks-hits-record-after-lender-outage"
+            },
+            {
+              "title": "HKMA injects over HK$35.3b via discount window (The Standard)",
+              "url": "https://www.thestandard.com.hk/finance/article/352566/HKMA-injects-over-HK353b-via-discount-window-largest-in-at-least-seven-years"
+            },
+            {
+              "title": "1-month HIBOR rises to 4.01% (AASTOCKS)",
+              "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1560555/latest-news"
+            }
+          ],
+          "when": "2026-12-28",
+          "mention": "Ask someone in operations: how does a bank plan its cash for a day when a big counterparty's payments arrive late?"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-hk-c1",
+          "q": "The Hang Seng bounced on much lower turnover. What does the thin volume most suggest?",
+          "options": [
+            "The rally is stronger because nobody wants to sell",
+            "The US chip law has been withdrawn",
+            "Turnover and price are the same measure, so both rose",
+            "Fewer investors are behind the move, so it says less about a lasting change of view"
+          ],
+          "answer": 3,
+          "explain": "Low volume → few participants → weaker signal of conviction. A price rise alone does not show sellers are gone."
+        },
+        {
+          "id": "2026-12-30-hk-c2",
+          "q": "Why did a delay at one bank push other banks to borrow from the HKMA?",
+          "options": [
+            "The HKMA ordered every bank to borrow as a penalty",
+            "All the banks had made large loan losses that day",
+            "They were relying on its incoming payments to fund their own, and were left short",
+            "The Hong Kong dollar peg requires borrowing whenever shares fall"
+          ],
+          "answer": 2,
+          "explain": "Payments arrive late → others' cash balances fall short → they borrow overnight. It was a timing problem, not a loss."
+        },
+        {
+          "id": "2026-12-30-hk-c3",
+          "q": "Why does a year-end rise in HIBOR matter for Hong Kong borrowers with HIBOR-linked loans?",
+          "options": [
+            "HIBOR only affects share traders",
+            "Their repayments can rise even if their bank's prime rate has not moved",
+            "Higher HIBOR lowers the cost of new mortgages",
+            "The loans switch automatically to the RBA cash rate"
+          ],
+          "answer": 1,
+          "explain": "Tighter interbank cash → higher HIBOR → higher floating repayments, up to any cap in the loan contract."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Citi will repay US$2.75 billion of notes early, on 10 January",
+          "d": "Citigroup said on 23 December that it will redeem all US$2.75 billion of its 3.887% fixed-to-floating notes due 2028. It described this as part of managing its funding and capital more efficiently.",
+          "why": "It is a clear example of how banks actively manage what their money costs, which is the other half of the margin story.",
+          "more": [
+            {
+              "h": "How it works",
+              "p": "A fixed-to-floating note pays a fixed rate for some years and then switches to a floating rate that moves with market rates. Banks usually keep the right to repay (call) these notes around the switch date. Investors get their principal plus accrued interest, and interest stops on the redemption date. Because 10 January is not a business day, payment is due on 11 January, according to Trend."
+            },
+            {
+              "h": "Why repay early",
+              "p": "Two common reasons apply. First, once the rate floats, the note may cost more than new funding, especially after central banks have raised rates. Second, debt that counts towards a bank's loss-absorbing requirements usually counts for less as maturity approaches, so it becomes less useful for the money it costs. Citi's release refers to efficiency; it does not say which reason weighs more.\n\nCalling a note is not free. The bank needs cash on hand, and if it replaces the debt it must pay today's market rate plus whatever extra investors demand for lending to it. The call makes sense when that replacement is cheaper, or when the bank no longer needs as much funding."
+            },
+            {
+              "h": "For investors",
+              "p": "Holders get their money back sooner and must reinvest it. That is call risk: the issuer tends to repay when it suits the issuer, not the investor. The same idea applies to the Australian bank hybrids in the Westpac section."
+            },
+            {
+              "h": "Why this matters to a graduate",
+              "p": "Treasury teams decide when to issue, hold or repay debt. Their choices feed into the funding cost that business and home loan prices are built on. Questions about funding mix are a good way to show you understand that loan rates depend on more than the central bank.\n\nTry the comparison with Westpac. Its funding also mixes customer deposits, short-term market borrowing and long-term bonds. Deposits are usually the cheapest and steadiest. The more a bank relies on markets, the faster a change in global yields shows up in its costs."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Citi's fourth-quarter results in January should show its funding and capital position; check its website for the date."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Citigroup announces $2.75 billion redemption (Citi press release)",
+              "url": "https://www.citigroup.com/global/news/press-release/2026/citigroup-announces-2-75-billion-redemption-3-887-fixed-rate-floating-rate-notes-due-2028"
+            },
+            {
+              "title": "Citigroup to redeem $2.75 billion of notes due 2028 (Trend)",
+              "url": "https://www.trend.az/world/4261115.html"
+            }
+          ],
+          "when": "2026-12-23"
+        },
+        {
+          "h": "Background: Citi's case for Hong Kong in 2027, slower growth but higher home prices",
+          "d": "In reports from late 2026, Citi forecast Hong Kong's growth slowing to 3.7% in 2027 from an estimated 4.8% this year. It also expected home prices to rise about 6% and rents about 6%.",
+          "why": "It is a useful Hong Kong view to test against your own, and it shows growth and asset prices can move differently.",
+          "more": [
+            {
+              "h": "The view",
+              "p": "These are Citi research forecasts, the home price one dated 11 November, so they are not new this week. The bank describes the property market as moving from recovery to repricing and prefers developers to landlords. It expects about 22,000 new homes to be sold and only 15,000 to 16,000 completed.\n\nA preference for developers over landlords means Citi expected more gain from companies that build and sell homes than from companies that mainly collect rent."
+            },
+            {
+              "h": "Why prices could rise while growth slows",
+              "p": "Growth is a rate of change in the whole economy, and part of the slowdown reflects a high starting point in 2026. House prices depend more on the balance of buyers and new supply, rents and mortgage costs. If completions fall short of sales, prices can rise in a slower economy.\n\nRents matter too. When rents rise, buying looks better compared with renting, as long as the mortgage payment is not much higher than the rent. That gap, sometimes called the rental yield against the mortgage rate, is what UBS flagged: if prime rates rise, borrowing may cost more than the rent a property earns."
+            },
+            {
+              "h": "The risk",
+              "p": "Mortgage costs. Hong Kong's currency peg means local rates tend to follow the US. Banks' prime rates have risen since the Fed's December increase, and markets expect more US increases, which would work against Citi's view. UBS expects prices to stay flat in 2027.\n\nUBS also expects the number of sales to shrink modestly."
+            },
+            {
+              "h": "How to use it",
+              "p": "In an interview, give a view, name the driver and say what would change your mind. For example: supply supports prices, but I would reconsider if US rates keep rising and prime rates follow."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Hong Kong prime and HIBOR rates after the US Federal Reserve's January meeting."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Hong Kong 2027 GDP growth seen moderating to 3.7%: Citi (The Standard)",
+              "url": "https://www.thestandard.com.hk/finance/article/350780/Hong-Kong-2027-GDP-growth-seen-moderating-to-37-percent-Citi"
+            },
+            {
+              "title": "Citi: home prices to rise another 6% in 2027 (AASTOCKS)",
+              "url": "https://www.aastocks.com/en/stocks/news/aafn-con/NOW.1553994/top-news/AAFN"
+            },
+            {
+              "title": "HK home prices to stay flat in 2027: UBS (The Standard)",
+              "url": "https://www.thestandard.com.hk/property/article/349784/HK-home-prices-to-stay-flat-in-2027-UBS"
+            },
+            {
+              "title": "Buyers more cautious as higher rates hit Hong Kong property (SCMP)",
+              "url": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market"
+            }
+          ],
+          "when": "November 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-citi-c1",
+          "q": "Why might a bank repay floating-rate debt early after interest rates have risen?",
+          "options": [
+            "The debt may now cost more, or be less useful for capital rules, than new funding",
+            "Early repayment is required whenever a central bank raises rates",
+            "Repaying debt raises the interest rate investors receive",
+            "Floating-rate debt becomes free once rates rise"
+          ],
+          "answer": 0,
+          "explain": "Rate switches or maturity nears → cost high relative to usefulness → call and refinance. It is the issuer's choice, not a legal requirement of a rate rise."
+        },
+        {
+          "id": "2026-12-30-citi-c2",
+          "q": "What risk does a call right create for someone who bought the note for income?",
+          "options": [
+            "They lose their principal when the note is called",
+            "The note can never be repaid before maturity",
+            "They may get their money back early and have to reinvest on less favourable terms",
+            "Their interest keeps accruing after the redemption date"
+          ],
+          "answer": 2,
+          "explain": "Issuer calls when it suits it → investor's income stream ends → reinvestment risk. Principal is returned at redemption."
+        },
+        {
+          "id": "2026-12-30-citi-c3",
+          "q": "Which development would most weaken Citi's forecast of higher Hong Kong home prices?",
+          "options": [
+            "Fewer new homes being completed",
+            "Rents rising faster than expected",
+            "More mainland buyers entering the market",
+            "Further US rate increases that push Hong Kong mortgage costs up"
+          ],
+          "answer": 3,
+          "explain": "Peg → US rates feed Hong Kong rates → dearer mortgages → weaker demand. The other three would support prices."
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "New conditions on super advertising at onboarding are due from Friday",
+          "d": "Regulations tied to the ban on advertising super funds while new employees are being signed up are dated to start on 1 January 2027. They set conditions on the limited exception for MySuper products; the ban itself was reported to start on 1 July 2026.",
+          "why": "Banks, payroll software firms and employers all touch onboarding, so the rules shape how super can be offered at a new job.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "When people start a job they often fill in forms through employer software. Ads shown at that moment could push them into a new fund without much thought, leaving them with two accounts, two sets of fees and two insurance premiums. The law aims to stop that while still letting employees see basic information.\n\nAustralia has long had a problem with people holding several super accounts from different jobs. Under 'stapling' rules, an employee's existing fund generally follows them to a new employer unless they choose another. Advertising at sign-up could work against that by nudging an active choice made in a hurry."
+            },
+            {
+              "h": "What the rules require",
+              "p": "Under the regulations, material shown under the MySuper exception must say it is an advertisement, disclose any benefit received for showing it, and point employees to myGov and the YourSuper comparison tools. MySuper products are the simple default options. General advertising to the public is not covered by the ban."
+            },
+            {
+              "h": "Dates, with care",
+              "p": "ASIC has said it will take a balanced approach to enforcement during the first year. The registered regulations give a start date of 1 January 2027 by reference to the Act, which is later than the reported start of the ban. Anyone applying the rules should read the current instrument rather than rely on a summary."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Westpac is a large employer and a business bank to many others. A business banker or wealth adviser should not assume that offering a super product during a client's onboarding process is allowed; it is a compliance question first.\n\nThe practical questions are what staff may say, what a payroll screen may show, and who records that the required notices appeared. A wrong answer can affect many employees at once, because onboarding systems repeat the same screen for everyone. When unsure, ask the compliance team before the client does it."
+            },
+            {
+              "h": "What to watch next",
+              "p": "ASIC guidance or early enforcement action in 2027. No date is set."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Ban on advertising super funds during onboarding: ASIC approach",
+              "url": "https://asic.gov.au/about-asic/news-centre/news-items/asic-confirms-approach-to-ban-on-advertising-super-funds-during-employee-onboarding/"
+            },
+            {
+              "title": "Registered regulations, 2026 (ATO legal database)",
+              "url": "https://www.ato.gov.au/law/view/pdf/reg/r20260827.pdf"
+            }
+          ],
+          "when": "2027-01-01"
+        },
+        {
+          "h": "Background: Bendigo Bank's A$8 million cyber penalty shows who answers for control failures",
+          "d": "The Federal Court ordered Bendigo and Adelaide Bank to pay A$8 million over failings linked to a 2023 cyber incident, in a case brought by APRA. It was decided under the Banking Executive Accountability Regime.",
+          "why": "With banks under attack this month, it shows that weak controls can breach accountability law, not just cause losses.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "The 2023 attack involved the bank's Alliance Bank business. APRA argued that the bank did not meet its obligations under the Banking Executive Accountability Regime (BEAR), and Bendigo accepted the court's findings and the agreed penalty. One report splits it into A$7.25 million and A$750,000 for two breaches. The decision was reported in late November, with legal commentary following in December."
+            },
+            {
+              "h": "What BEAR does",
+              "p": "BEAR, since widened into the Financial Accountability Regime (FAR), requires banks to act with due skill and care and to name executives responsible for key areas. The idea is that when something goes wrong, there is a clear person and a clear obligation, so problems are less likely to be ignored as someone else's job.\n\nIt differs from an ordinary fine for a single mistake. The question a court asks is whether the bank and its people took reasonable steps, given what they knew. Old systems, access that is too broad, and known gaps left open are the kind of facts that count against a bank."
+            },
+            {
+              "h": "Why it matters now",
+              "p": "December has brought a denial-of-service attack on NAB, a breach at Woolworths and repeated warnings from regulators. A penalty like this changes incentives: spending on controls is weighed against fines, legal costs and reputation, not only against direct theft. APRA also said the weaknesses had since been satisfactorily fixed.\n\nBanks cannot stop every attempt. What they can control is how hard it is to get in, how fast an intrusion is noticed and how quickly customers are protected."
+            },
+            {
+              "h": "For a graduate",
+              "p": "Accountability reaches into daily work. Following access rules, raising control gaps early and writing down decisions are how an accountable executive shows reasonable steps were taken."
+            },
+            {
+              "h": "What to watch next",
+              "p": "How regulators assess this month's incidents. No findings or dates have been announced."
+            }
+          ],
+          "sources": [
+            {
+              "title": "APRA secures $8 million penalty against Bendigo and Adelaide Bank (APRA)",
+              "url": "https://apra.gov.au/news-and-publications/apra-secures-8-million-penalty-against-bendigo-and-adelaide-bank-over-cyber"
+            },
+            {
+              "title": "APRA's first cyber accountability penalty (Clayton Utz)",
+              "url": "https://www.claytonutz.com/insights/2026/december/apras-first-cyber-accountability-penalty-8-million-for-bendigo-bank"
+            }
+          ],
+          "when": "November 2026"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-regulation-c1",
+          "q": "Why might ads shown while a new employee fills in forms leave them worse off?",
+          "options": [
+            "Advertising lowers the investment returns of every fund",
+            "Employers must deduct advertising costs from wages",
+            "A second account cancels the employer's contribution duty",
+            "They may open a second account without comparing, and pay duplicate fees and insurance"
+          ],
+          "answer": 3,
+          "explain": "Ad at the moment of form-filling → quick choice → extra account → two sets of costs erode the balance."
+        },
+        {
+          "id": "2026-12-30-regulation-c2",
+          "q": "Which mechanism best explains why an accountability regime can improve cyber controls?",
+          "options": [
+            "It bans banks from using online services",
+            "Named executives with legal duties have a clear reason to fix gaps before they cause harm",
+            "It guarantees the government will repay any stolen money",
+            "It moves all responsibility to the bank's technology suppliers"
+          ],
+          "answer": 1,
+          "explain": "Clear owner + penalty → stronger incentive → earlier fixes. Outsourcing a task does not remove the bank's duty."
+        },
+        {
+          "id": "2026-12-30-regulation-c3",
+          "q": "A bank says no money was stolen in an incident. Why could it still face regulatory action?",
+          "options": [
+            "The breach can be in failing to run its systems with due care, whatever the direct loss",
+            "Regulators act only when shareholders lose money",
+            "Every cyber attempt is automatically an offence by the bank",
+            "A penalty applies only if the cash rate has risen"
+          ],
+          "answer": 0,
+          "explain": "Obligation concerns conduct and controls → weak controls breach it even without theft. Being attacked alone is not a breach."
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "name": "Wealth & super",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Super looks set to finish 2026 with modest gains, well below recent years",
+          "d": "SuperRatings estimates the median balanced option will return about 6% for 2026, slightly below its long-term average of 6.5%. Chant West's earlier estimate for growth funds was about 4.2%, made before the latest share rally.",
+          "why": "Members used to strong years may ask hard questions in January, and your own balance is part of it.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The two figures are not directly comparable. 'Balanced' and 'growth' options hold different mixes of shares and safer assets, and the estimates were made on different days. Chant West also reported balanced options up 5.0% for the year to the end of November. Final results come in January."
+            },
+            {
+              "h": "Why returns slowed",
+              "p": "Higher interest rates hurt in two ways. They lower what investors will pay today for future profits, and they reduce the value of bonds already held, because new bonds pay more. Cash and term deposits earn more, but they are a small part of most options. A falling Australian dollar helps offset this for unhedged overseas shares, since each foreign dollar converts into more Australian dollars.\n\nSector mix counts as well. Funds with more in Australian banks and large technology companies had a different year from those with more in miners or property, so two options with the same label can report quite different results."
+            },
+            {
+              "h": "Putting it in context",
+              "p": "After inflation, a 6% nominal return is much smaller: with prices rising around 4.9% in one recent reading, the real gain would be about 1% (our arithmetic, before any tax differences). Super is measured over decades, so one modest year after several strong ones is normal."
+            },
+            {
+              "h": "What to do",
+              "p": "Check which option you are in, its fees and whether it suits your time horizon. Switching to cash after a weak year locks in the result and can miss a recovery. This is general information, not personal advice.\n\nFor a new graduate with decades to invest, contributions, fees and staying invested usually matter more than one year's ranking. Comparing funds over five to ten years is fairer than comparing one."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Research houses usually publish calendar-year results in January. AMP's Shane Oliver has forecast about 6% again for 2027, with a mild recession risk."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Super funds face lowest returns in four years despite late rally (Stockhead)",
+              "url": "https://stockhead.com.au/aftermarket/super-funds-face-lowest-returns-in-four-years-despite-late-market-rally/"
+            },
+            {
+              "title": "The 2026 superannuation results are in (Motley Fool Australia)",
+              "url": "https://www.fool.com.au/2026/12/30/the-2026-superannuation-results-are-in-did-your-fund-win-or-fall-behind/"
+            },
+            {
+              "title": "Boxing Day sales and inflation (ABC)",
+              "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "Advisers moved about A$24.7 billion of super onto platforms, research shows",
+          "d": "Conexus Institute analysis of APRA data, reported on 17 December, shows A$24.7 billion flowing to large platform funds in FY2026, up 23%. HUB24 led net competitive inflows with A$8.9 billion, while MLC/Insignia and AustralianSuper lost the most.",
+          "why": "Advisers increasingly decide where super money goes, which matters for any bank with a wealth platform, including Westpac's Panorama.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "A platform is a system that lets advisers hold and manage many investments for a client in one place, with reporting and tax records. A 'competitive flow' is money switched from one fund to another, as distinct from employer contributions or pension payments.\n\nIndustry funds are mostly run only for members and often offer a short menu of options. Platform-based retail funds offer a wide menu and are built for advisers to use."
+            },
+            {
+              "h": "The numbers",
+              "p": "Netwealth was second to HUB24 with A$4.2 billion. Net competitive outflows were A$3.5 billion for MLC/Insignia, A$3.1 billion for AustralianSuper and A$2.5 billion for Rest. Counting contributions and payments too, AustralianSuper still gained the most, A$12.2 billion, while MLC/Insignia lost A$1.9 billion overall. So 'losing switches' and 'shrinking' are different things."
+            },
+            {
+              "h": "Why it happens",
+              "p": "People nearing retirement have larger, more complex balances and are likelier to pay for advice. Advisers often prefer platforms for choice and administration. The Institute thinks the trend continues unless industry funds build a stronger advice offer, with the main limit being the number of advisers."
+            },
+            {
+              "h": "The risk side",
+              "p": "Shield and First Guardian showed how switching can put members into poor products. Treasury consulted in 2026 on slowing switches and limiting advice fees linked to them. Rules could change the pace of these flows.\n\nFees are the other check. A wider menu and adviser service can cost more than a simple default option, so a switch is in a client's interest only if the benefit is worth the extra cost. Advisers in Australia have a legal duty to act in the client's best interests."
+            },
+            {
+              "h": "What it means for Westpac",
+              "p": "Westpac's wealth platform is BT Panorama, and it recently finished moving its Asgard platform into it. Competing for adviser flows depends on service, price and trust.\n\nFor a bank, platform money earns administration fees without needing much capital, unlike lending. That is one reason wealth businesses are attractive when loan margins are under pressure."
+            }
+          ],
+          "sources": [
+            {
+              "title": "APRA data shows adviser-led switching continues to disrupt super (Investment Magazine)",
+              "url": "https://www.investmentmagazine.com.au/2026/12/apra-data-shows-adviser-led-switching-continues-to-disrupt-super/"
+            },
+            {
+              "title": "Westpac at ASX CEO Connect December conference (Investing.com)",
+              "url": "https://www.investing.com/news/transcripts/westpac-at-asx-ceo-connect-december-conference-growth-meets-pressure-93CH-5057174"
+            }
+          ],
+          "when": "2026-12-17",
+          "mention": "Ask a BT colleague: what makes an adviser choose one platform over another?"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-wealth-c1",
+          "q": "Why do rising interest rates tend to lower the value of bonds a super fund already holds?",
+          "options": [
+            "The issuer cuts the interest paid on existing bonds",
+            "Higher rates mean bonds are never repaid",
+            "New bonds pay more, so older lower-paying bonds are worth less to buyers",
+            "Bond prices always move in the same direction as rates"
+          ],
+          "answer": 2,
+          "explain": "Rates up → new bonds more attractive → old bond prices fall until their yield matches. The coupon on a fixed bond does not change."
+        },
+        {
+          "id": "2026-12-30-wealth-c2",
+          "q": "If the Australian dollar falls, what happens to a super fund's unhedged US shares, all else equal?",
+          "options": [
+            "Their value in Australian dollars falls",
+            "Nothing, because super is exempt from currency moves",
+            "The US share price rises by the same percentage",
+            "Their value in Australian dollars rises"
+          ],
+          "answer": 3,
+          "explain": "Weaker AUD → each US dollar converts to more AUD → higher AUD value. The US share price itself need not move."
+        },
+        {
+          "id": "2026-12-30-wealth-c3",
+          "q": "An industry fund loses members to switching but still grows overall. What best explains this?",
+          "options": [
+            "Switching outflows are counted as inflows",
+            "Ongoing employer contributions outweigh the money switching out",
+            "Investment losses add money to the fund",
+            "Members who leave must keep paying contributions to it"
+          ],
+          "answer": 1,
+          "explain": "Total flow = switches + contributions − payments → large contributions can exceed switching losses."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business banking",
+      "minutes": 5,
+      "items": [
+        {
+          "h": "Cash demand from businesses grows after December's cyber attacks",
+          "d": "Linfox Armaguard, Australia's main cash transporter, says businesses are asking for more cash after cyber incidents at Woolworths, Australia Post, Bunnings and NAB. The government has so far resisted advising households to keep emergency cash.",
+          "why": "Payment resilience is now a real question for small business customers, and a good conversation for a business banker.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "NAB's online banking went down after an attack on 9 December, and Woolworths' systems, including some cash handling, were disrupted. Armaguard's chief executive, Matt Caulfield, says the war involving Iran, natural disasters and cyber attacks have shown cash is resilient, and that volumes are growing."
+            },
+            {
+              "h": "The numbers",
+              "p": "RBA data cited by the ABC show the number of ATM withdrawals down 2.1% over the year to October, to 27.5 million, although their dollar value rose. So this is not a simple return to cash: card and digital payments still dominate."
+            },
+            {
+              "h": "The business problem",
+              "p": "Many small businesses keep little cash for safety and security reasons. If card terminals or banking apps fail, they may be unable to take sales or give change. A simple plan covers a cash float, a backup terminal or a second network connection, a way to pay staff and suppliers, and knowing who to call. Cash itself brings theft risk and handling costs.\n\nThink about timing as well as sales. A café that cannot take cards for a day loses takings it may never recover. A wholesaler that cannot make payments may miss a supplier or a payroll run, which damages trust. Each needs a different backup."
+            },
+            {
+              "h": "The banks' side",
+              "p": "Cash distribution has fewer users and high fixed costs, which left Armaguard under financial strain; large customers including banks supported it in 2024. The ACCC proposed in November to let major banks set up a joint venture for commercial cash distribution. It was still a draft."
+            },
+            {
+              "h": "For Westpac",
+              "p": "A business banker can add value by asking how a customer would trade for a day without electronic payments, before it happens.\n\nUseful questions are simple: which systems does the business depend on, how long could it last without each one, and who would tell customers. The answers also feed a credit view, since a business with a plan is less likely to run short of cash flow after an outage."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Demand for cash grows after cyber attacks and online outages (ABC)",
+              "url": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"
+            },
+            {
+              "title": "ACCC proposes to authorise banks' cash distribution joint venture",
+              "url": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-authorise-banks-arrangements-for-joint-venture-for-commercial-cash-distribution"
+            },
+            {
+              "title": "Banks offer $50 million lifeline to Armaguard (ABC, 2024)",
+              "url": "https://www.abc.net.au/news/2024-06-24/banks-offer-lifeline-to-cash-transporter-armaguard/104014250"
+            }
+          ],
+          "when": "2026-12-28",
+          "mention": "Try with a business owner: if card payments were down tomorrow, how would you trade?"
+        },
+        {
+          "h": "Tinkler's company buys the debt of a failed coal mine, a lesson in who gets paid first",
+          "d": "ASX-listed White Energy, run by Nathan Tinkler, says it has effectively taken over the insolvent Dartbrook mine in the Hunter Valley by buying its secured debt. The ABC puts the debt at about A$315 million; the deal still needs creditor and court approval.",
+          "why": "It shows why security matters more than the size of a debt, the core of commercial lending.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "Dartbrook's owners defaulted on a loan and the mine entered administration in 2025. In mid-December creditors rejected a rescue offer from Tinkler worth about A$26.5 million and voted to liquidate the companies behind the project."
+            },
+            {
+              "h": "What happened next",
+              "p": "According to the ABC, White Energy bought the secured debt from administrators for a small fee and would pay a further A$5 million to settle other debts, with funding expected by March. One other report says the senior secured debt bought was A$262.4 million, so the reports measure the debt differently. Muswellbrook Council, also a creditor, said it did not know the deal was coming, and unsecured creditors have raised concerns."
+            },
+            {
+              "h": "How priority works",
+              "p": "A secured lender has a registered claim over particular assets. In insolvency those assets generally go to satisfy that claim first. Unsecured creditors, such as many suppliers, share what is left. Whoever owns the senior secured debt therefore has the strongest hand, even if they paid far less than its face value.\n\nThe order is broadly: secured creditors against their assets, then certain priority claims such as employee entitlements under insolvency law, then unsecured creditors, and shareholders last. The details depend on the type of security and the law that applies."
+            },
+            {
+              "h": "Why a lender sells cheaply",
+              "p": "Recovering money from a closed underground mine means spending more, taking on safety and environmental duties and waiting. A small certain sum can be worth more than a large uncertain claim.\n\nThe buyer is taking a risk too. A restart needs capital, approvals and a coal price that makes the mine pay, so a low purchase price does not guarantee a profit."
+            },
+            {
+              "h": "For a business banker",
+              "p": "Ask not only how much is owed but what stands behind it, what it would fetch in a forced sale, and who ranks ahead. A valuation that assumes the business keeps operating can collapse once it stops."
+            }
+          ],
+          "sources": [
+            {
+              "title": "Former billionaire Nathan Tinkler takes over insolvent Dartbrook coal mine (ABC)",
+              "url": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356"
+            },
+            {
+              "title": "Tinkler moves to retake coal mine (Billionaires.Africa)",
+              "url": "https://www.billionaires.africa/2026/12/25/australian-coal-tycoon-nathan-tinkler-moves-to-retake-failed-mine-for-3-3-million/"
+            }
+          ],
+          "when": "2026-12-29"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-business-c1",
+          "q": "Why might a shop keep a small cash float after this month's outages, even though most customers pay by card?",
+          "options": [
+            "It lets the shop keep trading if electronic payments fail",
+            "Cash sales are free of any handling cost or theft risk",
+            "The law requires businesses to stop taking cards after an attack",
+            "Holding cash raises the shop's interest income"
+          ],
+          "answer": 0,
+          "explain": "Outage risk → backup payment method → fewer lost sales. Cash has real costs, so it is insurance rather than a saving."
+        },
+        {
+          "id": "2026-12-30-business-c2",
+          "q": "Why does falling everyday cash use make cash delivery harder to sustain?",
+          "options": [
+            "Less cash use removes all transport costs",
+            "The RBA stops printing notes when ATM use falls",
+            "Fixed costs are spread over fewer transactions, so each one costs more",
+            "Banks earn more from each delivery as volume drops"
+          ],
+          "answer": 2,
+          "explain": "Vans, depots and security cost much the same → volume falls → unit cost rises → provider under strain."
+        },
+        {
+          "id": "2026-12-30-business-c3",
+          "q": "Why can a buyer of secured debt control a failed asset for much less than the debt's face value?",
+          "options": [
+            "Unsecured creditors are always paid before secured ones",
+            "The debt carries a priority claim on the asset, and the seller may prefer a small certain sum",
+            "Buying debt cancels all environmental duties",
+            "Face value is the price every buyer must pay"
+          ],
+          "answer": 1,
+          "explain": "Security → first claim; recovery costly and uncertain → lender sells at a discount → buyer gets the strongest position."
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Australia–China",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Yuan jumps to 6.6722 and China's shares rise in quiet trade",
+          "d": "The onshore yuan closed at 6.67220 per US dollar at 4:30pm on Tuesday, 120 pips stronger than Monday. The Shanghai Composite rose 0.25% to 3,562.50 and more than 3,400 stocks gained.",
+          "why": "The yuan is now below this week's prediction line of 6.6840, with Thursday's close still to decide it.",
+          "more": [
+            {
+              "h": "The numbers",
+              "p": "The central bank set its daily midpoint at 6.7002, 15 pips stronger than Monday. A pip here is 0.0001 yuan. The Shenzhen Component rose 0.42% to 10,317.81 and the ChiNext 0.23% to 2,199.48. Turnover was about 1.16 trillion yuan, only 29.9 billion more than Monday's low for the year. Cybersecurity shares led, while lithium batteries, airlines and property fell."
+            },
+            {
+              "h": "Why the yuan moves",
+              "p": "A lower number means a stronger yuan, because each dollar buys fewer yuan. The market trades within a band around the midpoint. China's exporters earn many dollars, and often convert more into yuan before year-end, which lifts demand for it. That is a general pattern, not something measured this week. The central bank has said it wants the yuan basically stable and can lean against fast moves.\n\nInterest rates pull the other way. US rates are well above China's, which makes holding dollars more rewarding and would normally weaken the yuan. That the yuan has strengthened anyway suggests trade flows and central bank guidance are counting for more at present, though that is an interpretation."
+            },
+            {
+              "h": "The prediction",
+              "p": "This week's question is whether Thursday's 4:30pm close is below 6.6840. Tuesday's close is 118 pips inside that line, but two sessions remain, with US Fed minutes in between."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "A stronger yuan raises China's buying power for imports priced in US dollars, including commodities. The Australian dollar often moves with China sentiment, though on Tuesday it stayed near 0.651 US dollars, so other forces such as US yields matter too."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Official purchasing managers' indexes are due Thursday 31 December at 9:30am. November's manufacturing reading was 49.4, below the 50 line that separates growth from contraction. Goldman Sachs expects 49.5. Mainland markets close 1–3 January."
+            }
+          ],
+          "sources": [
+            {
+              "title": "在岸人民币兑美元收盘报6.67220 (界面新闻)",
+              "url": "https://www.jiemian.com/article/15501109.html"
+            },
+            {
+              "title": "12月29日人民币对美元中间价报6.7002 (中新网)",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756384.shtml"
+            },
+            {
+              "title": "12月29日A股收评 (京报网)",
+              "url": "https://news.bjd.com.cn/2026/12/29/12085557.shtml"
+            },
+            {
+              "title": "China Official PMI: December 2026 calendar",
+              "url": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+            },
+            {
+              "title": "China's manufacturing PMI, November (gov.cn)",
+              "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "Chip law due to take effect; China's response still under consideration",
+          "d": "The US chip export law becomes law without Trump's signature, on 1 January according to AP. We saw no new Chinese countermeasure on Tuesday, though Reuters has reported Beijing is weighing wider rare earth limits, possibly a ban on sales to the US.",
+          "why": "Rare earths are Beijing's strongest lever, and Australia has the largest producer of separated rare earths outside China.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "The law tightens US limits on China's access to advanced AI chips and chipmaking equipment. Trump said on Sunday he would neither sign nor veto it. China's foreign ministry said on Monday it opposes the law and will respond firmly; the commerce ministry had already promised countermeasures.\n\n'Extraterritorial' reach is part of the dispute: rules that follow American technology into other countries affect suppliers in places such as the Netherlands, which has also objected."
+            },
+            {
+              "h": "The truce",
+              "p": "On 23–24 December both sides extended their trade truce by six months, to 10 July 2027. That lowers the chance of an immediate tariff fight, but the US says the truce does not cover export controls, while China argues the law breaks the leaders' understanding. Dates for some Chinese export-control suspensions differ between reports."
+            },
+            {
+              "h": "Options reported",
+              "p": "According to Reuters, Beijing has considered an outright rare earth export ban, a narrower ban on magnets, and applying its rules to foreign chip equipment that uses Chinese rare earths. None has been decided. Rare earths go into magnets for cars, wind turbines and defence equipment."
+            },
+            {
+              "h": "Australia",
+              "p": "Lynas shares rose again on Tuesday as investors expected buyers to value non-Chinese supply. But reports on the size of the move differ, and Lynas still sends some material to China for processing, according to the CSIS think tank. A broader chill would also weigh on the Australian dollar."
+            },
+            {
+              "h": "What would limit the damage",
+              "p": "The extended truce, China's interest in keeping it, and licences rather than a blanket ban.\n\nEach of these can reduce the hit but not remove it. A licence system lets Beijing slow shipments to particular buyers without announcing a ban, so watch approval times as well as formal rules."
+            }
+          ],
+          "sources": [
+            {
+              "title": "China weighs broader rare earth export curbs, sources say (Mining.com, Reuters)",
+              "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+            },
+            {
+              "title": "US and China extend their trade truce to July (The Next Web)",
+              "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+            },
+            {
+              "title": "Foreign ministry press conference, 28 December (Chinese Embassy)",
+              "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm"
+            },
+            {
+              "title": "Trump says he will not sign chip bill (CNBC)",
+              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+            },
+            {
+              "title": "Lynas Rare Earths jumps on US-China chip spat (Kalkine Media)",
+              "url": "https://kalkinemedia.com/au/stocks/metal-and-mining/lynas-rare-earths-jumps-on-a-us-china-chip-spat-asxlyc"
+            },
+            {
+              "title": "The consequences of China's rare earth restrictions (CSIS)",
+              "url": "https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "China renews its trade-in subsidies for 2027 but drops phones and home appliances",
+          "d": "China's planning agency and finance ministry released the 2027 scheme on Tuesday. It keeps support for new energy vehicles and adds or keeps items such as cleaning robots, but leaves out smartphones, tablets, fridges, TVs and petrol cars.",
+          "why": "It shows Beijing still supporting consumers, but more narrowly, which affects demand for imported materials.",
+          "more": [
+            {
+              "h": "How it works",
+              "p": "A trade-in subsidy gives a discount when people replace an old product with a new one. It pulls spending forward and supports factories. It is funded by ultra-long special government bonds, with central and local governments sharing the cost.\n\nThe catch is that pulling spending forward does not create much new demand. Someone who buys a fridge early because of a discount will not buy another one next year."
+            },
+            {
+              "h": "The numbers",
+              "p": "For 2026, 250 billion yuan was set aside for consumer trade-ins, and officials say the scheme had generated more than 2.4 trillion yuan of sales by 22 December. We did not find a total amount for 2027. One report says buyers who scrap an old car can get up to 20,000 yuan towards a new energy car or pickup."
+            },
+            {
+              "h": "Why narrow it",
+              "p": "Many households have already replaced phones and appliances in the past two years, so another subsidy mostly brings forward fewer new purchases. Money may do more in newer categories. That is our reading; the notice does not put it that way. Reports also differ on how larger petrol cars are treated."
+            },
+            {
+              "h": "Why it matters for Australia",
+              "p": "Cars and appliances use steel, copper, aluminium and lithium. Support for electric vehicles helps demand for battery materials, while dropping appliances is a small negative for some metals. The bigger influences on Australian exports remain property and infrastructure.\n\nFor China's economy, the signal is one of targeted support rather than a large consumer stimulus. That fits the recent official language about an active fiscal policy, which leaves room to add measures later if growth weakens."
+            },
+            {
+              "h": "What to watch next",
+              "p": "How much money is released early in 2027, and whether retail sales slow once the dropped categories lose support."
+            }
+          ],
+          "sources": [
+            {
+              "title": "2027年大规模设备更新和消费品以旧换新政策发布 (每日经济新闻)",
+              "url": "https://www.nbd.com.cn/articles/2026-12-29/4690574.html"
+            },
+            {
+              "title": "China renews consumer trade-in subsidy scheme for 2027 (TimesLIVE, Reuters)",
+              "url": "https://www.timeslive.co.za/news/world/2026-12-29-china-renews-consumer-goods-trade-in-subsidy-scheme-for-2027/"
+            }
+          ],
+          "when": "2026-12-29"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-china-c1",
+          "q": "If Chinese exporters convert more of their dollar earnings into yuan before year-end, what is the likely effect on USD/CNY?",
+          "options": [
+            "It rises, meaning a stronger yuan",
+            "It rises, because demand for dollars increases",
+            "It cannot move, because the central bank fixes the exact rate",
+            "It falls, meaning a stronger yuan"
+          ],
+          "answer": 3,
+          "explain": "Selling dollars for yuan → more demand for yuan → fewer yuan per dollar. The midpoint guides trading within a band rather than fixing one rate."
+        },
+        {
+          "id": "2026-12-30-china-c2",
+          "q": "Why might a Chinese rare earth ban lift the shares of a producer outside China?",
+          "options": [
+            "Buyers would compete for alternative supply, raising its expected prices and sales",
+            "A ban raises the total world supply of rare earths",
+            "Chinese controls require buyers to pay the producer a fee",
+            "Lower supply reduces the price of rare earths"
+          ],
+          "answer": 0,
+          "explain": "Supply restricted → scarcity → alternative producers gain pricing power. The gain is limited if the producer still depends on Chinese processing."
+        },
+        {
+          "id": "2026-12-30-china-c3",
+          "q": "Why might China get less extra spending from subsidising phones and appliances for a third year?",
+          "options": [
+            "Subsidies raise the price of goods to infinity",
+            "Households cannot receive a subsidy if they have savings",
+            "Many buyers have already upgraded, so fewer new purchases are left to pull forward",
+            "Appliance purchases do not count as consumption"
+          ],
+          "answer": 2,
+          "explain": "Earlier rounds brought purchases forward → smaller pool of people ready to replace → weaker effect per yuan."
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "minutes": 6,
+      "items": [
+        {
+          "h": "Wall Street falls as technology shares and higher bond yields weigh",
+          "d": "The S&P 500 lost 0.3% to 7,393.40 on Tuesday, the Nasdaq 0.6% to 24,936.33 and the Dow 0.1% to 50,455.94. Chip shares led the falls, and the US 10-year Treasury yield rose to around 5.1%.",
+          "why": "US long-term yields set a floor for borrowing costs worldwide, including the offshore funding Australian banks use.",
+          "more": [
+            {
+              "h": "What happened",
+              "p": "More than half the S&P 500's stocks fell. Nvidia dropped 1.2% and memory chip maker Micron fell further, with reports differing on the exact size. Coverage cites competition from China's memory maker CXMT, the chip export law, and a forecast of slower memory price gains."
+            },
+            {
+              "h": "Why yields matter",
+              "p": "A yield is the annual return on a bond at today's price. When the government pays about 5% with little default risk, shares must promise more to compete. Growth companies are hit hardest because much of their expected profit is far in the future, and a higher discount rate shrinks its value today. TipRanks reports the yield reached 5.105%, its highest since 4 December.\n\nBond prices and yields move in opposite directions. When investors sell bonds, prices fall and the yield on offer to a new buyer rises. Yields can rise because investors expect higher central bank rates, higher inflation, or want more reward for lending to a government that is issuing a lot of debt."
+            },
+            {
+              "h": "The bigger picture",
+              "p": "One report says the 10-year is on track for its first year-end close above 5% since 2001. Liquidity is thin, so moves can be exaggerated.\n\nFor a client with a balanced fund this matters twice: shares can fall while the bonds already held also lose value, so the usual cushion works less well."
+            },
+            {
+              "h": "What it means for Australia",
+              "p": "Australian banks raise part of their money in wholesale markets offshore. Higher global yields lift what new debt costs, which feeds into lending rates over time, separately from the RBA cash rate. High US rates also support the US dollar against the Australian dollar.\n\nThe effect arrives gradually, because banks replace only part of their bonds each year. Today's yields matter most for the debt being issued now."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Minutes of the Fed's December meeting, then US jobs data early in January."
+            }
+          ],
+          "sources": [
+            {
+              "title": "How major US stock indexes fared Tuesday 12/29/2026 (WTOP, AP)",
+              "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+            },
+            {
+              "title": "US stocks close lower amid rising Treasury yields (TipRanks)",
+              "url": "https://tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries"
+            },
+            {
+              "title": "US 10-year yield holds above 5% into year-end (BigGo Finance)",
+              "url": "https://finance.biggo.com/news/976650c2-07a8-4025-993f-6ddd2b50d6bb"
+            },
+            {
+              "title": "Micron price targets and Chinese memory rival (FX Leaders)",
+              "url": "https://www.fxleaders.com/news/2026/12/29/wall-street-cuts-micron-price-targets-as-chinese-memory-rival-gains-ground/"
+            }
+          ],
+          "when": "2026-12-29"
+        },
+        {
+          "h": "Fed minutes due overnight tonight, with a January rise widely expected",
+          "d": "Minutes of the 8–9 December meeting are due at 2pm Wednesday in New York, which is 3am Thursday in Shanghai and 6am in Sydney. Markets put the chance of another rise in January at about 83%.",
+          "why": "The wording could move the US dollar, and with it the yuan close that settles this week's prediction.",
+          "more": [
+            {
+              "h": "Background",
+              "p": "At that meeting the Federal Reserve lifted its target range to 4.00–4.25% in a unanimous vote, and its projections pointed to further increases in 2027. Minutes are a summary of the discussion, released three weeks later.\n\nThe Fed has two goals, stable prices and maximum employment. It raises rates to cool demand when inflation is too high, accepting some risk to jobs. The target range is for the overnight rate banks charge each other, which then influences other borrowing costs."
+            },
+            {
+              "h": "What to look for",
+              "p": "How many officials wanted more increases and how fast; how worried they were about inflation staying high; and whether anyone raised the risk to jobs and growth. Words such as 'many', 'some' and 'a few' signal how widely a view was held.\n\nAlso look for the staff's economic forecast and any discussion of long-term bond yields. If officials think higher yields are already tightening conditions, they may feel less need to raise rates themselves."
+            },
+            {
+              "h": "How markets react",
+              "p": "Prices already include the expected path. Minutes move markets only if they change that expectation. A tougher tone would tend to lift short-term yields and the dollar. A sign of hesitation would do the opposite. A January rise that is already about 83% priced should cause little movement by itself.\n\nThin year-end trading adds a wrinkle: with many traders away, a surprise can move prices more than usual and then partly reverse in January."
+            },
+            {
+              "h": "A caution",
+              "p": "The meeting was held before the latest strikes on Cuba and some December data, so the minutes are partly out of date.\n\nFor your own reading, separate three things: what the Fed did (the decision), what it expects (the projections) and how it argued (the minutes). Commentary often blurs them."
+            },
+            {
+              "h": "What to watch next",
+              "p": "The Fed's next decision is scheduled for late January."
+            }
+          ],
+          "sources": [
+            {
+              "title": "US Dollar Index near 21-month highs before FOMC minutes (FXStreet)",
+              "url": "https://www.fxstreet.com/news/united-states-dollar-index-hovers-near-21-month-highs-before-upcoming-fomc-meeting-minutes-202612290423"
+            },
+            {
+              "title": "December 2026 FOMC minutes release date and time",
+              "url": "https://greenwave.day/en/guides/december-2026-fomc-minutes-release-date"
+            }
+          ],
+          "when": "2026-12-30"
+        },
+        {
+          "h": "Cuba strike: Washington signals it may not be finished",
+          "d": "The US fired precision weapons at warehouses in Havana's port early on Monday, saying they held parts of a drone and missile programme. Cuba broke off remaining ties, and President Trump has said this phase is not the end.",
+          "why": "Markets have treated it as contained so far; that would change if fighting widened.",
+          "more": [
+            {
+              "h": "What is known",
+              "p": "Reports say F-35 jets fired 32 weapons at four warehouses shortly after 2am. Cuba reported one injury and called the strike limited. US carriers were barred from Cuban airspace, and American and Delta cancelled flights.\n\nThe US administration says the target was a drone and missile programme. Cuba also ordered US diplomats to leave."
+            },
+            {
+              "h": "Disputed points",
+              "p": "The UN Secretary-General called the strike a violation of international law. Senators Himes and Warner said the intelligence they reviewed did not show an imminent threat. The US ambassador to the UN defended the action."
+            },
+            {
+              "h": "Why markets stayed calm",
+              "p": "Investors ask whether an event changes profits, inflation or interest rates. Cuba is not a major oil producer and the strike did not directly disrupt large trade routes, so the effect so far is small. Tuesday's falls were led by technology and yields.\n\nTraders tend to sort shocks into two kinds. A contained event may move prices for hours. One that changes the supply of energy or goods can raise inflation, which changes what central banks do, and that lasts much longer. The Iran war this year is the obvious example of the second kind, through oil."
+            },
+            {
+              "h": "What would change that",
+              "p": "Retaliation, involvement by another major power, or threats to shipping in the Caribbean and Gulf of Mexico could push up oil and safe-haven demand for dollars and government bonds.\n\nFor Australia, the first channels would be petrol prices and the currency. The Australian dollar usually weakens when investors turn cautious."
+            },
+            {
+              "h": "What to watch next",
+              "p": "Statements from Washington and Havana and any further military action. No timetable is known."
+            }
+          ],
+          "sources": [
+            {
+              "title": "What we know about the US military strike on Cuba (PBS)",
+              "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+            },
+            {
+              "title": "Trump warns 'we're not finished' after strike (MS Now)",
+              "url": "https://www.ms.now/liveblog/us-strikes-cuba-trump-live-updates"
+            },
+            {
+              "title": "World leaders denounce strikes (CBS News)",
+              "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+            }
+          ],
+          "when": "2026-12-29"
+        }
+      ],
+      "check": [
+        {
+          "id": "2026-12-30-global-c1",
+          "q": "Why do higher long-term yields usually hurt high-growth technology shares more than other shares?",
+          "options": [
+            "Technology firms are banned from issuing bonds",
+            "More of their value comes from distant profits, which are worth less when discounted at a higher rate",
+            "Higher yields reduce the number of shares on issue",
+            "Their current profits are always larger than other firms'"
+          ],
+          "answer": 1,
+          "explain": "Yield up → higher discount rate → far-off profits shrink most in today's money."
+        },
+        {
+          "id": "2026-12-30-global-c2",
+          "q": "A January rise is already about 83% priced. What would most move markets when the minutes come out?",
+          "options": [
+            "Wording that changes how many rises investors expect after January",
+            "Confirmation that the Fed raised rates in December",
+            "A repeat that a January rise is possible",
+            "The fact that the minutes are three weeks old"
+          ],
+          "answer": 0,
+          "explain": "Prices react to surprises → only new information about the future path shifts yields and the dollar."
+        },
+        {
+          "id": "2026-12-30-global-c3",
+          "q": "Which development would most likely turn the Cuba strike into a bigger market event?",
+          "options": [
+            "A UN statement criticising the strike",
+            "US airlines keeping flights to Cuba suspended",
+            "A quiet week with no new military action",
+            "Escalation that threatens shipping or oil supply in the region"
+          ],
+          "answer": 3,
+          "explain": "Supply or trade disruption → higher oil and inflation risk → different rate and profit expectations. Statements alone rarely change those."
+        }
+      ]
+    }
+  ],
+  "primer": [
+    {
+      "term": "Discount window",
+      "text": "A central bank facility where banks can borrow short term against good collateral when they are short of cash."
+    },
+    {
+      "term": "First call date",
+      "text": "The first date on which the issuer of a bond or hybrid may choose to repay it early."
+    },
+    {
+      "term": "Senior secured debt",
+      "text": "A loan backed by specific assets and ranked ahead of other lenders if the borrower fails."
+    },
+    {
+      "term": "Price-to-earnings (P/E) ratio",
+      "text": "A share price divided by yearly profit per share; a rough measure of how much investors pay for current profit."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2026-12-30-q1",
+      "type": "written",
+      "topic": "Rates, yields and banks",
+      "q": "US 10-year yields rose to about 5.1% and technology shares fell, while Australian banks rose. In 100 to 150 words, explain why higher long-term US yields can lower share values, how they can still raise an Australian bank's costs even if the RBA does nothing, and one reason bank shares might rise anyway."
+    }
+  ],
+  "chinese": {
+    "segments": [
+      {
+        "t": "中国明年继续支持"
+      },
+      {
+        "t": "以旧换新",
+        "py": "yǐ jiù huàn xīn"
+      },
+      {
+        "t": "。买"
+      },
+      {
+        "t": "新能源",
+        "py": "xīn néngyuán"
+      },
+      {
+        "t": "汽车还有"
+      },
+      {
+        "t": "补贴",
+        "py": "bǔtiē"
+      },
+      {
+        "t": "，买手机没有补贴了。"
+      }
+    ],
+    "english": "China will keep supporting trade-ins next year. There is still a subsidy for buying new energy cars, but none for buying phones.",
+    "original": {
+      "title": "2027年大规模设备更新和消费品以旧换新政策发布 (每日经济新闻)",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690574.html"
+    },
+    "words": [
+      {
+        "hz": "以旧换新",
+        "py": "yǐ jiù huàn xīn",
+        "en": "trade in old for new"
+      },
+      {
+        "hz": "新能源",
+        "py": "xīn néngyuán",
+        "en": "new energy (electric and hybrid)"
+      },
+      {
+        "hz": "补贴",
+        "py": "bǔtiē",
+        "en": "subsidy"
+      }
+    ]
+  },
+  "markets": {
+    "summary": "On Tuesday the ASX 200 rose 0.57% with banks ahead, Hong Kong gained 0.50% and Shanghai 0.25%, and the yuan strengthened to 6.6722. Wall Street then fell as chip shares slid and US yields rose.",
+    "forWestpac": "US yields near 5.1% keep offshore funding dear, and Westpac's deeper house price forecast points to fewer new loans and more credit risk in 2027.",
+    "extras": [
+      {
+        "name": "RBA cash rate",
+        "sub": "Held 8 Dec; next decision 9 Feb; market about 91% for no change (ABC, as reported 22 Dec)",
+        "value": "4.85%"
+      },
+      {
+        "name": "ASX 200",
+        "sub": "Tue 29 Dec close",
+        "value": "9,078.0",
+        "change": "+0.57%"
+      },
+      {
+        "name": "Hang Seng",
+        "sub": "Tue 29 Dec close",
+        "value": "22,496.09",
+        "change": "+0.50%"
+      },
+      {
+        "name": "Hang Seng Tech",
+        "sub": "Tue 29 Dec close",
+        "value": "3,512.56",
+        "change": "+0.48%"
+      },
+      {
+        "name": "Shanghai Composite",
+        "sub": "Tue 29 Dec close",
+        "value": "3,562.50",
+        "change": "+0.25%"
+      },
+      {
+        "name": "USD/CNY",
+        "sub": "Tue 29 Dec onshore 16:30 close; PBoC fix 6.7002",
+        "value": "6.67220"
+      },
+      {
+        "name": "AUD/USD",
+        "sub": "29 Dec, approximate (FXStreet, Trading Economics)",
+        "value": "about 0.651"
+      },
+      {
+        "name": "S&P 500",
+        "sub": "Tue 29 Dec US close",
+        "value": "7,393.40",
+        "change": "-0.3%"
+      },
+      {
+        "name": "US 10-year Treasury yield",
+        "sub": "Tue 29 Dec, approximate; reports vary",
+        "value": "about 5.07–5.10%"
+      }
+    ]
+  }
+}
