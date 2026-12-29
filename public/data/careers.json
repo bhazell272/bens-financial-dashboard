@@ -1,12 +1,33 @@
 {
- "checked": "2026-12-22T00:17:00Z",
+ "checked": "2026-12-29T00:20:02Z",
  "soon": [
   {
    "name": "Standard Chartered Hong Kong 2027 graduate programmes (Wealth & Retail, Transaction Services, Treasury)",
-   "sub": "Closes in 9 days. Official posting pages (seen in search 22 Dec) show a 31 Dec 2026 end date, July 2027 start. Final-year students graduating by July 2027 with a permanent right to work in Hong Kong only; one application per six months",
+   "sub": "Closes Thursday 31 Dec. Official posting pages (seen in search 22 Dec, not re-opened this week) show a 31 Dec 2026 end date, July 2027 start. Final-year students graduating by July 2027 with a permanent right to work in Hong Kong only; one application per six months",
    "closes": "2026-12-31",
    "confirmed": true,
    "url": "https://jobs.standardchartered.com/job/Treasury-Graduate-Programme-Hong-Kong-2027/65440-en_GB/"
+  },
+  {
+   "name": "China Construction Bank (Asia) management trainee 2027, Hong Kong",
+   "sub": "Closes Sunday 3 Jan. Date from the CUHK careers listing (General and Digital streams), not a bank page. 2027 eligibility and right-to-work rules not found",
+   "closes": "2027-01-03",
+   "confirmed": false,
+   "url": "https://cpdc.osa.cuhk.edu.hk/en/find-a-job/highlight-job-postings"
+  },
+  {
+   "name": "Bank of East Asia group management trainee 2027, Hong Kong",
+   "sub": "Bank page: apply by 31 Jan, start July 2027. Degree with up to two years' work experience; English, Cantonese and Putonghua. The bank's careers FAQ asks for a legal right to work in Hong Kong",
+   "closes": "2027-01-31",
+   "confirmed": true,
+   "url": "https://www.hkbea.com/html/en/bea-career-mt-programme.html"
+  },
+  {
+   "name": "DBS Hong Kong management associate programme 2027",
+   "sub": "Closes 31 Jan according to a CUHK careers listing and job-board copies; no DBS page with the date seen. Under two years' work experience. Right-to-work and language rules not found",
+   "closes": "2027-01-31",
+   "confirmed": false,
+   "url": "https://cpdc.osa.cuhk.edu.hk/en/find-a-job/highlight-job-postings"
   }
  ],
  "watch": [
@@ -32,7 +53,7 @@
   },
   {
    "name": "Citi Hong Kong analyst programs",
-   "sub": "2027 summer analyst listings are closed: Markets, Corporate, Capital Markets and Private Bank 30 Oct, Citigold 30 Nov. Full-time Markets analyst 2027 posting seen with no deadline (final-year only); not confirmed still open. No new Citi events found",
+   "sub": "2027 summer analyst listings are closed: Markets, Corporate, Capital Markets and Private Bank 30 Oct, Citigold 30 Nov. Copies of the full-time Markets analyst 2027 posting show it valid to 4 Dec, so it may have closed. No new Citi events found",
    "status": "Check"
   },
   {
@@ -57,8 +78,18 @@
   },
   {
    "name": "J.P. Morgan Hong Kong Private Bank full-time analyst 2027",
-   "sub": "Third-party listings disagree on the close (9 Dec or 31 Dec 2026); no official date found. If interested, check J.P. Morgan's careers site now",
+   "sub": "Third-party listings disagree on the close (9 Dec or 31 Dec 2026); no official date found. If it is still open, 31 Dec is the latest date seen",
    "status": "Check"
+  },
+  {
+   "name": "Morgan Stanley Hong Kong Investment Banking full-time analyst 2027",
+   "sub": "A job aggregator shows a 10 Jan 2027 close. No Morgan Stanley page confirming the date or that it is open was found; check the firm's campus site",
+   "status": "Check"
+  },
+  {
+   "name": "HKEX Graduate Associate Programme",
+   "sub": "August 2027 intake closed 25 Oct 2026. HKEX's early careers page points to a Spring 2027 campaign; no dates seen",
+   "status": "Closed"
   }
  ],
  "events": [
