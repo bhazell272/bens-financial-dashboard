@@ -7435,6 +7435,27 @@
       "py": "bǔtiē",
       "en": "subsidy",
       "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-31-1",
+      "hz": "顺差",
+      "py": "shùnchā",
+      "en": "trade surplus",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-31-2",
+      "hz": "结汇",
+      "py": "jiéhuì",
+      "en": "convert foreign currency into yuan",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2026-12-31-3",
+      "hz": "温和",
+      "py": "wēnhé",
+      "en": "mild, gentle",
+      "deck": "Finance words"
     }
   ]
 }
