@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "cards": [
     {
       "id": "l2-1-0",
@@ -7455,6 +7455,27 @@
       "hz": "温和",
       "py": "wēnhé",
       "en": "mild, gentle",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2027-01-01-1",
+      "hz": "交易日",
+      "py": "jiāoyìrì",
+      "en": "trading day",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2027-01-01-2",
+      "hz": "即期",
+      "py": "jíqī",
+      "en": "spot (for immediate delivery)",
+      "deck": "Finance words"
+    },
+    {
+      "id": "fin-2027-01-01-3",
+      "hz": "全年",
+      "py": "quánnián",
+      "en": "the whole year",
       "deck": "Finance words"
     }
   ]
