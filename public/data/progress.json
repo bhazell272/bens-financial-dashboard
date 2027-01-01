@@ -1,13 +1,13 @@
 {
  "updated": "2027-01-01",
- "summary": "Five weeks scored: Claude was right three times (AUD/USD below 0.67, the ASX 200 higher, the Hang Seng lower) and wrong twice (Westpac closing higher on 18 December, and the CSI 300 closing higher on 25 December, when chip shares sold off on a US export bill). Reasoning scores were 5/9, 7/9, 7/9, 6/9 then 5/9. Your calls weren't recorded, so nothing is counted for you yet.",
+ "summary": "Six weeks scored: Claude was right four times (AUD/USD below 0.67, the ASX 200 higher, the Hang Seng lower, and the yuan stronger than 6.6840 on 31 December) and wrong twice (Westpac closing higher on 18 December, and the CSI 300 closing higher on 25 December). Reasoning scores were 5/9, 7/9, 7/9, 6/9, 5/9 then 6/9. Your calls weren't recorded, so nothing is counted for you yet.",
  "streak": 0,
  "opened30": 0,
  "quizAccuracy": null,
  "writtenAvg": null,
  "predictions": {
   "you": 0,
-  "claude": 3
+  "claude": 4
  },
  "wordsKnown": 0,
  "reasoning": [
@@ -35,6 +35,11 @@
    "week": "2026-12-21",
    "you": null,
    "claude": 5
+  },
+  {
+   "week": "2026-12-28",
+   "you": null,
+   "claude": 6
   }
  ],
  "weakest": []

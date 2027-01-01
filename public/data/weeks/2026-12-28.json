@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-28",
+ "range": "28 December – 1 January",
+ "readMinutes": 7,
+ "paragraph": "The last week of 2026 ended with money getting dearer abroad and Australian banks giving back their post-Christmas gains. The ASX 200 reached 9,078 on Tuesday, its seventh straight rise, then fell 0.90% on New Year's Eve to 8,994.5, about 0.4% lower on the week (my arithmetic) and up 3.22% for 2026, its weakest year in four on AAP's count; Westpac closed at about A$33.62. Fed minutes showed almost all officials expecting more rate rises, and on Thursday oil and yields jumped on an unconfirmed report that the US was weighing strikes on Iran, taking the US 10-year yield to 5.20% (from about 5.03% a week earlier). At home, Westpac deepened its forecast for house price falls to 13% from peak to trough. China moved two ways: the yuan closed the year at 6.6688 per US dollar, up about 4.6%, while the factory survey stayed below 50, Shanghai finished 2026 down about 9% and the US chip export law arrived with Beijing's countermeasure still awaited. Australian, Hong Kong, mainland and US markets were shut on Friday.",
+ "changes": [
+  {
+   "topic": "Westpac",
+   "text": "The shares rose 0.94% to A$34.22 on Tuesday and closed the year at about A$33.62 after a 1.49% fall on Thursday (one price service showed a slightly different last trade). Westpac now sees home prices falling 13% from their peak with sales down 28%, and its economists expect 100 basis points of RBA cuts between August 2027 and May 2028. Its Capital Notes count as Tier 2 capital from 1 January as APRA removes the Additional Tier 1 category."
+  },
+  {
+   "topic": "Big four banks",
+   "text": "All four rose on Tuesday and all four fell about 1.5% on New Year's Eve, which points to a shared cause and not news about one bank. Investor Daily's count to 22 December had ANZ up 3.1% for the year, CommBank down 1.1%, Westpac down 13.5% and NAB down 16.3%. NAB had also cut fixed home loan rates again on 18 December. Forecasts for the peak-to-trough fall in home prices range widely: NAB 19%, CommBank 14%."
+  },
+  {
+   "topic": "Rates & RBA",
+   "text": "The cash rate stayed at 4.85% and no RBA decision is due until 9 February. Bank economists differ on the first cut: NAB expects May 2027, ANZ June, and Westpac and CommBank August. Business credit was up 11.0% over the year to November."
+  },
+  {
+   "topic": "US & global markets",
+   "text": "The 8–9 December Fed minutes said further increases were likely to be appropriate. The S&P 500 went from 7,430.93 the previous Thursday to 7,265.61, down about 2.2% (my arithmetic), though still up 6.14% for 2026. The US 10-year yield ended at 5.20%. US strikes on Cuba on Monday moved markets only a little."
+  },
+  {
+   "topic": "China & the yuan",
+   "text": "The onshore yuan went from 6.6840 last Friday to 6.6688 on Thursday, after 6.6626 on Wednesday. The official manufacturing PMI was 49.5, a third month of contraction, industrial profit growth slowed to 4.9% in November, and Beijing promised more active fiscal policy and moderately loose money for 2027. The Shanghai Composite ended at 3,610.97."
+  },
+  {
+   "topic": "Australia–China",
+   "text": "The US chip export law was due to take effect on 1 January without Trump's signature. China attacked it but had announced no new measure in what we saw; Reuters has reported it is weighing wider rare earth limits. Australia's beef quota to China reset on 1 January at 209,000 tonnes."
+  },
+  {
+   "topic": "Hong Kong",
+   "text": "The Hang Seng fell 1.38% on Monday on chip worries, recovered, and ended at 22,773.48, down 11.15% for 2026, with the Tech index down 36%. A payment delay at one bank, linked by media to a Standard Chartered outage, sent banks to the HKMA for a record HK$35.3 billion of overnight cash."
+  },
+  {
+   "topic": "Regulation & cyber",
+   "text": "From 1 January APRA starts removing Additional Tier 1 capital, banks must take reasonable steps to block payments to designated illegal gambling services, and merger notification thresholds rise. Businesses were reported to be asking for more cash after December's cyber incidents."
+  },
+  {
+   "topic": "Wealth & super",
+   "text": "SuperRatings estimates the median balanced super option returned about 6% in 2026. The first estimate of the 2027-28 advice compensation bill is large, and consultation on retirement product rules closes on 14 January."
+  },
+  {
+   "topic": "Business banking",
+   "text": "Lending demand is still strong while stress builds: Westpac has warned that small firms' cash flow is deteriorating, construction made up almost a quarter of November's insolvency notices, and forecasters expect more failures in 2027."
+  },
+  {
+   "topic": "Citi",
+   "text": "Citi reports fourth-quarter results on 14 January and said it will redeem US$2.75 billion of notes on 10 January. Its currency team was reported in mid-December to be betting against the Australian dollar."
+  }
+ ],
+ "dots": "First, the price of money is being set offshore while the RBA waits. A hawkish Fed and an oil scare pushed the US 10-year to 5.20%; that tends to lift what Australian banks pay for wholesale and fixed-rate funding even with the cash rate unchanged, and it keeps borrowers stretched, even though NAB had just cut some fixed rates in competition for loans. Second, the ASX's 2026 scorecard shows what investors fear for banks in 2027: falling home prices, slower lending and more bad debts. Westpac is exposed through all three because home loans are its biggest business, and its deeper house price forecast says as much. The chain to remember as you start the graduate program is prices, then jobs, then arrears, then losses, each with a delay; falling prices alone rarely cause a loss while borrowers still have income. Third, China's currency and its economy told different stories. The yuan rose on a trade surplus and exporters converting dollars, not on strong demand at home, where factory orders are still shrinking. For Westpac's resources and farm customers demand matters more than the exchange rate, and the chip and rare earth dispute is the risk that could move it. Alongside these, the Hong Kong payment delay and Australia's cyber wave show that keeping payments running is itself a risk banks have to manage.",
+ "next": [
+  {
+   "day": "Mon 4",
+   "text": "Mainland Chinese exchanges reopen after the 1–3 January holiday (Shanghai exchange notice). Hong Kong and the ASX should also reopen: their calendars list 1 January as a holiday and none on 4 January. ASIC said its online services would be offline until 4 January."
+  },
+  {
+   "day": "Tue 5",
+   "text": "US job openings (JOLTS) for November, 10am New York time (11pm in Shanghai)."
+  },
+  {
+   "day": "Wed 6",
+   "text": "ABS monthly CPI for November, 11:30am Sydney time (8:30am Shanghai). Westpac's preview expects annual headline inflation to fall to 4.4% from 4.9% and the trimmed mean to hold at 3.8%. One ABS calendar page showed 11 January, but the CPI release page gives 6 January."
+  },
+  {
+   "day": "Fri 8",
+   "text": "US December jobs report, 8:30am New York time (9:30pm in Shanghai), one of the main readings before the Fed meets on 26–27 January."
+  },
+  {
+   "day": "Sun 10",
+   "text": "China's suspension of some of its own export control announcements runs until this date. Any Chinese countermeasure to the US chip law could come at any time; no date has been announced."
+  }
+ ],
+ "sources": [
+  {
+   "title": "AAP via Michael West: ASX slips on New Year's Eve",
+   "url": "https://michaelwest.com.au/aussie-bourse-to-end-the-year-higher-but-not-by-much-aap"
+  },
+  {
+   "title": "news.com.au: ASX 200 climbs 51 points on Tuesday",
+   "url": "https://www.news24.com.au/latest/asx-200-climbs-51-points-as-banks-and-tech-drive-postchristmas-rally/news-story/a1e5b1d351e02f548cf695d956fae3b5"
+  },
+  {
+   "title": "Investor Daily: Big four banks' share price decline in 2026",
+   "url": "https://www.investordaily.com.au/big-four-banks-see-share-price-decline-in-2026"
+  },
+  {
+   "title": "Westpac IQ: Housing Pulse, December 2026",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/westpac-housing-pulse-december-2026"
+  },
+  {
+   "title": "Federal Reserve: Minutes of the 8–9 December 2026 meeting",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+  },
+  {
+   "title": "CNBC: 10-year Treasury yield ends 2026 at 5.2%",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "FX168: onshore yuan 16:30 close, 31 December",
+   "url": "https://www.fx168news.com/express/fastnews/1493677"
+  },
+  {
+   "title": "SCIO: China's December PMI",
+   "url": "http://english.scio.gov.cn/pressroom/2026-12/31/content_118834928.html"
+  },
+  {
+   "title": "CNBC: Trump lets chip export bill become law",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  {
+   "title": "APRA: Finalising the removal of Additional Tier 1 capital",
+   "url": "https://www.apra.gov.au/news-and-publications/finalising-removal-additional-tier-1-capital"
+  },
+  {
+   "title": "北京日报: 上交所发布2027年部分节假日休市安排",
+   "url": "https://news.bjd.com.cn/2026/12/23/12078633.shtml"
+  },
+  {
+   "title": "ASX: Trading calendar",
+   "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+  },
+  {
+   "title": "HKEX: 2027 market holidays circular",
+   "url": "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SEHK_CT_077_2026Jun01162846?sc_lang=en"
+  },
+  {
+   "title": "ABC News: ASIC services offline until 4 January",
+   "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+  },
+  {
+   "title": "BLS: BLS Weekly Update (release schedule)",
+   "url": "https://www.bls.gov/opub/update.htm"
+  },
+  {
+   "title": "ABS: Consumer Price Index, latest release (next release date)",
+   "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+  },
+  {
+   "title": "Westpac IQ: November CPI preview",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/cpi-monthly-preview-15-december-2026"
+  },
+  {
+   "title": "Storm (Bloomberg): China's expected response to the chip law",
+   "url": "https://world.storm.mg/articles/1196227"
+  }
+ ]
+}
